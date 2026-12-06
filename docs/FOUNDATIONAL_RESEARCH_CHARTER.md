@@ -46,6 +46,7 @@ No GRF argument counts as establishing priority if it smuggles the conclusion in
 
 - **Foundation Zero on Formalisms:** Audit every mathematical instrument (sets `G subset C x E x C`, hypergraphs, presheaves, cones, categories, process functions) for silently imported primitives: individuated labels, background equality, composition rules, or scalar valuations.
 - **Mathematical Primitives $\neq$ Ontological Primitives:** A representation-dependent artifact must never be claimed as an invariant of reality.
+- **Canonical GitHub Format:** Markdown (`.md`) is the canonical research document format for GitHub; Word (`.docx`) and PDF exports are generated only when needed for external publication or submission.
 - **Discovery Over Confirmation:** Counterexamples, impossibility theorems, underdetermination proofs, and failures of GRF formalizations are first-class scientific/philosophical outputs. Do not patch definitions artificially to shield preferred claims.
 
 ---
