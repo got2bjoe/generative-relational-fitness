@@ -4,7 +4,7 @@
 
 **An open, developing research program in relational ontology, systems theory, and quantum foundations.**
 
-**Research direction and human author:** Joseph Michael Garrity (Independent Scholar)  
+**Research direction and human author:** Joseph Michael Garrity (Independent Scholar, [ORCID: 0009-0001-7569-1964](https://orcid.org/0009-0001-7569-1964))  
 **Status:** Working manuscripts / preprints; **not peer reviewed**.  
 **Assistance:** Substantial literature research, mathematical drafting, coding and synthesis have been assisted by OpenAI ChatGPT under the author's direction. Human verification of every proof, citation, and originality claim is required before formal scholarly submission.
 
