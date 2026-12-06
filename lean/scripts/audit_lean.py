@@ -1,29 +1,27 @@
 #!/usr/bin/env python3
 """
-Lean 4 Formalization Audit Script (Pure Stdlib)
+Lean 4 Formal Verification, Counterexample & Dependency Audit Script (Pure Stdlib)
 
 Copyright (c) 2026 Joseph Michael Garrity
 Licensed under the MIT License (see lean/LICENSE).
 
-Inspired by Google DeepMind Formal Papers (`lake exe axioms`, zero-sorry CI),
-PaperFormalizer (explicit assumption tracking), and OptPaper (automated theorem
-status & forbidden-token auditing):
-
-  1. Strips Lean line comments (`-- ...`) and nested block comments (`/- ... -/`)
-     from every `.lean` file in `lean/` (excluding `.lake/`) and fails non-zero
-     if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears outside string literals.
-  2. Runs `lake build` (with `warningAsError = true` in `lakefile.toml`).
-  3. Runs `lake env lean GRF/AxiomAudit.lean` and parses every `#print axioms` line.
-  4. Rejects any non-standard axiom (including `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`).
-  5. Classifies every theorem's minimal logical footprint:
-       - `pure_constructive_0_axioms`: []
-       - `intuitionistic_quotient_no_choice`: subset of {propext, Quot.sound}
-       - `classical_choice`: uses Classical.choice
-  6. Exports `lean/axiom_audit.json`.
+Features:
+  1. Scans all `.lean` files under `lean/` (excluding `.lake/`) for forbidden tokens
+     (`sorry`, `admit`, `axiom`, `opaque`, `constant`) outside comments & string literals.
+  2. Runs `lake build` (`-DwarningAsError=true`).
+  3. Runs `lake env lean GRF/AxiomAudit.lean` -> exports `lean/axiom_audit.json`.
+  4. Runs `lake env lean GRF/DependencyExport.lean` -> builds kernel-extracted
+     `lean/dependency_registry.json` with forward/transitive dependencies,
+     reverse-dependent reverification triggers, `CE1-CE5` refuted-claim records,
+     and strict isolation of Stage-2 Mathlib targets & open conjectures.
+  5. Supports `--impact <DeclarationName>` to list every downstream theorem/definition
+     triggered for reverification when `<DeclarationName>` is edited.
 """
 
 from __future__ import annotations
 
+import argparse
+import hashlib
 import json
 import os
 import re
@@ -34,8 +32,85 @@ from typing import Dict, List, Set
 
 LEAN_ROOT = Path(__file__).resolve().parent.parent
 AUDIT_OUT = LEAN_ROOT / "axiom_audit.json"
+REGISTRY_OUT = LEAN_ROOT / "dependency_registry.json"
 STANDARD_AXIOMS: Set[str] = {"propext", "Quot.sound", "Classical.choice"}
 FORBIDDEN_PATTERN = re.compile(r"\b(sorry|admit|axiom|opaque|constant)\b")
+
+
+REFUTED_ORIGINALS: List[Dict[str, object]] = [
+    {
+        "id": "CE1",
+        "phase_ref": "K2.1 (unqualified)",
+        "original_statement": "Every coherent enabling system with a maintenance-closed support admits a minimal closed support, and hitting all minimal supports characterizes collapse.",
+        "counterexample_theorem": "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "corrected_theorem": "GRF.RedundantSupports.exact_minimal_supports_k1_k2",
+        "missing_assumption": "Finiteness / well-foundedness of carrier V (needed for closed supports to bottom out at minimal elements).",
+        "philosophical_consequence": "On infinite/open carriers, survivability cannot rely on minimal closed supports alone and must use direct existence of a surviving closed support.",
+    },
+    {
+        "id": "CE2",
+        "phase_ref": "K1.1 (unqualified)",
+        "original_statement": "Fiber constancy (q x = q y -> w x = w y) alone suffices for w to factor through Q.",
+        "counterexample_theorem": "GRF.CounterexampleAudit.ce2_nonsurjective_factorization_fails",
+        "corrected_theorem": "GRF.FiberFactorization.fiber_factorization_quot",
+        "missing_assumption": "IsSurjective q (which brings Classical.choice) OR canonical quotient target Quot (KernelRel q) (which needs zero choice and no surjectivity).",
+        "philosophical_consequence": "Observational distinctions determine properties only over the operative quotient image itself, not arbitrary unpopulated target labels.",
+    },
+    {
+        "id": "CE3",
+        "phase_ref": "L2.1 / Manuscript §5 (weak partial rule)",
+        "original_statement": "Value-only congruence on defined pairs suffices for a partial composition to induce a role-level partial operation.",
+        "counterexample_theorem": "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "corrected_theorem": "GRF.InformationalOrganization.l2_strong_partial_congruence_quot",
+        "missing_assumption": "Domain compatibility (C1): q-equivalent realizations must agree on whether composition is defined.",
+        "philosophical_consequence": "Compounding into higher-order operational unities requires compatibility of applicability boundaries, not merely matching output values when defined.",
+    },
+    {
+        "id": "CE4",
+        "phase_ref": "L3.1 (forward-only bisimulation)",
+        "original_statement": "Forward-only output bisimulation constitutes the three operational roles on the unlabeled 6-node graph.",
+        "counterexample_theorem": "GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses",
+        "corrected_theorem": "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point",
+        "missing_assumption": "Bidirectional (out AND in) participation equivalence.",
+        "philosophical_consequence": "First-order identity is doubly constituted by what an entity affects AND what sustains/feeds into it, rather than output fan-out alone.",
+    },
+    {
+        "id": "CE5",
+        "phase_ref": "K4.1 (one-sided retraction)",
+        "original_statement": "A left retraction (g (f x) = x) suffices for bidirectional predicate symmetry across representations.",
+        "counterexample_theorem": "GRF.CounterexampleAudit.ce5_one_sided_retraction_breaks_dual_symmetry",
+        "corrected_theorem": "GRF.CounterexampleAudit.k4_1_full_bi_interpretability_dual_symmetry",
+        "missing_assumption": "Both two-sided inverses (f (g y) = y AND g (f x) = x).",
+        "philosophical_consequence": "Asymmetric embeddings strictly separate predictive encoding from lossless mutual bi-interpretability.",
+    },
+]
+
+UNPROVED_OR_EXTERNAL_ITEMS: List[Dict[str, object]] = [
+    {
+        "id": "E2.1-E2.2",
+        "description": "Exposed dual face dimension mismatches on 4D Bidisk (2 != 3 in R^5) and 8D minimal tensor L2 min L2 (6 != 5 in R^9) across GL(n, R).",
+        "status": "python_verified_stage2_mathlib_pending",
+        "kernel_verified": False,
+        "python_certificate": "experiments/phase_e_rca_reduction.py, experiments/phase_f_audit_and_quotients.py",
+        "required_lean_library": "Mathlib v4.36.0 (Analysis.Convex.Exposed, LinearAlgebra.Matrix)",
+    },
+    {
+        "id": "C1",
+        "description": "Certified (AQ \\ Q_2) cap IC_inf^{A->B} rational point P_{AQ-IC} with directional KL contraction factor <= 0.999596 < 1.",
+        "status": "python_verified_stage2_mathlib_pending",
+        "kernel_verified": False,
+        "python_certificate": "experiments/aq_ic_certificate.json, experiments/verify_aq_ic_certificate.py",
+        "required_lean_library": "Mathlib v4.36.0 (Analysis.SpecialFunctions.Log.Basic)",
+    },
+    {
+        "id": "H3_open",
+        "description": "Full 175-class (4,4,2) Bell-facet proof for GW_2^sim(4,4,2) and m >= 6 threshold beyond LP solver bounds.",
+        "status": "open_conjecture",
+        "kernel_verified": False,
+        "python_certificate": "experiments/phase_h_threshold_staircase.py",
+        "required_lean_library": "Open mathematical problem (unproved everywhere)",
+    },
+]
 
 
 def strip_lean_comments_and_strings(text: str) -> str:
@@ -98,7 +173,7 @@ def strip_lean_comments_and_strings(text: str) -> str:
     return "".join(out)
 
 
-def scan_forbidden_tokens() -> List[Dict[str, object]]:
+def scan_forbidden_tokens() -> Dict[str, object]:
     """Scan all `.lean` source files under `lean/` (excluding `.lake/`) for forbidden tokens."""
     lean_files = sorted(
         p for p in LEAN_ROOT.rglob("*.lean") if ".lake" not in p.parts
@@ -117,7 +192,7 @@ def scan_forbidden_tokens() -> List[Dict[str, object]]:
                 )
     if violations:
         raise RuntimeError(f"Forbidden Lean tokens detected: {violations}")
-    return [{"files_checked": len(checked_files), "files": checked_files}]
+    return {"files_checked": len(checked_files), "files": checked_files}
 
 
 def classify_axioms(axioms: List[str]) -> str:
@@ -152,45 +227,163 @@ def run_cmd(cmd: List[str]) -> str:
     return proc.stdout + "\n" + proc.stderr
 
 
-def parse_axiom_output(output: str) -> List[Dict[str, object]]:
+def parse_axiom_output(output: str, expected_count: int) -> List[Dict[str, object]]:
     records: List[Dict[str, object]] = []
-    re_no_ax = re.compile(r"^'([^']+)' does not depend on any axioms\s*$")
-    re_with_ax = re.compile(r"^'([^']+)' depends on axioms:\s*\[([^\]]*)\]\s*$")
-
-    for raw in output.splitlines():
-        line = raw.strip()
-        m0 = re_no_ax.match(line)
-        if m0:
-            name = m0.group(1)
-            records.append(
-                {
-                    "theorem": name,
-                    "axioms": [],
-                    "category": classify_axioms([]),
-                }
-            )
-            continue
-        m1 = re_with_ax.match(line)
-        if m1:
-            name = m1.group(1)
-            axs = [a.strip() for a in m1.group(2).split(",") if a.strip()]
-            records.append(
-                {
-                    "theorem": name,
-                    "axioms": axs,
-                    "category": classify_axioms(axs),
-                }
-            )
-    if not records:
-        raise RuntimeError(f"No `#print axioms` lines parsed from AxiomAudit output:\n{output}")
+    pattern = re.compile(
+        r"'([^']+)'\s+(?:does not depend on any axioms|depends on axioms:\s*\[([^\]]*)\])",
+        re.MULTILINE | re.DOTALL,
+    )
+    for m in pattern.finditer(output):
+        name = m.group(1)
+        ax_body = m.group(2)
+        axs = [] if ax_body is None else [a.strip() for a in ax_body.split(",") if a.strip()]
+        records.append(
+            {
+                "theorem": name,
+                "axioms": axs,
+                "category": classify_axioms(axs),
+            }
+        )
+    if len(records) != expected_count:
+        raise RuntimeError(
+            f"Expected {expected_count} `#print axioms` records, parsed {len(records)}:\n{output}"
+        )
     return records
 
 
+def module_sha256_map() -> Dict[str, str]:
+    hashes: Dict[str, str] = {}
+    for p in sorted(LEAN_ROOT.rglob("*.lean")):
+        if ".lake" in p.parts:
+            continue
+        rel = str(p.relative_to(LEAN_ROOT)).replace("\\", "/")
+        mod_name = rel[:-5].replace("/", ".")
+        hashes[mod_name] = hashlib.sha256(p.read_bytes()).hexdigest()
+    return hashes
+
+
+def decl_role_tag(name: str, decl_kind: str) -> str:
+    ce_names = {str(r["counterexample_theorem"]) for r in REFUTED_ORIGINALS}
+    corr_names = {str(r["corrected_theorem"]) for r in REFUTED_ORIGINALS}
+    if name in ce_names:
+        return "counterexample"
+    if name in corr_names:
+        return "corrected_theorem"
+    return decl_kind
+
+
+def build_dependency_registry(raw_dep_output: str, mod_hashes: Dict[str, str]) -> Dict[str, object]:
+    raw_nodes: Dict[str, Dict[str, object]] = {}
+    for line in raw_dep_output.splitlines():
+        s = line.strip()
+        if not s.startswith("DEP_JSON: "):
+            continue
+        rec = json.loads(s[len("DEP_JSON: "):])
+        axs = rec["axioms"]
+        cat = classify_axioms(axs)
+        name = rec["name"]
+        raw_nodes[name] = {
+            "name": name,
+            "decl_kind": rec["decl_kind"],
+            "role": decl_role_tag(name, rec["decl_kind"]),
+            "status": "kernel_verified",
+            "kernel_verified": True,
+            "direct_grf_deps": sorted(rec["direct_grf_deps"]),
+            "axioms": sorted(axs),
+            "axiom_category": cat,
+        }
+
+    assert raw_nodes, "No DEP_JSON declarations extracted from DependencyExport.lean!"
+
+    # Verify every dependency target resolves and compute transitive deps + reverse dependents
+    for name, node in raw_nodes.items():
+        for dep in node["direct_grf_deps"]:  # type: ignore[attr-defined]
+            if dep not in raw_nodes:
+                raise RuntimeError(f"Missing dependency target {dep} referenced by {name}")
+
+    reverse_direct: Dict[str, List[str]] = {k: [] for k in raw_nodes}
+    for name, node in raw_nodes.items():
+        for dep in node["direct_grf_deps"]:  # type: ignore[attr-defined]
+            reverse_direct[dep].append(name)
+
+    def bfs(start: str, adj_fn) -> List[str]:
+        seen: Set[str] = {start}
+        stack = list(adj_fn(start))
+        out: Set[str] = set()
+        while stack:
+            cur = stack.pop()
+            if cur in out:
+                continue
+            out.add(cur)
+            if cur not in seen:
+                seen.add(cur)
+                stack.extend(adj_fn(cur))
+        return sorted(out)
+
+    nodes_list: List[Dict[str, object]] = []
+    for name in sorted(raw_nodes):
+        node = raw_nodes[name]
+        trans_deps = bfs(name, lambda u: raw_nodes[u]["direct_grf_deps"])
+        rev_all = bfs(name, lambda u: reverse_direct[u])
+        parts = name.split(".")
+        mod = ".".join(parts[:2]) if len(parts) >= 2 else parts[0]
+        mod_hash = mod_hashes.get(mod, "")
+        nodes_list.append(
+            {
+                **node,
+                "module": mod,
+                "module_sha256": mod_hash,
+                "transitive_grf_deps": trans_deps,
+                "direct_reverse_dependents": sorted(reverse_direct[name]),
+                "transitive_reverse_dependents": rev_all,
+            }
+        )
+
+    thm_count = sum(1 for n in nodes_list if n["decl_kind"] == "theorem")
+    return {
+        "lean_toolchain": (LEAN_ROOT / "lean-toolchain").read_text(encoding="utf-8").strip(),
+        "total_kernel_declarations": len(nodes_list),
+        "total_kernel_theorems": thm_count,
+        "refuted_originals": REFUTED_ORIGINALS,
+        "unproved_or_external_items": UNPROVED_OR_EXTERNAL_ITEMS,
+        "nodes": nodes_list,
+    }
+
+
+def query_impact(target_name: str) -> None:
+    if not REGISTRY_OUT.exists():
+        raise FileNotFoundError(f"Missing {REGISTRY_OUT}; run audit_lean.py without --impact first.")
+    reg = json.loads(REGISTRY_OUT.read_text(encoding="utf-8"))
+    by_name = {n["name"]: n for n in reg["nodes"]}
+    if target_name not in by_name:
+        raise KeyError(f"Unknown Lean declaration: {target_name}")
+    node = by_name[target_name]
+    rev_all = node["transitive_reverse_dependents"]
+    rev_theorems = [r for r in rev_all if by_name[r]["decl_kind"] == "theorem"]
+    print(f"Reverification impact for `{target_name}` ({node['decl_kind']}, status={node['status']}):")
+    print(f"  Direct reverse dependents ({len(node['direct_reverse_dependents'])}): {node['direct_reverse_dependents']}")
+    print(f"  Transitive downstream declarations triggered ({len(rev_all)}), theorems ({len(rev_theorems)}):")
+    for t in rev_theorems:
+        print(f"    - {t} [{by_name[t]['axiom_category']}]")
+
+
 def main() -> None:
-    scan_meta = scan_forbidden_tokens()[0]
+    parser = argparse.ArgumentParser(description="Audit GRF Lean 4 proofs & dependency registry.")
+    parser.add_argument("--impact", type=str, default=None, help="Print downstream theorems impacted by editing a declaration.")
+    args = parser.parse_args()
+
+    if args.impact:
+        query_impact(args.impact)
+        return
+
+    scan_meta = scan_forbidden_tokens()
     run_cmd(["lake", "build"])
+    audit_src = (LEAN_ROOT / "GRF" / "AxiomAudit.lean").read_text(encoding="utf-8")
+    expected_count = len(
+        re.findall(r"^\s*#print\s+axioms\s+", strip_lean_comments_and_strings(audit_src), re.MULTILINE)
+    )
     audit_output = run_cmd(["lake", "env", "lean", "GRF/AxiomAudit.lean"])
-    theorems = parse_axiom_output(audit_output)
+    theorems = parse_axiom_output(audit_output, expected_count)
 
     counts: Dict[str, int] = {
         "pure_constructive_0_axioms": 0,
@@ -198,10 +391,9 @@ def main() -> None:
         "classical_choice": 0,
     }
     for rec in theorems:
-        cat = str(rec["category"])
-        counts[cat] += 1
+        counts[str(rec["category"])] += 1
 
-    payload = {
+    axiom_payload = {
         "lean_toolchain": (LEAN_ROOT / "lean-toolchain").read_text(encoding="utf-8").strip(),
         "forbidden_tokens_checked": ["sorry", "admit", "axiom", "opaque", "constant"],
         "forbidden_token_violations": 0,
@@ -211,11 +403,22 @@ def main() -> None:
         "category_counts": counts,
         "theorems": theorems,
     }
-    AUDIT_OUT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
-    print(f"Lean 4 audit PASSED -> {AUDIT_OUT.name}")
+    AUDIT_OUT.write_text(json.dumps(axiom_payload, indent=2) + "\n", encoding="utf-8")
+
+    dep_output = run_cmd(["lake", "env", "lean", "GRF/DependencyExport.lean"])
+    registry_payload = build_dependency_registry(dep_output, module_sha256_map())
+    REGISTRY_OUT.write_text(json.dumps(registry_payload, indent=2) + "\n", encoding="utf-8")
+
+    print(f"Lean 4 audit PASSED -> {AUDIT_OUT.name}, {REGISTRY_OUT.name}")
     print(
         f"  {scan_meta['files_checked']} files clean (0 sorry/admit/axiom/opaque/constant); "
-        f"{len(theorems)} theorems audited: {counts}"
+        f"{len(theorems)} audited theorems: {counts}"
+    )
+    print(
+        f"  Dependency registry: {registry_payload['total_kernel_declarations']} declarations "
+        f"({registry_payload['total_kernel_theorems']} theorems), "
+        f"{len(REFUTED_ORIGINALS)} formal refutations (CE1-CE5), "
+        f"{len(UNPROVED_OR_EXTERNAL_ITEMS)} non-kernel pending/open items cleanly isolated"
     )
 
 

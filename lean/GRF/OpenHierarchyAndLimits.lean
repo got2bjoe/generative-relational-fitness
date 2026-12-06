@@ -120,6 +120,33 @@ theorem open_doubling_beats_all_finite_r3 (M : Nat) :
   refine ⟨M, nat_lt_two_pow_succ M, ?_⟩
   exact no_inj_fin_gt (nat_lt_two_pow_succ M)
 
+/-- Exact tight overflow bound (**choice-free**): for EVERY `M ≥ 1`, stage `n* = Nat.log2 M`
+    satisfies `2 ^ n* ≤ M < 2 ^ (n* + 1)`, and no injective map embeds `Fin (2^(n* + 1))` into `Fin M`. -/
+theorem nat_log2_bounds : ∀ M : Nat, 1 ≤ M → 2 ^ M.log2 ≤ M ∧ M < 2 ^ (M.log2 + 1) := by
+  intro M
+  induction M using Nat.strongRecOn with
+  | ind M ih =>
+    intro hM1
+    rw [Nat.log2_def]
+    if h2 : 2 ≤ M then
+      have hdiv_lt : M / 2 < M := Nat.div_lt_self (by omega) (by decide)
+      have hdiv_ge : 1 ≤ M / 2 := by omega
+      obtain ⟨hl, hr⟩ := ih (M / 2) hdiv_lt hdiv_ge
+      have hpow1 : 2 ^ ((M / 2).log2 + 1) = 2 ^ (M / 2).log2 * 2 := Nat.pow_succ 2 _
+      have hpow2 : 2 ^ ((M / 2).log2 + 1 + 1) = 2 ^ ((M / 2).log2 + 1) * 2 := Nat.pow_succ 2 _
+      simp only [h2, ite_true]
+      constructor <;> omega
+    else
+      have : M = 1 := by omega
+      subst this
+      decide
+
+theorem open_doubling_tight_log2_bound (M : Nat) (hM : 1 ≤ M) :
+    2 ^ M.log2 ≤ M ∧ M < 2 ^ (M.log2 + 1) ∧
+    ∀ f : Fin (2 ^ (M.log2 + 1)) → Fin M, ¬ IsInjective f := by
+  obtain ⟨hl, hr⟩ := nat_log2_bounds M hM
+  exact ⟨hl, hr, no_inj_fin_gt hr⟩
+
 /-- Exact minimal overflow stages verified for `M ∈ {4, 8, 16, 32}` (`n* = 2, 3, 4, 5`). -/
 theorem r3_minimal_overflow_stages_checked :
     (2 ^ (1 + 1) ≤ 4  ∧ 4  < 2 ^ (2 + 1)) ∧

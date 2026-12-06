@@ -8,10 +8,12 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 8,
+  "files_checked": 10,
   "files": [
     "GRF/AxiomAudit.lean",
     "GRF/BellAndGhostworldAudit.lean",
+    "GRF/CounterexampleAudit.lean",
+    "GRF/DependencyExport.lean",
     "GRF/FiberFactorization.lean",
     "GRF/Foundations.lean",
     "GRF/InformationalOrganization.lean",
@@ -19,11 +21,11 @@
     "GRF/RedundantSupports.lean",
     "GRF.lean"
   ],
-  "theorem_count": 47,
+  "theorem_count": 54,
   "category_counts": {
-    "pure_constructive_0_axioms": 30,
-    "intuitionistic_quotient_no_choice": 15,
-    "classical_choice": 2
+    "pure_constructive_0_axioms": 33,
+    "intuitionistic_quotient_no_choice": 18,
+    "classical_choice": 3
   },
   "theorems": [
     {
@@ -135,6 +137,14 @@
     },
     {
       "theorem": "GRF.OpenHierarchyAndLimits.open_doubling_beats_all_finite_r3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.OpenHierarchyAndLimits.open_doubling_tight_log2_bound",
       "axioms": [
         "propext",
         "Quot.sound"
@@ -302,6 +312,45 @@
     },
     {
       "theorem": "GRF.BellAndGhostworldAudit.theorem_h5_1_directed_underdetermination",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "category": "classical_choice"
+    },
+    {
+      "theorem": "GRF.CounterexampleAudit.ce2_nonsurjective_factorization_fails",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CounterexampleAudit.ce5_one_sided_retraction_breaks_dual_symmetry",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CounterexampleAudit.k4_1_full_bi_interpretability_dual_symmetry",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }

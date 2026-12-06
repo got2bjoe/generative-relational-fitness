@@ -135,7 +135,11 @@ private theorem allNatBlock_sound (P : Nat → Bool) :
   | succ d ih =>
     intro base h k hk1 hk2
     have hsplit : allNatBlock base d P = true ∧ allNatBlock (base + 2 ^ d) d P = true := by
-      simpa [allNatBlock] using h
+      have hand := h
+      unfold allNatBlock at hand
+      cases h1 : allNatBlock base d P <;> cases h2 : allNatBlock (base + 2 ^ d) d P <;>
+        simp [h1, h2] at hand
+      exact ⟨rfl, rfl⟩
     have hpow : 2 ^ (d + 1) = 2 ^ d + 2 ^ d := by
       have := Nat.pow_succ 2 d
       omega
@@ -145,23 +149,26 @@ private theorem allNatBlock_sound (P : Nat → Bool) :
       exact ih (base + 2 ^ d) hsplit.2 k (by omega) (by omega)
 
 def closedSupportsCheck8 (k : Nat) : Bool :=
-  if h : k < 256 then
-    !isClosed8 ⟨k, h⟩ || ((k &&& k1Mask) == k1Mask || (k &&& k2Mask) == k2Mask)
-  else true
+  let m : Fin 256 := ⟨k % 256, Nat.mod_lt k (by decide)⟩
+  !isClosed8 m || ((k &&& k1Mask) == k1Mask || (k &&& k2Mask) == k2Mask)
 
 theorem all_closed8_kernel_table :
     allNatBlock 0 8 closedSupportsCheck8 = true := by
   decide
 
-/-- Exhaustive 256-subset kernel theorem (**0 axioms**, depth-8 divide-and-conquer):
+/-- Exhaustive 256-subset kernel theorem (**choice-free**, depth-8 divide-and-conquer):
     EVERY maintenance-closed superset of `S0` in the `8`-node network contains `K1` or `K2`. -/
 theorem exact_minimal_supports_k1_k2 :
     ∀ m : Fin 256, isClosed8 m = true →
       (m.val &&& k1Mask = k1Mask) ∨ (m.val &&& k2Mask = k2Mask) := by
   intro m hm
   have hall := allNatBlock_sound closedSupportsCheck8 8 0 all_closed8_kernel_table m.val (Nat.zero_le _) m.isLt
+  have hfin : (⟨m.val % 256, Nat.mod_lt m.val (by decide)⟩ : Fin 256) = m :=
+    Fin.ext (Nat.mod_eq_of_lt m.isLt)
   have hchk : (!isClosed8 m || ((m.val &&& k1Mask) == k1Mask || (m.val &&& k2Mask) == k2Mask)) = true := by
-    simpa [closedSupportsCheck8, m.isLt] using hall
+    dsimp [closedSupportsCheck8] at hall
+    rw [hfin] at hall
+    exact hall
   rw [hm] at hchk
   simp only [Bool.not_true, Bool.false_or, Bool.or_eq_true, beq_iff_eq] at hchk
   exact hchk

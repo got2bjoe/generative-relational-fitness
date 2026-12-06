@@ -14,12 +14,15 @@ If `elan` is installed (`~/.elan/bin` on `PATH`):
 cd lean
 lake build
 python3 scripts/audit_lean.py
+# Query downstream theorems triggered for reverification when editing a declaration:
+python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 ```
 
 `scripts/audit_lean.py` automatically:
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
-3. Runs `lake env lean GRF/AxiomAudit.lean` and parses every `#print axioms` output, rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
+3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`197` declarations, `78` theorems, `CE1–CE5` refuted-claim records, and isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -33,7 +36,9 @@ python3 scripts/audit_lean.py
 | [`GRF/OpenHierarchyAndLimits.lean`](GRF/OpenHierarchyAndLimits.lean) | Phases K3 & K4: constructive Pigeonhole, `2^(n+1)` open doubling overflow vs. arbitrary finite `R_3` bound `M`, bijection symmetry, `empty`/`total` invariance vs. `cycle4` |
 | [`GRF/InformationalOrganization.lean`](GRF/InformationalOrganization.lean) | Phase L: 3-substrate quotient isomorphism (`L1`), constructive `Quot` strong partial congruence + 4-way separation (`L2`), `Fin 6` `nu(F)` fixed point (`L3`), 3-way bi-interpretability (`L4`) |
 | [`GRF/BellAndGhostworldAudit.lean`](GRF/BellAndGhostworldAudit.lean) | Phases A–H: `\|CHSH\| ≤ 2`, Boxworld `r0+r2 = r1+r3`, Phase G `9×9` `Z_int` exact Cholesky strict PD + `-72 < 0` trace, Phase H `K_3` directed underdetermination |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `47` theorems |
+| [`GRF/CounterexampleAudit.lean`](GRF/CounterexampleAudit.lean) | Counterexample-driven refutations `CE1`–`CE5` (preserving original claims verbatim) + corrected dual symmetry `k4_1_full_bi_interpretability_dual_symmetry` |
+| [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `54` audited theorems |
 
 ---
 

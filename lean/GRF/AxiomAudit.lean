@@ -35,6 +35,7 @@ import GRF
 #print axioms GRF.OpenHierarchyAndLimits.no_inj_fin_gt
 #print axioms GRF.OpenHierarchyAndLimits.nat_lt_two_pow_succ
 #print axioms GRF.OpenHierarchyAndLimits.open_doubling_beats_all_finite_r3
+#print axioms GRF.OpenHierarchyAndLimits.open_doubling_tight_log2_bound
 #print axioms GRF.OpenHierarchyAndLimits.r3_minimal_overflow_stages_checked
 #print axioms GRF.OpenHierarchyAndLimits.bi_interpretability_symmetric
 #print axioms GRF.OpenHierarchyAndLimits.empty_rel_aut_invariant
@@ -68,3 +69,11 @@ import GRF
 #print axioms GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd
 #print axioms GRF.BellAndGhostworldAudit.theorem_g1_1_negative_trace
 #print axioms GRF.BellAndGhostworldAudit.theorem_h5_1_directed_underdetermination
+
+-- Counterexample-Driven Refutations & Corrected Theorems
+#print axioms GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support
+#print axioms GRF.CounterexampleAudit.ce2_nonsurjective_factorization_fails
+#print axioms GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient
+#print axioms GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses
+#print axioms GRF.CounterexampleAudit.ce5_one_sided_retraction_breaks_dual_symmetry
+#print axioms GRF.CounterexampleAudit.k4_1_full_bi_interpretability_dual_symmetry

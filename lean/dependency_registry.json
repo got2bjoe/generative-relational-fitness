@@ -1,0 +1,4985 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "total_kernel_declarations": 197,
+  "total_kernel_theorems": 78,
+  "refuted_originals": [
+    {
+      "id": "CE1",
+      "phase_ref": "K2.1 (unqualified)",
+      "original_statement": "Every coherent enabling system with a maintenance-closed support admits a minimal closed support, and hitting all minimal supports characterizes collapse.",
+      "counterexample_theorem": "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+      "corrected_theorem": "GRF.RedundantSupports.exact_minimal_supports_k1_k2",
+      "missing_assumption": "Finiteness / well-foundedness of carrier V (needed for closed supports to bottom out at minimal elements).",
+      "philosophical_consequence": "On infinite/open carriers, survivability cannot rely on minimal closed supports alone and must use direct existence of a surviving closed support."
+    },
+    {
+      "id": "CE2",
+      "phase_ref": "K1.1 (unqualified)",
+      "original_statement": "Fiber constancy (q x = q y -> w x = w y) alone suffices for w to factor through Q.",
+      "counterexample_theorem": "GRF.CounterexampleAudit.ce2_nonsurjective_factorization_fails",
+      "corrected_theorem": "GRF.FiberFactorization.fiber_factorization_quot",
+      "missing_assumption": "IsSurjective q (which brings Classical.choice) OR canonical quotient target Quot (KernelRel q) (which needs zero choice and no surjectivity).",
+      "philosophical_consequence": "Observational distinctions determine properties only over the operative quotient image itself, not arbitrary unpopulated target labels."
+    },
+    {
+      "id": "CE3",
+      "phase_ref": "L2.1 / Manuscript \u00a75 (weak partial rule)",
+      "original_statement": "Value-only congruence on defined pairs suffices for a partial composition to induce a role-level partial operation.",
+      "counterexample_theorem": "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+      "corrected_theorem": "GRF.InformationalOrganization.l2_strong_partial_congruence_quot",
+      "missing_assumption": "Domain compatibility (C1): q-equivalent realizations must agree on whether composition is defined.",
+      "philosophical_consequence": "Compounding into higher-order operational unities requires compatibility of applicability boundaries, not merely matching output values when defined."
+    },
+    {
+      "id": "CE4",
+      "phase_ref": "L3.1 (forward-only bisimulation)",
+      "original_statement": "Forward-only output bisimulation constitutes the three operational roles on the unlabeled 6-node graph.",
+      "counterexample_theorem": "GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses",
+      "corrected_theorem": "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point",
+      "missing_assumption": "Bidirectional (out AND in) participation equivalence.",
+      "philosophical_consequence": "First-order identity is doubly constituted by what an entity affects AND what sustains/feeds into it, rather than output fan-out alone."
+    },
+    {
+      "id": "CE5",
+      "phase_ref": "K4.1 (one-sided retraction)",
+      "original_statement": "A left retraction (g (f x) = x) suffices for bidirectional predicate symmetry across representations.",
+      "counterexample_theorem": "GRF.CounterexampleAudit.ce5_one_sided_retraction_breaks_dual_symmetry",
+      "corrected_theorem": "GRF.CounterexampleAudit.k4_1_full_bi_interpretability_dual_symmetry",
+      "missing_assumption": "Both two-sided inverses (f (g y) = y AND g (f x) = x).",
+      "philosophical_consequence": "Asymmetric embeddings strictly separate predictive encoding from lossless mutual bi-interpretability."
+    }
+  ],
+  "unproved_or_external_items": [
+    {
+      "id": "E2.1-E2.2",
+      "description": "Exposed dual face dimension mismatches on 4D Bidisk (2 != 3 in R^5) and 8D minimal tensor L2 min L2 (6 != 5 in R^9) across GL(n, R).",
+      "status": "python_verified_stage2_mathlib_pending",
+      "kernel_verified": false,
+      "python_certificate": "experiments/phase_e_rca_reduction.py, experiments/phase_f_audit_and_quotients.py",
+      "required_lean_library": "Mathlib v4.36.0 (Analysis.Convex.Exposed, LinearAlgebra.Matrix)"
+    },
+    {
+      "id": "C1",
+      "description": "Certified (AQ \\ Q_2) cap IC_inf^{A->B} rational point P_{AQ-IC} with directional KL contraction factor <= 0.999596 < 1.",
+      "status": "python_verified_stage2_mathlib_pending",
+      "kernel_verified": false,
+      "python_certificate": "experiments/aq_ic_certificate.json, experiments/verify_aq_ic_certificate.py",
+      "required_lean_library": "Mathlib v4.36.0 (Analysis.SpecialFunctions.Log.Basic)"
+    },
+    {
+      "id": "H3_open",
+      "description": "Full 175-class (4,4,2) Bell-facet proof for GW_2^sim(4,4,2) and m >= 6 threshold beyond LP solver bounds.",
+      "status": "open_conjecture",
+      "kernel_verified": false,
+      "python_certificate": "experiments/phase_h_threshold_staircase.py",
+      "required_lean_library": "Open mathematical problem (unproved everywhere)"
+    }
+  ],
+  "nodes": [
+    {
+      "name": "GRF.BellAndGhostworldAudit.Vec3",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.Vec3.mk.inj",
+        "GRF.BellAndGhostworldAudit.Vec3.mk.injEq",
+        "GRF.BellAndGhostworldAudit.Vec3.x",
+        "GRF.BellAndGhostworldAudit.Vec3.y",
+        "GRF.BellAndGhostworldAudit.Vec3.z",
+        "GRF.BellAndGhostworldAudit.boxworld_ssd_linear_obstruction",
+        "GRF.BellAndGhostworldAudit.instDecidableEqVec3",
+        "GRF.BellAndGhostworldAudit.instDecidableEqVec3.decEq",
+        "GRF.BellAndGhostworldAudit.vec3Add"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.Vec3.mk.inj",
+        "GRF.BellAndGhostworldAudit.Vec3.mk.injEq",
+        "GRF.BellAndGhostworldAudit.Vec3.x",
+        "GRF.BellAndGhostworldAudit.Vec3.y",
+        "GRF.BellAndGhostworldAudit.Vec3.z",
+        "GRF.BellAndGhostworldAudit.boxworld_ssd_linear_obstruction",
+        "GRF.BellAndGhostworldAudit.instDecidableEqVec3",
+        "GRF.BellAndGhostworldAudit.instDecidableEqVec3.decEq",
+        "GRF.BellAndGhostworldAudit.vec3Add"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.Vec3.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.Vec3.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.Vec3.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.Vec3.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3",
+        "GRF.BellAndGhostworldAudit.Vec3.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3",
+        "GRF.BellAndGhostworldAudit.Vec3.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.Vec3.x",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.vec3Add"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.boxworld_ssd_linear_obstruction",
+        "GRF.BellAndGhostworldAudit.vec3Add"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.Vec3.y",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.vec3Add"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.boxworld_ssd_linear_obstruction",
+        "GRF.BellAndGhostworldAudit.vec3Add"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.Vec3.z",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.vec3Add"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.boxworld_ssd_linear_obstruction",
+        "GRF.BellAndGhostworldAudit.vec3Add"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.boxworld_ssd_linear_obstruction",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3",
+        "GRF.BellAndGhostworldAudit.vec3Add"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3",
+        "GRF.BellAndGhostworldAudit.Vec3.x",
+        "GRF.BellAndGhostworldAudit.Vec3.y",
+        "GRF.BellAndGhostworldAudit.Vec3.z",
+        "GRF.BellAndGhostworldAudit.vec3Add"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.chshDet",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.signInt"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.signInt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.chshDet"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.chshDet",
+        "GRF.BellAndGhostworldAudit.signInt"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.cw",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.dotV",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.sum9",
+        "GRF.BellAndGhostworldAudit.vRow"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.sum9",
+        "GRF.BellAndGhostworldAudit.vRow"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.fourP00",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.fourTraceZG1"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.fourTraceZG1",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_negative_trace"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.fourPA0",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.fourTraceZG1"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.fourTraceZG1",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_negative_trace"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.fourPB0",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.fourTraceZG1"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.fourTraceZG1",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_negative_trace"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.fourTraceZG1",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.fourP00",
+        "GRF.BellAndGhostworldAudit.fourPA0",
+        "GRF.BellAndGhostworldAudit.fourPB0",
+        "GRF.BellAndGhostworldAudit.zInt"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.fourP00",
+        "GRF.BellAndGhostworldAudit.fourPA0",
+        "GRF.BellAndGhostworldAudit.fourPB0",
+        "GRF.BellAndGhostworldAudit.zInt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_negative_trace"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_negative_trace"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.g1Cycle3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.theorem_h5_1_directed_underdetermination"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.theorem_h5_1_directed_underdetermination"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.g2Acyclic3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.theorem_h5_1_directed_underdetermination"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.theorem_h5_1_directed_underdetermination"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.instDecidableEqVec3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3",
+        "GRF.BellAndGhostworldAudit.instDecidableEqVec3.decEq"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3",
+        "GRF.BellAndGhostworldAudit.instDecidableEqVec3.decEq"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.instDecidableEqVec3.decEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.instDecidableEqVec3"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.instDecidableEqVec3"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.quadZ",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.sum9",
+        "GRF.BellAndGhostworldAudit.zInt"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.sum9",
+        "GRF.BellAndGhostworldAudit.zInt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.cw",
+        "GRF.BellAndGhostworldAudit.dotV",
+        "GRF.BellAndGhostworldAudit.quadZ",
+        "GRF.BellAndGhostworldAudit.sum9",
+        "GRF.BellAndGhostworldAudit.vRow",
+        "GRF.BellAndGhostworldAudit.wCoeff",
+        "GRF.BellAndGhostworldAudit.zInt",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.cw",
+        "GRF.BellAndGhostworldAudit.dotV",
+        "GRF.BellAndGhostworldAudit.quadZ",
+        "GRF.BellAndGhostworldAudit.sum9",
+        "GRF.BellAndGhostworldAudit.vRow",
+        "GRF.BellAndGhostworldAudit.wCoeff",
+        "GRF.BellAndGhostworldAudit.zInt",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.signInt",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.chshDet"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.chshDet",
+        "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.sum9",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.dotV",
+        "GRF.BellAndGhostworldAudit.quadZ",
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.dotV",
+        "GRF.BellAndGhostworldAudit.quadZ",
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.theorem_g1_1_negative_trace",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.fourTraceZG1"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.fourP00",
+        "GRF.BellAndGhostworldAudit.fourPA0",
+        "GRF.BellAndGhostworldAudit.fourPB0",
+        "GRF.BellAndGhostworldAudit.fourTraceZG1",
+        "GRF.BellAndGhostworldAudit.zInt"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.cw",
+        "GRF.BellAndGhostworldAudit.dotV",
+        "GRF.BellAndGhostworldAudit.quadZ",
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.sum9",
+        "GRF.BellAndGhostworldAudit.vRow",
+        "GRF.BellAndGhostworldAudit.wCoeff",
+        "GRF.BellAndGhostworldAudit.zInt",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.cw",
+        "GRF.BellAndGhostworldAudit.dotV",
+        "GRF.BellAndGhostworldAudit.quadZ",
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.sum9",
+        "GRF.BellAndGhostworldAudit.vRow",
+        "GRF.BellAndGhostworldAudit.wCoeff",
+        "GRF.BellAndGhostworldAudit.zInt",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.theorem_h5_1_directed_underdetermination",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.g1Cycle3",
+        "GRF.BellAndGhostworldAudit.g2Acyclic3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.g1Cycle3",
+        "GRF.BellAndGhostworldAudit.g2Acyclic3"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.vRow",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.dotV",
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.dotV",
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.vec3Add",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3",
+        "GRF.BellAndGhostworldAudit.Vec3.x",
+        "GRF.BellAndGhostworldAudit.Vec3.y",
+        "GRF.BellAndGhostworldAudit.Vec3.z"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.Vec3",
+        "GRF.BellAndGhostworldAudit.Vec3.x",
+        "GRF.BellAndGhostworldAudit.Vec3.y",
+        "GRF.BellAndGhostworldAudit.Vec3.z"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.boxworld_ssd_linear_obstruction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.boxworld_ssd_linear_obstruction"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.wCoeff",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.zInt",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.fourTraceZG1",
+        "GRF.BellAndGhostworldAudit.quadZ",
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity",
+        "GRF.BellAndGhostworldAudit.z_int_symmetric_and_free_zeros"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.fourTraceZG1",
+        "GRF.BellAndGhostworldAudit.quadZ",
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_negative_trace",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+        "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity",
+        "GRF.BellAndGhostworldAudit.z_int_symmetric_and_free_zeros"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.cw",
+        "GRF.BellAndGhostworldAudit.sum9",
+        "GRF.BellAndGhostworldAudit.vRow",
+        "GRF.BellAndGhostworldAudit.wCoeff",
+        "GRF.BellAndGhostworldAudit.zInt"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.cw",
+        "GRF.BellAndGhostworldAudit.sum9",
+        "GRF.BellAndGhostworldAudit.vRow",
+        "GRF.BellAndGhostworldAudit.wCoeff",
+        "GRF.BellAndGhostworldAudit.zInt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+        "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd"
+      ]
+    },
+    {
+      "name": "GRF.BellAndGhostworldAudit.z_int_symmetric_and_free_zeros",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.zInt"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.BellAndGhostworldAudit",
+      "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.zInt"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CounterexampleAudit.OneSidedDualSymmetryClaim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce5_one_sided_retraction_breaks_dual_symmetry"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce5_one_sided_retraction_breaks_dual_symmetry"
+      ]
+    },
+    {
+      "name": "GRF.CounterexampleAudit.OriginalOverbroadK2Claim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support"
+      ]
+    },
+    {
+      "name": "GRF.CounterexampleAudit.OriginalUnqualifiedK1Claim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce2_nonsurjective_factorization_fails"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce2_nonsurjective_factorization_fails"
+      ]
+    },
+    {
+      "name": "GRF.CounterexampleAudit.OriginalWeakCompoundingClaim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CounterexampleAudit.WeakPartialCompat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [
+        "GRF.CounterexampleAudit.WeakPartialCompat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient"
+      ]
+    },
+    {
+      "name": "GRF.CounterexampleAudit.WeakPartialCompat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.OriginalWeakCompoundingClaim",
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.OriginalWeakCompoundingClaim",
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient"
+      ]
+    },
+    {
+      "name": "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CounterexampleAudit.OriginalOverbroadK2Claim",
+        "GRF.CounterexampleAudit.infSys",
+        "GRF.CounterexampleAudit.infSys_whole_carrier_closed",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "classical_choice",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [
+        "GRF.CounterexampleAudit.OriginalOverbroadK2Claim",
+        "GRF.CounterexampleAudit.infSys",
+        "GRF.CounterexampleAudit.infSys_whole_carrier_closed",
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CounterexampleAudit.ce2_nonsurjective_factorization_fails",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CounterexampleAudit.OriginalUnqualifiedK1Claim"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [
+        "GRF.CounterexampleAudit.OriginalUnqualifiedK1Claim"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CounterexampleAudit.OriginalWeakCompoundingClaim",
+        "GRF.CounterexampleAudit.WeakPartialCompat",
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.l1_xor_pair_hom",
+        "GRF.InformationalOrganization.partialBreakOp",
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [
+        "GRF.CounterexampleAudit.OriginalWeakCompoundingClaim",
+        "GRF.CounterexampleAudit.WeakPartialCompat",
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.l1_xor_pair_hom",
+        "GRF.InformationalOrganization.partialBreakOp",
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CounterexampleAudit.forwardBisimStep6",
+        "GRF.InformationalOrganization.topRel6"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [
+        "GRF.CounterexampleAudit.forwardBisimStep6",
+        "GRF.InformationalOrganization.edge6",
+        "GRF.InformationalOrganization.topRel6"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CounterexampleAudit.ce5_one_sided_retraction_breaks_dual_symmetry",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CounterexampleAudit.OneSidedDualSymmetryClaim"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [
+        "GRF.CounterexampleAudit.OneSidedDualSymmetryClaim"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CounterexampleAudit.forwardBisimStep6",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.edge6"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.edge6"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses"
+      ]
+    },
+    {
+      "name": "GRF.CounterexampleAudit.infSys",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.CounterexampleAudit.infSys_whole_carrier_closed"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.CounterexampleAudit.infSys_whole_carrier_closed"
+      ]
+    },
+    {
+      "name": "GRF.CounterexampleAudit.infSys_whole_carrier_closed",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CounterexampleAudit.infSys",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.MaintenanceClosed"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [
+        "GRF.CounterexampleAudit.infSys",
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.MaintenanceClosed"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support"
+      ]
+    },
+    {
+      "name": "GRF.CounterexampleAudit.k4_1_full_bi_interpretability_dual_symmetry",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CounterexampleAudit",
+      "module_sha256": "343a8f4301ae0f264833f3077c5b9e8333a309f10d38262b11d69af4eb4fdffa",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FiberFactorization.IsSurjective",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FiberFactorization",
+      "module_sha256": "c27c8a0c878d553e9f94d02a5875165d57064f3c46d6190b3d5d652278e21d54",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FiberFactorization.fiber_factorization_surjective"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FiberFactorization.fiber_factorization_surjective"
+      ]
+    },
+    {
+      "name": "GRF.FiberFactorization.KernelRel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FiberFactorization",
+      "module_sha256": "c27c8a0c878d553e9f94d02a5875165d57064f3c46d6190b3d5d652278e21d54",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FiberFactorization.fiber_factorization_quot"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FiberFactorization.fiber_factorization_quot"
+      ]
+    },
+    {
+      "name": "GRF.FiberFactorization.atomic_bijection_factors",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FiberFactorization",
+      "module_sha256": "c27c8a0c878d553e9f94d02a5875165d57064f3c46d6190b3d5d652278e21d54",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FiberFactorization.chuMatrix",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FiberFactorization",
+      "module_sha256": "c27c8a0c878d553e9f94d02a5875165d57064f3c46d6190b3d5d652278e21d54",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FiberFactorization.chu_4x4_separating"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FiberFactorization.chu_4x4_separating"
+      ]
+    },
+    {
+      "name": "GRF.FiberFactorization.chu_4x4_separating",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FiberFactorization.chuMatrix"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FiberFactorization",
+      "module_sha256": "c27c8a0c878d553e9f94d02a5875165d57064f3c46d6190b3d5d652278e21d54",
+      "transitive_grf_deps": [
+        "GRF.FiberFactorization.chuMatrix"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FiberFactorization.fiber_factorization_quot",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FiberFactorization.KernelRel"
+      ],
+      "axioms": [
+        "Quot.sound"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.FiberFactorization",
+      "module_sha256": "c27c8a0c878d553e9f94d02a5875165d57064f3c46d6190b3d5d652278e21d54",
+      "transitive_grf_deps": [
+        "GRF.FiberFactorization.KernelRel"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FiberFactorization.fiber_factorization_surjective",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FiberFactorization.IsSurjective"
+      ],
+      "axioms": [
+        "Classical.choice"
+      ],
+      "axiom_category": "classical_choice",
+      "module": "GRF.FiberFactorization",
+      "module_sha256": "c27c8a0c878d553e9f94d02a5875165d57064f3c46d6190b3d5d652278e21d54",
+      "transitive_grf_deps": [
+        "GRF.FiberFactorization.IsSurjective"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FiberFactorization.qTwoTwo",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FiberFactorization",
+      "module_sha256": "c27c8a0c878d553e9f94d02a5875165d57064f3c46d6190b3d5d652278e21d54",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FiberFactorization.two_two_split_witness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FiberFactorization.two_two_split_witness"
+      ]
+    },
+    {
+      "name": "GRF.FiberFactorization.split_fiber_no_factor",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FiberFactorization",
+      "module_sha256": "c27c8a0c878d553e9f94d02a5875165d57064f3c46d6190b3d5d652278e21d54",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FiberFactorization.two_two_split_witness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FiberFactorization.two_two_split_witness"
+      ]
+    },
+    {
+      "name": "GRF.FiberFactorization.two_two_split_witness",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FiberFactorization.qTwoTwo",
+        "GRF.FiberFactorization.split_fiber_no_factor",
+        "GRF.FiberFactorization.wSplit"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.FiberFactorization",
+      "module_sha256": "c27c8a0c878d553e9f94d02a5875165d57064f3c46d6190b3d5d652278e21d54",
+      "transitive_grf_deps": [
+        "GRF.FiberFactorization.qTwoTwo",
+        "GRF.FiberFactorization.split_fiber_no_factor",
+        "GRF.FiberFactorization.wSplit"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FiberFactorization.wSplit",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FiberFactorization",
+      "module_sha256": "c27c8a0c878d553e9f94d02a5875165d57064f3c46d6190b3d5d652278e21d54",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FiberFactorization.two_two_split_witness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FiberFactorization.two_two_split_witness"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.ConsequentialDiff",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.ConsequentialDiff.differs",
+        "GRF.Foundations.ConsequentialDiff.mk.inj",
+        "GRF.Foundations.ConsequentialDiff.mk.injEq",
+        "GRF.Foundations.ConsequentialDiff.probe",
+        "GRF.Foundations.ConsequentialDiff.witnessA",
+        "GRF.Foundations.ConsequentialDiff.witnessB"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.ConsequentialDiff.differs",
+        "GRF.Foundations.ConsequentialDiff.mk.inj",
+        "GRF.Foundations.ConsequentialDiff.mk.injEq",
+        "GRF.Foundations.ConsequentialDiff.probe",
+        "GRF.Foundations.ConsequentialDiff.witnessA",
+        "GRF.Foundations.ConsequentialDiff.witnessB"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.ConsequentialDiff.differs",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff",
+        "GRF.Foundations.ConsequentialDiff.probe",
+        "GRF.Foundations.ConsequentialDiff.witnessA",
+        "GRF.Foundations.ConsequentialDiff.witnessB"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff",
+        "GRF.Foundations.ConsequentialDiff.probe",
+        "GRF.Foundations.ConsequentialDiff.witnessA",
+        "GRF.Foundations.ConsequentialDiff.witnessB"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.Foundations.ConsequentialDiff.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.ConsequentialDiff.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.ConsequentialDiff.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.ConsequentialDiff.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff",
+        "GRF.Foundations.ConsequentialDiff.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff",
+        "GRF.Foundations.ConsequentialDiff.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.Foundations.ConsequentialDiff.probe",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.ConsequentialDiff.differs"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.ConsequentialDiff.differs"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.ConsequentialDiff.witnessA",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.ConsequentialDiff.differs"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.ConsequentialDiff.differs"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.ConsequentialDiff.witnessB",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.ConsequentialDiff"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.ConsequentialDiff.differs"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.ConsequentialDiff.differs"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.InfoOrg",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.InfoOrg.mk.inj",
+        "GRF.Foundations.InfoOrg.mk.injEq",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe",
+        "GRF.Foundations.SharesBinaryQuotient",
+        "GRF.Foundations.simpleToggle"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.InfoOrg.mk.inj",
+        "GRF.Foundations.InfoOrg.mk.injEq",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe",
+        "GRF.Foundations.SharesBinaryQuotient",
+        "GRF.Foundations.simpleToggle",
+        "GRF.Foundations.simple_toggle_is_intelligence"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.InfoOrg.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.InfoOrg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.InfoOrg.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.InfoOrg.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.InfoOrg.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.Foundations.InfoOrg.op",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.InfoOrg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.SharesBinaryQuotient",
+        "GRF.Foundations.simple_toggle_is_intelligence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.SharesBinaryQuotient",
+        "GRF.Foundations.simple_toggle_is_intelligence"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.InfoOrg.probe",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.InfoOrg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.SharesBinaryQuotient",
+        "GRF.Foundations.simple_toggle_is_intelligence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.SharesBinaryQuotient",
+        "GRF.Foundations.simple_toggle_is_intelligence"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.RelationalFitness",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.RelationalFitness.IsFullWisdom",
+        "GRF.Foundations.RelationalFitness.coherent",
+        "GRF.Foundations.RelationalFitness.consequential",
+        "GRF.Foundations.RelationalFitness.furtherBecoming",
+        "GRF.Foundations.RelationalFitness.mk.inj",
+        "GRF.Foundations.RelationalFitness.mk.injEq",
+        "GRF.Foundations.terminal_consequential_not_wise"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.RelationalFitness.IsFullWisdom",
+        "GRF.Foundations.RelationalFitness.coherent",
+        "GRF.Foundations.RelationalFitness.consequential",
+        "GRF.Foundations.RelationalFitness.furtherBecoming",
+        "GRF.Foundations.RelationalFitness.mk.inj",
+        "GRF.Foundations.RelationalFitness.mk.injEq",
+        "GRF.Foundations.terminal_consequential_not_wise"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.RelationalFitness.IsFullWisdom",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.RelationalFitness",
+        "GRF.Foundations.RelationalFitness.coherent",
+        "GRF.Foundations.RelationalFitness.consequential",
+        "GRF.Foundations.RelationalFitness.furtherBecoming"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.RelationalFitness",
+        "GRF.Foundations.RelationalFitness.coherent",
+        "GRF.Foundations.RelationalFitness.consequential",
+        "GRF.Foundations.RelationalFitness.furtherBecoming"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.terminal_consequential_not_wise"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.terminal_consequential_not_wise"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.RelationalFitness.coherent",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.RelationalFitness"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.RelationalFitness"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.RelationalFitness.IsFullWisdom",
+        "GRF.Foundations.terminal_consequential_not_wise"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.RelationalFitness.IsFullWisdom",
+        "GRF.Foundations.terminal_consequential_not_wise"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.RelationalFitness.consequential",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.RelationalFitness"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.RelationalFitness"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.RelationalFitness.IsFullWisdom",
+        "GRF.Foundations.terminal_consequential_not_wise"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.RelationalFitness.IsFullWisdom",
+        "GRF.Foundations.terminal_consequential_not_wise"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.RelationalFitness.furtherBecoming",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.RelationalFitness"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.RelationalFitness"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.RelationalFitness.IsFullWisdom",
+        "GRF.Foundations.terminal_consequential_not_wise"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.RelationalFitness.IsFullWisdom",
+        "GRF.Foundations.terminal_consequential_not_wise"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.RelationalFitness.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.RelationalFitness"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.RelationalFitness"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.RelationalFitness.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.RelationalFitness.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.RelationalFitness.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.RelationalFitness",
+        "GRF.Foundations.RelationalFitness.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.RelationalFitness",
+        "GRF.Foundations.RelationalFitness.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.Foundations.SharesBinaryQuotient",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.Foundations.simpleToggle",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.InfoOrg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.Foundations.simple_toggle_is_intelligence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.Foundations.simple_toggle_is_intelligence"
+      ]
+    },
+    {
+      "name": "GRF.Foundations.simple_toggle_is_intelligence",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe",
+        "GRF.Foundations.simpleToggle"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe",
+        "GRF.Foundations.simpleToggle"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.Foundations.terminal_consequential_not_wise",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.RelationalFitness",
+        "GRF.Foundations.RelationalFitness.IsFullWisdom",
+        "GRF.Foundations.RelationalFitness.coherent",
+        "GRF.Foundations.RelationalFitness.consequential",
+        "GRF.Foundations.RelationalFitness.furtherBecoming"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.Foundations",
+      "module_sha256": "e588ec8a847834dc31ce6cc8f2c7d0d2ace59520656217b7a8f2e6452efe784f",
+      "transitive_grf_deps": [
+        "GRF.Foundations.RelationalFitness",
+        "GRF.Foundations.RelationalFitness.IsFullWisdom",
+        "GRF.Foundations.RelationalFitness.coherent",
+        "GRF.Foundations.RelationalFitness.consequential",
+        "GRF.Foundations.RelationalFitness.furtherBecoming"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.ComprehensiveModalInfo",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.counterfactualSupportIntact",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.mk.inj",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.mk.injEq",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.modalAccessibilityCode",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.normativeHarmExclusion",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.recordObservables",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.roleEquivalencePartition",
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.lawfulToModal",
+        "GRF.InformationalOrganization.modalToIO"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.counterfactualSupportIntact",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.mk.inj",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.mk.injEq",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.modalAccessibilityCode",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.normativeHarmExclusion",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.recordObservables",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.roleEquivalencePartition",
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.lawfulToModal",
+        "GRF.InformationalOrganization.modalToIO"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.ComprehensiveModalInfo.counterfactualSupportIntact",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.modalToIO"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.modalToIO"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.ComprehensiveModalInfo.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.ComprehensiveModalInfo.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.ComprehensiveModalInfo.modalAccessibilityCode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.modalToIO"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.modalToIO"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.ComprehensiveModalInfo.normativeHarmExclusion",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.modalToIO"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.modalToIO"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.ComprehensiveModalInfo.recordObservables",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.modalToIO"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.modalToIO"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.ComprehensiveModalInfo.roleEquivalencePartition",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.modalToIO"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.modalToIO"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.InvariantIO",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.InvariantIO.externalScopeOk",
+        "GRF.InformationalOrganization.InvariantIO.fittingIntact",
+        "GRF.InformationalOrganization.InvariantIO.mk.inj",
+        "GRF.InformationalOrganization.InvariantIO.mk.injEq",
+        "GRF.InformationalOrganization.InvariantIO.opsCode",
+        "GRF.InformationalOrganization.InvariantIO.probes",
+        "GRF.InformationalOrganization.InvariantIO.quotientRoles",
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.modalToIO",
+        "GRF.InformationalOrganization.s1a",
+        "GRF.InformationalOrganization.s1b",
+        "GRF.InformationalOrganization.s2",
+        "GRF.InformationalOrganization.s3"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.InvariantIO.externalScopeOk",
+        "GRF.InformationalOrganization.InvariantIO.fittingIntact",
+        "GRF.InformationalOrganization.InvariantIO.mk.inj",
+        "GRF.InformationalOrganization.InvariantIO.mk.injEq",
+        "GRF.InformationalOrganization.InvariantIO.opsCode",
+        "GRF.InformationalOrganization.InvariantIO.probes",
+        "GRF.InformationalOrganization.InvariantIO.quotientRoles",
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.l4_triad_independence",
+        "GRF.InformationalOrganization.modalToIO",
+        "GRF.InformationalOrganization.s1a",
+        "GRF.InformationalOrganization.s1b",
+        "GRF.InformationalOrganization.s2",
+        "GRF.InformationalOrganization.s3"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.InvariantIO.externalScopeOk",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.ioToLawful"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.InvariantIO.fittingIntact",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.InvariantIO.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.InvariantIO.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.InvariantIO.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.InvariantIO.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO",
+        "GRF.InformationalOrganization.InvariantIO.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO",
+        "GRF.InformationalOrganization.InvariantIO.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.InvariantIO.opsCode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.InvariantIO.probes",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.InvariantIO.quotientRoles",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.ioToLawful"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.KernelRel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_strong_partial_congruence_quot"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_strong_partial_congruence_quot"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.LawfulRelOrg",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.LawfulRelOrg.invariantFactorLaw",
+        "GRF.InformationalOrganization.LawfulRelOrg.lawViabilityIntact",
+        "GRF.InformationalOrganization.LawfulRelOrg.mk.inj",
+        "GRF.InformationalOrganization.LawfulRelOrg.mk.injEq",
+        "GRF.InformationalOrganization.LawfulRelOrg.nonHarmBoundary",
+        "GRF.InformationalOrganization.LawfulRelOrg.observables",
+        "GRF.InformationalOrganization.LawfulRelOrg.transitionLawCode",
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.lawfulToModal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.LawfulRelOrg.invariantFactorLaw",
+        "GRF.InformationalOrganization.LawfulRelOrg.lawViabilityIntact",
+        "GRF.InformationalOrganization.LawfulRelOrg.mk.inj",
+        "GRF.InformationalOrganization.LawfulRelOrg.mk.injEq",
+        "GRF.InformationalOrganization.LawfulRelOrg.nonHarmBoundary",
+        "GRF.InformationalOrganization.LawfulRelOrg.observables",
+        "GRF.InformationalOrganization.LawfulRelOrg.transitionLawCode",
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.lawfulToModal"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.LawfulRelOrg.invariantFactorLaw",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.lawfulToModal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.lawfulToModal"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.LawfulRelOrg.lawViabilityIntact",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.lawfulToModal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.lawfulToModal"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.LawfulRelOrg.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.LawfulRelOrg.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.LawfulRelOrg.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.LawfulRelOrg.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg",
+        "GRF.InformationalOrganization.LawfulRelOrg.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg",
+        "GRF.InformationalOrganization.LawfulRelOrg.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.LawfulRelOrg.nonHarmBoundary",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.lawfulToModal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.lawfulToModal"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.LawfulRelOrg.observables",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.lawfulToModal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.lawfulToModal"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.LawfulRelOrg.transitionLawCode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.lawfulToModal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+        "GRF.InformationalOrganization.lawfulToModal"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.PartialOpCompat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_case_a_xor_congruent",
+        "GRF.InformationalOrganization.l2_case_d_partial_domain_break",
+        "GRF.InformationalOrganization.l2_strong_partial_congruence_quot"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_case_a_xor_congruent",
+        "GRF.InformationalOrganization.l2_case_d_partial_domain_break",
+        "GRF.InformationalOrganization.l2_strong_partial_congruence_quot"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.RegenSignature",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.RegenSignature.algebraicClosed",
+        "GRF.InformationalOrganization.RegenSignature.instantiatesIntelligence",
+        "GRF.InformationalOrganization.RegenSignature.mk.inj",
+        "GRF.InformationalOrganization.RegenSignature.mk.injEq",
+        "GRF.InformationalOrganization.RegenSignature.reconditioningCapable",
+        "GRF.InformationalOrganization.RegenSignature.ruleSupported",
+        "GRF.InformationalOrganization.instDecidableEqRegenSignature",
+        "GRF.InformationalOrganization.instDecidableEqRegenSignature.decEq",
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent",
+        "GRF.InformationalOrganization.level1External",
+        "GRF.InformationalOrganization.level2Closed",
+        "GRF.InformationalOrganization.level3Cycle",
+        "GRF.InformationalOrganization.level4Recond"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.RegenSignature.algebraicClosed",
+        "GRF.InformationalOrganization.RegenSignature.instantiatesIntelligence",
+        "GRF.InformationalOrganization.RegenSignature.mk.inj",
+        "GRF.InformationalOrganization.RegenSignature.mk.injEq",
+        "GRF.InformationalOrganization.RegenSignature.reconditioningCapable",
+        "GRF.InformationalOrganization.RegenSignature.ruleSupported",
+        "GRF.InformationalOrganization.instDecidableEqRegenSignature",
+        "GRF.InformationalOrganization.instDecidableEqRegenSignature.decEq",
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent",
+        "GRF.InformationalOrganization.level1External",
+        "GRF.InformationalOrganization.level2Closed",
+        "GRF.InformationalOrganization.level3Cycle",
+        "GRF.InformationalOrganization.level4Recond"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.RegenSignature.algebraicClosed",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.RegenSignature.instantiatesIntelligence",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.RegenSignature.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.RegenSignature.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.RegenSignature.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.RegenSignature.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature",
+        "GRF.InformationalOrganization.RegenSignature.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature",
+        "GRF.InformationalOrganization.RegenSignature.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.RegenSignature.reconditioningCapable",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.RegenSignature.ruleSupported",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.addFin6",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l1_z6_hom"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l1_z6_hom"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.bisimStep6",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.edge6"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.edge6"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.compXor",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.InformationalOrganization.l1_spurious_split_inert",
+        "GRF.InformationalOrganization.l1_xor_pair_hom",
+        "GRF.InformationalOrganization.l2_case_a_xor_congruent",
+        "GRF.InformationalOrganization.l2_case_b_decoupled_zero_cross",
+        "GRF.InformationalOrganization.l2_case_c_lossy_not_congruent",
+        "GRF.InformationalOrganization.partialBreakOp"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.InformationalOrganization.l1_spurious_split_inert",
+        "GRF.InformationalOrganization.l1_xor_pair_hom",
+        "GRF.InformationalOrganization.l2_case_a_xor_congruent",
+        "GRF.InformationalOrganization.l2_case_b_decoupled_zero_cross",
+        "GRF.InformationalOrganization.l2_case_c_lossy_not_congruent",
+        "GRF.InformationalOrganization.l2_case_d_partial_domain_break",
+        "GRF.InformationalOrganization.partialBreakOp"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.edge6",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.forwardBisimStep6",
+        "GRF.InformationalOrganization.bisimStep6",
+        "GRF.InformationalOrganization.outDegree6"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses",
+        "GRF.CounterexampleAudit.forwardBisimStep6",
+        "GRF.InformationalOrganization.bisimStep6",
+        "GRF.InformationalOrganization.l3_uniform_out_degree_two",
+        "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point",
+        "GRF.InformationalOrganization.outDegree6"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.instDecidableEqRegenSignature",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature",
+        "GRF.InformationalOrganization.instDecidableEqRegenSignature.decEq"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature",
+        "GRF.InformationalOrganization.instDecidableEqRegenSignature.decEq"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.instDecidableEqRegenSignature.decEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.instDecidableEqRegenSignature"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.instDecidableEqRegenSignature",
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.ioToLawful",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO",
+        "GRF.InformationalOrganization.InvariantIO.externalScopeOk",
+        "GRF.InformationalOrganization.InvariantIO.fittingIntact",
+        "GRF.InformationalOrganization.InvariantIO.opsCode",
+        "GRF.InformationalOrganization.InvariantIO.probes",
+        "GRF.InformationalOrganization.InvariantIO.quotientRoles",
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO",
+        "GRF.InformationalOrganization.InvariantIO.externalScopeOk",
+        "GRF.InformationalOrganization.InvariantIO.fittingIntact",
+        "GRF.InformationalOrganization.InvariantIO.opsCode",
+        "GRF.InformationalOrganization.InvariantIO.probes",
+        "GRF.InformationalOrganization.InvariantIO.quotientRoles",
+        "GRF.InformationalOrganization.LawfulRelOrg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.l1_spurious_split_inert",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l1_xor_pair_hom",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.InformationalOrganization.l2_case_a_xor_congruent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.InformationalOrganization.l2_case_a_xor_congruent"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.l1_z6_hom",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.addFin6",
+        "GRF.InformationalOrganization.mod2Fin6"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.addFin6",
+        "GRF.InformationalOrganization.mod2Fin6"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l2_case_a_mid_probe_splits",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l2_case_a_xor_congruent",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.PartialOpCompat",
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.l1_xor_pair_hom",
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.PartialOpCompat",
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.l1_xor_pair_hom",
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l2_case_b_decoupled_zero_cross",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.compXor"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.compXor"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l2_case_c_lossy_not_congruent",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.lossyRole"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.lossyRole"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l2_case_d_partial_domain_break",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.PartialOpCompat",
+        "GRF.InformationalOrganization.partialBreakOp",
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.PartialOpCompat",
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.partialBreakOp",
+        "GRF.InformationalOrganization.xorPair"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l2_destructive_self_regenerator",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature",
+        "GRF.InformationalOrganization.RegenSignature.instantiatesIntelligence",
+        "GRF.InformationalOrganization.instDecidableEqRegenSignature",
+        "GRF.InformationalOrganization.level1External",
+        "GRF.InformationalOrganization.level2Closed",
+        "GRF.InformationalOrganization.level3Cycle",
+        "GRF.InformationalOrganization.level4Recond"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature",
+        "GRF.InformationalOrganization.RegenSignature.instantiatesIntelligence",
+        "GRF.InformationalOrganization.instDecidableEqRegenSignature",
+        "GRF.InformationalOrganization.instDecidableEqRegenSignature.decEq",
+        "GRF.InformationalOrganization.level1External",
+        "GRF.InformationalOrganization.level2Closed",
+        "GRF.InformationalOrganization.level3Cycle",
+        "GRF.InformationalOrganization.level4Recond"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l2_strong_partial_congruence_quot",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.KernelRel",
+        "GRF.InformationalOrganization.PartialOpCompat"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.KernelRel",
+        "GRF.InformationalOrganization.PartialOpCompat"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l3_uniform_out_degree_two",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.outDegree6"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.edge6",
+        "GRF.InformationalOrganization.outDegree6"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.bisimStep6",
+        "GRF.InformationalOrganization.roleClass",
+        "GRF.InformationalOrganization.sameRole6",
+        "GRF.InformationalOrganization.topRel6"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.bisimStep6",
+        "GRF.InformationalOrganization.edge6",
+        "GRF.InformationalOrganization.roleClass",
+        "GRF.InformationalOrganization.sameRole6",
+        "GRF.InformationalOrganization.topRel6"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo",
+        "GRF.InformationalOrganization.InvariantIO",
+        "GRF.InformationalOrganization.LawfulRelOrg",
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.lawfulToModal",
+        "GRF.InformationalOrganization.modalToIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.counterfactualSupportIntact",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.modalAccessibilityCode",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.normativeHarmExclusion",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.recordObservables",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.roleEquivalencePartition",
+        "GRF.InformationalOrganization.InvariantIO",
+        "GRF.InformationalOrganization.InvariantIO.externalScopeOk",
+        "GRF.InformationalOrganization.InvariantIO.fittingIntact",
+        "GRF.InformationalOrganization.InvariantIO.opsCode",
+        "GRF.InformationalOrganization.InvariantIO.probes",
+        "GRF.InformationalOrganization.InvariantIO.quotientRoles",
+        "GRF.InformationalOrganization.LawfulRelOrg",
+        "GRF.InformationalOrganization.LawfulRelOrg.invariantFactorLaw",
+        "GRF.InformationalOrganization.LawfulRelOrg.lawViabilityIntact",
+        "GRF.InformationalOrganization.LawfulRelOrg.nonHarmBoundary",
+        "GRF.InformationalOrganization.LawfulRelOrg.observables",
+        "GRF.InformationalOrganization.LawfulRelOrg.transitionLawCode",
+        "GRF.InformationalOrganization.ioToLawful",
+        "GRF.InformationalOrganization.lawfulToModal",
+        "GRF.InformationalOrganization.modalToIO"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.l4_triad_independence",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO.fittingIntact",
+        "GRF.InformationalOrganization.InvariantIO.opsCode",
+        "GRF.InformationalOrganization.InvariantIO.probes",
+        "GRF.InformationalOrganization.s1a",
+        "GRF.InformationalOrganization.s1b",
+        "GRF.InformationalOrganization.s2",
+        "GRF.InformationalOrganization.s3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO",
+        "GRF.InformationalOrganization.InvariantIO.fittingIntact",
+        "GRF.InformationalOrganization.InvariantIO.opsCode",
+        "GRF.InformationalOrganization.InvariantIO.probes",
+        "GRF.InformationalOrganization.s1a",
+        "GRF.InformationalOrganization.s1b",
+        "GRF.InformationalOrganization.s2",
+        "GRF.InformationalOrganization.s3"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InformationalOrganization.lawfulToModal",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo",
+        "GRF.InformationalOrganization.LawfulRelOrg",
+        "GRF.InformationalOrganization.LawfulRelOrg.invariantFactorLaw",
+        "GRF.InformationalOrganization.LawfulRelOrg.lawViabilityIntact",
+        "GRF.InformationalOrganization.LawfulRelOrg.nonHarmBoundary",
+        "GRF.InformationalOrganization.LawfulRelOrg.observables",
+        "GRF.InformationalOrganization.LawfulRelOrg.transitionLawCode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo",
+        "GRF.InformationalOrganization.LawfulRelOrg",
+        "GRF.InformationalOrganization.LawfulRelOrg.invariantFactorLaw",
+        "GRF.InformationalOrganization.LawfulRelOrg.lawViabilityIntact",
+        "GRF.InformationalOrganization.LawfulRelOrg.nonHarmBoundary",
+        "GRF.InformationalOrganization.LawfulRelOrg.observables",
+        "GRF.InformationalOrganization.LawfulRelOrg.transitionLawCode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.level1External",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.level2Closed",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.level3Cycle",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.level4Recond",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.RegenSignature"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.lossyRole",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_case_c_lossy_not_congruent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l2_case_c_lossy_not_congruent"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.mod2Fin6",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l1_z6_hom"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l1_z6_hom"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.modalToIO",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.counterfactualSupportIntact",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.modalAccessibilityCode",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.normativeHarmExclusion",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.recordObservables",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.roleEquivalencePartition",
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.ComprehensiveModalInfo",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.counterfactualSupportIntact",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.modalAccessibilityCode",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.normativeHarmExclusion",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.recordObservables",
+        "GRF.InformationalOrganization.ComprehensiveModalInfo.roleEquivalencePartition",
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_three_way_biinterpretability"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.outDegree6",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.edge6"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.edge6"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l3_uniform_out_degree_two"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l3_uniform_out_degree_two"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.partialBreakOp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.compXor"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.compXor"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.InformationalOrganization.l2_case_d_partial_domain_break"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.InformationalOrganization.l2_case_d_partial_domain_break"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.roleClass",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point",
+        "GRF.InformationalOrganization.sameRole6"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point",
+        "GRF.InformationalOrganization.sameRole6"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.s1a",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.s1b",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.s2",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.s3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.InvariantIO"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l4_triad_independence"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.sameRole6",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.InformationalOrganization.roleClass"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [
+        "GRF.InformationalOrganization.roleClass"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.topRel6",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses",
+        "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses",
+        "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point"
+      ]
+    },
+    {
+      "name": "GRF.InformationalOrganization.xorPair",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InformationalOrganization",
+      "module_sha256": "3e6789589cbcdab0f5e69c5068394d239d3613dbfc5b0ac0ddd5af00e10f11c1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.InformationalOrganization.l1_spurious_split_inert",
+        "GRF.InformationalOrganization.l1_xor_pair_hom",
+        "GRF.InformationalOrganization.l2_case_a_mid_probe_splits",
+        "GRF.InformationalOrganization.l2_case_a_xor_congruent",
+        "GRF.InformationalOrganization.l2_case_d_partial_domain_break"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.InformationalOrganization.l1_spurious_split_inert",
+        "GRF.InformationalOrganization.l1_xor_pair_hom",
+        "GRF.InformationalOrganization.l2_case_a_mid_probe_splits",
+        "GRF.InformationalOrganization.l2_case_a_xor_congruent",
+        "GRF.InformationalOrganization.l2_case_d_partial_domain_break"
+      ]
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.IsInjective",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.no_inj_fin_gt",
+        "GRF.OpenHierarchyAndLimits.open_doubling_beats_all_finite_r3",
+        "GRF.OpenHierarchyAndLimits.open_doubling_tight_log2_bound"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.no_inj_fin_gt",
+        "GRF.OpenHierarchyAndLimits.open_doubling_beats_all_finite_r3",
+        "GRF.OpenHierarchyAndLimits.open_doubling_tight_log2_bound"
+      ]
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.RelInvariant",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.empty_rel_aut_invariant",
+        "GRF.OpenHierarchyAndLimits.total_rel_aut_invariant"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.empty_rel_aut_invariant",
+        "GRF.OpenHierarchyAndLimits.total_rel_aut_invariant"
+      ]
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.bi_interpretability_symmetric",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.cycle4",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.cycle4_breaks_s4_symmetry"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.cycle4_breaks_s4_symmetry"
+      ]
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.cycle4_breaks_s4_symmetry",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.cycle4",
+        "GRF.OpenHierarchyAndLimits.swap01"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.cycle4",
+        "GRF.OpenHierarchyAndLimits.swap01"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.empty_rel_aut_invariant",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.RelInvariant"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.RelInvariant"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.nat_log2_bounds",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.open_doubling_tight_log2_bound"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.open_doubling_tight_log2_bound"
+      ]
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.nat_lt_two_pow_succ",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.open_doubling_beats_all_finite_r3"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.open_doubling_beats_all_finite_r3"
+      ]
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.no_inj_fin_gt",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.IsInjective"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.IsInjective"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.open_doubling_beats_all_finite_r3",
+        "GRF.OpenHierarchyAndLimits.open_doubling_tight_log2_bound"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.open_doubling_beats_all_finite_r3",
+        "GRF.OpenHierarchyAndLimits.open_doubling_tight_log2_bound"
+      ]
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.open_doubling_beats_all_finite_r3",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.IsInjective",
+        "GRF.OpenHierarchyAndLimits.nat_lt_two_pow_succ",
+        "GRF.OpenHierarchyAndLimits.no_inj_fin_gt"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.IsInjective",
+        "GRF.OpenHierarchyAndLimits.nat_lt_two_pow_succ",
+        "GRF.OpenHierarchyAndLimits.no_inj_fin_gt"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.open_doubling_tight_log2_bound",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.IsInjective",
+        "GRF.OpenHierarchyAndLimits.nat_log2_bounds",
+        "GRF.OpenHierarchyAndLimits.no_inj_fin_gt"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.IsInjective",
+        "GRF.OpenHierarchyAndLimits.nat_log2_bounds",
+        "GRF.OpenHierarchyAndLimits.no_inj_fin_gt"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.r3_minimal_overflow_stages_checked",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.static_coherence_zero_becoming",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.swap01",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.cycle4_breaks_s4_symmetry"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenHierarchyAndLimits.cycle4_breaks_s4_symmetry"
+      ]
+    },
+    {
+      "name": "GRF.OpenHierarchyAndLimits.total_rel_aut_invariant",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.RelInvariant"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenHierarchyAndLimits",
+      "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
+      "transitive_grf_deps": [
+        "GRF.OpenHierarchyAndLimits.RelInvariant"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RedundantSupports.EnablingSystem",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.OriginalOverbroadK2Claim",
+        "GRF.CounterexampleAudit.infSys",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.mk.inj",
+        "GRF.RedundantSupports.EnablingSystem.mk.injEq",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.InCore",
+        "GRF.RedundantSupports.InDepAll",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport",
+        "GRF.RedundantSupports.core_singleton_collapses",
+        "GRF.RedundantSupports.hitting_set_implies_no_minimal_support",
+        "GRF.RedundantSupports.non_core_deletion_survives"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.OriginalOverbroadK2Claim",
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.CounterexampleAudit.infSys",
+        "GRF.CounterexampleAudit.infSys_whole_carrier_closed",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.mk.inj",
+        "GRF.RedundantSupports.EnablingSystem.mk.injEq",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.InCore",
+        "GRF.RedundantSupports.InDepAll",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport",
+        "GRF.RedundantSupports.core_singleton_collapses",
+        "GRF.RedundantSupports.hitting_set_implies_no_minimal_support",
+        "GRF.RedundantSupports.non_core_deletion_survives"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.EnablingSystem.edges",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.CounterexampleAudit.infSys_whole_carrier_closed",
+        "GRF.RedundantSupports.MaintenanceClosed"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.OriginalOverbroadK2Claim",
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.CounterexampleAudit.infSys_whole_carrier_closed",
+        "GRF.RedundantSupports.InCore",
+        "GRF.RedundantSupports.InDepAll",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport",
+        "GRF.RedundantSupports.core_singleton_collapses",
+        "GRF.RedundantSupports.hitting_set_implies_no_minimal_support",
+        "GRF.RedundantSupports.non_core_deletion_survives"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.EnablingSystem.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.EnablingSystem.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.EnablingSystem.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.EnablingSystem.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RedundantSupports.EnablingSystem.target",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.CounterexampleAudit.infSys_whole_carrier_closed",
+        "GRF.RedundantSupports.MaintenanceClosed"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.OriginalOverbroadK2Claim",
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.CounterexampleAudit.infSys_whole_carrier_closed",
+        "GRF.RedundantSupports.InCore",
+        "GRF.RedundantSupports.InDepAll",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport",
+        "GRF.RedundantSupports.core_singleton_collapses",
+        "GRF.RedundantSupports.hitting_set_implies_no_minimal_support",
+        "GRF.RedundantSupports.non_core_deletion_survives"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.InCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.core_singleton_collapses"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.core_singleton_collapses"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.InDepAll",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RedundantSupports.IsHittingSet",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.RedundantSupports.core_singleton_collapses",
+        "GRF.RedundantSupports.hitting_set_implies_no_minimal_support"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.RedundantSupports.core_singleton_collapses",
+        "GRF.RedundantSupports.hitting_set_implies_no_minimal_support"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.MaintenanceClosed",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.OriginalOverbroadK2Claim",
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.CounterexampleAudit.infSys_whole_carrier_closed",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.OriginalOverbroadK2Claim",
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.CounterexampleAudit.infSys_whole_carrier_closed",
+        "GRF.RedundantSupports.InCore",
+        "GRF.RedundantSupports.InDepAll",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.MinimalSupport",
+        "GRF.RedundantSupports.core_singleton_collapses",
+        "GRF.RedundantSupports.hitting_set_implies_no_minimal_support",
+        "GRF.RedundantSupports.non_core_deletion_survives"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.MinimalSupport",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.MaintenanceClosed"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.MaintenanceClosed"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CounterexampleAudit.OriginalOverbroadK2Claim",
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.RedundantSupports.InCore",
+        "GRF.RedundantSupports.InDepAll",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.core_singleton_collapses",
+        "GRF.RedundantSupports.hitting_set_implies_no_minimal_support",
+        "GRF.RedundantSupports.non_core_deletion_survives"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CounterexampleAudit.OriginalOverbroadK2Claim",
+        "GRF.CounterexampleAudit.ce1_infinite_enabling_no_minimal_support",
+        "GRF.RedundantSupports.InCore",
+        "GRF.RedundantSupports.InDepAll",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.core_singleton_collapses",
+        "GRF.RedundantSupports.hitting_set_implies_no_minimal_support",
+        "GRF.RedundantSupports.non_core_deletion_survives"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.allNatBlock",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.allNatBlock.eq_def",
+        "GRF.RedundantSupports.all_closed8_kernel_table"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.allNatBlock.eq_def",
+        "GRF.RedundantSupports.all_closed8_kernel_table",
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.allNatBlock.eq_def",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.allNatBlock"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.allNatBlock"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RedundantSupports.all_closed8_kernel_table",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.allNatBlock",
+        "GRF.RedundantSupports.closedSupportsCheck8"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.allNatBlock",
+        "GRF.RedundantSupports.bitAt",
+        "GRF.RedundantSupports.closedSupportsCheck8",
+        "GRF.RedundantSupports.isClosed8",
+        "GRF.RedundantSupports.k1Mask",
+        "GRF.RedundantSupports.k2Mask"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.bitAt",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.isClosed8"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.all_closed8_kernel_table",
+        "GRF.RedundantSupports.closedSupportsCheck8",
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2",
+        "GRF.RedundantSupports.isClosed8",
+        "GRF.RedundantSupports.k1_k2_closed_and_core"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.closedSupportsCheck8",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.isClosed8",
+        "GRF.RedundantSupports.k1Mask",
+        "GRF.RedundantSupports.k2Mask"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.bitAt",
+        "GRF.RedundantSupports.isClosed8",
+        "GRF.RedundantSupports.k1Mask",
+        "GRF.RedundantSupports.k2Mask"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.all_closed8_kernel_table",
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.all_closed8_kernel_table",
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.coreMask",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.k1_k2_closed_and_core"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.k1_k2_closed_and_core"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.core_singleton_collapses",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.InCore",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.MinimalSupport",
+        "GRF.RedundantSupports.hitting_set_implies_no_minimal_support"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.InCore",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport",
+        "GRF.RedundantSupports.hitting_set_implies_no_minimal_support"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RedundantSupports.depAllMask",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.evaluative_bystander_v_unabsorbed",
+        "GRF.RedundantSupports.k1_k2_closed_and_core",
+        "GRF.RedundantSupports.naive_dep_all_false_positive_on_a1"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.evaluative_bystander_v_unabsorbed",
+        "GRF.RedundantSupports.k1_k2_closed_and_core",
+        "GRF.RedundantSupports.naive_dep_all_false_positive_on_a1"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.edge8",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.isClosed8_matches_edge8"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.isClosed8_matches_edge8"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.evaluative_bystander_v_unabsorbed",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.depAllMask",
+        "GRF.RedundantSupports.k1Mask",
+        "GRF.RedundantSupports.k2Mask"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.depAllMask",
+        "GRF.RedundantSupports.k1Mask",
+        "GRF.RedundantSupports.k2Mask"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RedundantSupports.exact_minimal_supports_k1_k2",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.all_closed8_kernel_table",
+        "GRF.RedundantSupports.closedSupportsCheck8",
+        "GRF.RedundantSupports.isClosed8",
+        "GRF.RedundantSupports.k1Mask",
+        "GRF.RedundantSupports.k2Mask"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "classical_choice",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.allNatBlock",
+        "GRF.RedundantSupports.all_closed8_kernel_table",
+        "GRF.RedundantSupports.bitAt",
+        "GRF.RedundantSupports.closedSupportsCheck8",
+        "GRF.RedundantSupports.isClosed8",
+        "GRF.RedundantSupports.k1Mask",
+        "GRF.RedundantSupports.k2Mask"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RedundantSupports.hitting_set_implies_no_minimal_support",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.IsHittingSet",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.core_singleton_collapses"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.core_singleton_collapses"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.isClosed8",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.bitAt"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.bitAt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.closedSupportsCheck8",
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2",
+        "GRF.RedundantSupports.k1_k2_closed_and_core"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.all_closed8_kernel_table",
+        "GRF.RedundantSupports.closedSupportsCheck8",
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2",
+        "GRF.RedundantSupports.k1_k2_closed_and_core"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.isClosed8_matches_edge8",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.edge8"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.edge8"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RedundantSupports.k1Mask",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.closedSupportsCheck8",
+        "GRF.RedundantSupports.evaluative_bystander_v_unabsorbed",
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2",
+        "GRF.RedundantSupports.k1_k2_closed_and_core",
+        "GRF.RedundantSupports.naive_dep_all_false_positive_on_a1"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.all_closed8_kernel_table",
+        "GRF.RedundantSupports.closedSupportsCheck8",
+        "GRF.RedundantSupports.evaluative_bystander_v_unabsorbed",
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2",
+        "GRF.RedundantSupports.k1_k2_closed_and_core",
+        "GRF.RedundantSupports.naive_dep_all_false_positive_on_a1"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.k1_k2_closed_and_core",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.coreMask",
+        "GRF.RedundantSupports.depAllMask",
+        "GRF.RedundantSupports.isClosed8",
+        "GRF.RedundantSupports.k1Mask",
+        "GRF.RedundantSupports.k2Mask"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.bitAt",
+        "GRF.RedundantSupports.coreMask",
+        "GRF.RedundantSupports.depAllMask",
+        "GRF.RedundantSupports.isClosed8",
+        "GRF.RedundantSupports.k1Mask",
+        "GRF.RedundantSupports.k2Mask"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RedundantSupports.k2Mask",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RedundantSupports.closedSupportsCheck8",
+        "GRF.RedundantSupports.evaluative_bystander_v_unabsorbed",
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2",
+        "GRF.RedundantSupports.k1_k2_closed_and_core",
+        "GRF.RedundantSupports.naive_dep_all_false_positive_on_a1"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RedundantSupports.all_closed8_kernel_table",
+        "GRF.RedundantSupports.closedSupportsCheck8",
+        "GRF.RedundantSupports.evaluative_bystander_v_unabsorbed",
+        "GRF.RedundantSupports.exact_minimal_supports_k1_k2",
+        "GRF.RedundantSupports.k1_k2_closed_and_core",
+        "GRF.RedundantSupports.naive_dep_all_false_positive_on_a1"
+      ]
+    },
+    {
+      "name": "GRF.RedundantSupports.naive_dep_all_false_positive_on_a1",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.depAllMask",
+        "GRF.RedundantSupports.k1Mask",
+        "GRF.RedundantSupports.k2Mask"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.depAllMask",
+        "GRF.RedundantSupports.k1Mask",
+        "GRF.RedundantSupports.k2Mask"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RedundantSupports.non_core_deletion_survives",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RedundantSupports",
+      "module_sha256": "6f325a49eaab02b4f458a9c41bd3d11a09332678a05e1382fcdbef41484b49fe",
+      "transitive_grf_deps": [
+        "GRF.RedundantSupports.EnablingSystem",
+        "GRF.RedundantSupports.EnablingSystem.edges",
+        "GRF.RedundantSupports.EnablingSystem.target",
+        "GRF.RedundantSupports.MaintenanceClosed",
+        "GRF.RedundantSupports.MinimalSupport"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    }
+  ]
+}
