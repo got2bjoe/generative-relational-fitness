@@ -20,6 +20,7 @@ The central **metaphysical proposal** is that generative relational admissibilit
 |---|---|---|---|
 | 1 | Primal Metaphysics | Philosophical foundation; working treatise | [`papers/philosophy/`](papers/philosophy/) |
 | 2 | Wisdom as Relational Fitness | Core philosophical definition; working paper | [`papers/philosophy/`](papers/philosophy/) |
+| 2b | Wisdom and Logos: The Unity of Generative Differentiation | Foundational companion; working research draft | [`papers/philosophy/`](papers/philosophy/) |
 | 3 | The Divine as Primordial Wisdom | Spiritual-metaphysical companion; working treatise | [`papers/spirituality/`](papers/spirituality/) |
 | 4 | The Spirit Is Not a Thing | Spirituality companion; working treatise | [`papers/spirituality/`](papers/spirituality/) |
 | 5 | Wisdom as Generative Relational Fitness | Systems-theory formulation; working paper | [`papers/systems/`](papers/systems/) |
@@ -46,7 +47,7 @@ The Python scripts are in [`experiments/`](experiments/), with corresponding out
 This GitHub repository is an active working archive, **not a journal and not peer-reviewed**.
 - **Zenodo Concept DOI (resolves to the latest release across all versions):** [10.5281/zenodo.24891864](https://doi.org/10.5281/zenodo.24891864)
 - **`v0.1.1-audited` Version DOI:** [10.5281/zenodo.24891865](https://doi.org/10.5281/zenodo.24891865)
-- **`v0.2.0-workbench`:** Certified Phase A/B/C mathematical verification workbench (version DOI minted via Zenodo GitHub integration upon release).
+- **`v0.2.0-workbench` Version DOI:** [10.5281/zenodo.24894955](https://doi.org/10.5281/zenodo.24894955) (Certified Phase A/B/C mathematical verification workbench).
 
 Individual papers should be reviewed separately; approved versions can be deposited in Zenodo or a subject repository, and submitted to suitable journals in compliance with their preprint policies. See [docs/PUBLICATION_PLAN.md](docs/PUBLICATION_PLAN.md).
 

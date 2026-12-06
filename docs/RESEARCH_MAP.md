@@ -4,6 +4,7 @@ The papers are independent manuscripts within one research program; later papers
 
 1. **Primal Metaphysics** proposes a non-substantialist framework of relational co-determination.
 2. **Wisdom as Relational Fitness** defines primordial wisdom as generative relational fitness. This is a philosophical proposal, not an established physical quantity.
+2b. **Wisdom and Logos: The Unity of Generative Differentiation** is a standalone foundational companion draft proposing that wisdom (relational fitness) and Logos (consequential articulation) are co-defined descriptive projections of one generative relation, rather than independent principles subsequently joined. It does not alter earlier manuscripts or Phase A–D mathematical certificates.
 3. **The Divine as Primordial Wisdom** explores a non-supernatural spiritual identification. It is not presented as a finding of experimental physics.
 4. **The Spirit Is Not a Thing** is a companion spiritual treatise.
 5. **Wisdom as Generative Relational Fitness** introduces a first systems-theory formalization.
