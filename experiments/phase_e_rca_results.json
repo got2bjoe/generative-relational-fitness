@@ -1,0 +1,185 @@
+{
+  "bidisk_4d_r5": {
+    "normalized_state_dim": 4,
+    "ambient_cone_dim": 5,
+    "rca5_transitive_group": "SO(2) x SO(2)",
+    "ext_omega_topology": "S^1 x S^1 (connected 2-manifold)",
+    "ext_omega_dual_topology": "S^1 disjoint-union S^1 (disconnected 1-manifolds)",
+    "exposed_dual_face_dim_of_C_ray": 2,
+    "exposed_dual_face_dim_of_Cstar_ray": 3,
+    "gl5_self_duality_possible": false,
+    "rca3_strong_self_duality": false
+  },
+  "minimal_tensor_8d_r9": {
+    "normalized_state_dim": 8,
+    "ambient_cone_dim": 9,
+    "rca5_transitive_group": "SO(2) x SO(2) on product extremal rays S^1 x S^1",
+    "M_I_nullspace_dim_proving_extremality": 1,
+    "exposed_dual_face_dim_of_M_I_in_Cmin": 5,
+    "exposed_dual_face_dim_of_product_ray_in_Cmax": 6,
+    "gl9_self_duality_possible": false,
+    "rca3_strong_self_duality": false
+  },
+  "superselection_rplus_l3": {
+    "cone": "R_+ (+) L_3 subset R^5 (normalized dim 4)",
+    "self_dualizing_metric": "I_5 (exact G(C) = C*)",
+    "rca3_strong_self_duality": true,
+    "ext_omega_components": [
+      "1 isolated classical point",
+      "1 continuous 2-sphere S^2"
+    ],
+    "rca5_continuous_pure_transitivity": false,
+    "muller_ududec_bit_symmetry": false,
+    "conclusion": "Bit-symmetry / RCA-5 is sufficient (with NRH) for SSD, NOT necessary."
+  },
+  "pentagon_c5": {
+    "G5_diag": [
+      "1",
+      "-1 + sqrt(5)",
+      "-1 + sqrt(5)"
+    ],
+    "exact_opposite_pair_zero": true,
+    "rca3_strong_self_duality": true,
+    "static_entanglement_witness_value": "1/2 - sqrt(5)/2",
+    "static_entanglement_witness_float": -0.6180339887498949,
+    "d5_haar_average": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "automorphism_group": "D_5 (finite order 10, zero continuous reversible dynamics)",
+    "rca2_continuous_entangling": false,
+    "rca5_continuous_transitivity": false
+  },
+  "haar_and_spin_factors": {
+    "spin_factors": {
+      "L_2": {
+        "normalized_state_dim": 2,
+        "single_system_rca3": true,
+        "single_system_rca5": true,
+        "bipartite_lt_space_dim": 9,
+        "admits_continuous_lt_entangling_composite": false
+      },
+      "L_3": {
+        "normalized_state_dim": 3,
+        "single_system_rca3": true,
+        "single_system_rca5": true,
+        "bipartite_lt_space_dim": 16,
+        "admits_continuous_lt_entangling_composite": true
+      },
+      "L_4": {
+        "normalized_state_dim": 4,
+        "single_system_rca3": true,
+        "single_system_rca5": true,
+        "bipartite_lt_space_dim": 25,
+        "admits_continuous_lt_entangling_composite": false
+      },
+      "L_5": {
+        "normalized_state_dim": 5,
+        "single_system_rca3": true,
+        "single_system_rca5": true,
+        "bipartite_lt_space_dim": 36,
+        "admits_continuous_lt_entangling_composite": false
+      }
+    },
+    "L3_a4_haar_metric_max_err_from_I": 0.0
+  },
+  "independence_matrix_models": {
+    "Classical (Delta_d)": {
+      "RCA1": true,
+      "RCA2": false,
+      "RCA3": true,
+      "RCA4": true,
+      "RCA5": false
+    },
+    "Boxworld (C_square)": {
+      "RCA1": true,
+      "RCA2": false,
+      "RCA3": false,
+      "RCA4": true,
+      "RCA5": false
+    },
+    "Pentagon (C_5)": {
+      "RCA1": true,
+      "RCA2": false,
+      "RCA3": true,
+      "RCA4": true,
+      "RCA5": false
+    },
+    "Superselection (R_+ + L_3)": {
+      "RCA1": true,
+      "RCA2": false,
+      "RCA3": true,
+      "RCA4": true,
+      "RCA5": false
+    },
+    "4D Bidisk C(D_2 x D_2)": {
+      "RCA1": true,
+      "RCA2": false,
+      "RCA3": false,
+      "RCA4": false,
+      "RCA5": true
+    },
+    "8D Minimal L_2 x_min L_2": {
+      "RCA1": false,
+      "RCA2": false,
+      "RCA3": false,
+      "RCA4": true,
+      "RCA5": true
+    },
+    "Spin factors L_d (d!=3, e.g. L_2,L_4)": {
+      "RCA1_single": true,
+      "RCA2_lt_comp": false,
+      "RCA3": true,
+      "RCA4": true,
+      "RCA5": true
+    },
+    "Real QT (R-QT)": {
+      "RCA1": true,
+      "RCA2": true,
+      "RCA3": true,
+      "RCA4": false,
+      "RCA5": true
+    },
+    "Almost-Quantum (Q_tilde)": {
+      "RCA1": false,
+      "RCA2": null,
+      "RCA3": null,
+      "RCA4": null,
+      "RCA5": null
+    },
+    "Marginal Ghostworld (GW_1^marg)": {
+      "RCA1": false,
+      "RCA2": null,
+      "RCA3": false,
+      "RCA4": true,
+      "RCA5": null
+    },
+    "Simultaneous Ghostworld (m<=3, GW_1^sim)": {
+      "RCA1": true,
+      "RCA2": false,
+      "RCA3": true,
+      "RCA4": true,
+      "RCA5": false
+    },
+    "Complex QT (C-QT)": {
+      "RCA1": true,
+      "RCA2": true,
+      "RCA3": true,
+      "RCA4": true,
+      "RCA5": true
+    }
+  }
+}

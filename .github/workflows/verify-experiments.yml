@@ -43,3 +43,7 @@ jobs:
           python experiments/phase_d_ghostworld_nrh.py
           python experiments/verify_gw1_nrh_certificate.py
           python experiments/phase_d_adversarial_models.py
+          python experiments/phase_e_ghostworld_sim333.py
+          python experiments/verify_phase_e_certificates.py
+          python experiments/phase_e_rca_reduction.py
+          python experiments/phase_e_generative_polarity.py

@@ -1,0 +1,232 @@
+{
+  "layer0_possibilistic": {
+    "redundant_2bit_collapse": {
+      "raw_contexts": 6,
+      "quotient_contexts": 4,
+      "context_classes": [
+        [
+          "c00_a",
+          "c00_b"
+        ],
+        [
+          "c01"
+        ],
+        [
+          "c10_a",
+          "c10_b"
+        ],
+        [
+          "c11"
+        ]
+      ],
+      "raw_words_tested": 30,
+      "quotient_tests": 10,
+      "galois_concept_lattice_size": 10
+    },
+    "spekkens_toy_possibilistic": {
+      "raw_contexts": 4,
+      "quotient_contexts": 4,
+      "context_classes": [
+        [
+          "00"
+        ],
+        [
+          "01"
+        ],
+        [
+          "10"
+        ],
+        [
+          "11"
+        ]
+      ],
+      "raw_words_tested": 4,
+      "quotient_tests": 4,
+      "galois_concept_lattice_size": 10
+    },
+    "pr_vs_classical_possibilistic": {
+      "raw_contexts": 17,
+      "quotient_contexts": 17,
+      "context_classes": [
+        [
+          "PR"
+        ],
+        [
+          "L_0000"
+        ],
+        [
+          "L_0001"
+        ],
+        [
+          "L_0010"
+        ],
+        [
+          "L_0011"
+        ],
+        [
+          "L_0100"
+        ],
+        [
+          "L_0101"
+        ],
+        [
+          "L_0110"
+        ],
+        [
+          "L_0111"
+        ],
+        [
+          "L_1000"
+        ],
+        [
+          "L_1001"
+        ],
+        [
+          "L_1010"
+        ],
+        [
+          "L_1011"
+        ],
+        [
+          "L_1100"
+        ],
+        [
+          "L_1101"
+        ],
+        [
+          "L_1110"
+        ],
+        [
+          "L_1111"
+        ]
+      ],
+      "raw_words_tested": 16,
+      "quotient_tests": 16,
+      "galois_concept_lattice_size": 75
+    },
+    "layer0_verdict": "Quotient state space, quotient test space, silent-distinction removal, and Birkhoff Galois polarity emerge purely from G; probability, convexity, SSD, and quantum bounds do NOT."
+  },
+  "layer1_linearization": {
+    "classical_bit": {
+      "raw_contexts": 4,
+      "raw_tests": 4,
+      "quotient_linear_dim": 2,
+      "kernel_right_dim_redundant_tests": 2,
+      "kernel_left_dim_redundant_contexts": 2,
+      "exact_factorization_verified": true
+    },
+    "boxworld_gbit": {
+      "raw_contexts": 5,
+      "raw_tests": 5,
+      "quotient_linear_dim": 3,
+      "kernel_right_dim_redundant_tests": 2,
+      "kernel_left_dim_redundant_contexts": 2,
+      "exact_factorization_verified": true
+    },
+    "rebit_L2": {
+      "raw_contexts": 5,
+      "raw_tests": 4,
+      "quotient_linear_dim": 3,
+      "kernel_right_dim_redundant_tests": 1,
+      "kernel_left_dim_redundant_contexts": 2,
+      "exact_factorization_verified": true
+    },
+    "qubit_L3": {
+      "raw_contexts": 6,
+      "raw_tests": 5,
+      "quotient_linear_dim": 4,
+      "kernel_right_dim_redundant_tests": 1,
+      "kernel_left_dim_redundant_contexts": 2,
+      "exact_factorization_verified": true
+    },
+    "real_qt_2rebit_full_sym_dim": 10,
+    "real_qt_2rebit_product_quotient": {
+      "raw_contexts": 18,
+      "raw_tests": 9,
+      "quotient_linear_dim": 9,
+      "kernel_right_dim_redundant_tests": 0,
+      "kernel_left_dim_redundant_contexts": 9,
+      "exact_factorization_verified": true
+    },
+    "complex_qt_2qubit_product_quotient": {
+      "raw_contexts": 16,
+      "raw_tests": 16,
+      "quotient_linear_dim": 16,
+      "kernel_right_dim_redundant_tests": 0,
+      "kernel_left_dim_redundant_contexts": 0,
+      "exact_factorization_verified": true
+    }
+  },
+  "layer2_gp_matrix": {
+    "Classical (Delta_d)": {
+      "GP0": true,
+      "GP1_LT": true,
+      "GP2_NRH": true,
+      "GP3_Mobility": false,
+      "GP4_BitSym": false
+    },
+    "Boxworld (C_square)": {
+      "GP0": true,
+      "GP1_LT": true,
+      "GP2_NRH": true,
+      "GP3_Mobility": false,
+      "GP4_BitSym": false
+    },
+    "Pentagon (C_5)": {
+      "GP0": true,
+      "GP1_LT": true,
+      "GP2_NRH": true,
+      "GP3_Mobility": false,
+      "GP4_BitSym": false
+    },
+    "Superselection (R_+ + L_3)": {
+      "GP0": true,
+      "GP1_LT": true,
+      "GP2_NRH": true,
+      "GP3_Mobility": false,
+      "GP4_BitSym": false
+    },
+    "4D Bidisk C(D_2 x D_2)": {
+      "GP0": true,
+      "GP1_LT": false,
+      "GP2_NRH": true,
+      "GP3_Mobility": true,
+      "GP4_BitSym": false
+    },
+    "8D Minimal L_2 x_min L_2": {
+      "GP0": true,
+      "GP1_LT": true,
+      "GP2_NRH": false,
+      "GP3_Mobility": true,
+      "GP4_BitSym": false
+    },
+    "Real QT (R-QT)": {
+      "GP0": true,
+      "GP1_LT": false,
+      "GP2_NRH": true,
+      "GP3_Mobility": true,
+      "GP4_BitSym": true
+    },
+    "Almost-Quantum (Q_tilde)": {
+      "GP0": true,
+      "GP1_LT": null,
+      "GP2_NRH": false,
+      "GP3_Mobility": null,
+      "GP4_BitSym": false
+    },
+    "Marginal Ghostworld (GW_1^marg)": {
+      "GP0": true,
+      "GP1_LT": true,
+      "GP2_NRH": false,
+      "GP3_Mobility": null,
+      "GP4_BitSym": false
+    },
+    "Complex QT (C-QT)": {
+      "GP0": true,
+      "GP1_LT": true,
+      "GP2_NRH": true,
+      "GP3_Mobility": true,
+      "GP4_BitSym": true
+    }
+  }
+}

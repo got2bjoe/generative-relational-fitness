@@ -1,0 +1,48 @@
+{
+  "diagonal_equivalence": {
+    "bipartite_441_vars": 441,
+    "bipartite_144_vars": 144,
+    "bipartite_441_max_I3322": -0.0,
+    "bipartite_144_max_I3322": -0.0,
+    "bipartite_diff": 0.0,
+    "tripartite_9261_vars": 9261,
+    "tripartite_1728_vars": 1728,
+    "tripartite_9261_eqs": 20952,
+    "tripartite_9261_bench_max": 4.0,
+    "tripartite_1728_bench_max": 4.0,
+    "tripartite_diff": 0.0
+  },
+  "theorem_E1_1_sim332": {
+    "max_I3322": 0,
+    "exact_dual_nnz": 5,
+    "tripartite_40_random_full_corr_max_gap": 1.7763568394002505e-15,
+    "tripartite_exploration_note": "Numerical probe of 40 random {-1,0,1} full-correlator functionals only; NOT an exhaustive proof over all facets of L^{(3,(3,3,3),2)}."
+  },
+  "theorem_E1_2_cond_C": {
+    "vars": 1728,
+    "eqs": 2790,
+    "max_AB_I3322": 0.3333333333333423,
+    "outer_I3322_UC_samples": [
+      {
+        "label": "XOR00_XOR11_UI3322",
+        "max_I3322_UC": 0.10000000000003206,
+        "min_I3322_UC": -3.0
+      },
+      {
+        "label": "UI3322_XOR11_XOR22",
+        "max_I3322_UC": 0.07142857142857387,
+        "min_I3322_UC": -2.9
+      },
+      {
+        "label": "XOR22_UI3322_UI3322swap",
+        "max_I3322_UC": 0.0,
+        "min_I3322_UC": -2.9000000000000004
+      }
+    ]
+  },
+  "theorem_E1_3_sim442": {
+    "I4422_value": "1/4",
+    "local_max": 0,
+    "nnz_primal": 141
+  }
+}
