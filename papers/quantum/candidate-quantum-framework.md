@@ -206,7 +206,7 @@ The project’s central metaphysical premise remains: **what becomes representab
 13. Tsirelson, B. S. (1993). Some results and problems on quantum Bell-type inequalities. *Hadronic Journal Supplement*, 8, 329–345. (Citation to background account; see also reference 5.)
 14. Zenodo. (2026 access). FAQ: Versioning. https://zenodo.org/help/versioning
 15. PhilArchive. (2026 access). Submitting material. https://philarchive.org/help/submit.html
-16. arXiv. (2026 access). Endorsement and moderation documentation. https://arxiv.org/help/endorsement
+16. arXiv. (2026 access). Endorsement and moderation documentation. https://info.arxiv.org/help/endorsement.html
 17. *Quantum*. (2026 access). Instructions for authors and editorial policies. https://quantum-journal.org/instructions/authors/
 
 # Author contributions and AI assistance

@@ -384,9 +384,7 @@ Kolchinsky, A., & Wolpert, D. H. (2018). Semantic information, autonomous agency
 
 Montévil, M., & Mossio, M. (2015). Biological organisation as closure of constraints. *Journal of Theoretical Biology, 372*, 179–191. https://doi.org/10.1016/j.jtbi.2015.02.029
 
-Röck, T. (2026). Living metaphysics: Process thought, Buddhist philosophy, and the impact of ontology. *Philosophies, 11*(2), 38. https://doi.org/10.3390/philosophies11020038
-
-Ryan, S., & Ryan, S. (2026). Wisdom in contemporary analytic philosophy. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/wisdom-analytic/
+Ryan, Shane, & Ryan, Sharon (2026). Wisdom in contemporary analytic philosophy. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/wisdom-analytic/
 
 Sternberg, R. J. (1998). A balance theory of wisdom. *Review of General Psychology, 2*(4), 347–365. https://doi.org/10.1037/1089-2680.2.4.347
 

@@ -269,7 +269,7 @@ This research manuscript was developed under the intellectual direction and supe
 
 [12] Spivak, David I. 2013. “The Operad of Wiring Diagrams: Formalizing a Graphical Language for Databases, Recursion, and Plug-and-Play Circuits.” arXiv:1305.0297. https://doi.org/10.48550/arXiv.1305.0297
 
-[13] Bickhard, Mark H. 2009. “The Interactivist Model.” *Synthese* 166: 547–591. https://doi.org/10.1007/s11229-008-9375-x
+[13] Bickhard, Mark H. 2009 [online 2008]. “The Interactivist Model.” *Synthese* 166: 547–591. https://doi.org/10.1007/s11229-008-9375-x
 
 [14] Di Paolo, Ezequiel A. 2005. “Autopoiesis, Adaptivity, Teleology, Agency.” *Phenomenology and the Cognitive Sciences* 4: 429–452. https://doi.org/10.1007/s11097-005-9002-y
 

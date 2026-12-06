@@ -268,7 +268,7 @@ The proposal is that the word *divine* may name that fitting—not a thing behin
 
 **[8]** Leidenhag, M. (2021). *Naturalizing God? A Critical Evaluation of Religious Naturalism*. State University of New York Press. Publisher/JSTOR listing: https://www.jstor.org/stable/jj.18254925
 
-**[9]** Simondon, G. (1958; translated excerpts). *L’individuation à la lumière des notions de forme et d’information*. English excerpt, “The Genesis of the Individual”: https://www.columbia.edu/cu/arts/vad/critical_issues_on_art/Simondon.PDF
+**[9]** Simondon, G. (1958 [2020 English edition]). *L’individuation à la lumière des notions de forme et d’information* / *Individuation in Light of Notions of Form and Information*. Translated by Taylor Adkins. University of Minnesota Press: https://www.upress.umn.edu/9780816680016/individuation-in-light-of-notions-of-form-and-information/
 
 **[10]** Barad, K. (2003). “Posthumanist Performativity: Toward an Understanding of How Matter Comes to Matter.” *Signs*, 28(3), 801–831. https://doi.org/10.1086/345321
 

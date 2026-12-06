@@ -94,7 +94,7 @@ The accompanying Python script enumerates every binary input/output configuratio
 | 0.8 | 3.2 | Yes | Yes | Yes |
 | 1 | 4 | Yes | Yes | Yes |
 
-Source and machine-readable data are provided as *verify.py* and *results.json*. No independent laboratory observations were collected.
+Source and machine-readable data are provided as *experiments/quantum_middle_verify.py* and *experiments/quantum_middle_results.json*. No independent laboratory observations were collected.
 
 ## 10. A sharpened GRF research program
 
@@ -158,7 +158,7 @@ An intelligible pre-spatiotemporal relational ontology cannot obtain quantum phy
 
 ## Appendix A. Reproducibility instructions
 
-Run `python verify.py` with Python 3 and NumPy installed. The script emits `results.json`, including marginal-consistency and extension residuals, CHSH values, and the eigenvalues of an explicit Gram realization. This calculation tests the finite example; it is not evidence for a novel quantum law. The dependency on NumPy is computational, not foundational.
+Run `python experiments/quantum_middle_verify.py` with Python 3 and NumPy installed. The script emits `experiments/quantum_middle_results.json`, including marginal-consistency and extension residuals, CHSH values, and the eigenvalues of an explicit Gram realization. This calculation tests the finite example; it is not evidence for a novel quantum law. The dependency on NumPy is computational, not foundational.
 
 ## Appendix B. Research contribution ledger
 
