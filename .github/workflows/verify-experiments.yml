@@ -63,7 +63,7 @@ jobs:
 
       - name: Install elan and Lean 4 toolchain
         run: |
-          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
 
       - name: Build Lean 4 GRF library and audit axioms
@@ -71,6 +71,8 @@ jobs:
           cd lean
           lake build
           python3 scripts/audit_lean.py
+
+  verify-phases-e-to-h:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
