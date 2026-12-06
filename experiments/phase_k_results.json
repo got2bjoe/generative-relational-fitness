@@ -1,0 +1,423 @@
+{
+  "phase": "K",
+  "title": "From Representational Invariance to Structural Necessity",
+  "k1_fiber_and_chu": {
+    "partitions": [
+      {
+        "name": "two_two_split",
+        "block_sizes": [
+          2,
+          2
+        ],
+        "N": 4,
+        "r": 2,
+        "total_predicates": 16,
+        "factoring_count": 4,
+        "non_factoring_count": 12,
+        "congruence_ratio_num": 4,
+        "congruence_ratio_den": 16,
+        "congruence_ratio": 0.25,
+        "refined_quotient_law_verified": true,
+        "delta_histogram": {
+          "0": 4,
+          "1": 8,
+          "2": 4
+        }
+      },
+      {
+        "name": "three_two_split",
+        "block_sizes": [
+          3,
+          2
+        ],
+        "N": 5,
+        "r": 2,
+        "total_predicates": 32,
+        "factoring_count": 4,
+        "non_factoring_count": 28,
+        "congruence_ratio_num": 4,
+        "congruence_ratio_den": 32,
+        "congruence_ratio": 0.125,
+        "refined_quotient_law_verified": true,
+        "delta_histogram": {
+          "0": 4,
+          "1": 16,
+          "2": 12
+        }
+      },
+      {
+        "name": "triple_two_split",
+        "block_sizes": [
+          2,
+          2,
+          2
+        ],
+        "N": 6,
+        "r": 3,
+        "total_predicates": 64,
+        "factoring_count": 8,
+        "non_factoring_count": 56,
+        "congruence_ratio_num": 8,
+        "congruence_ratio_den": 64,
+        "congruence_ratio": 0.125,
+        "refined_quotient_law_verified": true,
+        "delta_histogram": {
+          "0": 8,
+          "1": 24,
+          "2": 24,
+          "3": 8
+        }
+      },
+      {
+        "name": "atomic_exhaustion_chu",
+        "block_sizes": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "N": 4,
+        "r": 4,
+        "total_predicates": 16,
+        "factoring_count": 16,
+        "non_factoring_count": 0,
+        "congruence_ratio_num": 16,
+        "congruence_ratio_den": 16,
+        "congruence_ratio": 1.0,
+        "refined_quotient_law_verified": true,
+        "delta_histogram": {
+          "0": 16
+        }
+      }
+    ],
+    "total_boolean_checks": 128,
+    "multivalued_probe_refined_size": 4,
+    "chu_symmetric_separation": {
+      "states": 4,
+      "probes": 4,
+      "forward_row_collisions": 0,
+      "backward_col_collisions": 0,
+      "factoring_fraction": 1.0
+    },
+    "one_way_quotient_contrast": {
+      "states": 4,
+      "distinct_profiles": 2,
+      "factoring_predicates": 4,
+      "non_factoring_predicates": 12
+    }
+  },
+  "k2_redundant_enabling": {
+    "nodes": [
+      "p1",
+      "p2",
+      "g",
+      "a1",
+      "a2",
+      "b1",
+      "b2",
+      "v"
+    ],
+    "s0": [
+      "p1",
+      "p2"
+    ],
+    "minimal_closed_supports": [
+      [
+        "a1",
+        "a2",
+        "g",
+        "p1",
+        "p2"
+      ],
+      [
+        "b1",
+        "b2",
+        "g",
+        "p1",
+        "p2"
+      ]
+    ],
+    "core": [
+      "g",
+      "p1",
+      "p2"
+    ],
+    "dep_all": [
+      "a1",
+      "a2",
+      "b1",
+      "b2",
+      "g",
+      "p1",
+      "p2"
+    ],
+    "deletion_sweep_count": 16,
+    "surviving_count": 6,
+    "hitting_set_collapse_count": 10,
+    "naive_false_positive_count": 4,
+    "naive_false_positives": [
+      [
+        "a1"
+      ],
+      [
+        "b1"
+      ],
+      [
+        "a1",
+        "v"
+      ],
+      [
+        "b1",
+        "v"
+      ]
+    ],
+    "evaluative_v_destroyed_while_s0_survives_count": 3,
+    "local_s0_blind_spot_verified": true,
+    "partial_boundary_blind_spot_verified": true,
+    "deletion_cases": [
+      {
+        "deleted": [],
+        "survives": true,
+        "is_hitting_set": false,
+        "naive_dep_all_survives": true,
+        "naive_false_positive": false
+      },
+      {
+        "deleted": [
+          "g"
+        ],
+        "survives": false,
+        "is_hitting_set": true,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": false
+      },
+      {
+        "deleted": [
+          "a1"
+        ],
+        "survives": true,
+        "is_hitting_set": false,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": true
+      },
+      {
+        "deleted": [
+          "a1",
+          "g"
+        ],
+        "survives": false,
+        "is_hitting_set": true,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": false
+      },
+      {
+        "deleted": [
+          "b1"
+        ],
+        "survives": true,
+        "is_hitting_set": false,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": true
+      },
+      {
+        "deleted": [
+          "b1",
+          "g"
+        ],
+        "survives": false,
+        "is_hitting_set": true,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": false
+      },
+      {
+        "deleted": [
+          "a1",
+          "b1"
+        ],
+        "survives": false,
+        "is_hitting_set": true,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": false
+      },
+      {
+        "deleted": [
+          "a1",
+          "b1",
+          "g"
+        ],
+        "survives": false,
+        "is_hitting_set": true,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": false
+      },
+      {
+        "deleted": [
+          "v"
+        ],
+        "survives": true,
+        "is_hitting_set": false,
+        "naive_dep_all_survives": true,
+        "naive_false_positive": false
+      },
+      {
+        "deleted": [
+          "g",
+          "v"
+        ],
+        "survives": false,
+        "is_hitting_set": true,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": false
+      },
+      {
+        "deleted": [
+          "a1",
+          "v"
+        ],
+        "survives": true,
+        "is_hitting_set": false,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": true
+      },
+      {
+        "deleted": [
+          "a1",
+          "g",
+          "v"
+        ],
+        "survives": false,
+        "is_hitting_set": true,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": false
+      },
+      {
+        "deleted": [
+          "b1",
+          "v"
+        ],
+        "survives": true,
+        "is_hitting_set": false,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": true
+      },
+      {
+        "deleted": [
+          "b1",
+          "g",
+          "v"
+        ],
+        "survives": false,
+        "is_hitting_set": true,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": false
+      },
+      {
+        "deleted": [
+          "a1",
+          "b1",
+          "v"
+        ],
+        "survives": false,
+        "is_hitting_set": true,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": false
+      },
+      {
+        "deleted": [
+          "a1",
+          "b1",
+          "g",
+          "v"
+        ],
+        "survives": false,
+        "is_hitting_set": true,
+        "naive_dep_all_survives": false,
+        "naive_false_positive": false
+      }
+    ]
+  },
+  "k3_tier_hierarchy": {
+    "tiers": [
+      "R1_static_profile",
+      "R2_local_modal",
+      "R3_bounded_relational",
+      "R4_constructive_open_tower"
+    ],
+    "r1_to_r2_separation": "K1 split-fiber witness separates R2 from R1",
+    "r2_to_r3_separation": "K2 external support network separates R3 from S0-local R2",
+    "tower_stages": [
+      {
+        "stage_n": 0,
+        "regime_count": 2
+      },
+      {
+        "stage_n": 1,
+        "regime_count": 4
+      },
+      {
+        "stage_n": 2,
+        "regime_count": 8
+      },
+      {
+        "stage_n": 3,
+        "regime_count": 16
+      },
+      {
+        "stage_n": 4,
+        "regime_count": 32
+      },
+      {
+        "stage_n": 5,
+        "regime_count": 64
+      }
+    ],
+    "r3_budget_overflow_checks": [
+      {
+        "r3_budget_M": 4,
+        "first_overflow_stage_n_star": 2,
+        "prev_stage_count": 4,
+        "overflow_stage_count": 8,
+        "pigeonhole_collision_forced": true
+      },
+      {
+        "r3_budget_M": 8,
+        "first_overflow_stage_n_star": 3,
+        "prev_stage_count": 8,
+        "overflow_stage_count": 16,
+        "pigeonhole_collision_forced": true
+      },
+      {
+        "r3_budget_M": 16,
+        "first_overflow_stage_n_star": 4,
+        "prev_stage_count": 16,
+        "overflow_stage_count": 32,
+        "pigeonhole_collision_forced": true
+      },
+      {
+        "r3_budget_M": 32,
+        "first_overflow_stage_n_star": 5,
+        "prev_stage_count": 32,
+        "overflow_stage_count": 64,
+        "pigeonhole_collision_forced": true
+      }
+    ],
+    "constructive_schema": "Phi(X_n) = {s + b : s in X_n, b in {0, 1}}, X_0 = {0, 1}"
+  },
+  "k4_limits_and_bootstrapping": {
+    "static_coherence_zero_becoming": {
+      "coherent_states": 4,
+      "admissible_continuations": 0,
+      "further_becoming_count": 0
+    },
+    "zero_constraint_symmetry_audit": {
+      "carrier_size": 4,
+      "sym_group_order": 24,
+      "total_chaos_pairs": 16,
+      "total_chaos_automorphisms": 24,
+      "empty_silence_pairs": 0,
+      "empty_silence_automorphisms": 24,
+      "nontrivial_fit_pairs": 4,
+      "nontrivial_fit_automorphisms": 4
+    }
+  }
+}

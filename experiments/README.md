@@ -35,5 +35,8 @@ These scripts reproduce established quantum-foundations examples, verify exact r
   - `phase_j_dependency_scope.py` — Backward closure `Dep(S_0)` vs evaluative scope, `alpha_local` failure, and `16`-boundary abstraction theorem (`phase_j_dependency_scope_results.json`).
   - `phase_j_invariant_ontology.py` — Cross-formalism audit across sets, zero-element point-free context closure (`4 vs 7`), coalgebras, and enabling graphs (`phase_j_invariant_results.json`).
   - `verify_phase_j_certificates.py` — **Pure-Stdlib Phase J Verifier** checking J1–J4 with zero third-party packages.
+- **Phase K — From Representational Invariance to Structural Necessity (`docs/PHASE_K_REPORT.md`, `proofs/phase_k_structural_necessities.md`):**
+  - `phase_k_structural_necessity.py` — Exhaustive pure-stdlib stress suite checking arbitrary-partition non-factorization (`128` tests) vs symmetric Chu duality (`K1`), `8`-node redundant-host minimal closed supports `K(S0)` and naive `Dep_all` false positives (`4/16`) (`K2`), `R1 < R2 < R3 < R4` constructive doubling tower vs finite budgets (`K3`), and static-coherence / zero-constraint symmetry limits (`K4`) (`phase_k_results.json`).
+  - `verify_phase_k_certificates.py` — **Pure-Stdlib Phase K Verifier** independently checking all K1–K4 certificates with zero third-party packages.
 
 Install dependencies with `pip install -r experiments/requirements.txt` (or exact pinned versions in `experiments/requirements-lock.txt`) before running.
