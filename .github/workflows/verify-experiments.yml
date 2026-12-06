@@ -34,3 +34,4 @@ jobs:
           python experiments/contextual_fraction.py
           python experiments/quantum_candidate.py
           python experiments/quantum_middle_verify.py
+          python experiments/grf_workbench.py
