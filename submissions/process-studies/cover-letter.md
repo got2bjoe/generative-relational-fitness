@@ -1,6 +1,6 @@
 Dear Editors of *Process Studies*,
 
-Please find enclosed for your consideration the manuscript **"Wisdom as Relational Fitness: Toward a Non-Substantialist Ontology of Coherence, Consequentiality, and Generative Possibility"** (~8,400 words, formatted in Chicago Manual of Style notes and bibliography, and anonymized for double-blind peer review). A separate Title Page and Author Disclosures file is included.
+Please find enclosed for your consideration the manuscript **"Wisdom as Relational Fitness: Toward a Non-Substantialist Ontology of Coherence, Consequentiality, and Generative Possibility"** (7,886 words including notes and bibliography, formatted in Chicago Manual of Style notes and bibliography, and anonymized for double-blind peer review). A separate Title Page and Author Disclosures file is included.
 
 This article develops a non-substantialist ontological proposal: *"Wisdom is the relational fitness through which possibilities can become coherent, consequential, and capable of further becoming."* Engaging Alfred North Whitehead's *Process and Reality* and *Adventures of Ideas*, alongside contemporary wisdom research, ecological psychology, and relational biology, it argues that person-centered wisdom may be a situated realization of a deeper condition of relational fitting—without requiring Whitehead's specific apparatus of actual occasions, eternal objects, or a primordial divine actual entity.
 

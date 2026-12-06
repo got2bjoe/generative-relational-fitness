@@ -8,7 +8,7 @@
 **Email:** got2bjoe@gmail.com  
 
 **Target Journal:** *Process Studies* (University of Illinois Press)  
-**Manuscript Length:** ~8,400 words (including notes and bibliography)  
+**Manuscript Length:** 7,886 words (including notes and bibliography)  
 **Prior Preprint / Archive:** Audited working archive deposited on Zenodo, release `v0.1.1-audited`, DOI: [https://doi.org/10.5281/zenodo.24891865](https://doi.org/10.5281/zenodo.24891865) (All Rights Reserved).
 
 ---

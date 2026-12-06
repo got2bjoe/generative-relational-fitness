@@ -7,7 +7,7 @@
 
 ## Abstract
 
-What, if anything, is wisdom before it is a virtue, possession, or accomplishment of a person? Most philosophical and psychological theories investigate wisdom as excellently exercised knowledge, judgment, or practical discernment. This article develops a distinct ontological proposal: **“Wisdom is the relational fitness through which possibilities can become coherent, consequential, and capable of further becoming.”** The claim is not that all physical processes think, that nature is morally benevolent, or that scientific evidence has established a cosmic intelligence. It is that person-centered wisdom may be a highly developed realization of a deeper condition of *fitting*: possibilities become determinable only within relations of compatibility, constraint, consequence, and openness to further articulation. On this view, wisdom is primitively neither an object nor a property owned by a mind; it names the intelligibility of generative fitting, while practical wisdom names a situated capacity to navigate such fitting well. The article advances a dependency argument, distinguishes mere coherence and survival from generative fitness, offers an atemporal reading of “further becoming,” proposes a limited relational formalism, and examines scope-relative harm, anti-reification, second-order regulation, and the possibility of universal participation without indiscriminate moral approval. Critical comparisons with Aristotle, Whitehead, Bateson, ecological psychology, enactivism, autopoiesis, and contemporary wisdom research delimit the proposal's novelty. The result is a philosophical thesis and an agenda for further argument, not an empirically verified law or a claim of unprecedented conceptual invention.
+What, if anything, is wisdom before it is a person's possession? Most philosophical and psychological accounts treat wisdom as excellently exercised judgment or practical discernment. This article advances an ontological proposal: **“Wisdom is the relational fitness through which possibilities can become coherent, consequential, and capable of further becoming.”** Rather than attributing thought to physics or moral benevolence to nature, it argues that person-centered wisdom may realize a deeper condition of *fitting*: possibilities become determinable only within relations of compatibility, constraint, consequence, and generative openness. Primitively, wisdom is neither an object nor a mental property, but the intelligibility of generative fitting; practical wisdom is a situated capacity to navigate it. The article develops a dependency argument, distinguishes generative fitness from coherence and survival, sketches a non-temporal reading and limited formalism, addresses scope-relative harm, anti-reification, and second-order regulation, and situates the view against Aristotle, Whitehead, Bateson, ecological-enactive theory, and contemporary wisdom research.
 
 **Keywords:** wisdom; relational fitness; process ontology; primordial possibility; coherence; generativity; second-order cybernetics; Whitehead; ecological philosophy; anti-reification.
 
@@ -35,8 +35,6 @@ The paper also distinguishes **primordial** from *temporally first*. If time is 
 
 Third, the proposal is a **philosophical account** rather than an experimentally established hypothesis. Empirical sciences provide illuminating examples of constrained systems and relational organization, but analogy is not deduction. It would be as mistaken to assert that acoustic resonance proves primordial wisdom as to assert that the absence of laboratory falsification makes the concept philosophically worthless. The appropriate criteria include conceptual clarity, non-circularity, internal consistency, explanatory differentiation, engagement with rival positions, and the ability to illuminate previously disconnected problems.
 
-Fourth, the paper does not assert that every culture or ancient text already communicates its precise thesis. Such a conclusion requires historical, linguistic, and interpretive work. The present argument can learn from the language of craft, fitting, order, and renewal without claiming authority by linguistic etymology.
-
 Finally, the account treats wisdom as both **constitutive** and **evaluative**, but not in the same sense. At the most encompassing level it describes how determinate possibilities are fitted within relations. At situated levels it permits comparisons between ways of fitting: more or less inclusive, generative, adaptable, and responsive to consequences. Failure to distinguish these registers would make the theory trivial or morally dangerous.
 
 ## 3. Genealogy of the problem: proximity without identity
@@ -63,11 +61,11 @@ James J. Gibson's[^9] affordances locate possibilities for action in an organism
 
 ### 3.6 Barad and the individuation of participants
 
-Karen Barad's account of *intra-action* is relevant because it resists the picture in which independent entities pre-exist the relations that bring them into determinate phenomena [^13]. The present proposal shares the anti-reifying ambition but asks a specific question about *wisdom*: how can relational determinations fit so as to be coherent, consequential, and generative? This is not the same as an unqualified adoption of agential realism. As with Whitehead, proximity requires explicit acknowledgment rather than retrospective appropriation.
+Karen Barad's *intra-action* resists treating entities as pre-existing the relations that constitute them [^13]. Sharing this anti-reifying aim without adopting agential realism wholesale, the present proposal asks how relational determinations fit so as to be coherent, consequential, and generative.
 
 ### 3.7 The narrow novelty claim
 
-A reasonable contribution is a **new conceptual formulation and systematic extension**, not the discovery that no predecessor ever connected wisdom with fit or process. The exact sentence arose through a documented collaborative dialogue in late 2026. A targeted literature review did not disclose an earlier exact match, but such absence does not prove textual uniqueness. The substantive question is whether the definition and its distinction between primordial and situated wisdom accomplish philosophical work that prior theories have left unsettled.
+A reasonable contribution is a **new conceptual formulation and systematic extension**, not the claim that predecessors never linked wisdom with fit or process. A targeted literature review disclosed no earlier exact match, though absence does not prove textual uniqueness. The substantive question is whether this definition and its two-register distinction do philosophical work prior theories leave unsettled.
 
 ## 4. The dependency argument: why possession may not be primary
 
@@ -115,7 +113,7 @@ Consequentiality is what prevents the account from treating possible patterns as
 
 ### 5.7 Further becoming
 
-The phrase “capable of further becoming” is preserved because it states the definition as originally formulated and describes temporal generativity with special clarity. It does not oblige the ultimate ontology to possess a fundamental before and after. “Further” can be reconstructed as *non-exhaustion*: a realization admits additional internally coherent differentiations, contexts, or transformations. Temporally, this may become a future; modally, it means the realized is not the final possible articulation of a relation.
+The phrase “capable of further becoming” expresses temporal generativity clearly, but need not require a fundamental cosmic clock. Modally, “further” denotes *non-exhaustion*: a realization admits additional coherent articulations (see Section 10).
 
 ## 6. Three distinctions: information, intelligence, and wisdom
 
@@ -214,7 +212,7 @@ Second-order cybernetics supplies a precedent for treating the observer and the 
 
 The unifying insight is **reflexive fitting**: relations may change not only outcomes but also the criteria by which outcomes can be coherently realized or assessed. At a primordial level this can be spoken of as conditions on conditions; within time it manifests as learning, adaptive organization, and revision of an inherited grammar.
 
-## 12. Four examples, four different standards of inference
+## 12. Three examples, three different standards of inference
 
 Examples can illuminate a metaphysical argument while also concealing an illicit leap. The following cases are deliberately assigned different evidential roles.
 
@@ -228,23 +226,17 @@ The most important lesson is that fitting is not simply the repetition of conson
 
 Social insects can generate coherent collective behavior through local encounters and environmental traces without a commanding ant possessing the entire colony's plan. This is evidence against the assumption that every organized result requires an individual owner of the organization. It does **not** prove that an ant colony has a metaphysically wise mind. Instead, it illustrates the difference between attributing an outcome to a person-like controller and analyzing relational conditions through which coordinated consequences arise.
 
-### 12.3 Protein folding and templating: identity as a continuing relation
-
-Protein structures depend upon interacting constraints and can exhibit multiple possible conformations. In some special cases, including prion-like templating, a conformation can affect the propagation of similar configurations. This supplies an example of a relational pattern becoming consequential for later patterns. The example is highly qualified: not every protein fold copies itself, and propagating a fold does not make the propagation wise in an ethical sense. Indeed, pathogenic propagation is a useful counterexample to identifying generativity with goodness.
-
-### 12.4 Ecological succession and collapse: transformation without a guaranteed moral plot
+### 12.3 Ecological succession and collapse: transformation without a guaranteed moral plot
 
 An ecological organization can lose a recognizable form and give rise to different relations. Such transitions illuminate why the collapse of a fixed identity need not mean the termination of every generative possibility. However, neither philosophy nor ecology licenses an absolute rule that all stable regimes must visibly branch or that every disruption improves the whole. In this article, *nonfinality* is the metaphysical claim that no local description exhausts all relational possibility. A specific prediction of branching would require additional conditions of instability, competition, and constraint. The contrast strengthens rather than diminishes a process account by preventing one particular image from hardening into an inflexible cosmic law.
 
-Across these four cases, the invariant under investigation is not one repeated shape, one universal equation, or one automatic trajectory. It is the relation between constrained possibility, consequential realization, and the capacity for a configuration to be rearticulated through a wider context. Similarity across cases is initially suggestive; genuine isomorphism would require a specified structure-preserving mapping, not only resemblance of words.
+Across these three cases, the invariant under investigation is not one repeated shape, one universal equation, or one automatic trajectory. It is the relation between constrained possibility, consequential realization, and the capacity for a configuration to be rearticulated through a wider context. Similarity across cases is initially suggestive; genuine isomorphism would require a specified structure-preserving mapping, not only resemblance of words.
 
-## 13. Why coherence is not enough: four thought experiments
+## 13. Why coherence is not enough: three thought experiments
 
 A definition earns its keep by excluding things a weaker definition would include. Consider the following cases.
 
 **The perfectly coherent dead end.** Imagine a logical or physical arrangement with a stable internal consistency but no capacity to produce any relevant new differentiation within its specified context. It may satisfy a criterion of order. It falls short of *generative* fit as proposed here. If the wider context nonetheless admits further articulation, the verdict changes because the context has changed. The example clarifies that coherence and generativity are distinct.
-
-**The proliferation of noise.** Imagine a system producing innumerable combinations with no constraints maintaining interpretable relations. It appears maximally varied. Yet it fails to furnish a stable grammar through which differences can become cumulatively consequential. Mere number of possibilities cannot substitute for relational fit. This also cautions against treating high Shannon entropy as wisdom.
 
 **The locally successful parasite.** Imagine a lineage that propagates efficiently while degrading a host network. Its local organizational success does not settle its wisdom across larger contexts. A merely Darwinian reading of “fitness” would misclassify it. The proposed concept must include consequences and the contexts of other participants, while accepting that there may be genuine conflicts between legitimate continuities.
 
@@ -254,11 +246,9 @@ These cases show why the account cannot be simply renamed “compatibility,” �
 
 ## 14. A note on Hebrew wisdom, craft, and cross-cultural inquiry
 
-This paper does not attempt a philological proof. Nevertheless, the ancient association between wisdom, craft, fitting action, and cosmic ordering makes a useful comparative horizon. In Exodus 31, *ḥokhmah* is associated with skilled making; Proverbs 8 personifies wisdom in relation to the ordering of the world. Those textual contexts are not interchangeable, and the received text's historical layers require careful treatment. Yet they motivate a question not exhausted by modern person-centered psychological definitions: can wisdom be investigated as the fitting of generative relations rather than exclusively as a subject's possession of correct propositions?
+Without attempting philological proof, the ancient pairing of wisdom, craft, and cosmic ordering offers a suggestive comparative horizon. In Exodus 31, *ḥokhmah* denotes skilled making; Proverbs 8 personifies wisdom in ordering the world. Though their historical layers differ, both motivate asking whether wisdom names the fitting of generative relations rather than only a subject's propositional knowledge.
 
-A future study could examine consonantal Hebrew, Egyptian concepts of cosmic order, Daoist generativity, and other traditions in their own linguistic and historical contexts. Such a study should neither flatten them into English synonyms nor assume that an invariant exists because comparable metaphors occur. It should compare relational operations and assess which correspondences preserve composition, context, and consequences. An invariant ontology, if discoverable, must earn its invariance rather than receive it by declaration.
-
-The present argument is independent of whether one interprets G.O.D.—Generative Ordering Differentiation—as a spiritual name for relational reality. The acronym may serve as an interpretive shorthand for the wider project; it is not an ancient etymology or an extra explanatory agent. This separation allows the wisdom thesis to be assessed by philosophers with divergent theological commitments.
+Comparative work across consonantal Hebrew, Egyptian, and Daoist traditions should preserve each tradition's linguistic context rather than flattening metaphors into English synonyms—testing whether relational operations actually survive structural comparison. Finally, this paper's argument stands independently of G.O.D. (Generative Ordering Differentiation), which serves only as interpretive shorthand in the broader project rather than an ancient etymology or extra explanatory agent.
 
 ## 15. Objections and replies
 
@@ -306,7 +296,7 @@ If nothing exists independently of the encompassing relational order, speaking o
 
 ### Objection 8: It confuses scientific examples with evidence for an absolute metaphysics.
 
-Ant colonies, music, autopoiesis, and protein folding differ in mechanisms and explanatory levels. One cannot infer a single ultimate law from their shared vocabulary.
+Ant colonies, music, autopoiesis, and ecological succession differ in mechanisms and explanatory levels. One cannot infer a single ultimate law from their shared vocabulary.
 
 **Reply.** The paper agrees. The examples exhibit *candidate* relational motifs; no shared physical mechanism is claimed. A strict isomorphism would require explicitly preserving relations under a mapping; a heuristic analogy is weaker. The philosophical thesis stands or falls by the coherence and value of its conceptual reconstruction, not by treating examples as proof. The sciences nevertheless remain important sources of disciplined counterexamples that prevent metaphysical descriptions from becoming gratuitously detached from actual inquiry.
 
@@ -320,7 +310,7 @@ A person facing unavoidable death may act wisely in accepting what cannot be cha
 
 A broad anti-substantialist ontology and a contextual account of value are not new in themselves.
 
-**Reply.** Correct. The paper's potential contribution is much narrower: the exact definition and its **systematic use as a bridge** between constitutive relational aptness and situated practical wisdom, including the two-register distinction, the atemporal clarification, and the exclusion of mere survival and coherence. Whether that bridge is successful or redundant is the proper question for scholarly criticism. It would be an error to market the work as the first account of wisdom in relational or process thought.
+**Reply.** Correct. The paper's narrower proposal is the exact definition used as a bridge between constitutive relational aptness and situated practical wisdom—via the two-register distinction, atemporal reading, and exclusion of mere survival or coherence. Critics can judge whether that bridge succeeds.
 
 ## 16. What this definition explains—and what remains open
 
@@ -336,7 +326,7 @@ Fourth, it permits a distinction between **local and encompassing significance**
 
 Fifth, the definition explains why **wisdom can be described as primordial without positing a primordial human mind**. Its basic sense concerns relational aptness; reflexive and ethical wisdom are developed achievements of more complex forms of participation.
 
-At least five challenges remain open: (i) whether *fitness* can be made conceptually more informative than *compatibility* without circularity; (ii) whether the theory can bridge constitutive constraints and ethical normativity without illicit naturalism; (iii) whether modal extension can be formulated without temporal presuppositions; (iv) whether the account can preserve real conflicts and irreparable loss without imposing a cosmic happy ending; and (v) whether this ontology actually illuminates more than Whiteheadian relevance, Baradian intra-action, and contemporary ecological accounts already do. These are the appropriate grounds for continued philosophical refinement.
+Five challenges remain open: (i) distinguishing *fitness* from *compatibility* without circularity; (ii) bridging constitutive constraints and ethical normativity; (iii) formalizing atemporal modal extension; (iv) preserving irreparable loss without a cosmic happy ending; and (v) showing what this ontology adds beyond Whitehead, Barad, and ecological accounts.
 
 ## 17. Concluding thesis
 
@@ -387,8 +377,6 @@ Di Paolo, Ezequiel A. "Autopoiesis, Adaptivity, Teleology, Agency." *Phenomenolo
 Gibson, James J. *The Ecological Approach to Visual Perception*. Boston: Houghton Mifflin, 1979.
 
 Grossmann, Igor, Anna Dorfman, and Harrison Oakes. "Wisdom Is a Social-Ecological Rather Than Person-Centric Phenomenon." *Current Opinion in Psychology* 32 (2020): 66–71. https://doi.org/10.1016/j.copsyc.2019.07.010.
-
-Grossmann, Igor, Nic M. Weststrate, Michel Ferrari, et al. "A Common Model Is Essential for a Cumulative Science of Wisdom." *Psychological Inquiry* 31, no. 2 (2020): 185–94. https://doi.org/10.1080/1047840X.2020.1750920.
 
 Gugerell, Stefan H., and Franz Riffert. "On Defining 'Wisdom': Baltes, Ardelt, Ryan, and Whitehead." *Interchange* 42, no. 3 (2011; published online 2012): 225–59. https://doi.org/10.1007/s10780-012-9158-7.
 
