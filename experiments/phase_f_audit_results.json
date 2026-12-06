@@ -1,0 +1,71 @@
+{
+  "bell_orbits_332": {
+    "classical_vertices_L332": 64,
+    "facet_orbit_positivity": 36,
+    "facet_orbit_CHSH": 72,
+    "facet_orbit_I3322": 576,
+    "total_L332_facets": 684,
+    "sym_group_order": 4608
+  },
+  "independent_E1_1_check": {
+    "farkas_slacks_nonneg": true,
+    "min_slack": "0",
+    "dual_obj": "0",
+    "nnz_dual": 5
+  },
+  "tightened_E2_2_exact_dim6": {
+    "ambient_dim": 9,
+    "necessary_tangent_constraints_at_zero": 3,
+    "exact_exposed_dual_face_dim_in_Cmax": 6,
+    "M_I_exposed_dual_face_dim_in_Cmin": 5,
+    "gl9_isomorphism_impossible": true
+  },
+  "hybrid_c_plus_m2_rca5_independence": {
+    "algebra": "C (+) M_2(C)",
+    "single_hermitian_dim": 5,
+    "composite_hermitian_dim": 25,
+    "rca1_nrh": true,
+    "rca2_entangling_reduced_purity": 0.4999999999999998,
+    "rca3_strong_self_dual": true,
+    "rca4_local_tomography_dim": "25 == 5 * 5",
+    "rca5_pure_transitivity": false,
+    "disconnected_pure_boundary": "{p_0} disjoint-union S^2"
+  },
+  "nondeterministic_quotient_congruence": {
+    "trace_equal_s0_t0": true,
+    "traces": [
+      "a",
+      "ab",
+      "ac"
+    ],
+    "failure_equal_s0_t0": false,
+    "bisimilar_s0_t0": false,
+    "bisimulation_partition": [
+      [
+        "s0"
+      ],
+      [
+        "t0"
+      ],
+      [
+        "s1"
+      ],
+      [
+        "s2",
+        "s3",
+        "t3",
+        "t4"
+      ],
+      [
+        "t1"
+      ],
+      [
+        "t2"
+      ]
+    ],
+    "parallel_sync_observer": "O = a.b",
+    "deadlock_after_a_in_s0_parallel_O": false,
+    "deadlock_after_a_in_t0_parallel_O": true,
+    "conclusion": "Trace equivalence merges s0 and t0 despite incompatible deadlock behavior under parallel composition (NOT a congruence). Strong bisimulation separates them and restores compositional congruence."
+  }
+}

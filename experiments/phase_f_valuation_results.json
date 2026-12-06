@@ -1,0 +1,34 @@
+{
+  "F2_order_underdetermination": {
+    "order_preserved_under_nonlinear_reparam": true,
+    "additivity_residual_x3": 0.28125,
+    "additivity_residual_exp": 0.17446802061504185
+  },
+  "F2_m3_obstruction": {
+    "m3_forced_symmetric_solution": {
+      "va": "1/2",
+      "vb": "1/2",
+      "vc": "1/2"
+    },
+    "m3_unequal_weight_inconsistent": true,
+    "requires_context_indexed_frame_valuation": true
+  },
+  "F2_axiom_drop_countermodels": {
+    "tropical_max_plus_distributive": true,
+    "tropical_fails_V7_strict_cancellation_idempotent": true,
+    "probabilistic_OR_associative": true,
+    "probabilistic_OR_fails_V4_distributivity_symbolic": "sx*sy*sz*(sz - 1)",
+    "probabilistic_OR_fails_V4_residual_sample": -0.048
+  },
+  "F3_five_tier_duality_separations": {
+    "tier1_not_tier2": "Qualitative Galois lattice on 2-bit automaton (F2.1 nonlinear reparametrization invariance)",
+    "tier2_not_tier3_witness": {
+      "states": "Bloch ball L_3 in R^4 (dim 4)",
+      "restricted_effects": "Octahedral subcone E_phys with spatial L1 <= s/2 (full rank 4)",
+      "full_operational_duality_rank": 4,
+      "valid_dual_ray_outside_Ephys": "(1, 1/sqrt(2), 1/sqrt(2), 0) in C_st* \\ E_phys (L1=sqrt(2) > 1/2)"
+    },
+    "tier3_not_tier4": "Boxworld C_square, 4D Bidisk (GL(5)), 8D L2 x_min L2 (GL(9))",
+    "tier4_not_tier5": "Pentagon C_5 (finite D_5, Haar avg I_3 != G_5), Classical Delta_d, Hybrid C (+) M_2(C)"
+  }
+}

@@ -1,0 +1,5 @@
+# Separately versioned solver constraint for legacy Phase A-D Ubuntu CI reproduction.
+# Preserves experiments/requirements.txt and experiments/grf_workbench.py 100%
+# immutable without weakening any SDP status assertion (avoiding clarabel 0.11.1
+# OPTIMAL_INACCURATE fluctuation on Ubuntu runners).
+clarabel==0.10.0

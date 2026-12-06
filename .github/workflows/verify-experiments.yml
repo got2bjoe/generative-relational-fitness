@@ -20,7 +20,7 @@ env:
   RAYON_NUM_THREADS: "1"
 
 jobs:
-  verify-phase-e-and-stdlib:
+  verify-pure-stdlib-certificates:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -35,18 +35,9 @@ jobs:
         run: |
           python experiments/verify_gw1_nrh_certificate.py
           python experiments/verify_phase_e_certificates.py
+          python experiments/verify_phase_f_certificates.py
 
-      - name: Install dependencies
-        run: python -m pip install --upgrade pip && pip install -r experiments/requirements.txt
-
-      - name: Run Phase E verification scripts
-        run: |
-          python experiments/phase_e_ghostworld_sim333.py
-          python experiments/verify_phase_e_certificates.py
-          python experiments/phase_e_rca_reduction.py
-          python experiments/phase_e_generative_polarity.py
-
-  verify-phases-a-to-d:
+  verify-phases-e-and-f:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -60,7 +51,34 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --upgrade pip && pip install -r experiments/requirements.txt
 
-      - name: Run starter and Phase A-D verification scripts
+      - name: Run Phase E and Phase F verification scripts
+        run: |
+          python experiments/phase_e_ghostworld_sim333.py
+          python experiments/verify_phase_e_certificates.py
+          python experiments/phase_e_rca_reduction.py
+          python experiments/phase_e_generative_polarity.py
+          python experiments/phase_f_audit_and_quotients.py
+          python experiments/phase_f_valuation_and_duality.py
+          python experiments/phase_f_ghostworld_442.py
+          python experiments/verify_phase_f_certificates.py
+
+  verify-legacy-phases-a-to-d:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies with legacy Clarabel constraint
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r experiments/requirements.txt -c experiments/requirements-legacy-clarabel.txt
+
+      - name: Run immutable starter and Phase A-D verification scripts
         run: |
           python experiments/chsh_reproduction.py
           python experiments/contextual_fraction.py
