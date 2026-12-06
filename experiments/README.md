@@ -38,5 +38,8 @@ These scripts reproduce established quantum-foundations examples, verify exact r
 - **Phase K — From Representational Invariance to Structural Necessity (`docs/PHASE_K_REPORT.md`, `proofs/phase_k_structural_necessities.md`):**
   - `phase_k_structural_necessity.py` — Exhaustive pure-stdlib stress suite checking arbitrary-partition non-factorization (`128` tests) vs symmetric Chu duality (`K1`), `8`-node redundant-host minimal closed supports `K(S0)` and naive `Dep_all` false positives (`4/16`) (`K2`), `R1 < R2 < R3 < R4` constructive doubling tower vs finite budgets (`K3`), and static-coherence / zero-constraint symmetry limits (`K4`) (`phase_k_results.json`).
   - `verify_phase_k_certificates.py` — **Pure-Stdlib Phase K Verifier** independently checking all K1–K4 certificates with zero third-party packages.
+- **Phase L — Intelligence as Invariant Informational Organization (`docs/PHASE_L_REPORT.md`, `proofs/phase_l_informational_organization.md`):**
+  - `phase_l_informational_organization.py` — Pure-stdlib structural test suite verifying 3-substrate quotient isomorphism & zero-threshold toggle (`L1`), 16-pair strong partial congruence compounding/aggregation/lossy/partial separations & 4-level regeneration (`L2`), atemporal 6-node `nu(F)` role constitution across `720/720` relabelings (`L3`), and Triad Independence + `24/24` 3-way rival bi-interpretability & ablation collapses (`L4`) (`phase_l_results.json`).
+  - `verify_phase_l_certificates.py` — **Pure-Stdlib Phase L Verifier** independently checking all L1–L4 certificates with zero third-party packages.
 
 Install dependencies with `pip install -r experiments/requirements.txt` (or exact pinned versions in `experiments/requirements-lock.txt`) before running.

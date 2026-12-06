@@ -1,0 +1,139 @@
+{
+  "phase": "L",
+  "title": "Intelligence as Invariant Informational Organization",
+  "l1_substrate_invariance": {
+    "substrate_1_xor4_roles": 2,
+    "substrate_2_z6_roles": 2,
+    "substrate_3_minimal2_roles": 2,
+    "all_three_quotient_isomorphic": true,
+    "canonical_role_table": {
+      "0,0": 0,
+      "0,1": 1,
+      "1,0": 1,
+      "1,1": 0
+    },
+    "spurious_partition_consequential_discrepancies": 0,
+    "simple_toggle_valid_roles": 2
+  },
+  "l2_compounding_and_regeneration": {
+    "case_a_genuine_compounding": {
+      "total_pairs": 16,
+      "domain_violations": 0,
+      "value_violations": 0,
+      "base_roles": 2,
+      "intermediate_probe_roles": 4
+    },
+    "case_b_decoupled_aggregation": {
+      "carrier_size": 4,
+      "cross_factor_coupling_events": 0
+    },
+    "case_c_lossy_compression": {
+      "compressed_classes": 2,
+      "domain_violations": 0,
+      "value_violations": 36
+    },
+    "case_d_partial_domain_break": {
+      "domain_violations": 16,
+      "value_violations": 0
+    },
+    "regeneration_levels": [
+      {
+        "level": 1,
+        "name": "Externally_stipulated_composition",
+        "algebraic_closed": false,
+        "rule_supported": false,
+        "reconditioning_capable": false,
+        "instantiates_intelligence": true
+      },
+      {
+        "level": 2,
+        "name": "Algebraic_closure_without_rule_support",
+        "subgroup": [
+          "00",
+          "11"
+        ],
+        "algebraic_closed": true,
+        "rule_supported": false,
+        "reconditioning_capable": false,
+        "instantiates_intelligence": true
+      },
+      {
+        "level": 3,
+        "name": "Fixed_regime_recursive_enablement",
+        "cycle": [
+          "p1",
+          "g",
+          "p2"
+        ],
+        "algebraic_closed": true,
+        "rule_supported": true,
+        "reconditioning_capable": false,
+        "instantiates_intelligence": true
+      },
+      {
+        "level": 4,
+        "name": "Transformative_reconditioning_regeneration",
+        "redundant_supports": [
+          [
+            "p1",
+            "p2",
+            "g",
+            "a1",
+            "a2"
+          ],
+          [
+            "p1",
+            "p2",
+            "g",
+            "b1",
+            "b2"
+          ]
+        ],
+        "algebraic_closed": true,
+        "rule_supported": true,
+        "reconditioning_capable": true,
+        "instantiates_intelligence": true
+      }
+    ],
+    "destructive_self_regenerator_witness": {
+      "level": 4,
+      "self_maintaining": true,
+      "evaluative_v_intact": false,
+      "entails_wisdom": false
+    }
+  },
+  "l3_atemporal_constitution": {
+    "nodes": 6,
+    "edges": 12,
+    "uniform_local_tags": 1,
+    "uniform_out_degree": 2,
+    "gfp_roles": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "role_sizes": [
+      2,
+      2,
+      2
+    ],
+    "automorphism_group_order": 8,
+    "permutation_invariance_checks_passed": 720
+  },
+  "l4_triad_and_biinterpretability": {
+    "triad_scenario_count": 4,
+    "triad_pairwise_separations_verified": true,
+    "three_way_biinterpretability_checks": 24,
+    "ablation_wisdom_collapse_s1a_s1b": true,
+    "ablation_intel_collapse_s2_s3": true
+  }
+}

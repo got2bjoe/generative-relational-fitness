@@ -50,6 +50,8 @@ jobs:
           python experiments/verify_phase_j_certificates.py
           python experiments/phase_k_structural_necessity.py
           python experiments/verify_phase_k_certificates.py
+          python experiments/phase_l_informational_organization.py
+          python experiments/verify_phase_l_certificates.py
 
   verify-phases-e-to-h:
     runs-on: ubuntu-latest
@@ -99,6 +101,8 @@ jobs:
           python experiments/verify_phase_j_certificates.py
           python experiments/phase_k_structural_necessity.py
           python experiments/verify_phase_k_certificates.py
+          python experiments/phase_l_informational_organization.py
+          python experiments/verify_phase_l_certificates.py
 
   verify-legacy-phases-a-to-d:
     runs-on: macos-latest

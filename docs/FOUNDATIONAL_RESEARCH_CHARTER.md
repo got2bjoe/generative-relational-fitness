@@ -1,6 +1,7 @@
 # Foundational Research Charter — Generative Relational Fitness (GRF)
 
 **Established:** 2026-12-06 (Post-Phase H Foundational Reorientation)  
+**Updated:** 2026-12-06 — Post-Phase K / Phase L Charter Alignment (*Intelligence: An Invariant Ontology of Informational Organization*)  
 **Scope:** Standing governance document for all future GRF research phases (`Phase I+`). **Consult this charter before proposing, designing, or executing any new phase** so context compaction never obscures the original philosophical proposition.  
 **Rights:** Prose in `docs/` is Copyright © Joseph Michael Garrity (All Rights Reserved).
 
@@ -10,22 +11,23 @@
 
 > **Wisdom is the relational fitness through which possibilities can become coherent, consequential, and capable of further becoming.**
 
-Working analytic definitions (distinguished by explanatory role, **not** chronologically separate substances or agencies):
-- **Information:** *Consequential differentiation* — a distinction that makes an operative difference within a specified relational participation.
-- **Intelligence:** *Ordering of consequential differences* (selecting, integrating, and—in adaptive intelligence—revising organization in response to consequences).
-- **Wisdom (Generative Relational Fitness):** The *relational fitting* through which coherence, consequentiality, and further becoming (modal non-exhaustion / generative articulation) are jointly possible. Constitutive priority is **explanatory**, not temporal, and posits no external cosmic designer.
+Working analytic definitions (distinguished by explanatory role, **not** chronologically separate substances, evolutionary stages, or ontological species):
+- **Information:** *Consequential differentiation* — a contrast operative within a specified relational participation (not a passive stock of bits).
+- **Intelligence:** *The organization of information* — substrate-independent organizing and generative ordering of consequential differences. Biological, artificial, and nonliving natural manifestations are contexts and realizations of the same invariant principle, **not** separate ontological kinds (do not split intelligence into "primordial," "biological," or "artificial" ontological kinds). Compounding, recursion, regeneration, adaptation, learning, consciousness, and purpose are elaborations or capacities of intelligence, **not** prerequisites for its existence. **Generation and ordering belong to intelligence.**
+- **Wisdom (Generative Relational Fitness):** *The relational fitness through which possibilities can become coherent, consequential, and capable of further becoming.* **Relational fitting belongs to wisdom**, not generative production. Constitutive priority is **explanatory**, not temporal, and posits no external cosmic designer.
 
-**Central Research Objective:** Investigate whether wisdom is explanatorily and ontologically more fundamental than information and intelligence, and whether this reveals invariant structural principles of reality (**Invariant Ontology** / **Foundation Zero**).
+**Central Research Objective:** Investigate (a) the invariant structural role of **intelligence** (informational organization and its compositional/recursive elaborations across substrates, scales, and representations), (b) the explanatory priority of **wisdom** (relational fitting) without conflating fitting with generation, and (c) whether their co-constitutive relationship reveals invariant structural principles of reality (**Invariant Ontology** / **Foundation Zero**).
 
 ---
 
-## 2. Structural Guardrails (Lessons of Phases A–H & *Before Information*)
+## 2. Structural Guardrails (Lessons of Phases A–K & *Before Information* / *Intelligence*)
 
-1. **Admissibility $\neq$ Generative Relational Fitness:** Never compress the threefold definition—*(i) coherence/admissibility, (ii) consequentiality, (iii) further becoming/generativity*—into a single binary compatibility predicate (`R(x,t) = 1`) or Bell/GPT exclusion certificate.
-2. **Explanatory Priority Without Dualism:** Per *Wisdom and Logos* (`[P3]`), fitting and consequential articulation are mutually articulating within one generative occurrence; explanatory priority is tested by asymmetry, not by positing isolated pre-existing substances.
-3. **Constitutive Participation vs. Situated Discernment:** Never conflate primordial fitting (what makes determinations intelligible) with situated ethical/ecological wisdom (discernment across scales, scope-relative harm, non-total partial comparability). Never reduce fitness to a scalar score, entropy maximization, or Darwinian survival.
-4. **Do Not Conflate Quantum Reconstruction With the Foundational Question:** Quantum foundations (Phases A–H) is a valuable adversarial testbed for composition and contextuality, **not** the primary objective. Reconstructing $\mathbb{C}$-QT does not prove wisdom's priority, nor does philosophical argument require waiting for a new laboratory constant.
-5. **Dual Methodology:** Both conceptual/nonempirical dependency proofs, formal countermodels, and invariance audits across representations—not solely empirical measurements—are legitimate modes of discovery.
+1. **Admissibility $\neq$ Generative Relational Fitness:** Never compress the threefold wisdom definition—*(i) coherence/admissibility, (ii) consequentiality, (iii) further becoming/generativity*—into a single binary compatibility predicate (`R(x,t) = 1`) or Bell/GPT exclusion certificate.
+2. **Generation $\neq$ Fitting (No Conflation of Intelligence and Wisdom):** Do not assign generative ordering to wisdom or make wisdom an additional cosmic agent producing information. Conversely, do not treat intelligence as automatically wise or impose compounding/regeneration/purpose as minimum prerequisites for intelligence.
+3. **Explanatory Priority Without Dualism or Sub-Kinds:** Per *Wisdom and Logos* (`[P3]`), *Primacy Without Separation*, and *Intelligence*, fitting, ordering, and differentiation are co-constitutive roles within relational occurrences—not isolated pre-existing substances, nor separate ontological sub-kinds (`"primordial intelligence"` vs. `"adaptive intelligence"`).
+4. **Constitutive Participation vs. Situated Discernment:** Never conflate invariant fitting (what makes determinations coherent and consequential) with situated ethical/ecological wisdom (evaluative scope, scope-relative harm, non-total partial comparability). Never reduce fitness or intelligence to a scalar optimization score, entropy maximization, or biological survival.
+5. **Do Not Conflate Quantum Reconstruction With the Foundational Question:** Quantum foundations (Phases A–H) is a valuable adversarial testbed for composition and contextuality, **not** the primary objective. Reconstructing $\mathbb{C}$-QT does not prove wisdom's priority, nor does philosophical argument require waiting for a new laboratory constant.
+6. **Dual Methodology:** Conceptual/nonempirical dependency proofs, formal countermodels, structural congruence analyses, and invariance audits across representations—not solely empirical measurements—are legitimate modes of discovery.
 
 ---
 
