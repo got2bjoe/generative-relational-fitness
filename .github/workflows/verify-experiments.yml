@@ -43,6 +43,11 @@ jobs:
           python experiments/phase_i_multiscale_fitness.py
           python experiments/phase_i_math_archaeology.py
           python experiments/verify_phase_i_certificates.py
+          python experiments/phase_j_primacy_without_separation.py
+          python experiments/phase_j_modal_information_rival.py
+          python experiments/phase_j_dependency_scope.py
+          python experiments/phase_j_invariant_ontology.py
+          python experiments/verify_phase_j_certificates.py
 
   verify-phases-e-to-h:
     runs-on: ubuntu-latest
@@ -85,6 +90,11 @@ jobs:
           python experiments/phase_i_multiscale_fitness.py
           python experiments/phase_i_math_archaeology.py
           python experiments/verify_phase_i_certificates.py
+          python experiments/phase_j_primacy_without_separation.py
+          python experiments/phase_j_modal_information_rival.py
+          python experiments/phase_j_dependency_scope.py
+          python experiments/phase_j_invariant_ontology.py
+          python experiments/verify_phase_j_certificates.py
 
   verify-legacy-phases-a-to-d:
     runs-on: macos-latest

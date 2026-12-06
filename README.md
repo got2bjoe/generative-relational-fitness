@@ -22,6 +22,7 @@ The central **metaphysical proposal** is that generative relational admissibilit
 | 2 | Wisdom as Relational Fitness | Core philosophical definition; working paper | [`papers/philosophy/`](papers/philosophy/) |
 | 2b | Wisdom and Logos: The Unity of Generative Differentiation | Foundational companion; working research draft | [`papers/philosophy/`](papers/philosophy/) |
 | 2c | Before Information: Wisdom, GRF, and the Limits of Mathematical Representation | Foundational reorientation; working philosophical document (not for submission) | [`papers/philosophy/before-information-wisdom-grf-and-limits-of-math.md`](papers/philosophy/before-information-wisdom-grf-and-limits-of-math.md) |
+| 2d | Primacy Without Separation: Wisdom, Information, and Invariant Ontology | Foundational priority-without-division thesis; working manuscript (not for submission) | [`papers/philosophy/primacy-without-separation-wisdom-information-invariant-ontology.md`](papers/philosophy/primacy-without-separation-wisdom-information-invariant-ontology.md) |
 | 3 | The Divine as Primordial Wisdom | Spiritual-metaphysical companion; working treatise | [`papers/spirituality/`](papers/spirituality/) |
 | 4 | The Spirit Is Not a Thing | Spirituality companion; working treatise | [`papers/spirituality/`](papers/spirituality/) |
 | 5 | Wisdom as Generative Relational Fitness | Systems-theory formulation; working paper | [`papers/systems/`](papers/systems/) |

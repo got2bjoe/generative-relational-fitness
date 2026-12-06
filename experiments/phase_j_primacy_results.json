@@ -1,0 +1,615 @@
+{
+  "section_4_terminal_model": {
+    "alternatives": [
+      "alt_0",
+      "alt_1"
+    ],
+    "quotient_classes": [
+      [
+        "alt_0"
+      ],
+      [
+        "alt_1"
+      ]
+    ],
+    "coherent": true,
+    "consequential": true,
+    "further_becoming": false,
+    "refutes_full_wisdom_from_consequentiality_alone": true
+  },
+  "theorems_J1_1_and_J1_2": {
+    "joint_incidences_checked": true,
+    "total_models_on_single_I_fiber": 16,
+    "forward_collisions": 0,
+    "G_cardinality_histogram": {
+      "2": 4,
+      "3": 8,
+      "4": 4
+    },
+    "exact_delta_formula_verified_all_16": true,
+    "section_5_2_M": {
+      "mask": 3,
+      "w_admits": [
+        "a",
+        "b"
+      ],
+      "I_local_classes": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ],
+      "G_recond_classes": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ],
+      "G_cardinality": 2,
+      "cross_class_cut_delta": 0
+    },
+    "section_5_2_N": {
+      "mask": 5,
+      "w_admits": [
+        "a",
+        "c"
+      ],
+      "I_local_classes": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ],
+      "G_recond_classes": [
+        [
+          "a"
+        ],
+        [
+          "b"
+        ],
+        [
+          "c"
+        ],
+        [
+          "d"
+        ]
+      ],
+      "G_cardinality": 4,
+      "cross_class_cut_delta": 2
+    },
+    "congruence_preserving_M_cong_count": 4,
+    "congruence_preserving_factorizes_exactly": true,
+    "section_5_3_contrast_swap": {
+      "base": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ],
+      "swapped": [
+        [
+          "a",
+          "c"
+        ],
+        [
+          "b",
+          "d"
+        ]
+      ],
+      "incomparable": true
+    },
+    "all_16_models": [
+      {
+        "mask": 0,
+        "w_admits": [],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_cardinality": 2,
+        "cross_class_cut_delta": 0
+      },
+      {
+        "mask": 1,
+        "w_admits": [
+          "a"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_cardinality": 3,
+        "cross_class_cut_delta": 1
+      },
+      {
+        "mask": 2,
+        "w_admits": [
+          "b"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_cardinality": 3,
+        "cross_class_cut_delta": 1
+      },
+      {
+        "mask": 3,
+        "w_admits": [
+          "a",
+          "b"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_cardinality": 2,
+        "cross_class_cut_delta": 0
+      },
+      {
+        "mask": 4,
+        "w_admits": [
+          "c"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c"
+          ],
+          [
+            "d"
+          ]
+        ],
+        "G_cardinality": 3,
+        "cross_class_cut_delta": 1
+      },
+      {
+        "mask": 5,
+        "w_admits": [
+          "a",
+          "c"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ],
+          [
+            "d"
+          ]
+        ],
+        "G_cardinality": 4,
+        "cross_class_cut_delta": 2
+      },
+      {
+        "mask": 6,
+        "w_admits": [
+          "b",
+          "c"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ],
+          [
+            "d"
+          ]
+        ],
+        "G_cardinality": 4,
+        "cross_class_cut_delta": 2
+      },
+      {
+        "mask": 7,
+        "w_admits": [
+          "a",
+          "b",
+          "c"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c"
+          ],
+          [
+            "d"
+          ]
+        ],
+        "G_cardinality": 3,
+        "cross_class_cut_delta": 1
+      },
+      {
+        "mask": 8,
+        "w_admits": [
+          "d"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c"
+          ],
+          [
+            "d"
+          ]
+        ],
+        "G_cardinality": 3,
+        "cross_class_cut_delta": 1
+      },
+      {
+        "mask": 9,
+        "w_admits": [
+          "a",
+          "d"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ],
+          [
+            "d"
+          ]
+        ],
+        "G_cardinality": 4,
+        "cross_class_cut_delta": 2
+      },
+      {
+        "mask": 10,
+        "w_admits": [
+          "b",
+          "d"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ],
+          [
+            "d"
+          ]
+        ],
+        "G_cardinality": 4,
+        "cross_class_cut_delta": 2
+      },
+      {
+        "mask": 11,
+        "w_admits": [
+          "a",
+          "b",
+          "d"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c"
+          ],
+          [
+            "d"
+          ]
+        ],
+        "G_cardinality": 3,
+        "cross_class_cut_delta": 1
+      },
+      {
+        "mask": 12,
+        "w_admits": [
+          "c",
+          "d"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_cardinality": 2,
+        "cross_class_cut_delta": 0
+      },
+      {
+        "mask": 13,
+        "w_admits": [
+          "a",
+          "c",
+          "d"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_cardinality": 3,
+        "cross_class_cut_delta": 1
+      },
+      {
+        "mask": 14,
+        "w_admits": [
+          "b",
+          "c",
+          "d"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_cardinality": 3,
+        "cross_class_cut_delta": 1
+      },
+      {
+        "mask": 15,
+        "w_admits": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "I_local_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_recond_classes": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "c",
+            "d"
+          ]
+        ],
+        "G_cardinality": 2,
+        "cross_class_cut_delta": 0
+      }
+    ]
+  }
+}

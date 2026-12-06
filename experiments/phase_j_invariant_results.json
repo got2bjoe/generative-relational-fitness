@@ -1,0 +1,39 @@
+{
+  "formalism_1_set_incidence": {
+    "base_classes": 2,
+    "M_classes": 2,
+    "N_classes": 4,
+    "non_factorizes": true
+  },
+  "formalism_2_pointfree_context_closure": {
+    "uses_point_elements": false,
+    "base_closed_count": 4,
+    "M_closed_count": 4,
+    "N_closed_count": 7,
+    "non_factorizes_without_points": true
+  },
+  "formalism_3_coalgebra_bisimulation": {
+    "step1_bisim_classes": 2,
+    "M_step2_bisim_classes": 2,
+    "N_step2_bisim_classes": 4,
+    "non_factorizes": true
+  },
+  "formalism_4_constraint_enabling_graph": {
+    "canonical_Dep_size": 4,
+    "relabeling_invariant": true,
+    "requires_probabilities_or_time": false
+  },
+  "theorem_J4_1_cross_formalism_verdict": {
+    "invariant_across_all_4_formalisms": [
+      "Explanatory non-factorization of reconditioned capacity from local disclosure (M != N)",
+      "Asymmetric dependence of enabling conditions vs local articulation",
+      "Requirement of dependency-complete backward closure Dep(S_0) for continuation detection"
+    ],
+    "formalism_dependent_artifacts": [
+      "Raw cardinality counts (4 vs 2 in lattices vs sets)",
+      "Individual point-element names (eliminated in Formalism 2)",
+      "Scalar rankings (absent across all 4 formalisms)"
+    ],
+    "epistemic_boundary": "Cross-formalism survival across 4 languages supports Structural Invariance, NOT deductive proof of Ontological Invariance."
+  }
+}

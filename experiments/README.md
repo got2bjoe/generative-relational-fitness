@@ -29,5 +29,11 @@ These scripts reproduce established quantum-foundations examples, verify exact r
   - `phase_i_multiscale_fitness.py` — Six-way structural archetype independence (`I2.1`), faithful coarsening invariance (`I2.2`), and multiscale partial-order incomparability (`I2.3`; `phase_i_multiscale_results.json`).
   - `phase_i_math_archaeology.py` — Spatial (`D_4`) vs. pointless (`M_3`, Specker-3) boundary (`I3.1`), AFA co-constitution (`I3.2`), Chu duality & 6-formalism audit (`phase_i_archaeology_results.json`).
   - `verify_phase_i_certificates.py` — **Pure-Stdlib Phase I Verifier** checking Tracks A–C with zero third-party packages.
+- **Phase J Pure-Stdlib Suite (Primacy Without Separation):**
+  - `phase_j_primacy_without_separation.py` — Terminal countermodel, 16-model exact fiber `|G|=2+Delta`, and congruence-preserving boundary `M_cong` (`phase_j_primacy_results.json`).
+  - `phase_j_modal_information_rival.py` — Executable `GRF <-> ModalInfo` round-trip bi-interpretability (`6/6`) vs `Record-Info` `16->1` collapse (`phase_j_modal_rival_results.json`).
+  - `phase_j_dependency_scope.py` — Backward closure `Dep(S_0)` vs evaluative scope, `alpha_local` failure, and `16`-boundary abstraction theorem (`phase_j_dependency_scope_results.json`).
+  - `phase_j_invariant_ontology.py` — Cross-formalism audit across sets, zero-element point-free context closure (`4 vs 7`), coalgebras, and enabling graphs (`phase_j_invariant_results.json`).
+  - `verify_phase_j_certificates.py` — **Pure-Stdlib Phase J Verifier** checking J1–J4 with zero third-party packages.
 
 Install dependencies with `pip install -r experiments/requirements.txt` (or exact pinned versions in `experiments/requirements-lock.txt`) before running.

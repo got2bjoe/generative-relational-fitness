@@ -1,0 +1,16 @@
+{
+  "benchmark_models_tested": 6,
+  "round_trip_grf_to_modal_to_grf_exact": 6,
+  "round_trip_modal_to_grf_to_modal_exact": 6,
+  "structural_invariants_preserved_exact": 6,
+  "representationally_equivalent_on_closed_finite_domain": true,
+  "record_info_16_to_1_collapse": true,
+  "modal_info_distinct_models": 16,
+  "grf_distinct_models": 16,
+  "imported_non_record_modal_primitives": [
+    "counterfactual_incompatibilities (exclusion)",
+    "modal_update_transitions (cross-class reconditioning accessibility)",
+    "modal_support_arrows (multiscale enabling dependencies)"
+  ],
+  "invariant_internal_asymmetry": "Within BOTH GRF and ModalInfo, full modal enabling structure uniquely fixes local record disclosure (0 collisions), while local record disclosure collapses a 16-model modal fiber to 1."
+}

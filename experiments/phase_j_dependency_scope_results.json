@@ -1,0 +1,230 @@
+{
+  "canonical_Dep_S0": [
+    "h1",
+    "h2",
+    "p1",
+    "p2"
+  ],
+  "evaluative_scope_with_V": [
+    "h1",
+    "h2",
+    "p1",
+    "p2",
+    "v1"
+  ],
+  "theorem_J3_1_three_configs": {
+    "self_undermining_parasite": {
+      "broken_nodes": [
+        "h1"
+      ],
+      "closed_on_local_S0": true,
+      "closed_on_canonical_Dep_S0": false,
+      "closed_on_evaluative_scope_with_V": false
+    },
+    "externally_harmful_actor": {
+      "broken_nodes": [
+        "v1"
+      ],
+      "closed_on_local_S0": true,
+      "closed_on_canonical_Dep_S0": true,
+      "closed_on_evaluative_scope_with_V": false
+    },
+    "mutually_sustaining": {
+      "broken_nodes": [],
+      "closed_on_local_S0": true,
+      "closed_on_canonical_Dep_S0": true,
+      "closed_on_evaluative_scope_with_V": true
+    }
+  },
+  "theorem_J3_2_negative_abstraction": {
+    "alpha_local_preserves_S0_quotient_exactly": true,
+    "parasite_actual_Dep_closure": false,
+    "parasite_misclassified_under_alpha_local": true
+  },
+  "theorem_J3_3_exhaustive_16_boundaries": {
+    "total_boundaries_tested": 16,
+    "baseline_valid_boundaries": 8,
+    "baseline_valid_detecting_parasite_iff_Dep_complete": 4,
+    "faithful_coarsening_sustaining": true,
+    "faithful_coarsening_parasite_broken_preserving": false,
+    "lossy_coarsening_parasite_false_positive": true,
+    "boundaries": [
+      {
+        "boundary_nodes": [
+          "p1",
+          "p2"
+        ],
+        "baseline_sustaining_closed": true,
+        "detects_self_undermining_parasite": false,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h1",
+          "p1",
+          "p2"
+        ],
+        "baseline_sustaining_closed": false,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h2",
+          "p1",
+          "p2"
+        ],
+        "baseline_sustaining_closed": false,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h1",
+          "h2",
+          "p1",
+          "p2"
+        ],
+        "baseline_sustaining_closed": true,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": true
+      },
+      {
+        "boundary_nodes": [
+          "p1",
+          "p2",
+          "u1"
+        ],
+        "baseline_sustaining_closed": true,
+        "detects_self_undermining_parasite": false,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h1",
+          "p1",
+          "p2",
+          "u1"
+        ],
+        "baseline_sustaining_closed": false,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h2",
+          "p1",
+          "p2",
+          "u1"
+        ],
+        "baseline_sustaining_closed": false,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h1",
+          "h2",
+          "p1",
+          "p2",
+          "u1"
+        ],
+        "baseline_sustaining_closed": true,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": true
+      },
+      {
+        "boundary_nodes": [
+          "p1",
+          "p2",
+          "v1"
+        ],
+        "baseline_sustaining_closed": true,
+        "detects_self_undermining_parasite": false,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h1",
+          "p1",
+          "p2",
+          "v1"
+        ],
+        "baseline_sustaining_closed": false,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h2",
+          "p1",
+          "p2",
+          "v1"
+        ],
+        "baseline_sustaining_closed": false,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h1",
+          "h2",
+          "p1",
+          "p2",
+          "v1"
+        ],
+        "baseline_sustaining_closed": true,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": true
+      },
+      {
+        "boundary_nodes": [
+          "p1",
+          "p2",
+          "u1",
+          "v1"
+        ],
+        "baseline_sustaining_closed": true,
+        "detects_self_undermining_parasite": false,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h1",
+          "p1",
+          "p2",
+          "u1",
+          "v1"
+        ],
+        "baseline_sustaining_closed": false,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h2",
+          "p1",
+          "p2",
+          "u1",
+          "v1"
+        ],
+        "baseline_sustaining_closed": false,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": false
+      },
+      {
+        "boundary_nodes": [
+          "h1",
+          "h2",
+          "p1",
+          "p2",
+          "u1",
+          "v1"
+        ],
+        "baseline_sustaining_closed": true,
+        "detects_self_undermining_parasite": true,
+        "contains_complete_Dep_S0": true
+      }
+    ]
+  }
+}
