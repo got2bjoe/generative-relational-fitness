@@ -8,23 +8,27 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 10,
+  "files_checked": 14,
   "files": [
     "GRF/AxiomAudit.lean",
     "GRF/BellAndGhostworldAudit.lean",
+    "GRF/ConstitutivePriority.lean",
     "GRF/CounterexampleAudit.lean",
     "GRF/DependencyExport.lean",
     "GRF/FiberFactorization.lean",
+    "GRF/FoundationalInvariance.lean",
     "GRF/Foundations.lean",
     "GRF/InformationalOrganization.lean",
     "GRF/OpenHierarchyAndLimits.lean",
+    "GRF/OrganizationOfOrganization.lean",
     "GRF/RedundantSupports.lean",
+    "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 54,
+  "theorem_count": 73,
   "category_counts": {
-    "pure_constructive_0_axioms": 33,
-    "intuitionistic_quotient_no_choice": 18,
+    "pure_constructive_0_axioms": 45,
+    "intuitionistic_quotient_no_choice": 25,
     "classical_choice": 3
   },
   "theorems": [
@@ -351,6 +355,119 @@
     },
     {
       "theorem": "GRF.CounterexampleAudit.k4_1_full_bi_interpretability_dual_symmetry",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ConstitutivePriority.m1_karoubi_identity_emergence",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ConstitutivePriority.m1_ce6_non_idempotent_fails_identity_role",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ConstitutivePriority.m1_pointfree_closed_fixed_points",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ConstitutivePriority.m1_pointfree_concrete_three_context",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ConstitutivePriority.m1_empty_participation_no_identities",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OrganizationOfOrganization.m2_fixed_rule_bounded_two_classes",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OrganizationOfOrganization.m2_endogenous_constraint_transformation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OrganizationOfOrganization.constructive_pigeonhole_fin",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.OrganizationOfOrganization.m2_ce7_finite_closed_endogenous_must_cycle",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.OrganizationOfOrganization.m2_open_carrier_unbounded_novelty",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.WisdomLogosPolarity.m3_empty_G_collapses_both_poles",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.WisdomLogosPolarity.m3_total_G_collapses_articulation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.WisdomLogosPolarity.m3_articulation_requires_selective_G",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.WisdomLogosPolarity.m3_ce8_articulation_not_equivalent_to_organization",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.WisdomLogosPolarity.m3_articulation_does_not_imply_further_becoming",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.WisdomLogosPolarity.m3_triad_co_instantiated_without_hierarchy",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.FoundationalInvariance.m4_full_triad_transport_invariance",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.FoundationalInvariance.m4_ce9_representational_equiv_not_ontological_uniqueness",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.FoundationalInvariance.m4_lossy_coarse_graining_breaks_articulation",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }

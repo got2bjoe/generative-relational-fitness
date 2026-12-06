@@ -12,7 +12,7 @@ Features:
   3. Runs `lake env lean GRF/AxiomAudit.lean` -> exports `lean/axiom_audit.json`.
   4. Runs `lake env lean GRF/DependencyExport.lean` -> builds kernel-extracted
      `lean/dependency_registry.json` with forward/transitive dependencies,
-     reverse-dependent reverification triggers, `CE1-CE5` refuted-claim records,
+     reverse-dependent reverification triggers, `CE1-CE9` refuted-claim records,
      and strict isolation of Stage-2 Mathlib targets & open conjectures.
   5. Supports `--impact <DeclarationName>` to list every downstream theorem/definition
      triggered for reverification when `<DeclarationName>` is edited.
@@ -82,6 +82,42 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "corrected_theorem": "GRF.CounterexampleAudit.k4_1_full_bi_interpretability_dual_symmetry",
         "missing_assumption": "Both two-sided inverses (f (g y) = y AND g (f x) = x).",
         "philosophical_consequence": "Asymmetric embeddings strictly separate predictive encoding from lossless mutual bi-interpretability.",
+    },
+    {
+        "id": "CE6",
+        "phase_ref": "M1 (arbitrary participation identity)",
+        "original_statement": "Every participation inside an objectless associative composition constitutes an emergent operational identity.",
+        "counterexample_theorem": "GRF.ConstitutivePriority.m1_ce6_non_idempotent_fails_identity_role",
+        "corrected_theorem": "GRF.ConstitutivePriority.m1_karoubi_identity_emergence",
+        "missing_assumption": "Relational idempotence (e ∘ e = e) and inhabited participation carrier.",
+        "philosophical_consequence": "Operational identities are stabilized self-reproducing relational roles (idempotents), not arbitrary transitions.",
+    },
+    {
+        "id": "CE7",
+        "phase_ref": "M2 (finite closed endogenous novelty)",
+        "original_statement": "Endogenous self-modification of organizing rules over a finite closed carrier can generate unbounded novel organization.",
+        "counterexample_theorem": "GRF.OrganizationOfOrganization.m2_ce7_finite_closed_endogenous_must_cycle",
+        "corrected_theorem": "GRF.OrganizationOfOrganization.m2_open_carrier_unbounded_novelty",
+        "missing_assumption": "Unbounded/open generative carrier or ongoing external coupling beyond any fixed finite N.",
+        "philosophical_consequence": "Reflexive rule-transformation strictly beats fixed-rule ceilings locally, yet unbounded novelty requires open/unbounded generative media.",
+    },
+    {
+        "id": "CE8",
+        "phase_ref": "M3 (Logos = Intelligence / pole reconstruction)",
+        "original_statement": "Consequential articulation (Logos D_G) equals informational organization (Intelligence), or the pair (F_G, D_G) uniquely reconstructs generative occurrence G.",
+        "counterexample_theorem": "GRF.WisdomLogosPolarity.m3_ce8_articulation_not_equivalent_to_organization",
+        "corrected_theorem": "GRF.WisdomLogosPolarity.m3_triad_co_instantiated_without_hierarchy",
+        "missing_assumption": "Transition-preserving compositional compatibility across sequential occurrences, beyond 1-step admissibility.",
+        "philosophical_consequence": "Logos (consequential articulation) and Intelligence (informational organization) are genuinely distinct projections, and neither pole nor their 1-step pair replaces full occurrence G.",
+    },
+    {
+        "id": "CE9",
+        "phase_ref": "M4 (isomorphism = ontological uniqueness)",
+        "original_statement": "Lossless representational isomorphism / bi-interpretability fixes which ontological interpretation of the substrate is uniquely fundamental.",
+        "counterexample_theorem": "GRF.FoundationalInvariance.m4_ce9_representational_equiv_not_ontological_uniqueness",
+        "corrected_theorem": "GRF.FoundationalInvariance.m4_full_triad_transport_invariance",
+        "missing_assumption": "Extra-formal ontological specification beyond structure-preserving isomorphism.",
+        "philosophical_consequence": "Structural invariants survive across arbitrary isomorphic realizations, separating formal invariance from ontological priority claims.",
     },
 ]
 
@@ -417,7 +453,7 @@ def main() -> None:
     print(
         f"  Dependency registry: {registry_payload['total_kernel_declarations']} declarations "
         f"({registry_payload['total_kernel_theorems']} theorems), "
-        f"{len(REFUTED_ORIGINALS)} formal refutations (CE1-CE5), "
+        f"{len(REFUTED_ORIGINALS)} formal refutations (CE1-CE{len(REFUTED_ORIGINALS)}), "
         f"{len(UNPROVED_OR_EXTERNAL_ITEMS)} non-kernel pending/open items cleanly isolated"
     )
 

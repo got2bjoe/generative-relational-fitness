@@ -77,3 +77,30 @@ import GRF
 #print axioms GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses
 #print axioms GRF.CounterexampleAudit.ce5_one_sided_retraction_breaks_dual_symmetry
 #print axioms GRF.CounterexampleAudit.k4_1_full_bi_interpretability_dual_symmetry
+
+-- Phase M1: Constitutive Priority
+#print axioms GRF.ConstitutivePriority.m1_karoubi_identity_emergence
+#print axioms GRF.ConstitutivePriority.m1_ce6_non_idempotent_fails_identity_role
+#print axioms GRF.ConstitutivePriority.m1_pointfree_closed_fixed_points
+#print axioms GRF.ConstitutivePriority.m1_pointfree_concrete_three_context
+#print axioms GRF.ConstitutivePriority.m1_empty_participation_no_identities
+
+-- Phase M2: Organization of Organization
+#print axioms GRF.OrganizationOfOrganization.m2_fixed_rule_bounded_two_classes
+#print axioms GRF.OrganizationOfOrganization.m2_endogenous_constraint_transformation
+#print axioms GRF.OrganizationOfOrganization.constructive_pigeonhole_fin
+#print axioms GRF.OrganizationOfOrganization.m2_ce7_finite_closed_endogenous_must_cycle
+#print axioms GRF.OrganizationOfOrganization.m2_open_carrier_unbounded_novelty
+
+-- Phase M3: Wisdom & Logos Polarity & Triad Relations
+#print axioms GRF.WisdomLogosPolarity.m3_empty_G_collapses_both_poles
+#print axioms GRF.WisdomLogosPolarity.m3_total_G_collapses_articulation
+#print axioms GRF.WisdomLogosPolarity.m3_articulation_requires_selective_G
+#print axioms GRF.WisdomLogosPolarity.m3_ce8_articulation_not_equivalent_to_organization
+#print axioms GRF.WisdomLogosPolarity.m3_articulation_does_not_imply_further_becoming
+#print axioms GRF.WisdomLogosPolarity.m3_triad_co_instantiated_without_hierarchy
+
+-- Phase M4: Foundational Invariance
+#print axioms GRF.FoundationalInvariance.m4_full_triad_transport_invariance
+#print axioms GRF.FoundationalInvariance.m4_ce9_representational_equiv_not_ontological_uniqueness
+#print axioms GRF.FoundationalInvariance.m4_lossy_coarse_graining_breaks_articulation

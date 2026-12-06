@@ -12,3 +12,7 @@ import GRF.OpenHierarchyAndLimits
 import GRF.InformationalOrganization
 import GRF.BellAndGhostworldAudit
 import GRF.CounterexampleAudit
+import GRF.ConstitutivePriority
+import GRF.OrganizationOfOrganization
+import GRF.WisdomLogosPolarity
+import GRF.FoundationalInvariance

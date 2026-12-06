@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`197` declarations, `78` theorems, `CE1–CE5` refuted-claim records, and isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`292` declarations, `126` theorems, `CE1–CE9` refuted-claim records, and isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -37,8 +37,12 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/InformationalOrganization.lean`](GRF/InformationalOrganization.lean) | Phase L: 3-substrate quotient isomorphism (`L1`), constructive `Quot` strong partial congruence + 4-way separation (`L2`), `Fin 6` `nu(F)` fixed point (`L3`), 3-way bi-interpretability (`L4`) |
 | [`GRF/BellAndGhostworldAudit.lean`](GRF/BellAndGhostworldAudit.lean) | Phases A–H: `\|CHSH\| ≤ 2`, Boxworld `r0+r2 = r1+r3`, Phase G `9×9` `Z_int` exact Cholesky strict PD + `-72 < 0` trace, Phase H `K_3` directed underdetermination |
 | [`GRF/CounterexampleAudit.lean`](GRF/CounterexampleAudit.lean) | Counterexample-driven refutations `CE1`–`CE5` (preserving original claims verbatim) + corrected dual symmetry `k4_1_full_bi_interpretability_dual_symmetry` |
+| [`GRF/ConstitutivePriority.lean`](GRF/ConstitutivePriority.lean) | Phase M1: objectless Karoubi idempotent roles (`0` axioms), `CE6` (`xorSemigroup`), point-free closures (`cl3`), and inhabited-carrier MLTT boundary |
+| [`GRF/OrganizationOfOrganization.lean`](GRF/OrganizationOfOrganization.lean) | Phase M2: fixed-rule ceiling vs. endogenous `2 → 4` rule switch, choice-free `constructive_pigeonhole_fin`, `CE7` finite cycling, open `Nat` contrast |
+| [`GRF/WisdomLogosPolarity.lean`](GRF/WisdomLogosPolarity.lean) | Phase M3: single-occurrence `GenRel C E` deriving Wisdom (`FitProj`), Logos (`ArticDistinguishes`), & Intelligence (`OrgCompatible`); `CE8` (`G_id` vs. `G_swap`) |
+| [`GRF/FoundationalInvariance.lean`](GRF/FoundationalInvariance.lean) | Phase M4: choice-free full-triad `RelIso` invariance, `CE9` (`StaticIncidence ↔ DynamicTransition`), and lossy `Unit` collapse |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `54` audited theorems |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `73` audited theorems (`45` `0`-axiom, `25` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

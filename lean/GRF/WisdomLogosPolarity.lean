@@ -1,0 +1,269 @@
+/-
+  GRF/WisdomLogosPolarity.lean
+
+  Phase M3 — Intelligence, Wisdom, Information & the Complementary Polarity
+  of *Wisdom and Logos: The Unity of Generative Differentiation*.
+
+  Implements the non-separable formulation (§5 of *Wisdom and Logos*):
+    - Instead of positing independent Wisdom and Logos sets `W`, `L` and
+      coupling them afterward, start from ONE single primitive generative
+      occurrence `G : C → E → C → Prop`.
+    - Derive simultaneously from `G`:
+        1. `FitProj G c e` (Relational Fitness / Wisdom projection `F_G`):
+           coherence (admissibility) + continuation (further becoming).
+        2. `ArticDistinguishes G e c₁ c₂` (Consequential Articulation / Logos
+           projection `D_G`): context discrimination induced by `G`.
+        3. `OrgCompatible G op` (Informational Organization / Intelligence):
+           organizing composition over `E` compatible with `G`.
+
+  Key theorems & refutations (0 axioms throughout):
+    - Trivial empty (`False`) OR unconstrained total (`True`) `G` annihilates
+      consequential articulation: Logos strictly requires selective compatibility.
+    - Counterexample CE8: Even identical `F_G` AND identical `D_G` do NOT
+      reconstruct `G`, and identical consequential articulation `D_G` strictly
+      fails to equate with informational organization `OrgCompatible G op`
+      (Logos ≠ Intelligence).
+    - One-step articulation does not guarantee further becoming (`FitProj`).
+    - On non-trivial selective `G_id`, Wisdom, Logos, and Intelligence are
+      co-instantiated without chronological priority or predetermined hierarchy.
+
+  Copyright (c) 2026 Joseph Michael Garrity
+  Licensed under the MIT License (see lean/LICENSE).
+-/
+
+namespace GRF.WisdomLogosPolarity
+
+/-- A single primitive generative occurrence relation `G ⊆ C × E × C`:
+    `(c, e, c') ∈ G` means enabling context `c` coherently supports
+    participation `e` transitioning into resulting context `c'`. -/
+abbrev GenRel (C : Type u) (E : Type v) := C → E → C → Prop
+
+/-- Coherent admissibility under `G`: context `c` can undergo `e`. -/
+def Adm (G : GenRel C E) (c : C) (e : E) : Prop :=
+  ∃ c' : C, G c e c'
+
+/-- Wisdom projection (`F_G`): `e` is relationally fitting at `c` when `e` is
+    both coherently admissible from `c` AND keeps every realized outcome `c'`
+    open to further becoming (continuation in `G`). -/
+def FitProj (G : GenRel C E) (c : C) (e : E) : Prop :=
+  Adm G c e ∧ ∀ c' : C, G c e c' → ∃ (e' : E) (c'' : C), G c' e' c''
+
+/-- Logos projection (`D_G`): participation `e` performs a consequential
+    articulation between contexts `c₁` and `c₂` within `G`. -/
+def ArticDistinguishes (G : GenRel C E) (e : E) (c₁ c₂ : C) : Prop :=
+  ¬ (Adm G c₁ e ↔ Adm G c₂ e)
+
+/-- `G` possesses non-trivial consequential articulation (`D_G ≠ ∅`). -/
+def HasArticulation (G : GenRel C E) : Prop :=
+  ∃ (e : E) (c₁ c₂ : C), ArticDistinguishes G e c₁ c₂
+
+/-- Intelligence projection (`O_G`): a partial organizing operation `op` on `E`
+    that respects multi-step relational composition inside `G`. -/
+def OrgCompatible (G : GenRel C E) (op : E → E → Option E) : Prop :=
+  ∀ e₁ e₂ e₃ : E, op e₁ e₂ = some e₃ →
+    ∀ c : C, Adm G c e₃ ↔ ∃ c₁ : C, G c e₁ c₁ ∧ Adm G c₁ e₂
+
+/-- M3.1a (Empty Occurrence Collapse, 0 axioms):
+    Zero admissibility yields zero fitness and zero consequential articulation. -/
+theorem m3_empty_G_collapses_both_poles (C : Type u) (E : Type v) :
+    let G0 : GenRel C E := fun _ _ _ => False
+    (∀ c e, ¬ FitProj G0 c e) ∧ ¬ HasArticulation G0 := by
+  refine ⟨?_, ?_⟩
+  · intro c e ⟨⟨_, hc'⟩, _⟩
+    exact hc'
+  · rintro ⟨e, c₁, c₂, hdist⟩
+    apply hdist
+    constructor <;> rintro ⟨_, hc'⟩ <;> exact False.elim hc'
+
+/-- M3.1b (Unconstrained Chaos Collapses Logos, 0 axioms):
+    A totally permissive occurrence `G := True` makes everything trivially
+    fitting (`FitProj`) yet annihilates ALL consequential articulation (`¬ HasArticulation`). -/
+theorem m3_total_G_collapses_articulation {C : Type u} {E : Type v} (c₀ : C) (e₀ : E) :
+    let Gtot : GenRel C E := fun _ _ _ => True
+    (∀ c e, FitProj Gtot c e) ∧ ¬ HasArticulation Gtot := by
+  refine ⟨?_, ?_⟩
+  · intro _ _
+    exact ⟨⟨c₀, trivial⟩, fun _ _ => ⟨e₀, c₀, trivial⟩⟩
+  · rintro ⟨e, c₁, c₂, hdist⟩
+    apply hdist
+    constructor <;> intro _ <;> exact ⟨c₀, trivial⟩
+
+/-- M3.1c (Selective Compatibility Necessity, 0 axioms):
+    Any non-trivial consequential articulation strictly requires `G` to be
+    neither everywhere-false nor everywhere-true (constructively, without Choice). -/
+theorem m3_articulation_requires_selective_G {C : Type u} {E : Type v} (G : GenRel C E) :
+    HasArticulation G →
+    (¬ ∀ c e c', ¬ G c e c') ∧ (¬ ∀ c e c', G c e c') := by
+  rintro ⟨e, c₁, c₂, hdist⟩
+  refine ⟨?_, ?_⟩
+  · intro hallFalse
+    apply hdist
+    constructor
+    · rintro ⟨c', hc'⟩
+      exact False.elim (hallFalse c₁ e c' hc')
+    · rintro ⟨c', hc'⟩
+      exact False.elim (hallFalse c₂ e c' hc')
+  · intro hallTrue
+    apply hdist
+    constructor
+    · intro _
+      exact ⟨c₂, hallTrue c₂ e c₂⟩
+    · intro _
+      exact ⟨c₁, hallTrue c₁ e c₁⟩
+
+/-- First witness over `Fin 2 × Fin 2 × Fin 2`: diagonal stabilizing transitions. -/
+def G_id : GenRel (Fin 2) (Fin 2) :=
+  fun c e c' => (c.val = 0 ∧ e.val = 0 ∧ c'.val = 0) ∨ (c.val = 1 ∧ e.val = 1 ∧ c'.val = 1)
+
+/-- Second witness over `Fin 2 × Fin 2 × Fin 2`: context-swapping transitions. -/
+def G_swap : GenRel (Fin 2) (Fin 2) :=
+  fun c e c' => (c.val = 0 ∧ e.val = 0 ∧ c'.val = 1) ∨ (c.val = 1 ∧ e.val = 1 ∧ c'.val = 0)
+
+/-- Organizing partial binary operation matching identical participations. -/
+def opId : Fin 2 → Fin 2 → Option (Fin 2) :=
+  fun e₁ e₂ => if e₁.val == e₂.val then some e₁ else none
+
+private theorem g_id_adm_iff_g_swap_adm (c e : Fin 2) :
+    Adm G_id c e ↔ Adm G_swap c e := by
+  constructor
+  · rintro ⟨c', ⟨hc, he, _⟩ | ⟨hc, he, _⟩⟩
+    · exact ⟨⟨1, by decide⟩, Or.inl ⟨hc, he, rfl⟩⟩
+    · exact ⟨⟨0, by decide⟩, Or.inr ⟨hc, he, rfl⟩⟩
+  · rintro ⟨c', ⟨hc, he, _⟩ | ⟨hc, he, _⟩⟩
+    · exact ⟨⟨0, by decide⟩, Or.inl ⟨hc, he, rfl⟩⟩
+    · exact ⟨⟨1, by decide⟩, Or.inr ⟨hc, he, rfl⟩⟩
+
+private theorem g_id_fit_iff_g_swap_fit (c e : Fin 2) :
+    FitProj G_id c e ↔ FitProj G_swap c e := by
+  constructor
+  · rintro ⟨hadm, _⟩
+    refine ⟨(g_id_adm_iff_g_swap_adm c e).mp hadm, ?_⟩
+    rintro c' (⟨_, _, hc'⟩ | ⟨_, _, hc'⟩)
+    · exact ⟨⟨1, by decide⟩, ⟨0, by decide⟩, Or.inr ⟨hc', rfl, rfl⟩⟩
+    · exact ⟨⟨0, by decide⟩, ⟨1, by decide⟩, Or.inl ⟨hc', rfl, rfl⟩⟩
+  · rintro ⟨hadm, _⟩
+    refine ⟨(g_id_adm_iff_g_swap_adm c e).mpr hadm, ?_⟩
+    rintro c' (⟨_, _, hc'⟩ | ⟨_, _, hc'⟩)
+    · exact ⟨⟨0, by decide⟩, ⟨0, by decide⟩, Or.inl ⟨hc', rfl, rfl⟩⟩
+    · exact ⟨⟨1, by decide⟩, ⟨1, by decide⟩, Or.inr ⟨hc', rfl, rfl⟩⟩
+
+/-- Counterexample CE8 (0 axioms — Refutes the unqualified claims that
+    consequential articulation `D_G` equates to informational organization
+    (Logos = Intelligence), or that `(F_G, D_G)` reconstructs `G`):
+    `G_id` and `G_swap` share IDENTICAL admissibility `Adm`, IDENTICAL Logos
+    projection `ArticDistinguishes` (`D_G`), and IDENTICAL Wisdom projection
+    `FitProj` (`F_G`), yet:
+      (a) `G_id ≠ G_swap` relationally (`(F_G, D_G)` underdetermines `G`);
+      (b) `opId` organizes `G_id` compatibly while failing on `G_swap`
+          (`D_G` does NOT determine `OrgCompatible` / Intelligence). -/
+theorem m3_ce8_articulation_not_equivalent_to_organization :
+    (∀ c e, Adm G_id c e ↔ Adm G_swap c e) ∧
+    (∀ e c₁ c₂, ArticDistinguishes G_id e c₁ c₂ ↔ ArticDistinguishes G_swap e c₁ c₂) ∧
+    (∀ c e, FitProj G_id c e ↔ FitProj G_swap c e) ∧
+    (¬ ∀ c e c', G_id c e c' ↔ G_swap c e c') ∧
+    OrgCompatible G_id opId ∧
+    ¬ OrgCompatible G_swap opId := by
+  refine ⟨g_id_adm_iff_g_swap_adm, ?_, g_id_fit_iff_g_swap_fit, ?_, ?_, ?_⟩
+  · intro e c₁ c₂
+    unfold ArticDistinguishes
+    rw [g_id_adm_iff_g_swap_adm c₁ e, g_id_adm_iff_g_swap_adm c₂ e]
+  · intro hEq
+    have h0 : G_id ⟨0, by decide⟩ ⟨0, by decide⟩ ⟨0, by decide⟩ :=
+      Or.inl ⟨rfl, rfl, rfl⟩
+    have hswap := (hEq ⟨0, by decide⟩ ⟨0, by decide⟩ ⟨0, by decide⟩).mp h0
+    rcases hswap with ⟨_, _, hcontra⟩ | ⟨hcontra, _, _⟩ <;> exact absurd hcontra (by decide)
+  · intro e₁ e₂ e₃ hop c
+    rcases e₁ with ⟨n1, hn1⟩
+    rcases e₂ with ⟨n2, hn2⟩
+    match n1, n2 with
+    | 0, 0 =>
+      have hop0 : some (⟨0, hn1⟩ : Fin 2) = some e₃ := hop
+      have he3 : e₃ = ⟨0, hn1⟩ := (Option.some.inj hop0).symm
+      rw [he3]
+      constructor
+      · rintro ⟨_, ⟨hc, _, _⟩ | ⟨hc, he1, _⟩⟩
+        · exact ⟨⟨0, by decide⟩, Or.inl ⟨hc, rfl, rfl⟩, ⟨⟨0, by decide⟩, Or.inl ⟨rfl, rfl, rfl⟩⟩⟩
+        · cases he1
+      · rintro ⟨c₁, hG, _⟩
+        exact ⟨c₁, hG⟩
+    | 1, 1 =>
+      have hop1 : some (⟨1, hn1⟩ : Fin 2) = some e₃ := hop
+      have he3 : e₃ = ⟨1, hn1⟩ := (Option.some.inj hop1).symm
+      rw [he3]
+      constructor
+      · rintro ⟨_, ⟨_, he0, _⟩ | ⟨hc, _, _⟩⟩
+        · cases he0
+        · exact ⟨⟨1, by decide⟩, Or.inr ⟨hc, rfl, rfl⟩, ⟨⟨1, by decide⟩, Or.inr ⟨rfl, rfl, rfl⟩⟩⟩
+      · rintro ⟨c₁, hG, _⟩
+        exact ⟨c₁, hG⟩
+    | 0, 1 => cases hop
+    | 1, 0 => cases hop
+    | k + 2, _ => exact False.elim (Nat.not_le_of_gt hn1 (Nat.le_add_left 2 k))
+    | _, m + 2 => exact False.elim (Nat.not_le_of_gt hn2 (Nat.le_add_left 2 m))
+  · intro hOrg
+    have hop0 : opId ⟨0, by decide⟩ ⟨0, by decide⟩ = some ⟨0, by decide⟩ := rfl
+    have hadm0 : Adm G_swap ⟨0, by decide⟩ ⟨0, by decide⟩ :=
+      ⟨⟨1, by decide⟩, Or.inl ⟨rfl, rfl, rfl⟩⟩
+    rcases (hOrg ⟨0, by decide⟩ ⟨0, by decide⟩ ⟨0, by decide⟩ hop0 ⟨0, by decide⟩).mp hadm0 with
+      ⟨c₁, hswap0, ⟨c₂, hswap1⟩⟩
+    rcases hswap0 with ⟨_, _, hc1⟩ | ⟨hcontra, _, _⟩
+    · rcases hswap1 with ⟨hc1', _, _⟩ | ⟨_, he0, _⟩
+      · exact absurd (hc1 ▸ hc1') (by decide)
+      · exact absurd he0 (by decide)
+    · exact absurd hcontra (by decide)
+
+/-- Continuing vs. terminating generative occurrence on `C = Fin 3, E = Fin 2`. -/
+def G_cont : GenRel (Fin 3) (Fin 2) :=
+  fun c e c' => c.val = 0 ∧ e.val = 0 ∧ c'.val = 0
+
+def G_term : GenRel (Fin 3) (Fin 2) :=
+  fun c e c' => c.val = 0 ∧ e.val = 0 ∧ c'.val = 2
+
+/-- M3.2 (Articulation Does Not Imply Further Becoming, 0 axioms):
+    Both `G_cont` and `G_term` support identical 1-step consequential
+    articulation between contexts `0` and `1` at `e = 0`, yet `G_cont` satisfies
+    full relational fitness (`FitProj`) while `G_term` collapses into a terminal
+    dead end (`¬ FitProj`). -/
+theorem m3_articulation_does_not_imply_further_becoming :
+    ArticDistinguishes G_cont ⟨0, by decide⟩ ⟨0, by decide⟩ ⟨1, by decide⟩ ∧
+    ArticDistinguishes G_term ⟨0, by decide⟩ ⟨0, by decide⟩ ⟨1, by decide⟩ ∧
+    FitProj G_cont ⟨0, by decide⟩ ⟨0, by decide⟩ ∧
+    ¬ FitProj G_term ⟨0, by decide⟩ ⟨0, by decide⟩ := by
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro hiff
+    have h0 : Adm G_cont ⟨0, by decide⟩ ⟨0, by decide⟩ := ⟨⟨0, by decide⟩, rfl, rfl, rfl⟩
+    rcases hiff.mp h0 with ⟨_, hc, _⟩
+    exact absurd hc (by decide)
+  · intro hiff
+    have h0 : Adm G_term ⟨0, by decide⟩ ⟨0, by decide⟩ := ⟨⟨2, by decide⟩, rfl, rfl, rfl⟩
+    rcases hiff.mp h0 with ⟨_, hc, _⟩
+    exact absurd hc (by decide)
+  · refine ⟨⟨⟨0, by decide⟩, rfl, rfl, rfl⟩, ?_⟩
+    rintro c' ⟨_, _, hc'⟩
+    exact ⟨⟨0, by decide⟩, ⟨0, by decide⟩, hc', rfl, rfl⟩
+  · rintro ⟨_, hnext⟩
+    rcases hnext ⟨2, by decide⟩ ⟨rfl, rfl, rfl⟩ with ⟨_, _, hc2, _⟩
+    exact absurd hc2 (by decide)
+
+/-- M3.3 (Simultaneous Triad Co-Instantiation Without Hierarchy, 0 axioms):
+    One single occurrence `G_id` simultaneously instantiates Wisdom (`FitProj`),
+    Logos (`HasArticulation`), and Intelligence (`OrgCompatible`) without
+    chronological succession or separate coupled domains. -/
+theorem m3_triad_co_instantiated_without_hierarchy :
+    FitProj G_id ⟨0, by decide⟩ ⟨0, by decide⟩ ∧
+    HasArticulation G_id ∧
+    OrgCompatible G_id opId := by
+  refine ⟨?_, ?_, m3_ce8_articulation_not_equivalent_to_organization.2.2.2.2.1⟩
+  · refine ⟨⟨⟨0, by decide⟩, Or.inl ⟨rfl, rfl, rfl⟩⟩, ?_⟩
+    rintro c' (⟨_, _, hc'⟩ | ⟨_, he, _⟩)
+    · exact ⟨⟨0, by decide⟩, ⟨0, by decide⟩, Or.inl ⟨hc', rfl, rfl⟩⟩
+    · exact absurd he (by decide)
+  · refine ⟨⟨0, by decide⟩, ⟨0, by decide⟩, ⟨1, by decide⟩, ?_⟩
+    intro hiff
+    have h0 : Adm G_id ⟨0, by decide⟩ ⟨0, by decide⟩ :=
+      ⟨⟨0, by decide⟩, Or.inl ⟨rfl, rfl, rfl⟩⟩
+    rcases hiff.mp h0 with ⟨_, ⟨h1, _, _⟩ | ⟨_, h2, _⟩⟩
+    · exact absurd h1 (by decide)
+    · exact absurd h2 (by decide)
+
+end GRF.WisdomLogosPolarity
