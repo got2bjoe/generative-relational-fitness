@@ -1,0 +1,23 @@
+{
+  "scenario_A_rom_branching": {
+    "trace_equivalent": true,
+    "failure_equivalent": false,
+    "strong_bisimilar": false,
+    "contextual_deadlock_probe_s0_vs_t0": [
+      false,
+      true
+    ]
+  },
+  "scenario_B_ram_silent_mediation": {
+    "strong_bisimilar_p0_q0": false,
+    "weak_tau_bisimilar_p0_q0": true,
+    "lesson": "Weak bisimulation prevents surface mediation layers from creating spurious structural mismatches."
+  },
+  "scenario_C_weighted_metric": {
+    "larsen_skou_exact_u0_v0": false,
+    "larsen_skou_exact_u0_w0": false,
+    "behavioral_metric_u0_v0_near_match": 0.016000000000000014,
+    "behavioral_metric_u0_w0_distinct": 0.8,
+    "conclusion": "Exact Larsen-Skou separates u0 and v0 on 2% drift; Desharnais metric cleanly ranks d(u0, v0) << d(u0, w0)."
+  }
+}

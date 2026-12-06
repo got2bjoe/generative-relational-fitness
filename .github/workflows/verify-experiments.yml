@@ -36,8 +36,9 @@ jobs:
           python experiments/verify_gw1_nrh_certificate.py
           python experiments/verify_phase_e_certificates.py
           python experiments/verify_phase_f_certificates.py
+          python experiments/verify_phase_g_certificates.py
 
-  verify-phases-e-and-f:
+  verify-phases-e-to-g:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -51,7 +52,7 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --upgrade pip && pip install -r experiments/requirements.txt
 
-      - name: Run Phase E and Phase F verification scripts
+      - name: Run Phase E, Phase F, and Phase G verification scripts
         run: |
           python experiments/phase_e_ghostworld_sim333.py
           python experiments/verify_phase_e_certificates.py
@@ -61,6 +62,12 @@ jobs:
           python experiments/phase_f_valuation_and_duality.py
           python experiments/phase_f_ghostworld_442.py
           python experiments/verify_phase_f_certificates.py
+          python experiments/phase_g_q1_sdp_certificate.py
+          python experiments/phase_g_observational_blindness.py
+          python experiments/verify_phase_g_certificates.py
+          python experiments/phase_g_simultaneous_closure.py
+          python experiments/phase_g_invariance_analysis.py
+          python experiments/phase_g_systems_archaeology.py
 
   verify-legacy-phases-a-to-d:
     runs-on: ubuntu-latest

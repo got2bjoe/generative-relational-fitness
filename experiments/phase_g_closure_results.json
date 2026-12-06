@@ -1,0 +1,24 @@
+{
+  "full_6party_443": {
+    "vars": 6912,
+    "AB_max_I4422": 0.25000000000005773,
+    "outer_I3322_UC": -2.0095036745715333e-13,
+    "bounded_by_one_third": true
+  },
+  "full_6party_444_probes": {
+    "vars": 13824,
+    "probes": [
+      {
+        "label": "A0_A1_A2_UI4",
+        "status": 0,
+        "max_I4422_UC": 0.04000000000001593
+      },
+      {
+        "label": "XOR00_XOR11_XOR22_UI4",
+        "status": 0,
+        "max_I4422_UC": 0.07999999999999918
+      }
+    ],
+    "theorem_G3_1_prediction": "<= 0.25 for all one-wing-valid outer I_4422 NBFs"
+  }
+}

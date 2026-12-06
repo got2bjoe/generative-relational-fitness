@@ -1,0 +1,24 @@
+{
+  "gl_representation_gauge_invariance": {
+    "observable_rank": 4,
+    "exact_GL4_gauge_invariance_holds": true,
+    "transformed_metric_T_transpose_T_equals_I": false,
+    "transformed_metric_diag": [
+      1,
+      5,
+      2,
+      10
+    ],
+    "conclusion": "Operational invariance under GL(d, R) preserves all probabilities mu(w|c) while leaving inner products G > 0 completely undetermined."
+  },
+  "aczel_rescaling": {
+    "amplitude_scale_theta_u_sqrt_u_associative": true,
+    "amplitude_scale_distributive_over_mult": true,
+    "interpretation": "Aczel invariance fixes additive/multiplicative calculus ONLY up to monotone rescaling theta; normalization fixes u = theta^2 scale modulo context."
+  },
+  "symmetry_averaging_boundary": {
+    "pentagon_D5_haar_avg_is_I3": true,
+    "pentagon_G5_not_equal_I3": true,
+    "conclusion": "Group-averaging invariance recovers SSD dynamically ONLY under 2-frame transitivity + NRH (Muller-Ududec), not under general cone symmetries."
+  }
+}
