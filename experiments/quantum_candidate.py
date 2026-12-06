@@ -28,5 +28,6 @@ values['benchmark_bound']=2*s2
 values['quantum_excess_over_classical']=2*s2-2
 values['PR_excess_over_quantum']=4-2*s2
 assert abs(values['quantum_Tsirelson']['CHSH']-2*s2)<1e-12
-(OUT/'experiment_results.json').write_text(json.dumps(values,indent=2)+'\n')
+assert values['PR_nonsignalling']['CHSH'] > values['benchmark_bound']
+(OUT/'quantum_candidate_results.json').write_text(json.dumps(values,indent=2)+'\n')
 print(json.dumps(values,indent=2))

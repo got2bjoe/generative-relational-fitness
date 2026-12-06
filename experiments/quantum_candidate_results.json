@@ -25,7 +25,7 @@
       -0.5
     ],
     "CHSH": 2.0,
-    "gram_min_eigenvalue": 0.2928932188134524,
+    "gram_min_eigenvalue": 0.29289321881345204,
     "gram_diagonal": [
       1.0,
       1.0,
@@ -42,7 +42,7 @@
       -0.7071067811865475
     ],
     "CHSH": 2.82842712474619,
-    "gram_min_eigenvalue": 4.5115063568326987e-17,
+    "gram_min_eigenvalue": 7.546210940702912e-17,
     "gram_diagonal": [
       1.0,
       1.0,

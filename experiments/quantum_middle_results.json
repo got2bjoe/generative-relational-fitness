@@ -2,48 +2,48 @@
   "boxes": [
     {
       "visibility": 0.0,
-      "normalization_error": 0,
-      "nonsignalling_error": 0,
-      "independent_extension_error": 0,
+      "normalization_error": 0.0,
+      "nonsignalling_error": 0.0,
+      "independent_extension_error": 0.0,
       "CHSH": 0.0,
       "exceeds_quantum_bound": false
     },
     {
       "visibility": 0.5,
-      "normalization_error": 0,
-      "nonsignalling_error": 0,
-      "independent_extension_error": 0,
+      "normalization_error": 0.0,
+      "nonsignalling_error": 0.0,
+      "independent_extension_error": 0.0,
       "CHSH": 2.0,
       "exceeds_quantum_bound": false
     },
     {
       "visibility": 0.7071067811865475,
-      "normalization_error": 0,
-      "nonsignalling_error": 0,
-      "independent_extension_error": 0,
+      "normalization_error": 0.0,
+      "nonsignalling_error": 0.0,
+      "independent_extension_error": 0.0,
       "CHSH": 2.82842712474619,
       "exceeds_quantum_bound": false
     },
     {
       "visibility": 0.8,
-      "normalization_error": 0,
-      "nonsignalling_error": 0,
-      "independent_extension_error": 0,
+      "normalization_error": 0.0,
+      "nonsignalling_error": 0.0,
+      "independent_extension_error": 0.0,
       "CHSH": 3.2,
       "exceeds_quantum_bound": true
     },
     {
       "visibility": 1.0,
-      "normalization_error": 0,
-      "nonsignalling_error": 0,
-      "independent_extension_error": 0,
+      "normalization_error": 0.0,
+      "nonsignalling_error": 0.0,
+      "independent_extension_error": 0.0,
       "CHSH": 4.0,
       "exceeds_quantum_bound": true
     }
   ],
   "boundary_Gram": {
     "Gram_eigenvalues": [
-      -0.0,
+      0.0,
       0.0,
       2.0,
       2.0
