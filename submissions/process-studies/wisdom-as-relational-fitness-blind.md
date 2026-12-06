@@ -362,9 +362,9 @@ The resulting research question is simple, but its implications are substantial:
 [^4]: Sternberg, "A Balance Theory of Wisdom," 347–65.
 [^5]: Grossmann, Dorfman, and Oakes, "Wisdom Is a Social-Ecological Rather Than Person-Centric Phenomenon," 66–71.
 [^6]: Stefan H. Gugerell and Franz Riffert, "On Defining 'Wisdom': Baltes, Ardelt, Ryan, and Whitehead," *Interchange* 42, no. 3 (2011; published online 2012): 225–59, https://doi.org/10.1007/s10780-012-9158-7.
-[^7]: Alfred North Whitehead, *Process and Reality: An Essay in Cosmology*, corrected ed., ed. David Ray Griffin and Donald W. Sherburne (New York: Free Press, 1978 [1929]). See also Alfred North Whitehead, *Adventures of Ideas* (New York: Macmillan, 1933).
+[^7]: Alfred North Whitehead, *Process and Reality: An Essay in Cosmology*, corrected ed., ed. David Ray Griffin and Donald W. Sherburne (New York: Free Press, 1978 [1929]), esp. 31, 164. See also Alfred North Whitehead, *Adventures of Ideas* (New York: Macmillan, 1933).
 [^8]: Gregory Bateson, *Steps to an Ecology of Mind: Collected Essays in Anthropology, Psychiatry, Evolution, and Epistemology* (San Francisco: Chandler, 1972; repr., Chicago: University of Chicago Press, 2000), https://doi.org/10.7208/CHICAGO/9780226924601.001.0001.
-[^9]: James J. Gibson, *The Ecological Approach to Visual Perception* (Boston: Houghton Mifflin, 1979), chap. 8.
+[^9]: James J. Gibson, *The Ecological Approach to Visual Perception* (Boston: Houghton Mifflin, 1979), chap. 8 ("The Theory of Affordances"), 119–35.
 [^10]: Ezequiel A. Di Paolo, "Autopoiesis, Adaptivity, Teleology, Agency," *Phenomenology and the Cognitive Sciences* 4 (2005): 429–52, https://doi.org/10.1007/s11097-005-9002-y.
 [^11]: Maël Montévil and Matteo Mossio, "Biological Organisation as Closure of Constraints," *Journal of Theoretical Biology* 372 (2015): 179–91, https://doi.org/10.1016/j.jtbi.2015.02.029.
 [^12]: Artemy Kolchinsky and David H. Wolpert, "Semantic Information, Autonomous Agency and Non-Equilibrium Statistical Physics," *Interface Focus* 8, no. 6 (2018): 20180041, https://doi.org/10.1098/rsfs.2018.0041.
