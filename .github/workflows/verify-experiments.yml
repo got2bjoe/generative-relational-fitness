@@ -37,3 +37,6 @@ jobs:
           python experiments/grf_workbench.py
           python experiments/verify_aq_certificate.py
           python experiments/phase_b_composition.py
+          python experiments/phase_c_ic_2026.py
+          python experiments/verify_aq_ic_certificate.py
+          python experiments/phase_c_nrh_tripartite.py

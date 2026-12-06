@@ -1,0 +1,74 @@
+{
+  "literature_source": "Sainz, Guryanova, Acin, & Navascues (2018), PRL 120, 200402 (arXiv:1707.02620)",
+  "sdp_dims": {
+    "2_3_2": 16,
+    "2_2_2": 9,
+    "3_3_3_2_2": 48
+  },
+  "raw_nbf_checks": {
+    "U00_raw": {
+      "clarabel_min": -2.544156322271506e-09,
+      "scs_min": -1.8073118029810783e-13,
+      "clarabel_max": 1.0000000016570831,
+      "scs_max": 1.0000000001856502
+    },
+    "U01_raw": {
+      "clarabel_min": 1.5602679873369385e-05,
+      "scs_min": 1.559764184003165e-05,
+      "clarabel_max": 1.0000207260471303,
+      "scs_max": 1.000020724416375
+    },
+    "V_raw": {
+      "clarabel_min": -2.4970064772533718e-06,
+      "scs_min": -2.511070853583597e-06,
+      "clarabel_max": 0.9999673602145414,
+      "scs_max": 0.9999673590584929
+    }
+  },
+  "strict_nbf_checks": {
+    "U00_strict": {
+      "clarabel_min": -2.544156322271506e-09,
+      "scs_min": -1.8073118029810783e-13,
+      "clarabel_max": 1.0000000016570831,
+      "scs_max": 1.0000000001856502
+    },
+    "U01_strict": {
+      "clarabel_min": 0.00011557377064376484,
+      "scs_min": 0.00011557920263342847,
+      "clarabel_max": 0.9998707583699668,
+      "scs_max": 0.9998707576230109
+    },
+    "V_strict": {
+      "clarabel_min": 9.747860372050221e-05,
+      "scs_min": 9.746458957227144e-05,
+      "clarabel_max": 0.9998174058626362,
+      "scs_max": 0.9998174047321275
+    }
+  },
+  "tripartite_obstruction": {
+    "replace_V_party_1": {
+      "classical_local_min": 0.010307990360570507,
+      "classical_local_max": 0.9991497476793011,
+      "aq_clarabel_min": -0.0030889384046669625,
+      "aq_scs_min": -0.0030889298305074586,
+      "interior_feas_eta_mix": 0.0001,
+      "interior_feas_min_eig": 7.379766949795238e-07,
+      "interior_feas_min_prob": 0.006989871173058763,
+      "interior_feas_norm_err": 1.1102230246251565e-16,
+      "interior_feas_ns_err": 5.551115123125783e-17,
+      "interior_feas_W_value": -0.0030434909366846737
+    },
+    "replace_V_party_0": {
+      "classical_local_min": 0.010220239241614415,
+      "classical_local_max": 0.9960281386789018,
+      "aq_clarabel_min": -0.0026641275557409486,
+      "aq_scs_min": -0.002664117349060321,
+      "interior_feas_eta_mix": 0.0001,
+      "interior_feas_min_eig": 6.15891111951744e-07,
+      "interior_feas_min_prob": 0.012942386239624678,
+      "interior_feas_norm_err": 0.0,
+      "interior_feas_ns_err": 2.7755575615628914e-17,
+      "interior_feas_W_value": -0.002618758691405142
+    }
+  }
+}

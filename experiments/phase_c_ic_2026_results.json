@@ -1,0 +1,89 @@
+{
+  "module_1a_das_bhowmik_banik_2026": {
+    "arxiv_id": "arXiv:2610.41444",
+    "authors": "Das Bhowmik & Banik (Oct 30, 2026)",
+    "symbolic_N": 3,
+    "hilbert_dim": 9,
+    "all_inner_products_and_projectors_exact": true,
+    "threshold_k18_N757692": 0.9999999620963801,
+    "threshold_k18_N757693": 1.0000001864904815,
+    "database_bits_D_at_threshold": 13638474,
+    "unbounded_scaling": {
+      "20": {
+        "N_approx": "20*2^20",
+        "I_lb_50dps": "1.17647058581",
+        "asymptotic_k_over_17_lb": "1.17647058581"
+      },
+      "40": {
+        "N_approx": "40*2^40",
+        "I_lb_50dps": "2.35294117647",
+        "asymptotic_k_over_17_lb": "2.35294117647"
+      },
+      "100": {
+        "N_approx": "100*2^100",
+        "I_lb_50dps": "5.88235294118",
+        "asymptotic_k_over_17_lb": "5.88235294118"
+      }
+    },
+    "quantum_bound_max_over_all_k_N": 0.5
+  },
+  "module_1b_pompili_weilenmann_2026": {
+    "arxiv_id": "arXiv:2610.06604",
+    "authors": "Pompili & Weilenmann (Oct 5, 2026)",
+    "symbolic_convex_decomp_and_ns_exact": true,
+    "critical_lambda_exact": "21 - 12*sqrt(3)",
+    "critical_lambda_float": 0.2153903091734725,
+    "test_lambda": 0.2,
+    "analytic_row_sum_x0_x1_at_0_2": 0.9937213798769324,
+    "aq_sdp_check_P_0_2": {
+      "basis_dim": 16,
+      "num_moments": 58,
+      "CLARABEL": {
+        "status": "optimal",
+        "max_min_eig_slack": -0.002173919957997094
+      },
+      "SCS": {
+        "status": "optimal",
+        "max_min_eig_slack": -0.002173919900802561
+      }
+    }
+  },
+  "module_1c_aq_ic_intersection": {
+    "raw_P_cert_screening": {
+      "A->B": {
+        "row_sums": [
+          1.0344838098227882,
+          0.9103493541069141
+        ],
+        "max_row_sum": 1.0344838098227882
+      },
+      "B->A": {
+        "row_sums": [
+          1.0182325723474825,
+          0.9039344163803282
+        ],
+        "max_row_sum": 1.0182325723474825
+      }
+    },
+    "P_AQ_IC_screening": {
+      "A->B": {
+        "row_sums": [
+          0.9987999582042253,
+          0.9059108416789993
+        ],
+        "max_row_sum": 0.9987999582042253
+      },
+      "B->A": {
+        "row_sums": [
+          1.0157624707251671,
+          0.917368103163867
+        ],
+        "max_row_sum": 1.0157624707251671
+      }
+    },
+    "W_swap_float": 0.03793317517735226,
+    "U_cert_float": 0.03777100735915911,
+    "exact_gap_float": 0.00016216781819315215,
+    "certificate_file": "experiments/aq_ic_certificate.json"
+  }
+}
