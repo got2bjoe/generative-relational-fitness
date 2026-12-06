@@ -1,0 +1,148 @@
+{
+  "model_1_section_7_1": {
+    "q_flat_classes": [
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    "q_diff_classes": [
+      [
+        "a"
+      ],
+      [
+        "b"
+      ],
+      [
+        "c"
+      ]
+    ],
+    "bijections_verified": 12
+  },
+  "model_2_section_7_2": {
+    "admissible_in_u": true,
+    "H_a_k": [
+      "C0"
+    ],
+    "H_b_k": [
+      "C0",
+      "C1"
+    ]
+  },
+  "model_3_section_7_3": {
+    "identical_internal_ordering": true,
+    "wider_fit_k": {
+      "r1": true,
+      "r2": false
+    }
+  },
+  "model_4_section_7_5": {
+    "q_T_classes": [
+      [
+        "a",
+        "c"
+      ],
+      [
+        "b"
+      ]
+    ],
+    "q_U_classes": [
+      [
+        "a"
+      ],
+      [
+        "b"
+      ],
+      [
+        "c"
+      ]
+    ],
+    "canonical_surjection": {
+      "['a']": [
+        "a",
+        "c"
+      ],
+      "['b']": [
+        "b"
+      ],
+      "['c']": [
+        "a",
+        "c"
+      ]
+    }
+  },
+  "model_5_quotient_non_invertibility": {
+    "quotients_on_T_identical": true,
+    "R1_U_classes": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "R2_U_classes": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ]
+  },
+  "model_6_lawvere_cantor_diagonal": {
+    "carrier_size": 3,
+    "total_internal_encodings_checked": 512,
+    "diagonal_excluded_count": 512,
+    "self_contained_informational_closure_possible": false
+  },
+  "model_7_cross_scale_parasite": {
+    "local_C_repertoire": {
+      "p_parasite": 3,
+      "q_mutualist": 2
+    },
+    "wider_D_repertoire": {
+      "p_parasite": 1,
+      "q_mutualist": 3
+    },
+    "total_scalar_order_possible": false
+  },
+  "model_8_second_order_reconditioning": {
+    "initial_R0_classes": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "c"
+      ]
+    ],
+    "collapse_R_col_classes": [
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    "generative_R_gen_classes": [
+      [
+        "a"
+      ],
+      [
+        "b"
+      ],
+      [
+        "c"
+      ]
+    ]
+  }
+}

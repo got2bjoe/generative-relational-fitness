@@ -21,6 +21,7 @@ The central **metaphysical proposal** is that generative relational admissibilit
 | 1 | Primal Metaphysics | Philosophical foundation; working treatise | [`papers/philosophy/`](papers/philosophy/) |
 | 2 | Wisdom as Relational Fitness | Core philosophical definition; working paper | [`papers/philosophy/`](papers/philosophy/) |
 | 2b | Wisdom and Logos: The Unity of Generative Differentiation | Foundational companion; working research draft | [`papers/philosophy/`](papers/philosophy/) |
+| 2c | Before Information: Wisdom, GRF, and the Limits of Mathematical Representation | Foundational reorientation; working philosophical document (not for submission) | [`papers/philosophy/before-information-wisdom-grf-and-limits-of-math.md`](papers/philosophy/before-information-wisdom-grf-and-limits-of-math.md) |
 | 3 | The Divine as Primordial Wisdom | Spiritual-metaphysical companion; working treatise | [`papers/spirituality/`](papers/spirituality/) |
 | 4 | The Spirit Is Not a Thing | Spirituality companion; working treatise | [`papers/spirituality/`](papers/spirituality/) |
 | 5 | Wisdom as Generative Relational Fitness | Systems-theory formulation; working paper | [`papers/systems/`](papers/systems/) |
@@ -28,7 +29,7 @@ The central **metaphysical proposal** is that generative relational admissibilit
 | 7 | Can GRF Ground Quantum Correlations? | Candidate framework; working paper | [`papers/quantum/`](papers/quantum/) |
 | 8 | Relational Admissibility and the Quantum Middle | Boundary tests and counterexamples; working paper | [`papers/quantum/`](papers/quantum/) |
 
-For a guided reading and publication order see [docs/RESEARCH_MAP.md](docs/RESEARCH_MAP.md).
+For a guided reading and publication order see [docs/RESEARCH_MAP.md](docs/RESEARCH_MAP.md). For standing foundational guardrails before any future Phase I+, see [docs/FOUNDATIONAL_RESEARCH_CHARTER.md](docs/FOUNDATIONAL_RESEARCH_CHARTER.md) and [docs/BEFORE_INFORMATION_ASSESSMENT.md](docs/BEFORE_INFORMATION_ASSESSMENT.md).
 
 ## Independent checking is central
 

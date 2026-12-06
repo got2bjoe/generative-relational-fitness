@@ -23,5 +23,6 @@ These scripts reproduce established quantum-foundations examples, verify exact r
   - `phase_h_atemporal_causal.py` — Exhaustive 2-party & 3-party discrete atemporal process self-composition, Theorems H4.1–H4.2 (`phase_h_h4_causal_results.json`).
   - `phase_h_geometry_dynamics.py` — Projective vs metric invariance, Theorem H5.1 dynamical underdetermination, DAG transition embedding (`phase_h_h5_geometry_results.json`).
   - `verify_phase_h_certificates.py` — **Pure-Stdlib Phase H Verifier** checking exact H2–H5 certificates with zero third-party packages.
+- `foundational_grf_separations.py` — **Pure-Stdlib Probability-Free Foundational Suite** verifying the four formal constructions of *Before Information* §7 plus quotient non-invertibility, finite Lawvere–Cantor diagonal non-closure (`512/512`), cross-scale partial-order reversal, and second-order reconditioning (`foundational_grf_separations_results.json`; zero third-party packages).
 
 Install dependencies with `pip install -r experiments/requirements.txt` (or exact pinned versions in `experiments/requirements-lock.txt`) before running.

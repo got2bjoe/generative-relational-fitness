@@ -4,7 +4,8 @@ The papers are independent manuscripts within one research program; later papers
 
 1. **Primal Metaphysics** proposes a non-substantialist framework of relational co-determination.
 2. **Wisdom as Relational Fitness** defines primordial wisdom as generative relational fitness. This is a philosophical proposal, not an established physical quantity.
-2b. **Wisdom and Logos: The Unity of Generative Differentiation** is a standalone foundational companion draft proposing that wisdom (relational fitness) and Logos (consequential articulation) are co-defined descriptive projections of one generative relation, rather than independent principles subsequently joined. It does not alter earlier manuscripts or Phase A–D mathematical certificates.
+2b. **Wisdom and Logos: The Unity of Generative Differentiation** is a standalone foundational companion draft proposing that wisdom (relational fitness) and Logos (consequential articulation) are co-defined descriptive projections of one generative relation, rather than independent principles subsequently joined. It does not alter earlier manuscripts or Phase A–D mathematical certificates.  
+2c. **Before Information: Wisdom, generative relational fitness, and the limits of mathematical representation** ([`papers/philosophy/before-information-wisdom-grf-and-limits-of-math.md`](../papers/philosophy/before-information-wisdom-grf-and-limits-of-math.md)) is a working philosophical research document (not a publication-ready submission) that re-centers the program on the explanatory priority of generative relational fitness over information and intelligence, separates admissibility from consequentiality and generativity, and critiques the limits of existing mathematical formalism.
 3. **The Divine as Primordial Wisdom** explores a non-supernatural spiritual identification. It is not presented as a finding of experimental physics.
 4. **The Spirit Is Not a Thing** is a companion spiritual treatise.
 5. **Wisdom as Generative Relational Fitness** introduces a first systems-theory formalization.
@@ -20,6 +21,7 @@ The papers are independent manuscripts within one research program; later papers
 - Compare resulting constraints against established reconstruction literature, NPA hierarchies, almost-quantum models and information causality.
 - Distinguish the philosophical precedence of GRF from measurable causal or temporal precedence.
 - **Phase H Technical Report:** [`docs/PHASE_H_REPORT.md`](PHASE_H_REPORT.md) tests whether directed transitions ($G \subseteq C \times E \times C$), geometry, and probability are derivative from atemporal compositional invariance, semiring presheaf gluing, copy-composition thresholds, and cross-talk causal rigidity (`THEOREM_AND_COUNTEREXAMPLE_REGISTRY.md` §3).
+- **Foundational Reorientation & Governance (Pre-Phase I):** Consult [`docs/FOUNDATIONAL_RESEARCH_CHARTER.md`](FOUNDATIONAL_RESEARCH_CHARTER.md) before initiating any subsequent phase, alongside [`docs/BEFORE_INFORMATION_ASSESSMENT.md`](BEFORE_INFORMATION_ASSESSMENT.md) and the probability-free formal suite [`experiments/foundational_grf_separations.py`](../experiments/foundational_grf_separations.py).
 
 ## Intellectual honesty
 

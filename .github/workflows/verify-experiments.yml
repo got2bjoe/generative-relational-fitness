@@ -38,6 +38,7 @@ jobs:
           python experiments/verify_phase_f_certificates.py
           python experiments/verify_phase_g_certificates.py
           python experiments/verify_phase_h_certificates.py
+          python experiments/foundational_grf_separations.py
 
   verify-phases-e-to-h:
     runs-on: ubuntu-latest
@@ -75,6 +76,7 @@ jobs:
           python experiments/phase_h_atemporal_causal.py
           python experiments/phase_h_geometry_dynamics.py
           python experiments/verify_phase_h_certificates.py
+          python experiments/foundational_grf_separations.py
 
   verify-legacy-phases-a-to-d:
     runs-on: macos-latest
