@@ -1,0 +1,48 @@
+# Generative Relational Fitness (GRF)
+
+**An open, developing research program in relational ontology, systems theory, and quantum foundations.**
+
+**Research direction and human author:** Joseph Michael Garrity (Independent Scholar)  
+**Status:** Working manuscripts / preprints; **not peer reviewed**.  
+**Assistance:** Substantial literature research, mathematical drafting, coding and synthesis have been assisted by OpenAI ChatGPT under the author's direction. Human verification of every proof, citation, and originality claim is required before formal scholarly submission.
+
+> **Wisdom is the relational fitness through which possibilities can become coherent, consequential, and capable of further becoming.**
+
+The central **metaphysical proposal** is that generative relational admissibility is prior in *explanatory dependence*, not chronological time, to representable information, intelligence, spacetime descriptions and apparently independent entities. The systems and quantum papers explore whether a narrower technical framework called **generative relational fitness (GRF)** can formalize parts of this proposal.
+
+**We do not claim to have derived quantum mechanics, discovered new quantum laws, or proved that wisdom is a measurable physical quantity.** The currently supplied quantum calculations reproduce established Bell/CHSH results and articulate research limits and counterexamples. A new physical theory would require independently justified axioms plus new mathematical results and/or distinct, confirmed predictions.
+
+## Read the collection
+
+| Sequence | Study | Status | Files |
+|---|---|---|---|
+| 1 | Primal Metaphysics | Philosophical foundation; working treatise | [`papers/philosophy/`](papers/philosophy/) |
+| 2 | Wisdom as Relational Fitness | Core philosophical definition; working paper | [`papers/philosophy/`](papers/philosophy/) |
+| 3 | The Divine as Primordial Wisdom | Spiritual-metaphysical companion; working treatise | [`papers/spirituality/`](papers/spirituality/) |
+| 4 | The Spirit Is Not a Thing | Spirituality companion; working treatise | [`papers/spirituality/`](papers/spirituality/) |
+| 5 | Wisdom as Generative Relational Fitness | Systems-theory formulation; working paper | [`papers/systems/`](papers/systems/) |
+| 6 | Generative Relational Fitness Before Information | Contextuality and pregeometry; working paper | [`papers/quantum/`](papers/quantum/) |
+| 7 | Can GRF Ground Quantum Correlations? | Candidate framework; working paper | [`papers/quantum/`](papers/quantum/) |
+| 8 | Relational Admissibility and the Quantum Middle | Boundary tests and counterexamples; working paper | [`papers/quantum/`](papers/quantum/) |
+
+For a guided reading and publication order see [docs/RESEARCH_MAP.md](docs/RESEARCH_MAP.md).
+
+## Independent checking is central
+
+- **Established:** Bell–CHSH classical / quantum / nonsignalling bounds, standard vector/Gram bounds, and previously published contextuality mathematics.
+- **Proposed:** the GRF interpretation, primordial wisdom ontology and a hoped-for independent compositional admissibility principle.
+- **Open:** a theorem deriving quantum restrictions from distinct GRF axioms; full quantum reconstruction; emergent spacetime; physical predictions.
+
+Please open an issue with a specific proof error, counterexample, missing prior-art reference, or constructive mathematical extension. Failed approaches and corrections are research outputs, not defects to conceal.
+
+## Reproducing the computations
+
+The Python scripts are in [`experiments/`](experiments/), with corresponding output snapshots. Dependencies vary by script; the simple CHSH scripts use ordinary Python and/or NumPy. Inspect individual files before running them. Re-running a previously known numerical example **does not** establish a new theory.
+
+## Publication and citation
+
+This GitHub repository is an active working archive, **not a journal and not a DOI**. Papers should be reviewed individually; approved versions can be deposited in Zenodo or a subject repository, and submitted to suitable journals in compliance with their preprint policies. See [docs/PUBLICATION_PLAN.md](docs/PUBLICATION_PLAN.md). Citation metadata is provisional until the author selects a publication title, version and DOI.
+
+## Reuse and contribution policy
+
+**No reuse license has been selected yet.** Public visibility does not itself grant permission to reuse manuscripts or code. See [LICENSE_PENDING.md](LICENSE_PENDING.md). Please discuss proposed contributions with the author before relying on a contribution policy.

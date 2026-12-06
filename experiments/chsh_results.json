@@ -1,0 +1,50 @@
+[
+  {
+    "visibility": 0,
+    "CHSH": 0,
+    "contextual_fraction_LP": 0.0,
+    "contextual_fraction_formula": 0,
+    "prob_min": 0.25,
+    "normalization": 1.0
+  },
+  {
+    "visibility": 0.25,
+    "CHSH": 1.0,
+    "contextual_fraction_LP": 0.0,
+    "contextual_fraction_formula": 0,
+    "prob_min": 0.1875,
+    "normalization": 1.0
+  },
+  {
+    "visibility": 0.5,
+    "CHSH": 2.0,
+    "contextual_fraction_LP": 0.0,
+    "contextual_fraction_formula": 0,
+    "prob_min": 0.125,
+    "normalization": 1.0
+  },
+  {
+    "visibility": 0.7071067811865475,
+    "CHSH": 2.82842712474619,
+    "contextual_fraction_LP": 0.4142135624,
+    "contextual_fraction_formula": 0.4142135624,
+    "prob_min": 0.07322330470336313,
+    "normalization": 1.0
+  },
+  {
+    "visibility": 0.8,
+    "CHSH": 3.2,
+    "contextual_fraction_LP": 0.6,
+    "contextual_fraction_formula": 0.6,
+    "prob_min": 0.04999999999999999,
+    "normalization": 1.0
+  },
+  {
+    "visibility": 1.0,
+    "CHSH": 4.0,
+    "contextual_fraction_LP": 1.0,
+    "contextual_fraction_formula": 1.0,
+    "prob_min": 0.0,
+    "normalization": 1.0
+  }
+]

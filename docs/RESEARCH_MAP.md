@@ -1,0 +1,24 @@
+# Research map and intellectual dependencies
+
+The papers are independent manuscripts within one research program; later papers **do not override** earlier papers automatically. Corrections to an existing work should result in a clearly dated revision; a materially new claim may merit a separate manuscript.
+
+1. **Primal Metaphysics** proposes a non-substantialist framework of relational co-determination.
+2. **Wisdom as Relational Fitness** defines primordial wisdom as generative relational fitness. This is a philosophical proposal, not an established physical quantity.
+3. **The Divine as Primordial Wisdom** explores a non-supernatural spiritual identification. It is not presented as a finding of experimental physics.
+4. **The Spirit Is Not a Thing** is a companion spiritual treatise.
+5. **Wisdom as Generative Relational Fitness** introduces a first systems-theory formalization.
+6. **GRF Before Information** explores contextual mathematical representations and established CHSH benchmarks.
+7. **Can GRF Ground Quantum Correlations?** tests a positive-semidefinite Gram representation and examines what remains underived.
+8. **Relational Admissibility and the Quantum Middle** distinguishes independent extension, global classical gluing, and positive-type compatibility.
+
+## Research questions requiring independent results
+
+- Specify compositional admissibility without assuming Hilbert-space positivity.
+- Identify and rigorously test the smallest nontrivial candidate axiom set.
+- Exclude nonquantum nonsignalling examples without excluding allowed quantum examples.
+- Compare resulting constraints against established reconstruction literature, NPA hierarchies, almost-quantum models and information causality.
+- Distinguish the philosophical precedence of GRF from measurable causal or temporal precedence.
+
+## Intellectual honesty
+
+The current numerical and mathematical quantum examples are predominantly reproductions or reformulations of known results. Their presence here documents the research path and provides a basis for criticism; they should not be described as new physics.

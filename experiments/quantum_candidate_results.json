@@ -1,0 +1,68 @@
+{
+  "white_noise": {
+    "visibility": 0.0,
+    "E00_E01_E10_E11": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "CHSH": 0.0,
+    "gram_min_eigenvalue": 1.0,
+    "gram_diagonal": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "classical_CHSH_boundary": {
+    "visibility": 0.5,
+    "E00_E01_E10_E11": [
+      0.5,
+      0.5,
+      0.5,
+      -0.5
+    ],
+    "CHSH": 2.0,
+    "gram_min_eigenvalue": 0.2928932188134524,
+    "gram_diagonal": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "quantum_Tsirelson": {
+    "visibility": 0.7071067811865475,
+    "E00_E01_E10_E11": [
+      0.7071067811865475,
+      0.7071067811865475,
+      0.7071067811865475,
+      -0.7071067811865475
+    ],
+    "CHSH": 2.82842712474619,
+    "gram_min_eigenvalue": 4.5115063568326987e-17,
+    "gram_diagonal": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "PR_nonsignalling": {
+    "visibility": 1.0,
+    "E00_E01_E10_E11": [
+      1.0,
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "CHSH": 4.0,
+    "gram_possible": false,
+    "reason": "CHSH 4 exceeds 2 sqrt(2) Gram bound"
+  },
+  "benchmark_bound": 2.8284271247461903,
+  "quantum_excess_over_classical": 0.8284271247461903,
+  "PR_excess_over_quantum": 1.1715728752538097
+}
