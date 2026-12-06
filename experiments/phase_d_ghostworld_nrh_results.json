@@ -1,0 +1,21 @@
+{
+  "bipartite_I3322_exact_range": [
+    -3.0,
+    0.3333333333333333
+  ],
+  "dual_max_nonzero_multipliers": 112,
+  "dual_min_nonzero_multipliers": 76,
+  "classical_local_256_bounds": [
+    0.0,
+    1.0
+  ],
+  "tripartite_GW1_marg_W_exact": "-1/10",
+  "tripartite_GW1_marg_W_float": -0.1,
+  "primal_nonzero_entries": 1396,
+  "primal_denominators": [
+    4,
+    8,
+    16
+  ],
+  "certificate_file": "experiments/gw1_nrh_certificate.json"
+}

@@ -1,0 +1,71 @@
+{
+  "classical": {
+    "dim_single": 2,
+    "dim_composite": 4,
+    "RCA1_bipolar_and_nrh_composition": true,
+    "RCA2_reversible_entangling_coupling": false,
+    "RCA3_strong_self_duality": true,
+    "RCA4_local_tomography": true,
+    "RCA5_continuous_symmetry_filtration": false,
+    "reason": "Delta_d (x)_min Delta_d == Delta_d (x)_max Delta_d; discrete automorphism group S_d leaves all pure states factorized."
+  },
+  "complex_quantum": {
+    "dim_single": 4,
+    "dim_composite": 16,
+    "local_product_span_rank": 16,
+    "cnot_reduced_purity": 0.4999999999999998,
+    "bell_chsh": 2.8284271247461894,
+    "RCA1_bipolar_and_nrh_composition": true,
+    "RCA2_reversible_entangling_coupling": true,
+    "RCA3_strong_self_duality": true,
+    "RCA4_local_tomography": true,
+    "RCA5_continuous_symmetry_filtration": true
+  },
+  "real_quantum": {
+    "dim_single": 3,
+    "dim_composite": 10,
+    "local_product_span_dim": 9,
+    "counterexample_frobenius_norm": 0.5,
+    "counterexample_min_eig": 0.125,
+    "max_diff_over_all_9_local_observables": 0.0,
+    "RCA1_bipolar_and_nrh_composition": true,
+    "RCA2_reversible_entangling_coupling": true,
+    "RCA3_strong_self_duality": true,
+    "RCA4_local_tomography": false,
+    "RCA5_continuous_symmetry_filtration": true
+  },
+  "boxworld_ns": {
+    "dim_single": 3,
+    "dim_composite": 9,
+    "num_extremal_rays": 24,
+    "num_product_facets": 16,
+    "square_cone_strongly_self_dual_for_any_metric": false,
+    "local_vertex_facet_degree": 12,
+    "pr_vertex_facet_degree": 8,
+    "RCA1_bipolar_and_nrh_composition": true,
+    "RCA2_reversible_entangling_coupling": false,
+    "RCA3_strong_self_duality": false,
+    "RCA4_local_tomography": true,
+    "RCA5_continuous_symmetry_filtration": false,
+    "reason": "C_sq is non-strongly-self-dual (Barker-Foran 1976); C_sq (x)_max C_sq has 24 rays != 16 facets and distinct vertex facet degrees 12 != 8, blocking any reversible automorphism mapping a product state to a PR box (Gross et al. 2010)."
+  },
+  "postquantum_counterexamples": {
+    "almost_quantum": {
+      "P_cert_gap_over_Q2": 0.0027558891978411697,
+      "P_AQ_IC_gap_over_Q2": 0.00016216781819315215,
+      "P_AQ_IC_directional_IC": "A->B certified (row0 <= 0.999596 < 1), B->A 1.016622 > 1",
+      "tripartite_nrh_interior_W": -0.0030434909366846737,
+      "RCA1_bipolar_and_nrh_composition": false
+    },
+    "ghostworld_gw1": {
+      "P_0_2_IC_row_sum": 0.9937213798769324,
+      "P_0_2_outside_AQ_slack": -0.002173919957997094,
+      "marginal_tripartite_nrh_exact_W": "-1/10",
+      "RCA1_bipolar_and_nrh_composition": false,
+      "RCA3_strong_self_duality": false
+    }
+  },
+  "spin_factors_summary": {
+    "L_n": "Strongly self-dual for all n >= 1 (dim = n+1); local tomography + Jordan/composite closure selects n = 3 (complex qubit, dim 4), while n=1 is classical diagonal, n=2 is rebit (3*3 < Sym_4 dim 10), and n>=4 lacks local tomographic associative product (Barnum-Muller-Ududec 2014)."
+  }
+}

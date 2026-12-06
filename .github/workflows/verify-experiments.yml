@@ -40,3 +40,6 @@ jobs:
           python experiments/phase_c_ic_2026.py
           python experiments/verify_aq_ic_certificate.py
           python experiments/phase_c_nrh_tripartite.py
+          python experiments/phase_d_ghostworld_nrh.py
+          python experiments/verify_gw1_nrh_certificate.py
+          python experiments/phase_d_adversarial_models.py
