@@ -1,0 +1,848 @@
+{
+  "naive_log_non_homomorphism": {
+    "alice_x1_a0_max_log_by_y": {
+      "0": -0.6931471805599453,
+      "1": -0.6931471805599453,
+      "2": -0.6931471805599453,
+      "3": -0.2876820724517809
+    },
+    "max_minus_min_violation": 0.4054651081081644,
+    "explanation": "log(a + b) != max(log a, log b): even exact R_>=0 no-signaling P* violates tropical no-signaling under naive log mapping."
+  },
+  "theorem_H2_1_criterion": "G_max(a,b) = min_{x,y} w(a_x, b_y | x, y) is necessary and sufficient for tropical global-section existence.",
+  "theorem_H2_2_separations": {
+    "PR_box_222": {
+      "boolean": {
+        "n_valid_deterministic_assignments": 0,
+        "exact_boolean_global_section": false,
+        "uncovered_support_count": 8,
+        "valid_assignments": []
+      },
+      "tropical": {
+        "tropical_normalized": true,
+        "tropical_no_signaling": true,
+        "canonical_G_max_global_peak": null,
+        "exact_tropical_global_section": false,
+        "mismatch_count": 8,
+        "first_mismatches": [
+          {
+            "ctx": [
+              0,
+              0
+            ],
+            "out": [
+              0,
+              0
+            ],
+            "want": 0,
+            "canonical_max_marginal": null
+          },
+          {
+            "ctx": [
+              0,
+              0
+            ],
+            "out": [
+              1,
+              1
+            ],
+            "want": 0,
+            "canonical_max_marginal": null
+          },
+          {
+            "ctx": [
+              0,
+              1
+            ],
+            "out": [
+              0,
+              0
+            ],
+            "want": 0,
+            "canonical_max_marginal": null
+          },
+          {
+            "ctx": [
+              0,
+              1
+            ],
+            "out": [
+              1,
+              1
+            ],
+            "want": 0,
+            "canonical_max_marginal": null
+          }
+        ]
+      },
+      "signed_real": {
+        "n_nonzero_vertices": 4,
+        "signed_l1_norm": "2",
+        "negative_mass": "1/2",
+        "signed_terms": [
+          {
+            "a": [
+              0,
+              1
+            ],
+            "b": [
+              1,
+              0
+            ],
+            "weight_num_den": [
+              1,
+              2
+            ],
+            "weight_str": "1/2"
+          },
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              0,
+              1
+            ],
+            "weight_num_den": [
+              1,
+              2
+            ],
+            "weight_str": "1/2"
+          },
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              1,
+              1
+            ],
+            "weight_num_den": [
+              -1,
+              2
+            ],
+            "weight_str": "-1/2"
+          },
+          {
+            "a": [
+              1,
+              0
+            ],
+            "b": [
+              1,
+              1
+            ],
+            "weight_num_den": [
+              1,
+              2
+            ],
+            "weight_str": "1/2"
+          }
+        ]
+      }
+    },
+    "W_trop_CHSH_integer": {
+      "boolean": {
+        "n_valid_deterministic_assignments": 16,
+        "exact_boolean_global_section": true,
+        "uncovered_support_count": 0,
+        "valid_assignments": [
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": [
+              1,
+              0
+            ],
+            "b": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": [
+              0,
+              1
+            ],
+            "b": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": [
+              1,
+              1
+            ],
+            "b": [
+              0,
+              0
+            ]
+          },
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              1,
+              0
+            ]
+          },
+          {
+            "a": [
+              1,
+              0
+            ],
+            "b": [
+              1,
+              0
+            ]
+          },
+          {
+            "a": [
+              0,
+              1
+            ],
+            "b": [
+              1,
+              0
+            ]
+          },
+          {
+            "a": [
+              1,
+              1
+            ],
+            "b": [
+              1,
+              0
+            ]
+          },
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              0,
+              1
+            ]
+          },
+          {
+            "a": [
+              1,
+              0
+            ],
+            "b": [
+              0,
+              1
+            ]
+          },
+          {
+            "a": [
+              0,
+              1
+            ],
+            "b": [
+              0,
+              1
+            ]
+          },
+          {
+            "a": [
+              1,
+              1
+            ],
+            "b": [
+              0,
+              1
+            ]
+          },
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              1,
+              1
+            ]
+          },
+          {
+            "a": [
+              1,
+              0
+            ],
+            "b": [
+              1,
+              1
+            ]
+          },
+          {
+            "a": [
+              0,
+              1
+            ],
+            "b": [
+              1,
+              1
+            ]
+          },
+          {
+            "a": [
+              1,
+              1
+            ],
+            "b": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "tropical": {
+        "tropical_normalized": true,
+        "tropical_no_signaling": true,
+        "canonical_G_max_global_peak": -1,
+        "exact_tropical_global_section": false,
+        "mismatch_count": 8,
+        "first_mismatches": [
+          {
+            "ctx": [
+              0,
+              0
+            ],
+            "out": [
+              0,
+              0
+            ],
+            "want": 0,
+            "canonical_max_marginal": -1
+          },
+          {
+            "ctx": [
+              0,
+              0
+            ],
+            "out": [
+              1,
+              1
+            ],
+            "want": 0,
+            "canonical_max_marginal": -1
+          },
+          {
+            "ctx": [
+              0,
+              1
+            ],
+            "out": [
+              0,
+              0
+            ],
+            "want": 0,
+            "canonical_max_marginal": -1
+          },
+          {
+            "ctx": [
+              0,
+              1
+            ],
+            "out": [
+              1,
+              1
+            ],
+            "want": 0,
+            "canonical_max_marginal": -1
+          }
+        ]
+      }
+    },
+    "Ghostworld_P_star_442": {
+      "boolean": {
+        "n_valid_deterministic_assignments": 6,
+        "exact_boolean_global_section": true,
+        "uncovered_support_count": 0,
+        "valid_assignments": [
+          {
+            "a": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "b": [
+              1,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "a": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "signed_real": {
+        "n_nonzero_vertices": 16,
+        "signed_l1_norm": "13/12",
+        "negative_mass": "1/24",
+        "signed_terms": [
+          {
+            "a": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "b": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight_num_den": [
+              1,
+              8
+            ],
+            "weight_str": "1/8"
+          },
+          {
+            "a": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "b": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "weight_num_den": [
+              1,
+              24
+            ],
+            "weight_str": "1/24"
+          },
+          {
+            "a": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "b": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "weight_num_den": [
+              1,
+              8
+            ],
+            "weight_str": "1/8"
+          },
+          {
+            "a": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "weight_num_den": [
+              1,
+              24
+            ],
+            "weight_str": "1/24"
+          },
+          {
+            "a": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "weight_num_den": [
+              1,
+              8
+            ],
+            "weight_str": "1/8"
+          },
+          {
+            "a": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "weight_num_den": [
+              1,
+              24
+            ],
+            "weight_str": "1/24"
+          },
+          {
+            "a": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "b": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "weight_num_den": [
+              1,
+              24
+            ],
+            "weight_str": "1/24"
+          },
+          {
+            "a": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "b": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "weight_num_den": [
+              1,
+              8
+            ],
+            "weight_str": "1/8"
+          },
+          {
+            "a": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "b": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "weight_num_den": [
+              1,
+              24
+            ],
+            "weight_str": "1/24"
+          },
+          {
+            "a": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "weight_num_den": [
+              1,
+              24
+            ],
+            "weight_str": "1/24"
+          },
+          {
+            "a": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "b": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "weight_num_den": [
+              1,
+              24
+            ],
+            "weight_str": "1/24"
+          },
+          {
+            "a": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "b": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "weight_num_den": [
+              1,
+              8
+            ],
+            "weight_str": "1/8"
+          },
+          {
+            "a": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "b": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "weight_num_den": [
+              1,
+              24
+            ],
+            "weight_str": "1/24"
+          },
+          {
+            "a": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "weight_num_den": [
+              1,
+              24
+            ],
+            "weight_str": "1/24"
+          },
+          {
+            "a": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "b": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "weight_num_den": [
+              1,
+              24
+            ],
+            "weight_str": "1/24"
+          },
+          {
+            "a": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "weight_num_den": [
+              -1,
+              24
+            ],
+            "weight_str": "-1/24"
+          }
+        ]
+      },
+      "R_geq_0_I4422": "1/4",
+      "Q1_tr_Z_int": "-18"
+    },
+    "tripartite_D3_1_support": {
+      "theorem_D3_1_tripartite_support_valid_det": 72,
+      "theorem_D3_1_exact_boolean_global_section": true,
+      "theorem_D3_1_uncovered_support_count": 0
+    }
+  },
+  "theorem_H2_3_idempotent_nrh": {
+    "full_marginal_idempotent_bound": 0,
+    "restricted_support_tropical_counterexample": {
+      "local_states": [
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0,
+          -1
+        ]
+      ],
+      "admissible_local_effect": [
+        0,
+        0,
+        1
+      ],
+      "joint_state_s_AB": [
+        [
+          0,
+          -1,
+          -2
+        ],
+        [
+          -1,
+          -2,
+          -2
+        ],
+        [
+          -2,
+          -2,
+          -1
+        ]
+      ],
+      "product_effect_evaluation_max_sum": 1,
+      "explanation": "Restricted support (max_s s_i = -1 < 0) permits local super-unit effect +1, yielding bilinear NRH violation +1 > 0 when joint weight places -1 on (2,2); impossible under full-marginal models (max_s s_i = 0)."
+    }
+  },
+  "semiring_2x4_comparison": {
+    "B (Boolean)": {
+      "ordinary_global_section_separates": "Possibilistic contextuality (PR fails 0/16; P* passes 6/256; W_trop passes 16/16)",
+      "recursive_full_marginal_nrh_obstruction": false,
+      "why": "Idempotent decoupling + full-marginal sup_s s_i = 1 forces e_i <= 1, closing bilinear product effects."
+    },
+    "R_max (Tropical max,+)": {
+      "ordinary_global_section_separates": "Cost/weight obstruction without probabilities (W_trop-CHSH fails G_max=-1 despite Boolean=True!)",
+      "recursive_full_marginal_nrh_obstruction": false,
+      "restricted_support_nrh_violation": "+1 > 0 countermodel exists when sup_s s_i = -1 < 0",
+      "why": "Idempotent decoupling closes full-marginal NRH, though restricted supports can trigger +1 > 0."
+    },
+    "R_>=0 (Nonnegative Real)": {
+      "ordinary_global_section_separates": "Full probabilistic Bell nonlocality (PR, Tsirelson, P* fail; P* passes all 16/16 3x3 subtables)",
+      "recursive_full_marginal_nrh_obstruction": true,
+      "why": "BOTH positivity AND non-idempotent additive conservation allow super-unit effects on curved/overlapping faces -> W=-1/10 (GW1^marg), W_442=-2/75 (GW1^sim-AB), -0.003043 (Q~)."
+    },
+    "R (Signed Real)": {
+      "ordinary_global_section_separates": "Always passes for all NS models (Abramsky-Brandenburger Prop 5.4; explicit exact signed sections for PR & P*)",
+      "recursive_full_marginal_nrh_obstruction": false,
+      "why": "Without positivity, no nontrivial affine conservation cone restriction prevents arbitrary quasi-probability extensions."
+    }
+  }
+}

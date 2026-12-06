@@ -1,0 +1,247 @@
+{
+  "reconstructed_atemporal_certificates": {
+    "phase_A_aq_minus_q2": {
+      "hypergraph": {
+        "n_parties": 2,
+        "settings_per_party": [
+          2,
+          2
+        ],
+        "outcomes": 2,
+        "n_local_vertices": 8,
+        "n_joint_vertices": 16,
+        "n_hyperedges": 4,
+        "edge_cardinality": 4,
+        "exclusivity_pairs_within_edges": 24,
+        "undirected_overlap_gluing_constraints": 8,
+        "uses_directed_transition_arrows": false,
+        "uses_temporal_succession": false
+      },
+      "exact_L_cert": "2402399340627459338978440957747786856101650884795622313/59279134222590479561589902305510421432143881032105514084",
+      "exact_U_cert": "14707381616238035812057/389382826790602850000000",
+      "exact_gap": "15903049360391567074061535440387812404454314345917129658461422775974914872303/5770569213322961608574921184260822640914315380960768939563570579881384850000000",
+      "verified_atemporally": true
+    },
+    "phase_D_marginal_gw1_nrh": {
+      "hypergraph": {
+        "n_parties": 3,
+        "settings_per_party": [
+          3,
+          3,
+          2
+        ],
+        "outcomes": 2,
+        "n_local_vertices": 16,
+        "n_joint_vertices": 144,
+        "n_hyperedges": 18,
+        "edge_cardinality": 8,
+        "exclusivity_pairs_within_edges": 504,
+        "undirected_overlap_gluing_constraints": 324,
+        "uses_directed_transition_arrows": false,
+        "uses_temporal_succession": false
+      },
+      "exact_W": "-1/10",
+      "hyperedge_norms_checked": 18,
+      "verified_atemporally": true
+    },
+    "phase_E_sim332_and_sim442": {
+      "hypergraph_sim332": {
+        "m_settings": 3,
+        "subset_size_s": 2,
+        "ghost_copies_k": 1,
+        "n_parties": 2,
+        "n_local_hyperedges_per_party": 3,
+        "n_joint_hyperedges": 9,
+        "edge_cardinality": 16,
+        "n_total_joint_vertices": 144,
+        "n_local_codimension_1_overlaps": 3,
+        "n_local_gluing_pairs_per_party": 3,
+        "uses_directed_transition_arrows": false,
+        "uses_temporal_succession": false
+      },
+      "hypergraph_sim442": {
+        "m_settings": 4,
+        "subset_size_s": 2,
+        "ghost_copies_k": 1,
+        "n_parties": 2,
+        "n_local_hyperedges_per_party": 6,
+        "n_joint_hyperedges": 36,
+        "edge_cardinality": 16,
+        "n_total_joint_vertices": 576,
+        "n_local_codimension_1_overlaps": 4,
+        "n_local_gluing_pairs_per_party": 12,
+        "uses_directed_transition_arrows": false,
+        "uses_temporal_succession": false
+      },
+      "sim332_vars": 144,
+      "sim442_vars": 576,
+      "exact_I4422_P_star": "1/4",
+      "verified_atemporally": true
+    },
+    "phase_FG_q1_blindness_and_gw2_collapse": {
+      "hypergraph_sim442_k1": {
+        "m_settings": 4,
+        "subset_size_s": 2,
+        "ghost_copies_k": 1,
+        "n_parties": 2,
+        "n_local_hyperedges_per_party": 6,
+        "n_joint_hyperedges": 36,
+        "edge_cardinality": 16,
+        "n_total_joint_vertices": 576,
+        "n_local_codimension_1_overlaps": 4,
+        "n_local_gluing_pairs_per_party": 12,
+        "uses_directed_transition_arrows": false,
+        "uses_temporal_succession": false
+      },
+      "hypergraph_sim442_k2": {
+        "m_settings": 4,
+        "subset_size_s": 3,
+        "ghost_copies_k": 2,
+        "n_parties": 2,
+        "n_local_hyperedges_per_party": 4,
+        "n_joint_hyperedges": 16,
+        "edge_cardinality": 64,
+        "n_total_joint_vertices": 1024,
+        "n_local_codimension_1_overlaps": 6,
+        "n_local_gluing_pairs_per_party": 6,
+        "uses_directed_transition_arrows": false,
+        "uses_temporal_succession": false
+      },
+      "orthogonality_witness_pairs": 6,
+      "exact_tr_Z_int_G1": "-18",
+      "exact_W442": "-2/75",
+      "gw2_sim442_vars": 1024,
+      "verified_atemporally": true
+    },
+    "phase_EFG_static_geometry_and_valuation": {
+      "bidisk_4d_exposed_face_mismatch": [
+        2,
+        3
+      ],
+      "l2_min_8d_exposed_face_mismatch": [
+        5,
+        6
+      ],
+      "m3_lattice_obstruction_present": true,
+      "gl4_pairing_invariant_metric_variant": true,
+      "verified_atemporally": true
+    }
+  },
+  "assumption_dependency_matrix": [
+    {
+      "result_id": "Phase A: LO^2 MILP & Exact AQ \\ Q_2 Gap (v_crit, +0.002756)",
+      "distinction_and_exclusion": true,
+      "compositional_extension": true,
+      "classical_background_logic": true,
+      "quantitative_valuation": "R_>=0 (probabilistic)",
+      "positivity_and_normalization": true,
+      "tensor_or_interface_assumption": "Symmetric NPA SDP moments & 2-copy Local Orthogonality hypergraph",
+      "directed_transitions_or_causal_order": false,
+      "reconstructed_atemporally": true,
+      "notes": "Uses unordered compatibility hypergraph + SDP moment positivity; zero transition arrows."
+    },
+    {
+      "result_id": "Phase B: Sequential Update Disproofs (E4d-1 -> NS, E4d-2 -> L)",
+      "distinction_and_exclusion": true,
+      "compositional_extension": true,
+      "classical_background_logic": true,
+      "quantitative_valuation": "R_>=0 (probabilistic)",
+      "positivity_and_normalization": true,
+      "tensor_or_interface_assumption": "Alice-before-Bob / Bob-before-Alice sequential instrument order",
+      "directed_transitions_or_causal_order": true,
+      "reconstructed_atemporally": false,
+      "notes": "GENUINELY DIRECTED: depends explicitly on sequential measurement order in time."
+    },
+    {
+      "result_id": "Phase C: Directional Information Causality (AQ \\ Q_2 in IC^A->B, violates B->A)",
+      "distinction_and_exclusion": true,
+      "compositional_extension": true,
+      "classical_background_logic": true,
+      "quantitative_valuation": "R_>=0 (probabilistic + Shannon/guessing entropy)",
+      "positivity_and_normalization": true,
+      "tensor_or_interface_assumption": "Asymmetric sender-to-receiver communication channel A -> B",
+      "directed_transitions_or_causal_order": true,
+      "reconstructed_atemporally": false,
+      "notes": "GENUINELY DIRECTED: directional asymmetry A->B (0.9996 < 1) vs B->A (1.0166 > 1) IS the phenomenon."
+    },
+    {
+      "result_id": "Phase D: Theorem D3.1 Marginal 1-GW Tripartite NRH Obstruction (W = -1/10)",
+      "distinction_and_exclusion": true,
+      "compositional_extension": true,
+      "classical_background_logic": true,
+      "quantitative_valuation": "R_>=0 (non-idempotent conservation)",
+      "positivity_and_normalization": true,
+      "tensor_or_interface_assumption": "Marginal tripartite NS wiring + bilinear product effect admissibility",
+      "directed_transitions_or_causal_order": false,
+      "reconstructed_atemporally": true,
+      "notes": "Atemporal undirected hypergraph + additive conservation; requires no directed time."
+    },
+    {
+      "result_id": "Phase E1: Theorems E1.1 (GW_1^sim(3,3,2)=L) & E1.3 (I_4422(P*)=1/4)",
+      "distinction_and_exclusion": true,
+      "compositional_extension": true,
+      "classical_background_logic": true,
+      "quantitative_valuation": "R_>=0 (non-idempotent)",
+      "positivity_and_normalization": true,
+      "tensor_or_interface_assumption": "2-element simultaneous subset overlap gluing + NS across parties",
+      "directed_transitions_or_causal_order": false,
+      "reconstructed_atemporally": true,
+      "notes": "Purely atemporal set-cover hypergraph + probabilistic gluing."
+    },
+    {
+      "result_id": "Phase F4 & G1-G2: P* not in Q~, Z_int (tr=-18), W_442=-2/75, 16/16 LHV & GW_2^sim Collapse",
+      "distinction_and_exclusion": true,
+      "compositional_extension": true,
+      "classical_background_logic": true,
+      "quantitative_valuation": "R_>=0 & SDP PSD moments (supports Boolean-noncontextual!)",
+      "positivity_and_normalization": true,
+      "tensor_or_interface_assumption": "2- and 3-element subset hypergraph gluing; sim-AB vs full sim tripartite interface",
+      "directed_transitions_or_causal_order": false,
+      "reconstructed_atemporally": true,
+      "notes": "Zero directed arrows; Phase H2 reveals P* is strictly probabilistic-only (passes Boolean!)."
+    },
+    {
+      "result_id": "Phase E2/F1/G4: Exposed-Face Dimension Gaps, C + M_2 Hybrid & GL(4) Metric Non-Invariance",
+      "distinction_and_exclusion": true,
+      "compositional_extension": true,
+      "classical_background_logic": true,
+      "quantitative_valuation": "Real ordered vector space / convex cone",
+      "positivity_and_normalization": true,
+      "tensor_or_interface_assumption": "Minimal/maximal cone tensor product + dual cone pairing M = S E^T",
+      "directed_transitions_or_causal_order": false,
+      "reconstructed_atemporally": true,
+      "notes": "Purely static convex-cone & linear-algebraic obstructions; zero directed arrows."
+    },
+    {
+      "result_id": "Phase F2: Order Underdetermination, M_3 Lattice & Tropical (max,+) Countermodels",
+      "distinction_and_exclusion": true,
+      "compositional_extension": true,
+      "classical_background_logic": true,
+      "quantitative_valuation": "Arbitrary ordered / lattice / semiring structures",
+      "positivity_and_normalization": false,
+      "tensor_or_interface_assumption": "Monoidal / lattice-orthogonality valuation compatibility",
+      "directed_transitions_or_causal_order": false,
+      "reconstructed_atemporally": true,
+      "notes": "Demonstrates qualitative exclusion alone underdetermines probability and additivity."
+    },
+    {
+      "result_id": "Phase E3/F1/G5: Operational Quotients, Park-Milner Bisimulation & Behavioral Metrics",
+      "distinction_and_exclusion": true,
+      "compositional_extension": true,
+      "classical_background_logic": true,
+      "quantitative_valuation": "B (strong/weak bisimulation) & [0,1]/R_max (Kantorovich)",
+      "positivity_and_normalization": true,
+      "tensor_or_interface_assumption": "Labeled action transition interface (a, tau)",
+      "directed_transitions_or_causal_order": true,
+      "reconstructed_atemporally": false,
+      "notes": "GENUINELY DIRECTED: models temporal branching & deadlock (a.(b+c) vs a.b+a.c) requiring transition arrows."
+    }
+  ],
+  "summary": {
+    "total_result_classes": 9,
+    "strictly_atemporal_classes": 6,
+    "genuinely_directed_classes": 3,
+    "claim_verified": "Principal compositional/Bell/NRH/cone obstructions do NOT require directed transitions C x E x C; directedness is only essential for sequential-order tests, directional IC, and branching-process bisimulation.",
+    "minimality_caveat": "No universal minimality is claimed: distinct formalizations of exclusion + composition (hypergraphs vs presheaf covers vs process matrices) yield inequivalent boundary exclusions."
+  }
+}

@@ -19,6 +19,7 @@ The papers are independent manuscripts within one research program; later papers
 - Exclude nonquantum nonsignalling examples without excluding allowed quantum examples.
 - Compare resulting constraints against established reconstruction literature, NPA hierarchies, almost-quantum models and information causality.
 - Distinguish the philosophical precedence of GRF from measurable causal or temporal precedence.
+- **Phase H Technical Report:** [`docs/PHASE_H_REPORT.md`](PHASE_H_REPORT.md) tests whether directed transitions ($G \subseteq C \times E \times C$), geometry, and probability are derivative from atemporal compositional invariance, semiring presheaf gluing, copy-composition thresholds, and cross-talk causal rigidity (`THEOREM_AND_COUNTEREXAMPLE_REGISTRY.md` §3).
 
 ## Intellectual honesty
 

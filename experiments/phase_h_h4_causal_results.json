@@ -1,0 +1,135 @@
+{
+  "theorem_H4_1_two_party": {
+    "total_binary_2party_functions": 256,
+    "single_copy_consistent_count": 12,
+    "signaling_profile_counts": {
+      "NS": 4,
+      "A->B": 4,
+      "B->A": 4
+    },
+    "consistent_pairs_summary": {
+      "NS x NS -> consistent=True": 16,
+      "NS x A->B -> consistent=True": 16,
+      "NS x B->A -> consistent=True": 16,
+      "A->B x NS -> consistent=True": 16,
+      "A->B x A->B -> consistent=True": 16,
+      "A->B x B->A -> consistent=False": 16,
+      "B->A x NS -> consistent=True": 16,
+      "B->A x A->B -> consistent=False": 16,
+      "B->A x B->A -> consistent=True": 16
+    },
+    "exhaustive_65536_crosstalk_check_AB_x_AB_all_unique": true,
+    "opposite_order_paradox_witness": {
+      "w1_table": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "w1_order": "A->B",
+      "w2_table": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "w2_order": "B->A",
+      "F1": "swap",
+      "F2": "swap",
+      "fixed_points": 2
+    }
+  },
+  "theorem_H4_2_three_party": {
+    "ns3": {
+      "single_copy_consistent_64": true,
+      "factorized_4096_consistent": true,
+      "crosstalk_paradox_count_of_1331": 0,
+      "zero_fixed_point_grandfather_witness": null,
+      "multi_fixed_point_bootstrap_witness": null
+    },
+    "fixed123": {
+      "single_copy_consistent_64": true,
+      "factorized_4096_consistent": true,
+      "crosstalk_paradox_count_of_1331": 0,
+      "zero_fixed_point_grandfather_witness": null,
+      "multi_fixed_point_bootstrap_witness": null
+    },
+    "cswitch": {
+      "single_copy_consistent_64": true,
+      "factorized_4096_consistent": true,
+      "crosstalk_paradox_count_of_1331": 175,
+      "zero_fixed_point_grandfather_witness": {
+        "F1": "swap_not",
+        "F2": "swap",
+        "F3": "swap_not",
+        "fixed_point_count": 0
+      },
+      "multi_fixed_point_bootstrap_witness": {
+        "F1": "swap_not",
+        "F2": "swap",
+        "F3": "swap",
+        "fixed_point_count": 2,
+        "fixed_points": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    "bfw": {
+      "single_copy_consistent_64": true,
+      "factorized_4096_consistent": true,
+      "crosstalk_paradox_count_of_1331": 339,
+      "zero_fixed_point_grandfather_witness": {
+        "F1": "swap",
+        "F2": "swap",
+        "F3": "swap_not",
+        "fixed_point_count": 0
+      },
+      "multi_fixed_point_bootstrap_witness": {
+        "F1": "swap",
+        "F2": "swap_not",
+        "F3": "not_both_swap",
+        "fixed_point_count": 2,
+        "fixed_points": [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "h4_conceptual_distinctions": {
+    "absence_of_global_causal_order": "Process matrix/function W places no global DAG over parties; both bfw (non-separable) and cswitch (causally separable) lack a fixed global causal order.",
+    "absence_of_all_directed_structure": "Strict no-signaling processes (e.g. NS 2-party, ns3 3-party) have zero directed influence between any parties.",
+    "local_operational_input_output_orientation": "Each local agent still has an input-output cut (i_k -> o_k) inside their laboratory even when global order is absent.",
+    "emergence_of_causal_ordering": "Requiring consistency under unrestricted parallel cross-talk composition (w (x) w) eliminates cyclic bfw AND dynamic cswitch, leaving ONLY fixed global causal DAGs (Theorem H4.2).",
+    "mathematical_consistency_vs_physical_realizability": "Single-copy logical consistency does NOT imply physical realizability (bfw is mathematically fixed-point consistent single-copy yet fails parallel cross-talk and has no known physical realization); conversely, factorized-only restriction preserves bfw mathematically."
+  }
+}
