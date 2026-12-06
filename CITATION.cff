@@ -6,3 +6,6 @@ authors:
 title: "Generative Relational Fitness: An Open Research Program"
 type: software
 repository-code: "https://github.com/got2bjoe/generative-relational-fitness"
+doi: 10.5281/zenodo.24891865
+version: v0.1.1-audited
+date-released: 2026-12-06

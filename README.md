@@ -1,5 +1,7 @@
 # Generative Relational Fitness (GRF)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24891865.svg)](https://doi.org/10.5281/zenodo.24891865)
+
 **An open, developing research program in relational ontology, systems theory, and quantum foundations.**
 
 **Research direction and human author:** Joseph Michael Garrity (Independent Scholar)  
@@ -41,7 +43,7 @@ The Python scripts are in [`experiments/`](experiments/), with corresponding out
 
 ## Publication and citation
 
-This GitHub repository is an active working archive, **not a journal and not a DOI**. Papers should be reviewed individually; approved versions can be deposited in Zenodo or a subject repository, and submitted to suitable journals in compliance with their preprint policies. See [docs/PUBLICATION_PLAN.md](docs/PUBLICATION_PLAN.md). Citation metadata is provisional until the author selects a publication title, version and DOI.
+This GitHub repository is an active working archive, **not a journal and not peer-reviewed**. Audited release **`v0.1.1-audited`** is archived on Zenodo with DOI [10.5281/zenodo.24891865](https://doi.org/10.5281/zenodo.24891865). Individual papers should be reviewed separately; approved versions can be deposited in Zenodo or a subject repository, and submitted to suitable journals in compliance with their preprint policies. See [docs/PUBLICATION_PLAN.md](docs/PUBLICATION_PLAN.md).
 
 ## Reuse and contribution policy
 
