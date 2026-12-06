@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite an explicitly dated release or the relevant paper rather than an unversioned working branch."
+message: "Please cite an explicitly dated release or the relevant paper rather than an unversioned working branch. Original source code in experiments/ is MIT-licensed (see experiments/LICENSE); manuscripts, proofs, and documentation remain All Rights Reserved (see LICENSE_PENDING.md)."
 authors:
   - family-names: Garrity
     given-names: Joseph Michael
@@ -7,6 +7,13 @@ authors:
 title: "Generative Relational Fitness: An Open Research Program"
 type: software
 repository-code: "https://github.com/got2bjoe/generative-relational-fitness"
-doi: 10.5281/zenodo.24891865
-version: v0.1.1-audited
+doi: 10.5281/zenodo.24891864
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24891864"
+    description: "Zenodo Concept DOI (resolves to the latest release of all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24891865"
+    description: "Zenodo version-specific DOI for release v0.1.1-audited"
+version: v0.2.0-workbench
 date-released: 2026-12-06

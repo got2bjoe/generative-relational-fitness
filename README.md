@@ -1,6 +1,6 @@
 # Generative Relational Fitness (GRF)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24891865.svg)](https://doi.org/10.5281/zenodo.24891865)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24891864.svg)](https://doi.org/10.5281/zenodo.24891864)
 
 **An open, developing research program in relational ontology, systems theory, and quantum foundations.**
 
@@ -43,8 +43,15 @@ The Python scripts are in [`experiments/`](experiments/), with corresponding out
 
 ## Publication and citation
 
-This GitHub repository is an active working archive, **not a journal and not peer-reviewed**. Audited release **`v0.1.1-audited`** is archived on Zenodo with DOI [10.5281/zenodo.24891865](https://doi.org/10.5281/zenodo.24891865). Individual papers should be reviewed separately; approved versions can be deposited in Zenodo or a subject repository, and submitted to suitable journals in compliance with their preprint policies. See [docs/PUBLICATION_PLAN.md](docs/PUBLICATION_PLAN.md).
+This GitHub repository is an active working archive, **not a journal and not peer-reviewed**.
+- **Zenodo Concept DOI (resolves to the latest release across all versions):** [10.5281/zenodo.24891864](https://doi.org/10.5281/zenodo.24891864)
+- **`v0.1.1-audited` Version DOI:** [10.5281/zenodo.24891865](https://doi.org/10.5281/zenodo.24891865)
+- **`v0.2.0-workbench`:** Certified Phase A/B/C mathematical verification workbench (version DOI minted via Zenodo GitHub integration upon release).
+
+Individual papers should be reviewed separately; approved versions can be deposited in Zenodo or a subject repository, and submitted to suitable journals in compliance with their preprint policies. See [docs/PUBLICATION_PLAN.md](docs/PUBLICATION_PLAN.md).
 
 ## Reuse and contribution policy
 
-**No reuse license has been selected yet.** Public visibility does not itself grant permission to reuse manuscripts or code. See [LICENSE_PENDING.md](LICENSE_PENDING.md). Please discuss proposed contributions with the author before relying on a contribution policy.
+This repository uses a **dual-scope licensing model** (not a repo-wide MIT license):
+- **Original verification code in [`experiments/`](experiments/):** Licensed under the **MIT License** (`Copyright (c) 2026 Joseph Michael Garrity`; see [experiments/LICENSE](experiments/LICENSE)).
+- **Scholarly manuscripts, proofs, reports, submission packages, and prose (`papers/`, `submissions/`, `docs/`, `proofs/`, `axioms/`, `counterexamples/`, `literature/`, `research-log/`, and root prose):** **All Rights Reserved**; see [LICENSE_PENDING.md](LICENSE_PENDING.md). Public visibility does not grant permission to reuse or redistribute manuscripts or prose without the author's permission.
