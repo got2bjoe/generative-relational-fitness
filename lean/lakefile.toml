@@ -1,0 +1,10 @@
+name = "grf"
+version = "0.1.0"
+defaultTargets = ["GRF"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "GRF"
+moreLeanArgs = ["-DwarningAsError=true"]

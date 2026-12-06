@@ -1,0 +1,13 @@
+/-
+  GRF.lean — Root module importing all Core Lean 4 formalized GRF proofs.
+
+  Copyright (c) 2026 Joseph Michael Garrity
+  Licensed under the MIT License (see lean/LICENSE).
+-/
+
+import GRF.Foundations
+import GRF.FiberFactorization
+import GRF.RedundantSupports
+import GRF.OpenHierarchyAndLimits
+import GRF.InformationalOrganization
+import GRF.BellAndGhostworldAudit

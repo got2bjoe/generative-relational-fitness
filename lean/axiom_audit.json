@@ -1,0 +1,309 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "forbidden_tokens_checked": [
+    "sorry",
+    "admit",
+    "axiom",
+    "opaque",
+    "constant"
+  ],
+  "forbidden_token_violations": 0,
+  "files_checked": 8,
+  "files": [
+    "GRF/AxiomAudit.lean",
+    "GRF/BellAndGhostworldAudit.lean",
+    "GRF/FiberFactorization.lean",
+    "GRF/Foundations.lean",
+    "GRF/InformationalOrganization.lean",
+    "GRF/OpenHierarchyAndLimits.lean",
+    "GRF/RedundantSupports.lean",
+    "GRF.lean"
+  ],
+  "theorem_count": 47,
+  "category_counts": {
+    "pure_constructive_0_axioms": 30,
+    "intuitionistic_quotient_no_choice": 15,
+    "classical_choice": 2
+  },
+  "theorems": [
+    {
+      "theorem": "GRF.Foundations.terminal_consequential_not_wise",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.Foundations.simple_toggle_is_intelligence",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.FiberFactorization.fiber_factorization_quot",
+      "axioms": [
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.FiberFactorization.fiber_factorization_surjective",
+      "axioms": [
+        "Classical.choice"
+      ],
+      "category": "classical_choice"
+    },
+    {
+      "theorem": "GRF.FiberFactorization.split_fiber_no_factor",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.FiberFactorization.atomic_bijection_factors",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.FiberFactorization.two_two_split_witness",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.FiberFactorization.chu_4x4_separating",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RedundantSupports.hitting_set_implies_no_minimal_support",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RedundantSupports.core_singleton_collapses",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RedundantSupports.non_core_deletion_survives",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RedundantSupports.k1_k2_closed_and_core",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RedundantSupports.exact_minimal_supports_k1_k2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "category": "classical_choice"
+    },
+    {
+      "theorem": "GRF.RedundantSupports.naive_dep_all_false_positive_on_a1",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RedundantSupports.evaluative_bystander_v_unabsorbed",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.OpenHierarchyAndLimits.no_inj_fin_gt",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.OpenHierarchyAndLimits.nat_lt_two_pow_succ",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.OpenHierarchyAndLimits.open_doubling_beats_all_finite_r3",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.OpenHierarchyAndLimits.r3_minimal_overflow_stages_checked",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OpenHierarchyAndLimits.bi_interpretability_symmetric",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OpenHierarchyAndLimits.empty_rel_aut_invariant",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OpenHierarchyAndLimits.total_rel_aut_invariant",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OpenHierarchyAndLimits.cycle4_breaks_s4_symmetry",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OpenHierarchyAndLimits.static_coherence_zero_becoming",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l1_xor_pair_hom",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l1_z6_hom",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l1_spurious_split_inert",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l2_strong_partial_congruence_quot",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l2_case_a_xor_congruent",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l2_case_a_mid_probe_splits",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l2_case_b_decoupled_zero_cross",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l2_case_c_lossy_not_congruent",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l2_case_d_partial_domain_break",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l2_destructive_self_regenerator",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l3_uniform_out_degree_two",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l4_three_way_biinterpretability",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InformationalOrganization.l4_triad_independence",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.BellAndGhostworldAudit.boxworld_ssd_linear_obstruction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.BellAndGhostworldAudit.z_int_symmetric_and_free_zeros",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.BellAndGhostworldAudit.theorem_g1_1_negative_trace",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.BellAndGhostworldAudit.theorem_h5_1_directed_underdetermination",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+/-
+  GRF/AxiomAudit.lean
+
+  Exhaustive kernel axiom inspection across all exported GRF theorems.
+  Parsed automatically by `lean/scripts/audit_lean.py`.
+
+  Copyright (c) 2026 Joseph Michael Garrity
+  Licensed under the MIT License (see lean/LICENSE).
+-/
+
+import GRF
+
+-- Foundations
+#print axioms GRF.Foundations.terminal_consequential_not_wise
+#print axioms GRF.Foundations.simple_toggle_is_intelligence
+
+-- Fiber Factorization (Phases J1 & K1)
+#print axioms GRF.FiberFactorization.fiber_factorization_quot
+#print axioms GRF.FiberFactorization.fiber_factorization_surjective
+#print axioms GRF.FiberFactorization.split_fiber_no_factor
+#print axioms GRF.FiberFactorization.atomic_bijection_factors
+#print axioms GRF.FiberFactorization.two_two_split_witness
+#print axioms GRF.FiberFactorization.chu_4x4_separating
+
+-- Redundant Supports (Phases J3 & K2)
+#print axioms GRF.RedundantSupports.hitting_set_implies_no_minimal_support
+#print axioms GRF.RedundantSupports.core_singleton_collapses
+#print axioms GRF.RedundantSupports.non_core_deletion_survives
+#print axioms GRF.RedundantSupports.k1_k2_closed_and_core
+#print axioms GRF.RedundantSupports.exact_minimal_supports_k1_k2
+#print axioms GRF.RedundantSupports.naive_dep_all_false_positive_on_a1
+#print axioms GRF.RedundantSupports.evaluative_bystander_v_unabsorbed
+
+-- Open Hierarchy & Limits (Phases K3 & K4)
+#print axioms GRF.OpenHierarchyAndLimits.no_inj_fin_gt
+#print axioms GRF.OpenHierarchyAndLimits.nat_lt_two_pow_succ
+#print axioms GRF.OpenHierarchyAndLimits.open_doubling_beats_all_finite_r3
+#print axioms GRF.OpenHierarchyAndLimits.r3_minimal_overflow_stages_checked
+#print axioms GRF.OpenHierarchyAndLimits.bi_interpretability_symmetric
+#print axioms GRF.OpenHierarchyAndLimits.empty_rel_aut_invariant
+#print axioms GRF.OpenHierarchyAndLimits.total_rel_aut_invariant
+#print axioms GRF.OpenHierarchyAndLimits.cycle4_breaks_s4_symmetry
+#print axioms GRF.OpenHierarchyAndLimits.static_coherence_zero_becoming
+
+-- Informational Organization (Phase L)
+#print axioms GRF.InformationalOrganization.l1_xor_pair_hom
+#print axioms GRF.InformationalOrganization.l1_z6_hom
+#print axioms GRF.InformationalOrganization.l1_spurious_split_inert
+#print axioms GRF.InformationalOrganization.l2_strong_partial_congruence_quot
+#print axioms GRF.InformationalOrganization.l2_case_a_xor_congruent
+#print axioms GRF.InformationalOrganization.l2_case_a_mid_probe_splits
+#print axioms GRF.InformationalOrganization.l2_case_b_decoupled_zero_cross
+#print axioms GRF.InformationalOrganization.l2_case_c_lossy_not_congruent
+#print axioms GRF.InformationalOrganization.l2_case_d_partial_domain_break
+#print axioms GRF.InformationalOrganization.l2_four_levels_distinct_all_intelligent
+#print axioms GRF.InformationalOrganization.l2_destructive_self_regenerator
+#print axioms GRF.InformationalOrganization.l3_uniform_out_degree_two
+#print axioms GRF.InformationalOrganization.l3_unlabeled_fin6_fixed_point
+#print axioms GRF.InformationalOrganization.l4_three_way_biinterpretability
+#print axioms GRF.InformationalOrganization.l4_triad_independence
+
+-- Bell & Ghostworld Audit (Phases A–H)
+#print axioms GRF.BellAndGhostworldAudit.chsh_local_bound_le_two
+#print axioms GRF.BellAndGhostworldAudit.boxworld_ssd_linear_obstruction
+#print axioms GRF.BellAndGhostworldAudit.z_int_symmetric_and_free_zeros
+#print axioms GRF.BellAndGhostworldAudit.z_int_cholesky_exact_identity
+#print axioms GRF.BellAndGhostworldAudit.quad_z_eq_sum_squares
+#print axioms GRF.BellAndGhostworldAudit.theorem_g1_1_z_int_strict_pd
+#print axioms GRF.BellAndGhostworldAudit.theorem_g1_1_negative_trace
+#print axioms GRF.BellAndGhostworldAudit.theorem_h5_1_directed_underdetermination

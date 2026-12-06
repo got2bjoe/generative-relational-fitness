@@ -6,10 +6,12 @@ on:
       - main
     paths:
       - "experiments/**"
+      - "lean/**"
       - ".github/workflows/verify-experiments.yml"
   pull_request:
     paths:
       - "experiments/**"
+      - "lean/**"
       - ".github/workflows/verify-experiments.yml"
   workflow_dispatch:
 
@@ -53,7 +55,22 @@ jobs:
           python experiments/phase_l_informational_organization.py
           python experiments/verify_phase_l_certificates.py
 
-  verify-phases-e-to-h:
+  verify-lean4-proofs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install elan and Lean 4 toolchain
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build Lean 4 GRF library and audit axioms
+        run: |
+          cd lean
+          lake build
+          python3 scripts/audit_lean.py
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository

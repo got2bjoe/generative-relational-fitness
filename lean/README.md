@@ -1,0 +1,44 @@
+# Lean 4 Formal Verification Suite (`GRF`)
+
+**Scope & License:** All `.lean` source files and `.py` audit scripts under `lean/` are released under the **MIT License** (`Copyright (c) 2026 Joseph Michael Garrity`; see [`lean/LICENSE`](LICENSE)). Philosophical manuscripts, proofs, and reports (`papers/`, `docs/`, `proofs/`) remain **All Rights Reserved**.
+
+**Toolchain:** `leanprover/lean4:v4.36.0` (matching [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers)), compiled with `warningAsError = true` and **zero external dependencies** (pure Core Lean 4).
+
+---
+
+## Local Verification & Axiom Audit
+
+If `elan` is installed (`~/.elan/bin` on `PATH`):
+
+```bash
+cd lean
+lake build
+python3 scripts/audit_lean.py
+```
+
+`scripts/audit_lean.py` automatically:
+1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
+2. Runs `lake build` (`-DwarningAsError=true`).
+3. Runs `lake env lean GRF/AxiomAudit.lean` and parses every `#print axioms` output, rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
+
+---
+
+## Modules
+
+| Module | Audited Scope |
+|---|---|
+| [`GRF/Foundations.lean`](GRF/Foundations.lean) | Charter triad definitions (`ConsequentialDiff`, `InfoOrg`, `RelationalFitness`), §4 terminal non-wisdom countermodel, zero-threshold `Bool` toggle |
+| [`GRF/FiberFactorization.lean`](GRF/FiberFactorization.lean) | Phases J1 & K1: constructive `Quot` factorization (`Quot.sound` only) vs. classical surjection (`Classical.choice`), `0`-axiom split-fiber impossibility, `4x4` Chu separation |
+| [`GRF/RedundantSupports.lean`](GRF/RedundantSupports.lean) | Phases J3 & K2: arbitrary enabling networks, hitting-set collapse, `256`-subset `8`-node kernel check, naive `Dep_all` false positive, `v` evaluative independence |
+| [`GRF/OpenHierarchyAndLimits.lean`](GRF/OpenHierarchyAndLimits.lean) | Phases K3 & K4: constructive Pigeonhole, `2^(n+1)` open doubling overflow vs. arbitrary finite `R_3` bound `M`, bijection symmetry, `empty`/`total` invariance vs. `cycle4` |
+| [`GRF/InformationalOrganization.lean`](GRF/InformationalOrganization.lean) | Phase L: 3-substrate quotient isomorphism (`L1`), constructive `Quot` strong partial congruence + 4-way separation (`L2`), `Fin 6` `nu(F)` fixed point (`L3`), 3-way bi-interpretability (`L4`) |
+| [`GRF/BellAndGhostworldAudit.lean`](GRF/BellAndGhostworldAudit.lean) | Phases A–H: `\|CHSH\| ≤ 2`, Boxworld `r0+r2 = r1+r3`, Phase G `9×9` `Z_int` exact Cholesky strict PD + `-72 < 0` trace, Phase H `K_3` directed underdetermination |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `47` theorems |
+
+---
+
+## Stage-2 Mathlib 4 (`v4.36.0`) Blueprint (DGX Spark / CI)
+
+Stage 1 uses **zero-dependency Core Lean 4** because a full prebuilt `mathlib4` cache requires `~8–10 GiB` of disk space (whereas the development Mac currently has `~3.8 GiB` free after Lean 4 installation) and because keeping Core Lean 4 exposes minimal constructive axiom footprints cleanly. Stage 2 targets requiring `mathlib4` (`v4.36.0`, e.g. on the DGX Spark workstation or GitHub Actions CI) include:
+- `Theorem E2.1–E2.2`: Convex geometry & exposed face dimensions of the 4D Bidisk (`2 ≠ 3` in `ℝ^5`) and minimal tensor product (`6 ≠ 5` in `ℝ^9`).
+- `Theorem C1`: Interval-arithmetic / transcendental `KL` divergence bounds for `P_{AQ-IC}` (`IC_∞^{A → B}`).
