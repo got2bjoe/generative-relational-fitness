@@ -22,6 +22,7 @@ The papers are independent manuscripts within one research program; later papers
 - Distinguish the philosophical precedence of GRF from measurable causal or temporal precedence.
 - **Phase H Technical Report:** [`docs/PHASE_H_REPORT.md`](PHASE_H_REPORT.md) tests whether directed transitions ($G \subseteq C \times E \times C$), geometry, and probability are derivative from atemporal compositional invariance, semiring presheaf gluing, copy-composition thresholds, and cross-talk causal rigidity (`THEOREM_AND_COUNTEREXAMPLE_REGISTRY.md` §3).
 - **Foundational Reorientation & Governance (Pre-Phase I):** Consult [`docs/FOUNDATIONAL_RESEARCH_CHARTER.md`](FOUNDATIONAL_RESEARCH_CHARTER.md) before initiating any subsequent phase, alongside [`docs/BEFORE_INFORMATION_ASSESSMENT.md`](BEFORE_INFORMATION_ASSESSMENT.md) and the probability-free formal suite [`experiments/foundational_grf_separations.py`](../experiments/foundational_grf_separations.py).
+- **Phase I Technical Report:** [`docs/PHASE_I_REPORT.md`](PHASE_I_REPORT.md) tests open second-order reconditioning vs. Strong Information-First (`I1`), multiscale constraint closure & 6-archetype independence (`I2`), and mathematical archaeology (`I3`) (`THEOREM_AND_COUNTEREXAMPLE_REGISTRY.md` §4).
 
 ## Intellectual honesty
 

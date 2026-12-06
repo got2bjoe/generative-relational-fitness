@@ -39,6 +39,10 @@ jobs:
           python experiments/verify_phase_g_certificates.py
           python experiments/verify_phase_h_certificates.py
           python experiments/foundational_grf_separations.py
+          python experiments/phase_i_open_reconditioning.py
+          python experiments/phase_i_multiscale_fitness.py
+          python experiments/phase_i_math_archaeology.py
+          python experiments/verify_phase_i_certificates.py
 
   verify-phases-e-to-h:
     runs-on: ubuntu-latest
@@ -77,6 +81,10 @@ jobs:
           python experiments/phase_h_geometry_dynamics.py
           python experiments/verify_phase_h_certificates.py
           python experiments/foundational_grf_separations.py
+          python experiments/phase_i_open_reconditioning.py
+          python experiments/phase_i_multiscale_fitness.py
+          python experiments/phase_i_math_archaeology.py
+          python experiments/verify_phase_i_certificates.py
 
   verify-legacy-phases-a-to-d:
     runs-on: macos-latest

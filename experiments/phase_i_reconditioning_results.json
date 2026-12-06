@@ -1,0 +1,94 @@
+{
+  "theorem_I1_1_closed_library_collapse": {
+    "n_contexts": 3,
+    "universal_lift_states": 7,
+    "universal_lift_tests": 7,
+    "strong_bisimulation_pairs_verified": 7,
+    "transitions_simulated_exactly": 7,
+    "collapses_to_first_order_lift": true
+  },
+  "theorem_I1_2_scoped_asymmetries": {
+    "asymmetry_A_quotient_non_factorization": {
+      "K0_classes": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c"
+        ]
+      ],
+      "identical_profile_elements": [
+        "a",
+        "b"
+      ],
+      "Ka_recond_classes": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c"
+        ]
+      ],
+      "Kb_recond_classes": [
+        [
+          "a"
+        ],
+        [
+          "b"
+        ],
+        [
+          "c"
+        ]
+      ]
+    },
+    "asymmetry_B_non_conservative_grammar": {
+      "K_init_classes": [
+        [
+          "a",
+          "c"
+        ],
+        [
+          "b"
+        ]
+      ],
+      "K_recond_classes": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c"
+        ]
+      ],
+      "init_refines_recond": false,
+      "recond_refines_init": false,
+      "newly_coherent_pair": [
+        "a",
+        "b"
+      ]
+    },
+    "asymmetry_C_fixed_budget_open_reflexive": {
+      "iterated_reflexive_sizes": [
+        2,
+        4,
+        16,
+        65536
+      ],
+      "steps_to_exceed_fixed_budgets": {
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "8": 2
+      },
+      "scope_caveat": "Proves fixed-budget non-closure under iterated reflexive expansion, NOT a universal impossibility across unbounded sets."
+    },
+    "parasitism_audit_3x2": {
+      "total_raw_tables": 64,
+      "coherent_no_empty_profile": 27,
+      "coherent_and_consequential": 24,
+      "excluded_degenerate_tables": 40
+    }
+  }
+}

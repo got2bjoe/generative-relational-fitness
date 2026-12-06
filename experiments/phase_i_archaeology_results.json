@@ -1,0 +1,71 @@
+{
+  "theorem_I3_1_spatial_vs_pointless": {
+    "D4_distributive_points": 2,
+    "D4_birkhoff_injective_recovery": true,
+    "M3_diamond_lattice_points": 0,
+    "Specker_3cycle_points": 0,
+    "scope_note": "Set-element recovery fails specifically on non-distributive/contextual covers (M_3, Specker-3), NOT on distributive finite covers (D_4)."
+  },
+  "theorem_I3_2_afa_coconstitution": {
+    "states": [
+      "Fitting",
+      "Articulation"
+    ],
+    "mutual_transition_graph": {
+      "Fitting": {
+        "fit": "Articulation"
+      },
+      "Articulation": {
+        "art": "Fitting"
+      }
+    },
+    "refinement_convergence_steps": 2,
+    "canonical_quotient_classes": 2,
+    "epistemic_caveat": "Shows circular mutual dependence is mathematically coherent; does not establish physical/ontological reality on its own."
+  },
+  "chu_polarity_symmetry": {
+    "X_size": 4,
+    "T_size": 3,
+    "R_edges": 6,
+    "concept_lattice_size": 7,
+    "exact_order_reversing_duality_holds": true
+  },
+  "six_formalism_audit": [
+    {
+      "formalism": "ZFC Set Theory (Extensionality + Foundation)",
+      "silently_imports": "Pre-individuated elements x in X prior to any relation; acyclic membership epsilon-wellfoundedness.",
+      "what_it_illuminates": "Exact finite combinatorics, quotients X/~, canonical refutation via finite countermodels.",
+      "scoped_limit_for_grf": "Cannot derive first individuation without circularity; excludes mutual co-constitution at the primitive membership layer unless quotiented or modeled externally."
+    },
+    {
+      "formalism": "Standard Category Theory / Coalgebras",
+      "silently_imports": "Fixed ambient objects, morphism equality, associative composition, or fixed behavioral functor F.",
+      "what_it_illuminates": "Bisimulation identity, structural invariance up to isomorphism, universal lifting (Theorem I1.1).",
+      "scoped_limit_for_grf": "Closed Hom-sets pull open reconditioning back into pre-enumerated transition libraries."
+    },
+    {
+      "formalism": "Chu Spaces & Birkhoff Galois Polarity",
+      "silently_imports": "Stipulated dual carrier sets (X, T) and evaluation target K = {0,1} or [0,1].",
+      "what_it_illuminates": "Symmetric co-determination without forcing objects before tests (exact B(X,T,R) ~= B(T,X,R^T)^op).",
+      "scoped_limit_for_grf": "Too permissive on its own; requires external compositional/constraint-closure exclusions."
+    },
+    {
+      "formalism": "Point-Free Frames & Orthomodular Lattices",
+      "silently_imports": "Background lattice meet/join/orthocomplement operations and distributivity or orthomodularity.",
+      "what_it_illuminates": "Exact pointless compatibility without classical elements (Theorem I3.1: 0 points on M_3 and Specker-3).",
+      "scoped_limit_for_grf": "Birkhoff duality recovers points on distributive finite covers (D_4), so pointlessness is regime-specific."
+    },
+    {
+      "formalism": "Non-Wellfounded Sets (Aczel AFA)",
+      "silently_imports": "Axiom of Anti-Foundation bisimulation equality on accessible pointed graphs.",
+      "what_it_illuminates": "Mathematically coherent mutual co-constitution without first-atom regress (Theorem I3.2).",
+      "scoped_limit_for_grf": "Proves logical consistency of circular co-definition, NOT empirical/ontological necessity."
+    },
+    {
+      "formalism": "Homotopy Type Theory (Univalence)",
+      "silently_imports": "Stratified type universes, path induction, and identity eliminators.",
+      "what_it_illuminates": "Native representational invariance (equivalent structures are identical).",
+      "scoped_limit_for_grf": "Still stipulates base types before relational co-determination can articulate them."
+    }
+  ]
+}

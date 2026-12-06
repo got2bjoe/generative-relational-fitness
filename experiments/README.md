@@ -24,5 +24,10 @@ These scripts reproduce established quantum-foundations examples, verify exact r
   - `phase_h_geometry_dynamics.py` — Projective vs metric invariance, Theorem H5.1 dynamical underdetermination, DAG transition embedding (`phase_h_h5_geometry_results.json`).
   - `verify_phase_h_certificates.py` — **Pure-Stdlib Phase H Verifier** checking exact H2–H5 certificates with zero third-party packages.
 - `foundational_grf_separations.py` — **Pure-Stdlib Probability-Free Foundational Suite** verifying the four formal constructions of *Before Information* §7 plus quotient non-invertibility, finite Lawvere–Cantor diagonal non-closure (`512/512`), cross-scale partial-order reversal, and second-order reconditioning (`foundational_grf_separations_results.json`; zero third-party packages).
+- **Phase I Pure-Stdlib Suite (Track A/B/C under Charter):**
+  - `phase_i_open_reconditioning.py` — Closed-library Universal Lift collapse (`I1.1`) vs. three scoped asymmetries (`I1.2`: non-factorization, non-conservative grammar, fixed-budget reflexive growth, `24/64` parasitism audit; `phase_i_reconditioning_results.json`).
+  - `phase_i_multiscale_fitness.py` — Six-way structural archetype independence (`I2.1`), faithful coarsening invariance (`I2.2`), and multiscale partial-order incomparability (`I2.3`; `phase_i_multiscale_results.json`).
+  - `phase_i_math_archaeology.py` — Spatial (`D_4`) vs. pointless (`M_3`, Specker-3) boundary (`I3.1`), AFA co-constitution (`I3.2`), Chu duality & 6-formalism audit (`phase_i_archaeology_results.json`).
+  - `verify_phase_i_certificates.py` — **Pure-Stdlib Phase I Verifier** checking Tracks A–C with zero third-party packages.
 
 Install dependencies with `pip install -r experiments/requirements.txt` (or exact pinned versions in `experiments/requirements-lock.txt`) before running.

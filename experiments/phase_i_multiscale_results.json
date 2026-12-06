@@ -1,0 +1,190 @@
+{
+  "theorem_I2_1_six_archetypes": {
+    "crystal": {
+      "signature": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "Coh_S1": true,
+      "Closed_S1": true,
+      "Conseq_S1": false,
+      "Gen_S1": false,
+      "Closed_S2": true,
+      "Gen_S2": false,
+      "q_S1_classes": 1,
+      "q_S2_classes": 1,
+      "valid_S1_reconditionings": 0,
+      "valid_S2_reconditionings": 0
+    },
+    "noise": {
+      "signature": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "Coh_S1": false,
+      "Closed_S1": false,
+      "Conseq_S1": true,
+      "Gen_S1": false,
+      "Closed_S2": false,
+      "Gen_S2": false,
+      "q_S1_classes": 3,
+      "q_S2_classes": 3,
+      "valid_S1_reconditionings": 0,
+      "valid_S2_reconditionings": 0
+    },
+    "monoculture": {
+      "signature": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "Coh_S1": true,
+      "Closed_S1": true,
+      "Conseq_S1": true,
+      "Gen_S1": false,
+      "Closed_S2": true,
+      "Gen_S2": false,
+      "q_S1_classes": 2,
+      "q_S2_classes": 2,
+      "valid_S1_reconditionings": 0,
+      "valid_S2_reconditionings": 0
+    },
+    "parasite": {
+      "signature": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "Coh_S1": true,
+      "Closed_S1": true,
+      "Conseq_S1": true,
+      "Gen_S1": true,
+      "Closed_S2": false,
+      "Gen_S2": false,
+      "q_S1_classes": 2,
+      "q_S2_classes": 3,
+      "valid_S1_reconditionings": 1,
+      "valid_S2_reconditionings": 0
+    },
+    "collapse": {
+      "signature": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "Coh_S1": true,
+      "Closed_S1": false,
+      "Conseq_S1": true,
+      "Gen_S1": false,
+      "Closed_S2": false,
+      "Gen_S2": false,
+      "q_S1_classes": 2,
+      "q_S2_classes": 2,
+      "valid_S1_reconditionings": 0,
+      "valid_S2_reconditionings": 0
+    },
+    "generative_fit": {
+      "signature": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "Coh_S1": true,
+      "Closed_S1": true,
+      "Conseq_S1": true,
+      "Gen_S1": true,
+      "Closed_S2": true,
+      "Gen_S2": true,
+      "q_S1_classes": 2,
+      "q_S2_classes": 3,
+      "valid_S1_reconditionings": 1,
+      "valid_S2_reconditionings": 1
+    }
+  },
+  "theorem_I2_2_coarsening_invariance": {
+    "orig_nodes": 6,
+    "faithful_coarsened_nodes": 4,
+    "signature_invariant_under_faithful_coarsening": true,
+    "signature_broken_under_lossy_coarsening": true,
+    "faithful_signature": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "lossy_signature": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ]
+  },
+  "theorem_I2_3_partial_order_incomparability": {
+    "gen_A": {
+      "signature": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "Coh_S1": true,
+      "Closed_S1": true,
+      "Conseq_S1": true,
+      "Gen_S1": true,
+      "Closed_S2": true,
+      "Gen_S2": true,
+      "q_S1_classes": 2,
+      "q_S2_classes": 3,
+      "valid_S1_reconditionings": 3,
+      "valid_S2_reconditionings": 3
+    },
+    "gen_B": {
+      "signature": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "Coh_S1": true,
+      "Closed_S1": true,
+      "Conseq_S1": true,
+      "Gen_S1": true,
+      "Closed_S2": true,
+      "Gen_S2": true,
+      "q_S1_classes": 3,
+      "q_S2_classes": 3,
+      "valid_S1_reconditionings": 2,
+      "valid_S2_reconditionings": 2
+    },
+    "strictly_incomparable": true,
+    "open_problem": "Boundary-selection problem: what independently justifies S_2 as evaluation horizon?"
+  }
+}
