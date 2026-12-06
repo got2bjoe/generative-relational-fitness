@@ -1,0 +1,106 @@
+{
+  "e4d1_repeatable_update": {
+    "verdict": "DISPROVED_TOO_WEAK_ADMITS_NS",
+    "normalization_checks": 8,
+    "first_marginal_checks": 32,
+    "repeatability_checks": 16,
+    "nonsignalling_checks": 40
+  },
+  "e4d2_swap_symmetric_update": {
+    "verdict": "DISPROVED_TOO_STRONG_COLLAPSES_TO_L",
+    "marginal_identities_verified": 16,
+    "joint_construction": "q(a0,a1,b0,b1) = S(a0,a1,b0|0,1,0)*S(a0,a1,b1|0,1,1)/r(a0,a1)"
+  },
+  "e4f_dual_cone_U_cert": 0.03777100735915911,
+  "e4f_dual_cone_L_cert": 0.04052689655700028,
+  "benchmarks": [
+    {
+      "name": "white_noise_v0",
+      "U_IC_max_128": 0.0,
+      "violates_U_IC": false,
+      "I1_xor_bits_max_128": 0.0,
+      "I1_full_bits_max_128": 0.0,
+      "violates_I1_direct": false,
+      "witness_W": -4.25,
+      "dual_cone_Phi_U_minus_W": 4.2877710074,
+      "passes_dual_cone_Phi": true
+    },
+    {
+      "name": "classical_chsh_boundary_v0.5",
+      "U_IC_max_128": 0.5,
+      "violates_U_IC": false,
+      "I1_xor_bits_max_128": 0.3774437511,
+      "I1_full_bits_max_128": 0.3774437511,
+      "violates_I1_direct": false,
+      "witness_W": -1.375,
+      "dual_cone_Phi_U_minus_W": 1.4127710074,
+      "passes_dual_cone_Phi": true
+    },
+    {
+      "name": "quantum_tsirelson_v1_sqrt2",
+      "U_IC_max_128": 1.0,
+      "violates_U_IC": false,
+      "I1_xor_bits_max_128": 0.7982479266,
+      "I1_full_bits_max_128": 0.7982479266,
+      "violates_I1_direct": false,
+      "witness_W": -0.1841360082,
+      "dual_cone_Phi_U_minus_W": 0.2219070155,
+      "passes_dual_cone_Phi": true
+    },
+    {
+      "name": "almost_quantum_exact_cert",
+      "U_IC_max_128": 0.8410303999,
+      "violates_U_IC": false,
+      "I1_xor_bits_max_128": 0.6607027148,
+      "I1_full_bits_max_128": 0.6774126227,
+      "violates_I1_direct": false,
+      "witness_W": 0.0405268966,
+      "dual_cone_Phi_U_minus_W": -0.0027558892,
+      "passes_dual_cone_Phi": false
+    },
+    {
+      "name": "isotropic_full_lo2_gap_v0.715",
+      "U_IC_max_128": 1.02245,
+      "violates_U_IC": true,
+      "I1_xor_bits_max_128": 0.8185023485,
+      "I1_full_bits_max_128": 0.8185023485,
+      "violates_I1_direct": false,
+      "witness_W": -0.13875,
+      "dual_cone_Phi_U_minus_W": 0.1765210074,
+      "passes_dual_cone_Phi": true
+    },
+    {
+      "name": "isotropic_5event_only_v0.75",
+      "U_IC_max_128": 1.125,
+      "violates_U_IC": true,
+      "I1_xor_bits_max_128": 0.9128711136,
+      "I1_full_bits_max_128": 0.9128711136,
+      "violates_I1_direct": false,
+      "witness_W": 0.0625,
+      "dual_cone_Phi_U_minus_W": -0.0247289926,
+      "passes_dual_cone_Phi": false
+    },
+    {
+      "name": "isotropic_postquantum_v0.8",
+      "U_IC_max_128": 1.28,
+      "violates_U_IC": true,
+      "I1_xor_bits_max_128": 1.0620088128,
+      "I1_full_bits_max_128": 1.0620088128,
+      "violates_I1_direct": true,
+      "witness_W": 0.35,
+      "dual_cone_Phi_U_minus_W": -0.3122289926,
+      "passes_dual_cone_Phi": false
+    },
+    {
+      "name": "pr_box_v1.0",
+      "U_IC_max_128": 2.0,
+      "violates_U_IC": true,
+      "I1_xor_bits_max_128": 2.0,
+      "I1_full_bits_max_128": 2.0,
+      "violates_I1_direct": true,
+      "witness_W": 1.5,
+      "dual_cone_Phi_U_minus_W": -1.4622289926,
+      "passes_dual_cone_Phi": false
+    }
+  ]
+}

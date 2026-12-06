@@ -35,3 +35,5 @@ jobs:
           python experiments/quantum_candidate.py
           python experiments/quantum_middle_verify.py
           python experiments/grf_workbench.py
+          python experiments/verify_aq_certificate.py
+          python experiments/phase_b_composition.py
