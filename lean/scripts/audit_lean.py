@@ -12,7 +12,7 @@ Features:
   3. Runs `lake env lean GRF/AxiomAudit.lean` -> exports `lean/axiom_audit.json`.
   4. Runs `lake env lean GRF/DependencyExport.lean` -> builds kernel-extracted
      `lean/dependency_registry.json` with forward/transitive dependencies,
-     reverse-dependent reverification triggers, `CE1-CE15` refuted-claim records,
+     reverse-dependent reverification triggers, `CE1-CE19` refuted-claim records,
      and strict isolation of Stage-2 Mathlib targets & open conjectures.
   5. Supports `--impact <DeclarationName>` to list every downstream theorem/definition
      triggered for reverification when `<DeclarationName>` is edited.
@@ -172,6 +172,42 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "corrected_theorem": "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
         "missing_assumption": "Non-idempotent additive conservation in R_>=0 beyond idempotent Boolean (||/&&) compatibility.",
         "philosophical_consequence": "Proves Ghostworld and Almost-Quantum NRH obstructions rely fundamentally on probabilistic conservation rather than qualitative logic alone.",
+    },
+    {
+        "id": "CE16",
+        "phase_ref": "P1 (weak monotonicity forces quantitative conservation)",
+        "original_statement": "A qualitative ordered monoid of relational distinctions satisfying weak right-monotonicity (x <= y -> x + z <= y + z) automatically excludes idempotent collapse and forces unique complements.",
+        "counterexample_theorem": "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+        "corrected_theorem": "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "missing_assumption": "Strict right-monotonicity (x < y -> x + z < y + z) or cancellation (a + x = a + y -> x = y).",
+        "philosophical_consequence": "Distinguishability plus weak monotone aggregation admits Boolean saturation; deriving non-idempotent quantitative counting requires strict consequential difference under composition.",
+    },
+    {
+        "id": "CE17",
+        "phase_ref": "P1 (strict monotonicity + cancellation force real-valued embedding)",
+        "original_statement": "Strict monotonicity and additive cancellation in an ordered monoid suffice without further assumptions to force real-valued quantitative representation.",
+        "counterexample_theorem": "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+        "corrected_theorem": "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "missing_assumption": "Archimedean comparability (Holder-Aczel condition ruling out infinitesimals bounded below another scale).",
+        "philosophical_consequence": "Strict additive conservation derives an injective counting scale (N -> alpha) constructively, while embedding into the reals R requires independent Archimedean comparability.",
+    },
+    {
+        "id": "CE18",
+        "phase_ref": "P3 (PO3 + PO4 + PO5 + SSD uniquely select irreducible C-QT)",
+        "original_statement": "Satisfying compositional NRH (PO3/RCA-1), reversible entangling (PO4/RCA-2), local tomography (PO5/RCA-4), and Strong Self-Duality (RCA-3) uniquely selects irreducible Complex Quantum Theory without a global pure-state or purification postulate.",
+        "counterexample_theorem": "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd",
+        "corrected_theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+        "missing_assumption": "Sector-irreducibility / connected pure-state transitivity (RCA-5) or global Purification (CDP).",
+        "philosophical_consequence": "Block-superselected C-QT_super = M_2(C)_+ (+) M_2(C)_+ satisfies quantitative conservation, NRH, SSD, local tomography, and reversible entangling while failing cross-sector purification.",
+    },
+    {
+        "id": "CE19",
+        "phase_ref": "P3 (local tomography + discrete CNOT suffice for NRH and SSD)",
+        "original_statement": "Local tomography combined with a discrete reversible entangling gate preserving epistemic states guarantees No-Restriction closure and Strong Self-Duality.",
+        "counterexample_theorem": "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd",
+        "corrected_theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+        "missing_assumption": "Operational No-Restriction Hypothesis (NRH: E = C_st*) and continuous connected symmetric cones.",
+        "philosophical_consequence": "Spekkens' restricted-effect octahedron model is locally tomographic with reversible CNOT entangling, yet violates NRH via dual cube corners and fails SSD (6 != 8 rays).",
     },
 ]
 

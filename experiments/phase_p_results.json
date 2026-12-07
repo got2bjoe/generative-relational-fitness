@@ -1,0 +1,222 @@
+{
+  "phase": "P",
+  "P1": {
+    "ce16_bool_idempotent_all_10": true,
+    "tropical_idempotent": true,
+    "rational_strict_chain_len": 12,
+    "ce17_lex_infinitesimal_checked_up_to": 1000
+  },
+  "P2": {
+    "r_range_checked": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "dims_checked": "2..6 x 2..6",
+    "symmetric_defects_K_prod_minus_K_comp": {
+      "Classical_r0": {
+        "2x2": 0,
+        "3x3": 0,
+        "4x4": 0
+      },
+      "R_QT_r1_holistic_surplus": {
+        "2x2": -1,
+        "3x3": -9,
+        "4x4": -36
+      },
+      "C_QT_r2_exact_lt": {
+        "2x2": 0,
+        "3x3": 0,
+        "4x4": 0
+      },
+      "H_QT_r4_dimensional_deficit": {
+        "2x2": 8,
+        "3x3": 72,
+        "4x4": 288
+      }
+    }
+  },
+  "P3": {
+    "spekkens_K1_K2": [
+      4,
+      16
+    ],
+    "spekkens_oct_vs_cube_rays": [
+      6,
+      8
+    ],
+    "cqt_super_K1_K2": [
+      8,
+      64
+    ],
+    "model_count": 13,
+    "matrix_13x7": {
+      "Classical": {
+        "P1_conservation": true,
+        "P2_nrh": true,
+        "P3_ssd": true,
+        "P4_local_tomography": true,
+        "P5_cont_rev_entangling": false,
+        "P6_connected_pure_transitivity": false,
+        "P7_purification": false
+      },
+      "C-QT": {
+        "P1_conservation": true,
+        "P2_nrh": true,
+        "P3_ssd": true,
+        "P4_local_tomography": true,
+        "P5_cont_rev_entangling": true,
+        "P6_connected_pure_transitivity": true,
+        "P7_purification": true
+      },
+      "C-QT_super": {
+        "P1_conservation": true,
+        "P2_nrh": true,
+        "P3_ssd": true,
+        "P4_local_tomography": true,
+        "P5_cont_rev_entangling": true,
+        "P6_connected_pure_transitivity": false,
+        "P7_purification": false
+      },
+      "R-QT": {
+        "P1_conservation": true,
+        "P2_nrh": true,
+        "P3_ssd": true,
+        "P4_local_tomography": false,
+        "P5_cont_rev_entangling": true,
+        "P6_connected_pure_transitivity": true,
+        "P7_purification": true
+      },
+      "H-QT": {
+        "P1_conservation": true,
+        "P2_nrh": true,
+        "P3_ssd": true,
+        "P4_local_tomography": false,
+        "P5_cont_rev_entangling": false,
+        "P6_connected_pure_transitivity": true,
+        "P7_purification": false
+      },
+      "F-QT": {
+        "P1_conservation": true,
+        "P2_nrh": true,
+        "P3_ssd": true,
+        "P4_local_tomography": false,
+        "P5_cont_rev_entangling": true,
+        "P6_connected_pure_transitivity": false,
+        "P7_purification": true
+      },
+      "Spekkens": {
+        "P1_conservation": true,
+        "P2_nrh": false,
+        "P3_ssd": false,
+        "P4_local_tomography": true,
+        "P5_cont_rev_entangling": false,
+        "P6_connected_pure_transitivity": false,
+        "P7_purification": false
+      },
+      "Bloch_rest": {
+        "P1_conservation": true,
+        "P2_nrh": false,
+        "P3_ssd": false,
+        "P4_local_tomography": true,
+        "P5_cont_rev_entangling": false,
+        "P6_connected_pure_transitivity": false,
+        "P7_purification": false
+      },
+      "Pentagon_C5": {
+        "P1_conservation": true,
+        "P2_nrh": true,
+        "P3_ssd": true,
+        "P4_local_tomography": true,
+        "P5_cont_rev_entangling": false,
+        "P6_connected_pure_transitivity": false,
+        "P7_purification": false
+      },
+      "Spin_B4_in_R5": {
+        "P1_conservation": true,
+        "P2_nrh": true,
+        "P3_ssd": true,
+        "P4_local_tomography": false,
+        "P5_cont_rev_entangling": false,
+        "P6_connected_pure_transitivity": true,
+        "P7_purification": false
+      },
+      "Boxworld": {
+        "P1_conservation": true,
+        "P2_nrh": true,
+        "P3_ssd": false,
+        "P4_local_tomography": true,
+        "P5_cont_rev_entangling": false,
+        "P6_connected_pure_transitivity": false,
+        "P7_purification": false
+      },
+      "Bidisk_MinTensor": {
+        "P1_conservation": true,
+        "P2_nrh": true,
+        "P3_ssd": false,
+        "P4_local_tomography": true,
+        "P5_cont_rev_entangling": false,
+        "P6_connected_pure_transitivity": true,
+        "P7_purification": false
+      },
+      "AQ_and_GW1": {
+        "P1_conservation": true,
+        "P2_nrh": false,
+        "P3_ssd": false,
+        "P4_local_tomography": false,
+        "P5_cont_rev_entangling": false,
+        "P6_connected_pure_transitivity": false,
+        "P7_purification": false
+      }
+    },
+    "selection_filters": {
+      "P1_to_P5_allows_CE18": [
+        "C-QT",
+        "C-QT_super"
+      ],
+      "P1_NRH_SSD_Entangling_Purif_no_LT": [
+        "C-QT",
+        "R-QT",
+        "F-QT"
+      ],
+      "P1_NRH_SSD_Entangling_Connected_Purif_no_LT": [
+        "C-QT",
+        "R-QT"
+      ],
+      "P1_to_P6_unique": [
+        "C-QT"
+      ],
+      "P1_to_P5_plus_Purification_unique": [
+        "C-QT"
+      ]
+    }
+  },
+  "P4": {
+    "cross_checked_phase_o_invariants": true,
+    "four_tier_classification_Q0_Q3": {
+      "Q0_qualitative_and_dag_order": [
+        "BFW vs fixed DAG cross-copy collapse (339 vs 0 / 1331)",
+        "m_crit(k) >= k + 2 covering bound",
+        "Causal order emergence from discrete process compositions"
+      ],
+      "Q1_p1_conservation_plus_linear_nrh": [
+        "GW1_marg tripartite NRH obstruction (W = -1/10)",
+        "sim332 collapse (I_3322 <= 0) and GW2_sim442 Farkas collapse (0)",
+        "Spekkens octahedron NRH/SSD refutation (CE19)"
+      ],
+      "Q2_quadratic_psd_and_tsirelson": [
+        "P* outside Q_1 (tr(Z_int G_1(P*)) = -18 < 0)",
+        "Almost-Quantum P_{AQ-IC} gap (L_cert > 0) vs Q_2",
+        "CHSH Tsirelson visibility boundary v_Q^2 = 1/2"
+      ],
+      "Q3_irreducible_complex_qt": [
+        "R-QT vs C-QT all-dims Jordan LT defect (r = 2 uniqueness)",
+        "C-QT_super purification failure (CE18)",
+        "Complex entanglement witnesses & full reconstruction"
+      ]
+    },
+    "experimental_deviation_from_C_QT_claimed": false
+  }
+}

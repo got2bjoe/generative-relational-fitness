@@ -110,21 +110,39 @@ Following Google DeepMind's *Formal Papers* counterexample-driven methodology (a
 - **Corrected Boundary:** Independent additive non-idempotent conservation in $\mathbb{R}_{\ge 0}$ is required for all Phase D/F/G/H NRH obstructions.
 - **Philosophical Consequence:** Confirms Phase H2.3 at the Lean kernel level: quantitative NRH obstructions cannot be derived from possibilistic logic alone.
 
+### CE16 — Weak Monotonicity Fails to Force Quantitative Counting (`P1`)
+- **Original Over-Broad Hypothesis:** A commutative ordered monoid of relational distinctions satisfying weak right-monotonicity (`x ≤ y → x + z ≤ y + z`) excludes idempotent saturation and forces unique complements.
+- **Lean Counterexample (`p1_ce16_weak_monotonicity_admits_idempotent_collapse`, `[propext]`):** `boolQualMonoid` (`Bool`, `false < true`, `||`) satisfies all weak ordered-monoid axioms yet collapses `nsmul (n + 1) true = true` and leaves complements non-unique.
+- **Corrected Theorem (`p1_strict_monotonicity_forces_non_idempotent_accumulation`, `0` axioms):** Strict right-monotonicity (`x < y → x + z < y + z`) forces `a + a ≠ a` and embeds `ℕ ↪ α` strictly monotonically.
+
+### CE17 — Strict Monotonicity + Cancellation Admit Non-Archimedean Orders (`P1`)
+- **Original Over-Broad Hypothesis:** Strict monotonicity together with additive cancellation suffice without Archimedeanity to force homomorphism into `ℝ`.
+- **Lean Counterexample (`p1_ce17_strict_cancellative_admits_non_archimedean`, `[propext]`):** Lexicographic `lexQualMonoid` on `Nat × Nat` is strictly right-monotone and left-cancellative, yet `(0, 1) > (0, 0)` satisfies `nsmul n (0, 1) = (0, n) < (1, 0)` for all `n`.
+- **Philosophical Consequence:** Discrete counting derives constructively from strict consequential composition; continuous `ℝ`-scaling requires independent Archimedeanity.
+
+### CE18 — Block-Superselected `C-QT_super` Satisfies `P1–P5 + SSD` Yet Fails Purification (`P3`)
+- **Original Over-Broad Hypothesis:** `P1 + NRH + SSD + Local Tomography + Continuous Reversible Entangling` uniquely isolate irreducible Complex Quantum Theory without a global purification or connected-transitivity axiom.
+- **Lean Counterexample (`p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd`, `[propext]`):** `C-QT_super = M_2(ℂ)_+ ⊕ M_2(ℂ)_+` passes local tomography (`8 × 8 = 64`) and intra-sector continuous entangling while single-sector pure bipartite states yield zero purifications of mixed `(1, 1)`.
+
+### CE19 — Spekkens' Restricted-Effect Octahedron Fails NRH and SSD (`P3`)
+- **Original Over-Broad Hypothesis:** Local tomography plus discrete reversible CNOT entangling suffice for No-Restriction closure and Strong Self-Duality.
+- **Lean Counterexample (`p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd`, `[propext, Quot.sound]`, zero `Classical.choice`):** Dual `cubeCorner = (1, 1, 1, 1)` satisfies `0 ≤ dot4 ≤ 2` across all `6` octahedron rays while lying strictly outside `cone(octRay)` (`6 ≠ 8` extremal rays), alongside exact CNOT involution mapping product `inSIn` to non-factorizable `inSOut`.
+
 ---
 
 ## 2. Targeted Proof Tightenings
 
 1. **Exact Minimal Overflow Stage (`open_doubling_tight_log2_bound`):** Tightened `K3.1` (`open_doubling_beats_all_finite_r3`, which used `n = M`) by proving `nat_log2_bounds : ∀ M ≥ 1, 2 ^ M.log2 ≤ M ∧ M < 2 ^ (M.log2 + 1)` and deriving collision at the **exact minimal overflow stage `n* = Nat.log2 M`** constructively (`[propext, Quot.sound]`, zero `Classical.choice`).
-2. **Exact Axiom Footprint Audit (`98` explicit `#print axioms` checks, `0` unverified):**
-   - `61` **Pure Constructive (`0` axioms: `[]`)** (`12` M, `10` N, `6` O)
-   - `34` **Intuitionistic Quotient / Arithmetic (`propext`, `Quot.sound` only; zero `Classical.choice`)** (`7` M, `4` N, `5` O)
-   - `3` **`Classical.choice`** (`fiber_factorization_surjective` where choice is mathematically essential; plus internal `decide`/`omega` kernel steps in `exact_minimal_supports_k1_k2` and `ce1_infinite_enabling_no_minimal_support`; **0 in Phases L, M, N, and O**)
+2. **Exact Axiom Footprint Audit (`110` explicit `#print axioms` checks, `0` unverified):**
+   - `64` **Pure Constructive (`0` axioms: `[]`)** (`12` M, `10` N, `6` O, `3` P)
+   - `43` **Intuitionistic Quotient / Arithmetic (`propext`, `Quot.sound` only; zero `Classical.choice`)** (`7` M, `4` N, `5` O, `9` P)
+   - `3` **`Classical.choice`** (`fiber_factorization_surjective` where choice is mathematically essential; plus internal `decide`/`omega` kernel steps in `exact_minimal_supports_k1_k2` and `ce1_infinite_enabling_no_minimal_support`; **0 in Phases L, M, N, O, and P**)
 
 ---
 
 ## 3. Machine-Readable Theorem Dependency Registry & Reverification Triggers
 
-[`lean/dependency_registry.json`](../lean/dependency_registry.json) records every exported `GRF.*` declaration (`355` total declarations, `156` theorems) extracted directly from Lean 4's compiled kernel via `ConstantInfo.getUsedConstantsAsSet` and `Lean.collectAxioms`:
+[`lean/dependency_registry.json`](../lean/dependency_registry.json) records every exported `GRF.*` declaration (`409` total declarations, `186` theorems) extracted directly from Lean 4's compiled kernel via `ConstantInfo.getUsedConstantsAsSet` and `Lean.collectAxioms`:
 
 - **Reverification Trigger CLI:** Editing a foundational definition immediately lists every downstream theorem needing audit:
   ```bash

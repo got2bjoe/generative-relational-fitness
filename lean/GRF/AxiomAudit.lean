@@ -143,3 +143,21 @@ import GRF
 #print axioms GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box
 #print axioms GRF.ExplanatoryNecessity.o3_ce15_boolean_fitness_blind_to_nrh_obstruction
 #print axioms GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises
+
+-- Phase P1: Constitution of Quantitative Structure (CE16–CE17)
+#print axioms GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse
+#print axioms GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation
+#print axioms GRF.QuantitativeConstitution.p1_cancellation_forces_unique_additive_complement
+#print axioms GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation
+#print axioms GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean
+
+-- Phase P2: Constitutive Relationships & All-Dimension Jordan Local Tomography
+#print axioms GRF.PrincipleConstitution.p2_jordan_local_tomography_identity
+#print axioms GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex
+#print axioms GRF.PrincipleConstitution.p2_real_qt_holistic_surplus_all_dims
+#print axioms GRF.PrincipleConstitution.p2_quaternionic_qt_dimensional_deficit_all_dims
+#print axioms GRF.PrincipleConstitution.p2_classical_simplex_local_tomography_all_dims
+
+-- Phase P3: Adversarial Physical Reconstruction (CE18–CE19)
+#print axioms GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd
+#print axioms GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd

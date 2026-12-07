@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 355,
-  "total_kernel_theorems": 156,
+  "total_kernel_declarations": 409,
+  "total_kernel_theorems": 186,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -137,6 +137,42 @@
       "corrected_theorem": "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
       "missing_assumption": "Non-idempotent additive conservation in R_>=0 beyond idempotent Boolean (||/&&) compatibility.",
       "philosophical_consequence": "Proves Ghostworld and Almost-Quantum NRH obstructions rely fundamentally on probabilistic conservation rather than qualitative logic alone."
+    },
+    {
+      "id": "CE16",
+      "phase_ref": "P1 (weak monotonicity forces quantitative conservation)",
+      "original_statement": "A qualitative ordered monoid of relational distinctions satisfying weak right-monotonicity (x <= y -> x + z <= y + z) automatically excludes idempotent collapse and forces unique complements.",
+      "counterexample_theorem": "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+      "corrected_theorem": "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+      "missing_assumption": "Strict right-monotonicity (x < y -> x + z < y + z) or cancellation (a + x = a + y -> x = y).",
+      "philosophical_consequence": "Distinguishability plus weak monotone aggregation admits Boolean saturation; deriving non-idempotent quantitative counting requires strict consequential difference under composition."
+    },
+    {
+      "id": "CE17",
+      "phase_ref": "P1 (strict monotonicity + cancellation force real-valued embedding)",
+      "original_statement": "Strict monotonicity and additive cancellation in an ordered monoid suffice without further assumptions to force real-valued quantitative representation.",
+      "counterexample_theorem": "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+      "corrected_theorem": "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+      "missing_assumption": "Archimedean comparability (Holder-Aczel condition ruling out infinitesimals bounded below another scale).",
+      "philosophical_consequence": "Strict additive conservation derives an injective counting scale (N -> alpha) constructively, while embedding into the reals R requires independent Archimedean comparability."
+    },
+    {
+      "id": "CE18",
+      "phase_ref": "P3 (PO3 + PO4 + PO5 + SSD uniquely select irreducible C-QT)",
+      "original_statement": "Satisfying compositional NRH (PO3/RCA-1), reversible entangling (PO4/RCA-2), local tomography (PO5/RCA-4), and Strong Self-Duality (RCA-3) uniquely selects irreducible Complex Quantum Theory without a global pure-state or purification postulate.",
+      "counterexample_theorem": "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd",
+      "corrected_theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+      "missing_assumption": "Sector-irreducibility / connected pure-state transitivity (RCA-5) or global Purification (CDP).",
+      "philosophical_consequence": "Block-superselected C-QT_super = M_2(C)_+ (+) M_2(C)_+ satisfies quantitative conservation, NRH, SSD, local tomography, and reversible entangling while failing cross-sector purification."
+    },
+    {
+      "id": "CE19",
+      "phase_ref": "P3 (local tomography + discrete CNOT suffice for NRH and SSD)",
+      "original_statement": "Local tomography combined with a discrete reversible entangling gate preserving epistemic states guarantees No-Restriction closure and Strong Self-Duality.",
+      "counterexample_theorem": "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd",
+      "corrected_theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+      "missing_assumption": "Operational No-Restriction Hypothesis (NRH: E = C_st*) and continuous connected symmetric cones.",
+      "philosophical_consequence": "Spekkens' restricted-effect octahedron model is locally tomographic with reversible CNOT entangling, yet violates NRH via dual cube corners and fails SSD (6 != 8 rays)."
     }
   ],
   "unproved_or_external_items": [
@@ -166,6 +202,484 @@
     }
   ],
   "nodes": [
+    {
+      "name": "GRF.AdversarialReconstruction.BipartiteSuperWeights",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.mk.inj",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.mk.injEq",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w00",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w01",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w10",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w11",
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA",
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.mk.inj",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.mk.injEq",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w00",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w01",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w10",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w11",
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA",
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.BipartiteSuperWeights.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.BipartiteSuperWeights.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.BipartiteSuperWeights.w00",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA",
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA",
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.BipartiteSuperWeights.w01",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA",
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA",
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.BipartiteSuperWeights.w10",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA",
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA",
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.BipartiteSuperWeights.w11",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA",
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA",
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.IsSingleSectorPure",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w00",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w01",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w10",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w11"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w00",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w01",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w10",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w11"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.cubeCorner",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.dot4",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.farkasEll",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.inSIn",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.inSOut",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.margA",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w00",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w01",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w10",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w11"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w00",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w01",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w10",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w11"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.octCombo",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AdversarialReconstruction.octRay"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [
+        "GRF.AdversarialReconstruction.octRay"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.octRay",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.octCombo",
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.octCombo",
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w00",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w01",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w10",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w11",
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w00",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w01",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w10",
+        "GRF.AdversarialReconstruction.BipartiteSuperWeights.w11",
+        "GRF.AdversarialReconstruction.IsSingleSectorPure",
+        "GRF.AdversarialReconstruction.margA"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AdversarialReconstruction.cubeCorner",
+        "GRF.AdversarialReconstruction.dot4",
+        "GRF.AdversarialReconstruction.farkasEll",
+        "GRF.AdversarialReconstruction.inSIn",
+        "GRF.AdversarialReconstruction.inSOut",
+        "GRF.AdversarialReconstruction.octCombo",
+        "GRF.AdversarialReconstruction.octRay",
+        "GRF.AdversarialReconstruction.spekkensCnot"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [
+        "GRF.AdversarialReconstruction.cubeCorner",
+        "GRF.AdversarialReconstruction.dot4",
+        "GRF.AdversarialReconstruction.farkasEll",
+        "GRF.AdversarialReconstruction.inSIn",
+        "GRF.AdversarialReconstruction.inSOut",
+        "GRF.AdversarialReconstruction.octCombo",
+        "GRF.AdversarialReconstruction.octRay",
+        "GRF.AdversarialReconstruction.spekkensCnot"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.AdversarialReconstruction.spekkensCnot",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AdversarialReconstruction",
+      "module_sha256": "5ade2ab706f39b615c44964084a36d2480b015d1b71a75c04a90cd71197d6400",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ]
+    },
     {
       "name": "GRF.BellAndGhostworldAudit.Vec3",
       "decl_kind": "structure_or_inductive",
@@ -7778,6 +8292,1068 @@
         "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
         "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
         "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ]
+    },
+    {
+      "name": "GRF.PrincipleConstitution.p2_classical_simplex_local_tomography_all_dims",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+        "GRF.PrincipleConstitution.twoJordanDim"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PrincipleConstitution",
+      "module_sha256": "12af9e6396e5ad3da5cd38eaf3efadf4d069a3fe8f98ceff9733c1a9c71d7c00",
+      "transitive_grf_deps": [
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+        "GRF.PrincipleConstitution.twoJordanDim"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PrincipleConstitution.twoJordanDim"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PrincipleConstitution",
+      "module_sha256": "12af9e6396e5ad3da5cd38eaf3efadf4d069a3fe8f98ceff9733c1a9c71d7c00",
+      "transitive_grf_deps": [
+        "GRF.PrincipleConstitution.twoJordanDim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PrincipleConstitution.p2_classical_simplex_local_tomography_all_dims",
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+        "GRF.PrincipleConstitution.p2_quaternionic_qt_dimensional_deficit_all_dims",
+        "GRF.PrincipleConstitution.p2_real_qt_holistic_surplus_all_dims"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PrincipleConstitution.p2_classical_simplex_local_tomography_all_dims",
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+        "GRF.PrincipleConstitution.p2_quaternionic_qt_dimensional_deficit_all_dims",
+        "GRF.PrincipleConstitution.p2_real_qt_holistic_surplus_all_dims"
+      ]
+    },
+    {
+      "name": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+        "GRF.PrincipleConstitution.twoJordanDim"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PrincipleConstitution",
+      "module_sha256": "12af9e6396e5ad3da5cd38eaf3efadf4d069a3fe8f98ceff9733c1a9c71d7c00",
+      "transitive_grf_deps": [
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+        "GRF.PrincipleConstitution.twoJordanDim"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PrincipleConstitution.p2_quaternionic_qt_dimensional_deficit_all_dims",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+        "GRF.PrincipleConstitution.twoJordanDim"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PrincipleConstitution",
+      "module_sha256": "12af9e6396e5ad3da5cd38eaf3efadf4d069a3fe8f98ceff9733c1a9c71d7c00",
+      "transitive_grf_deps": [
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+        "GRF.PrincipleConstitution.twoJordanDim"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PrincipleConstitution.p2_real_qt_holistic_surplus_all_dims",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+        "GRF.PrincipleConstitution.twoJordanDim"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PrincipleConstitution",
+      "module_sha256": "12af9e6396e5ad3da5cd38eaf3efadf4d069a3fe8f98ceff9733c1a9c71d7c00",
+      "transitive_grf_deps": [
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+        "GRF.PrincipleConstitution.twoJordanDim"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PrincipleConstitution.twoJordanDim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PrincipleConstitution",
+      "module_sha256": "12af9e6396e5ad3da5cd38eaf3efadf4d069a3fe8f98ceff9733c1a9c71d7c00",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PrincipleConstitution.p2_classical_simplex_local_tomography_all_dims",
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+        "GRF.PrincipleConstitution.p2_quaternionic_qt_dimensional_deficit_all_dims",
+        "GRF.PrincipleConstitution.p2_real_qt_holistic_surplus_all_dims"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PrincipleConstitution.p2_classical_simplex_local_tomography_all_dims",
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+        "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+        "GRF.PrincipleConstitution.p2_quaternionic_qt_dimensional_deficit_all_dims",
+        "GRF.PrincipleConstitution.p2_real_qt_holistic_surplus_all_dims"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_assoc",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_comm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_le_add_right",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_antisymm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_refl",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_trans",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.mk.inj",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.mk.injEq",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_le",
+        "GRF.QuantitativeConstitution.boolQualMonoid",
+        "GRF.QuantitativeConstitution.lexQualMonoid",
+        "GRF.QuantitativeConstitution.nsmul",
+        "GRF.QuantitativeConstitution.p1_cancellation_forces_unique_additive_complement",
+        "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_lt_irrefl",
+        "GRF.QuantitativeConstitution.qual_lt_trans",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_assoc",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_comm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_le_add_right",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_antisymm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_refl",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_trans",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.mk.inj",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.mk.injEq",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_le",
+        "GRF.QuantitativeConstitution.boolQualMonoid",
+        "GRF.QuantitativeConstitution.lexQualMonoid",
+        "GRF.QuantitativeConstitution.lex_nsmul_eq",
+        "GRF.QuantitativeConstitution.nsmul",
+        "GRF.QuantitativeConstitution.p1_cancellation_forces_unique_additive_complement",
+        "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+        "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_lt_irrefl",
+        "GRF.QuantitativeConstitution.qual_lt_trans",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_assoc",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_comm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_le_add_right",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+        "GRF.QuantitativeConstitution.lex_nsmul_eq",
+        "GRF.QuantitativeConstitution.nsmul",
+        "GRF.QuantitativeConstitution.p1_cancellation_forces_unique_additive_complement",
+        "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+        "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_assoc",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_comm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_le_add_right",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+        "GRF.QuantitativeConstitution.lex_nsmul_eq",
+        "GRF.QuantitativeConstitution.nsmul",
+        "GRF.QuantitativeConstitution.p1_cancellation_forces_unique_additive_complement",
+        "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+        "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.add_assoc",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.add_comm",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.add_le_add_right",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_le_add_right",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_antisymm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_refl",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_trans",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_le",
+        "GRF.QuantitativeConstitution.qual_lt_irrefl",
+        "GRF.QuantitativeConstitution.qual_lt_trans"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_le_add_right",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_antisymm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_refl",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_trans",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_le",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_lt_irrefl",
+        "GRF.QuantitativeConstitution.qual_lt_trans",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.le_antisymm",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.le_refl",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.le_trans",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.qual_lt_trans"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_lt_trans",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le",
+        "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_lt_irrefl",
+        "GRF.QuantitativeConstitution.qual_lt_trans",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le",
+        "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_lt_irrefl",
+        "GRF.QuantitativeConstitution.qual_lt_trans",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.qual_lt_irrefl",
+        "GRF.QuantitativeConstitution.qual_lt_trans"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_lt_irrefl",
+        "GRF.QuantitativeConstitution.qual_lt_trans",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_le",
+        "GRF.QuantitativeConstitution.nsmul",
+        "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_le",
+        "GRF.QuantitativeConstitution.lex_nsmul_eq",
+        "GRF.QuantitativeConstitution.nsmul",
+        "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+        "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.QualOrdMonoid.zero_le",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.boolQualMonoid",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.lexQualMonoid",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.lex_nsmul_eq",
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.lex_nsmul_eq",
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.lex_nsmul_eq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.lexQualMonoid",
+        "GRF.QuantitativeConstitution.nsmul"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.lexQualMonoid",
+        "GRF.QuantitativeConstitution.nsmul"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.nsmul",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.lex_nsmul_eq",
+        "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.lex_nsmul_eq",
+        "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+        "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.p1_cancellation_forces_unique_additive_complement",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.boolQualMonoid",
+        "GRF.QuantitativeConstitution.nsmul"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.boolQualMonoid",
+        "GRF.QuantitativeConstitution.nsmul"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.lexQualMonoid",
+        "GRF.QuantitativeConstitution.lex_nsmul_eq",
+        "GRF.QuantitativeConstitution.nsmul"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.lexQualMonoid",
+        "GRF.QuantitativeConstitution.lex_nsmul_eq",
+        "GRF.QuantitativeConstitution.nsmul"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_comm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_comm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+        "GRF.QuantitativeConstitution.nsmul",
+        "GRF.QuantitativeConstitution.qual_lt_irrefl",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_comm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_trans",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+        "GRF.QuantitativeConstitution.nsmul",
+        "GRF.QuantitativeConstitution.qual_lt_irrefl",
+        "GRF.QuantitativeConstitution.qual_lt_trans",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.qual_lt_irrefl",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.qual_lt_trans",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_trans",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_trans",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.qual_nsmul_lt_succ",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_comm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+        "GRF.QuantitativeConstitution.nsmul"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_comm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+        "GRF.QuantitativeConstitution.nsmul"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "GRF.QuantitativeConstitution.qual_nsmul_strict_mono"
+      ]
+    },
+    {
+      "name": "GRF.QuantitativeConstitution.qual_nsmul_strict_mono",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.nsmul",
+        "GRF.QuantitativeConstitution.qual_lt_trans",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.QuantitativeConstitution",
+      "module_sha256": "990f8664b58044120f3c4145baa0dd73ae540700f70b34e18e8e08d7243d7ad9",
+      "transitive_grf_deps": [
+        "GRF.QuantitativeConstitution.QualOrdMonoid",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.add_comm",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.le_trans",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.lt_iff_le_not_le",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero",
+        "GRF.QuantitativeConstitution.QualOrdMonoid.zero_add",
+        "GRF.QuantitativeConstitution.nsmul",
+        "GRF.QuantitativeConstitution.qual_lt_trans",
+        "GRF.QuantitativeConstitution.qual_nsmul_lt_succ"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation"
       ]
     },
     {

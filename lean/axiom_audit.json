@@ -8,8 +8,9 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 21,
+  "files_checked": 24,
   "files": [
+    "GRF/AdversarialReconstruction.lean",
     "GRF/AxiomAudit.lean",
     "GRF/BellAndGhostworldAudit.lean",
     "GRF/CompositionalExtension.lean",
@@ -27,15 +28,17 @@
     "GRF/OpenHierarchyAndLimits.lean",
     "GRF/OrganizationOfOrganization.lean",
     "GRF/PhysicalDiscrimination.lean",
+    "GRF/PrincipleConstitution.lean",
+    "GRF/QuantitativeConstitution.lean",
     "GRF/RedundantSupports.lean",
     "GRF/RelationalNonseparability.lean",
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 98,
+  "theorem_count": 110,
   "category_counts": {
-    "pure_constructive_0_axioms": 61,
-    "intuitionistic_quotient_no_choice": 34,
+    "pure_constructive_0_axioms": 64,
+    "intuitionistic_quotient_no_choice": 43,
     "classical_choice": 3
   },
   "theorems": [
@@ -622,6 +625,90 @@
       "theorem": "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
       "axioms": [
         "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.QuantitativeConstitution.p1_ce16_weak_monotonicity_admits_idempotent_collapse",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.QuantitativeConstitution.p1_idempotent_blocks_cancellation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.QuantitativeConstitution.p1_cancellation_forces_unique_additive_complement",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.QuantitativeConstitution.p1_ce17_strict_cancellative_admits_non_archimedean",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_identity",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PrincipleConstitution.p2_real_qt_holistic_surplus_all_dims",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PrincipleConstitution.p2_quaternionic_qt_dimensional_deficit_all_dims",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PrincipleConstitution.p2_classical_simplex_local_tomography_all_dims",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd",
+      "axioms": [
+        "propext",
+        "Quot.sound"
       ],
       "category": "intuitionistic_quotient_no_choice"
     }

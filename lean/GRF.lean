@@ -23,3 +23,6 @@ import GRF.ExplanatoryPowerLimits
 import GRF.CompositionalExtension
 import GRF.PhysicalDiscrimination
 import GRF.ExplanatoryNecessity
+import GRF.QuantitativeConstitution
+import GRF.PrincipleConstitution
+import GRF.AdversarialReconstruction

@@ -55,6 +55,7 @@ jobs:
           python experiments/phase_l_informational_organization.py
           python experiments/verify_phase_l_certificates.py
           python experiments/phase_o_compositional_extension.py
+          python experiments/phase_p_constitution_audit.py
 
   verify-lean4-proofs:
     runs-on: ubuntu-latest
@@ -124,6 +125,7 @@ jobs:
           python experiments/phase_l_informational_organization.py
           python experiments/verify_phase_l_certificates.py
           python experiments/phase_o_compositional_extension.py
+          python experiments/phase_p_constitution_audit.py
 
   verify-legacy-phases-a-to-d:
     runs-on: macos-latest
