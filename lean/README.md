@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`578` declarations, `246` theorems, `CE1–CE34` refuted-claim records, and isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`647` declarations, `274` theorems, `CE1–CE40` refuted-claim records, and isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -63,8 +63,12 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/DissipativeCatalysis.lean`](GRF/DissipativeCatalysis.lean) | Phase U1 & U4: Acyclic dissipative collapse (`0` axioms), `IsActiveOrg ↔ ViableKernel` (`0` axioms), `CE31` co-catalysis vs. poisoning (`0` axioms), & unified `ReactionPool ↔ MultiAgentInterface` isomorphism (`0` axioms) |
 | [`GRF/TransformativeRenewal.lean`](GRF/TransformativeRenewal.lean) | Phase U2: `CE32` turnover renewal (`0` cycles, `0` bounded static kernels, `FullBisim` preserved), productive dissonance (`{0} → {1,2}`), & 4-way persistence separation (`0` `Classical.choice`) |
 | [`GRF/EndogenousBoundaries.lean`](GRF/EndogenousBoundaries.lean) | Phase U3: Endogenous backward dependency closure (`InDepClosure`, `0` axioms), `CE33` asymmetric extraction detection (`0` axioms), & `CE34` insulated bystander horizon limit (`['propext']`) |
+| [`GRF/CompetingEpistemologies.lean`](GRF/CompetingEpistemologies.lean) | Phase T2 *(post-U)*: `CE35` state-transition concurrency flattening (`0` axioms), `CE36` `ExclusionWorld` heredity barrier (`0` axioms), & non-associative state-free `ProcessWorld` (`0` `Classical.choice`) |
+| [`GRF/GrammarAndReification.lean`](GRF/GrammarAndReification.lean) | Phase T1, T3 & T4 *(post-U)*: `CE37` binary signature reification (`0/8` on `Fin 3`), Phase U dissipation/clock archaeology, & heredity transport criterion (`0` `Classical.choice`) |
+| [`GRF/SecondOrderSelfAudit.lean`](GRF/SecondOrderSelfAudit.lean) | Phase T5 *(post-U)*: `CE38` residual `Nonempty X`/`=` limits (`0` axioms), `ContrastField` World E (`fieldE`), & verification-vs-epistemology boundary (`0` axioms) |
+| [`GRF/CrossCulturalEpistemologies.lean`](GRF/CrossCulturalEpistemologies.lean) | Phase T6–T7 *(post-U)*: `CE39` proximate–obviative invariance & `IntervalField` propensity (`0` axioms), instrumental-vs-ontological proof (`0` axioms), & `CE40` deictic focus-shift holonomy (`0/8` global assignments, `0` axioms) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `154` audited theorems (`97` `0`-axiom, `54` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `167` audited theorems (`104` `0`-axiom, `60` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

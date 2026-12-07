@@ -8,17 +8,19 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 36,
+  "files_checked": 40,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AxiomAudit.lean",
     "GRF/BellAndGhostworldAudit.lean",
+    "GRF/CompetingEpistemologies.lean",
     "GRF/CompositionalExtension.lean",
     "GRF/CompositionalViability.lean",
     "GRF/ConstitutiveDependence.lean",
     "GRF/ConstitutiveDifferentiation.lean",
     "GRF/ConstitutivePriority.lean",
     "GRF/CounterexampleAudit.lean",
+    "GRF/CrossCulturalEpistemologies.lean",
     "GRF/DependencyExport.lean",
     "GRF/DissipativeCatalysis.lean",
     "GRF/DistillationAndSymmetry.lean",
@@ -32,6 +34,7 @@
     "GRF/Foundations.lean",
     "GRF/GRFWorldCore.lean",
     "GRF/GRFWorldDynamics.lean",
+    "GRF/GrammarAndReification.lean",
     "GRF/InformationalOrganization.lean",
     "GRF/OpenHierarchyAndLimits.lean",
     "GRF/OperationalQuotientSensitivity.lean",
@@ -42,15 +45,16 @@
     "GRF/RedundantSupports.lean",
     "GRF/RelationalNonseparability.lean",
     "GRF/SecondOrderConstitution.lean",
+    "GRF/SecondOrderSelfAudit.lean",
     "GRF/StructuralViabilityTheory.lean",
     "GRF/TransformativeRenewal.lean",
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 154,
+  "theorem_count": 167,
   "category_counts": {
-    "pure_constructive_0_axioms": 97,
-    "intuitionistic_quotient_no_choice": 54,
+    "pure_constructive_0_axioms": 104,
+    "intuitionistic_quotient_no_choice": 60,
     "classical_choice": 3
   },
   "theorems": [
@@ -973,6 +977,88 @@
         "propext"
       ],
       "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.GrammarAndReification.t4_ce37_svo_signature_forces_auxiliary_reification",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.GrammarAndReification.t3_re_description_vs_genuine_expansion_criterion",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.SecondOrderSelfAudit.t5_non_exhaustiveness_fifth_world_witness",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CrossCulturalEpistemologies.t6_instrumental_primitives_vs_ontological_commitment",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CrossCulturalEpistemologies.t7_ce40_deictic_focus_holonomy_obstruction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
     }
   ]
 }

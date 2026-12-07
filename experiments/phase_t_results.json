@@ -1,0 +1,296 @@
+{
+  "phase": "T",
+  "chronology_note": "Executed chronologically post-Phase U to fill S->U slot and audit Phases A\u2013S + U.",
+  "T1": {
+    "epistemic_category": "ontological_and_epistemological_archaeology",
+    "total_domain_modules_audited": 37,
+    "primitive_prevalence_counts": {
+      "state_transition_GRFSpace": 17,
+      "typed_carrier_Type_or_indexed": 36,
+      "indexed_finite_carrier_Fin_Nat": 36,
+      "clock_or_step_counter": 13,
+      "dissipation_or_scarcity": 3,
+      "quotient_or_bisimulation": 11,
+      "exclusion_or_closure": 6,
+      "objectless_composition": 3,
+      "quantitative_int_or_rat": 8,
+      "context_indexed_contrast": 3
+    },
+    "phase_u_inherited_assumptions_profile": {
+      "DissipativeCatalysis.lean": {
+        "state_transition_GRFSpace": true,
+        "typed_carrier_Type_or_indexed": true,
+        "indexed_finite_carrier_Fin_Nat": true,
+        "clock_or_step_counter": false,
+        "dissipation_or_scarcity": true,
+        "quotient_or_bisimulation": false,
+        "exclusion_or_closure": false,
+        "objectless_composition": false,
+        "quantitative_int_or_rat": false,
+        "context_indexed_contrast": false
+      },
+      "TransformativeRenewal.lean": {
+        "state_transition_GRFSpace": true,
+        "typed_carrier_Type_or_indexed": true,
+        "indexed_finite_carrier_Fin_Nat": true,
+        "clock_or_step_counter": true,
+        "dissipation_or_scarcity": false,
+        "quotient_or_bisimulation": true,
+        "exclusion_or_closure": false,
+        "objectless_composition": false,
+        "quantitative_int_or_rat": false,
+        "context_indexed_contrast": false
+      },
+      "EndogenousBoundaries.lean": {
+        "state_transition_GRFSpace": false,
+        "typed_carrier_Type_or_indexed": true,
+        "indexed_finite_carrier_Fin_Nat": true,
+        "clock_or_step_counter": false,
+        "dissipation_or_scarcity": true,
+        "quotient_or_bisimulation": false,
+        "exclusion_or_closure": true,
+        "objectless_composition": false,
+        "quantitative_int_or_rat": false,
+        "context_indexed_contrast": false
+      }
+    },
+    "residual_universals": [
+      "Nonempty typed carrier (`R : Type`, `W : Type`, `E : Type`, `D : Type`, `P : Type`)",
+      "Built-in identity/inequality (`=` / `\u2260`)",
+      "Explicit distinction predicates separating admissible from inadmissible configurations"
+    ]
+  },
+  "T2": {
+    "epistemic_category": "comparative_expressibility_matrix",
+    "worlds_evaluated": [
+      "World_A_StateTransition_GRFSpace",
+      "World_B_Occurrence_EventWorld",
+      "World_C_ExclusionFirst_ExclusionWorld",
+      "World_D_ProcessOnly_ProcessWorld",
+      "World_E_ContextIndexed_ContrastField"
+    ],
+    "non_exhaustive_disclaimer": true,
+    "matrix": {
+      "World_A_StateTransition_GRFSpace": {
+        "true_concurrency_vs_conflict_diamond": false,
+        "borromean_3way_exclusion": false,
+        "non_hereditary_catalytic_synergy": true,
+        "zero_cycle_turnover_role_persistence": true,
+        "non_associative_partial_composition": false,
+        "context_flipping_non_transitive_contrast": false
+      },
+      "World_B_Occurrence_EventWorld": {
+        "true_concurrency_vs_conflict_diamond": true,
+        "borromean_3way_exclusion": false,
+        "non_hereditary_catalytic_synergy": true,
+        "zero_cycle_turnover_role_persistence": true,
+        "non_associative_partial_composition": false,
+        "context_flipping_non_transitive_contrast": false
+      },
+      "World_C_ExclusionFirst_ExclusionWorld": {
+        "true_concurrency_vs_conflict_diamond": false,
+        "borromean_3way_exclusion": false,
+        "non_hereditary_catalytic_synergy": false,
+        "zero_cycle_turnover_role_persistence": false,
+        "non_associative_partial_composition": false,
+        "context_flipping_non_transitive_contrast": false
+      },
+      "World_D_ProcessOnly_ProcessWorld": {
+        "true_concurrency_vs_conflict_diamond": false,
+        "borromean_3way_exclusion": false,
+        "non_hereditary_catalytic_synergy": true,
+        "zero_cycle_turnover_role_persistence": true,
+        "non_associative_partial_composition": true,
+        "context_flipping_non_transitive_contrast": false
+      },
+      "World_E_ContextIndexed_ContrastField": {
+        "true_concurrency_vs_conflict_diamond": false,
+        "borromean_3way_exclusion": false,
+        "non_hereditary_catalytic_synergy": false,
+        "zero_cycle_turnover_role_persistence": false,
+        "non_associative_partial_composition": false,
+        "context_flipping_non_transitive_contrast": true
+      }
+    },
+    "native_phenomena_scores_out_of_6": {
+      "World_A_StateTransition_GRFSpace": 2,
+      "World_B_Occurrence_EventWorld": 3,
+      "World_C_ExclusionFirst_ExclusionWorld": 0,
+      "World_D_ProcessOnly_ProcessWorld": 3,
+      "World_E_ContextIndexed_ContrastField": 1
+    },
+    "universal_blind_spot_verified": true
+  },
+  "T3": {
+    "epistemic_category": "kernel_paired_exhaustive_certificate",
+    "binary_graphs_enumerated_on_Fin3": 8,
+    "borromean_3way_exact_matches": 0,
+    "synergy_3way_exact_matches": 0,
+    "auxiliary_node_reification_cost": 1
+  },
+  "T4_framing": {
+    "epistemic_category": "comparative_reasoning_experiment",
+    "note": "Measures representational complexity and blind spots rather than proving ontological priority.",
+    "six_role_benchmark": {
+      "World_A_NounVerb_States": {
+        "primitive_carriers": 64,
+        "forced_interleaving_traces_on_concurrent_pairs": 4,
+        "captures_synergy": true
+      },
+      "World_B_OccurrenceOnly": {
+        "primitive_carriers": 6,
+        "concurrency_state_explosion": 0,
+        "requires_infinite_unfolding_for_cycles": true
+      },
+      "World_C_ExclusionOnly": {
+        "primitive_carriers": 6,
+        "drops_non_hereditary_synergy": true,
+        "captures_borromean_3way_with_binary_pairs": false
+      },
+      "World_D_ProcessOnly": {
+        "primitive_carriers": 6,
+        "state_nouns_required": 0,
+        "exposes_associativity_as_optional": true
+      }
+    }
+  },
+  "T5_phase_u_ablation": {
+    "epistemic_category": "phase_u_assumption_ablation_audit",
+    "n": 8,
+    "trials_per_point": 250,
+    "ablations": {
+      "full_phase_u_scarcity": {
+        "p=0.50": 0.076,
+        "p=0.90": 0.016
+      },
+      "ablate_inhibition_only": {
+        "p=0.50": 0.956,
+        "p=0.90": 1.0
+      },
+      "ablate_quorum_to_1": {
+        "p=0.50": 0.984,
+        "p=0.90": 0.848
+      },
+      "ablate_dissipation_decay": {
+        "p=0.50": 1.0,
+        "p=0.90": 1.0
+      }
+    }
+  },
+  "T6_linguistic_epistemology": {
+    "epistemic_category": "comparative_linguistic_and_cross_cultural_epistemology",
+    "english_scientific_archaeology": [
+      {
+        "habit": "Nominalization of activities into static count-nouns",
+        "english_examples": [
+          "state",
+          "configuration",
+          "information",
+          "fitness"
+        ],
+        "structural_effect_in_grf": "Turns ongoing relational participation into entity-like snapshots W before transitions.",
+        "lean_audit_ref": "CE35 (World A diamond flattening)"
+      },
+      {
+        "habit": "Mandatory Subject-Verb-Object pairwise arity",
+        "english_examples": [
+          "X acts on Y",
+          "A inhibits B",
+          "node u relates to v"
+        ],
+        "structural_effect_in_grf": "Cannot state irreducible 3-way synergy/exclusion natively without +1 reified helper node.",
+        "lean_audit_ref": "CE37 (0/8 binary graphs match borromeanTri/synergyTri)"
+      },
+      {
+        "habit": "Obligatory finite verb tense (past/present/future sequencing)",
+        "english_examples": [
+          "before",
+          "next step",
+          "after becoming"
+        ],
+        "structural_effect_in_grf": "Conflates atemporal dependency order with temporal clock steps (n -> n + 1).",
+        "lean_audit_ref": "T1.1 (atemporal Lt suffices for cycle-free turnover)"
+      },
+      {
+        "habit": "Global fixed coordinate indexing (entity IDs)",
+        "english_examples": [
+          "node 0, node 1, node 2",
+          "first eligible pair"
+        ],
+        "structural_effect_in_grf": "Breaks invariance under isomorphic relabelings unless eliminated by intrinsic probes.",
+        "lean_audit_ref": "CE28 & CE39 (lex_probe fails vs. obviative focus invariant)"
+      },
+      {
+        "habit": "Atomistic agent-before-relation defaults",
+        "english_examples": [
+          "standalone constituent",
+          "individual utility",
+          "isolated actor"
+        ],
+        "structural_effect_in_grf": "Masks mutually co-constituted survival (synergySys) and insulated harm boundaries.",
+        "lean_audit_ref": "CE31, CE34, T6.1 (noStandaloneSelf + mutuallyConditioned)"
+      }
+    ],
+    "alternative_grammars_preserving_untranslated_terms": [
+      {
+        "tradition_or_grammar": "Algonquian verb-centered / proximate-obviative indexing",
+        "untranslated_concepts": [
+          "wiikwegamaa",
+          "proximate/obviative"
+        ],
+        "structural_insight": "Participants are framed as ongoing relational events indexed by discourse focus rather than arbitrary global IDs.",
+        "verified_36_relabeling_invariant_profile": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "tradition_or_grammar": "Buddhist relational conditioning (Madhyamaka / Abhidharma structural logic)",
+        "untranslated_concepts": [
+          "pratityasamutpada",
+          "svabhava"
+        ],
+        "structural_insight": "Co-arising without standalone self-nature (`noStandaloneSelf`) separates formal typed labels from substance reification.",
+        "lean_ref": "t6_instrumental_primitives_vs_ontological_commitment"
+      },
+      {
+        "tradition_or_grammar": "East Asian configurational & interval philosophy",
+        "untranslated_concepts": [
+          "shi (\u52e2)",
+          "ganying (\u611f\u61c9)",
+          "ma (\u9593)",
+          "ba (\u5834)"
+        ],
+        "structural_insight": "Situational propensity belongs to the active interval-field (`intervalSysA` vs `intervalSysB`), invisible to unary node traits.",
+        "lean_ref": "CE39 (t6_ce39_obviative_invariance_and_interval_propensity)"
+      },
+      {
+        "tradition_or_grammar": "Relational personhood / reciprocal ecological epistemologies",
+        "untranslated_concepts": [
+          "ubuntu",
+          "ayni"
+        ],
+        "structural_insight": "Constitutive interdependence (`synergySys`, `InDepClosure` mutualism) precedes isolated atomistic preferences.",
+        "lean_ref": "CE31, CE33, U3"
+      }
+    ],
+    "obviative_36_relabeling_single_profile": true,
+    "interval_propensity_separated_over_identical_Fin3": true,
+    "non_svabhava_co_conditioning_verified": true
+  },
+  "T7_focus_holonomy": {
+    "epistemic_category": "kernel_paired_discovery_and_methodology_transformation",
+    "global_assignments_enumerated": 8,
+    "global_assignments_satisfying_mobius_focus": 0,
+    "local_involution_verified_all_9_pairs": true,
+    "holonomy_flip_verified": true,
+    "five_step_epistemological_interruption_protocol": [
+      "1. Pre-Formal Grammar Audit: identify nominalization, SVO arity, tense, global IDs, and atomism before defining primitives.",
+      "2. Multi-Epistemology Dual Construction: test every new GRF hypothesis across >= 2 incompatible starting points (e.g. states vs. events/intervals/focus-transport).",
+      "3. Instrumental-vs-Ontological Tagging: distinguish formal mathematical instruments from claimed ontological invariants.",
+      "4. Non-Translation Integrity Check: preserve cross-cultural and indigenous conceptual distinctions without flattening into English substance-nouns.",
+      "5. Holonomy & Boundary Stress Test: probe for global-assignment obstructions (CE37, CE40) and insulated-horizon limits (CE34)."
+    ]
+  }
+}

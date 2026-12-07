@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 578,
-  "total_kernel_theorems": 246,
+  "total_kernel_declarations": 647,
+  "total_kernel_theorems": 274,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -308,6 +308,60 @@
       "corrected_theorem": "GRF.EndogenousBoundaries.u3_endogenous_closure_detects_self_undermining_parasite",
       "missing_assumption": "Coupled dependency path connecting the harmed party into the actor's enabling loop.",
       "philosophical_consequence": "Establishes the permanent formal boundary between structural self-undermining (catchable endogenously) and harm to insulated external bystanders (requiring situated evaluative discernment)."
+    },
+    {
+      "id": "CE35",
+      "phase_ref": "T2 (state-transition diamond captures true concurrency vs. conflict)",
+      "original_statement": "Sequential state-transition interleaving (GRFSpace W P W) captures all operational distinctions between concurrent event co-occurrence and mutual exclusion.",
+      "counterexample_theorem": "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+      "corrected_theorem": "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+      "missing_assumption": "Explicit concurrency / independence or mutual-exclusion relation over occurrences (EventWorld), rather than sequential trace interleaving.",
+      "philosophical_consequence": "Noun-verb state-transition formalisms flatten independent co-occurrence and racing conflict onto identical interleaving diamonds."
+    },
+    {
+      "id": "CE36",
+      "phase_ref": "T2 (binary exclusion-first worlds capture co-catalytic synergy)",
+      "original_statement": "Any survivability predicate over active role selections can be represented by a binary ExclusionWorld (pairwise forbidden co-articulations).",
+      "counterexample_theorem": "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+      "corrected_theorem": "GRF.GrammarAndReification.t3_re_description_vs_genuine_expansion_criterion",
+      "missing_assumption": "Non-hereditary enabling prerequisites (synergySys) rather than downward-closed binary exclusion alone.",
+      "philosophical_consequence": "Exclusion-first worlds enforce universal heredity (subsets survive automatically) and cannot express non-hereditary co-catalytic emergence."
+    },
+    {
+      "id": "CE37",
+      "phase_ref": "T4 (pairwise relational signature suffices for multi-way bounds)",
+      "original_statement": "Pairwise (2-place / subject-object) admissibility predicates suffice without auxiliary nodes to capture multi-way compatibility or exclusion.",
+      "counterexample_theorem": "GRF.GrammarAndReification.t4_ce37_svo_signature_forces_auxiliary_reification",
+      "corrected_theorem": "GRF.GrammarAndReification.t3_re_description_vs_genuine_expansion_criterion",
+      "missing_assumption": "Higher-arity predicates, non-pairwise hyperedges, or reified auxiliary carrier nodes.",
+      "philosophical_consequence": "Proves mathematically how binary relational grammar restricts what can be stated directly and pressures models into inventing auxiliary reified objects."
+    },
+    {
+      "id": "CE38",
+      "phase_ref": "T5 (epistemologically assumption-free formalization in typed Lean 4)",
+      "original_statement": "Switching primitives (from states to occurrences, exclusions, or processes) removes all inherited carrier, equality, and scarcity presuppositions.",
+      "counterexample_theorem": "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world",
+      "corrected_theorem": "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary",
+      "missing_assumption": "Explicit audit of residual carrier inhabitation (Nonempty X), equality (=), and scarcity/contrast premises across Worlds A-E.",
+      "philosophical_consequence": "Second-order self-audit confirms that formal mathematics never achieves zero presuppositions; honest inquiry maps and compares what each premise enables and obscures."
+    },
+    {
+      "id": "CE39",
+      "phase_ref": "T6 (global vertex IDs & node-unary properties suffice over obviative/interval structures)",
+      "original_statement": "Fixed numeric vertex indexing and unary vertex attributes preserve relational equivalence and capture situational structural propensity without loss.",
+      "counterexample_theorem": "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity",
+      "corrected_theorem": "GRF.CrossCulturalEpistemologies.t6_instrumental_primitives_vs_ontological_commitment",
+      "missing_assumption": "Deictic proximate-obviative focus indexing and constitutive interval propensity beyond fixed node labels and unary traits.",
+      "philosophical_consequence": "Non-English relational grammars (proximate/obviative discourse focus; interval propensity ma/shi) resolve label artifacts and capture structural configurations invisible to node-unary models, while cleanly separating instrumental formal primitives from substance commitments."
+    },
+    {
+      "id": "CE40",
+      "phase_ref": "T7 (locally invertible focus shifts induce global standalone node assignments)",
+      "original_statement": "When every relational transition preserves or invertibly transforms stances locally, the system admits a global standalone assignment g assigning each node an intrinsic invariant state.",
+      "counterexample_theorem": "GRF.CrossCulturalEpistemologies.t7_ce40_deictic_focus_holonomy_obstruction",
+      "corrected_theorem": "GRF.CrossCulturalEpistemologies.t6_instrumental_primitives_vs_ontological_commitment",
+      "missing_assumption": "Zero holonomy / trivial cohomological twist around closed focus-shift cycles (analogous to Mobius / sheaf non-gluing).",
+      "philosophical_consequence": "Interrupting fixed standalone-node ontology uncovers genuine mathematical holonomy (0/8 global sections on mobiusFocus despite 3/3 local involutions), bridging deictic perspective-shifting with contextuality obstructions."
     }
   ],
   "unproved_or_external_items": [
@@ -1631,6 +1685,824 @@
       "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
       "transitive_grf_deps": [
         "GRF.BellAndGhostworldAudit.zInt"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.Concurrent",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld",
+        "GRF.CompetingEpistemologies.EventWorld.Causes",
+        "GRF.CompetingEpistemologies.EventWorld.Conflict"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld",
+        "GRF.CompetingEpistemologies.EventWorld.Causes",
+        "GRF.CompetingEpistemologies.EventWorld.Conflict"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.EventWorld",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.Concurrent",
+        "GRF.CompetingEpistemologies.EventWorld.Causes",
+        "GRF.CompetingEpistemologies.EventWorld.Conflict",
+        "GRF.CompetingEpistemologies.EventWorld.mk.inj",
+        "GRF.CompetingEpistemologies.EventWorld.mk.injEq",
+        "GRF.CompetingEpistemologies.IsHistory",
+        "GRF.CompetingEpistemologies.parEvents",
+        "GRF.CompetingEpistemologies.raceEvents",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.Concurrent",
+        "GRF.CompetingEpistemologies.EventWorld.Causes",
+        "GRF.CompetingEpistemologies.EventWorld.Conflict",
+        "GRF.CompetingEpistemologies.EventWorld.mk.inj",
+        "GRF.CompetingEpistemologies.EventWorld.mk.injEq",
+        "GRF.CompetingEpistemologies.IsHistory",
+        "GRF.CompetingEpistemologies.parEvents",
+        "GRF.CompetingEpistemologies.raceEvents",
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.EventWorld.Causes",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.Concurrent",
+        "GRF.CompetingEpistemologies.IsHistory",
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.Concurrent",
+        "GRF.CompetingEpistemologies.IsHistory",
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.EventWorld.Conflict",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.Concurrent",
+        "GRF.CompetingEpistemologies.IsHistory",
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.Concurrent",
+        "GRF.CompetingEpistemologies.IsHistory",
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.EventWorld.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.EventWorld.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.EventWorld.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.EventWorld.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld",
+        "GRF.CompetingEpistemologies.EventWorld.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld",
+        "GRF.CompetingEpistemologies.EventWorld.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.ExclusionWorld",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.ExclusionWorld.Forbids",
+        "GRF.CompetingEpistemologies.ExclusionWorld.mk.inj",
+        "GRF.CompetingEpistemologies.ExclusionWorld.mk.injEq",
+        "GRF.CompetingEpistemologies.Survives",
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary",
+        "GRF.SecondOrderSelfAudit.trivialExclusion"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.ExclusionWorld.Forbids",
+        "GRF.CompetingEpistemologies.ExclusionWorld.mk.inj",
+        "GRF.CompetingEpistemologies.ExclusionWorld.mk.injEq",
+        "GRF.CompetingEpistemologies.Survives",
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary",
+        "GRF.SecondOrderSelfAudit.trivialExclusion"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.ExclusionWorld.Forbids",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.Survives",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.Survives",
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.ExclusionWorld.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.ExclusionWorld.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.ExclusionWorld.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.ExclusionWorld.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.ExclusionWorld.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.ExclusionWorld.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.Hereditary",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.GrammarAndReification.t3_re_description_vs_genuine_expansion_criterion",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.GrammarAndReification.t3_re_description_vs_genuine_expansion_criterion",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.IsHistory",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld",
+        "GRF.CompetingEpistemologies.EventWorld.Causes",
+        "GRF.CompetingEpistemologies.EventWorld.Conflict"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld",
+        "GRF.CompetingEpistemologies.EventWorld.Causes",
+        "GRF.CompetingEpistemologies.EventWorld.Conflict"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.IsStableRole",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ProcessWorld",
+        "GRF.CompetingEpistemologies.ProcessWorld.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ProcessWorld",
+        "GRF.CompetingEpistemologies.ProcessWorld.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.ProcessWorld",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.IsStableRole",
+        "GRF.CompetingEpistemologies.ProcessWorld.comp",
+        "GRF.CompetingEpistemologies.ProcessWorld.mk.inj",
+        "GRF.CompetingEpistemologies.ProcessWorld.mk.injEq",
+        "GRF.CompetingEpistemologies.nonAssocPW",
+        "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.IsStableRole",
+        "GRF.CompetingEpistemologies.ProcessWorld.comp",
+        "GRF.CompetingEpistemologies.ProcessWorld.mk.inj",
+        "GRF.CompetingEpistemologies.ProcessWorld.mk.injEq",
+        "GRF.CompetingEpistemologies.nonAssocPW",
+        "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.ProcessWorld.comp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ProcessWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ProcessWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.IsStableRole",
+        "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.IsStableRole",
+        "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.ProcessWorld.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ProcessWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ProcessWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.ProcessWorld.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.ProcessWorld.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.ProcessWorld.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ProcessWorld",
+        "GRF.CompetingEpistemologies.ProcessWorld.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ProcessWorld",
+        "GRF.CompetingEpistemologies.ProcessWorld.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.Survives",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.ExclusionWorld.Forbids"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.ExclusionWorld.Forbids"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.diamondA",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.Hereditary",
+        "GRF.CompetingEpistemologies.Survives"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.ExclusionWorld.Forbids",
+        "GRF.CompetingEpistemologies.Hereditary",
+        "GRF.CompetingEpistemologies.Survives"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.nonAssocPW",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ProcessWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ProcessWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.parEvents",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.raceEvents",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.Concurrent",
+        "GRF.CompetingEpistemologies.EventWorld.Causes",
+        "GRF.CompetingEpistemologies.EventWorld.Conflict",
+        "GRF.CompetingEpistemologies.IsHistory",
+        "GRF.CompetingEpistemologies.diamondA",
+        "GRF.CompetingEpistemologies.parEvents",
+        "GRF.CompetingEpistemologies.raceEvents",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.Concurrent",
+        "GRF.CompetingEpistemologies.EventWorld",
+        "GRF.CompetingEpistemologies.EventWorld.Causes",
+        "GRF.CompetingEpistemologies.EventWorld.Conflict",
+        "GRF.CompetingEpistemologies.IsHistory",
+        "GRF.CompetingEpistemologies.diamondA",
+        "GRF.CompetingEpistemologies.parEvents",
+        "GRF.CompetingEpistemologies.raceEvents",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.Hereditary",
+        "GRF.CompetingEpistemologies.Survives",
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.DissipativeCatalysis.AsymEnabling.Inhib",
+        "GRF.DissipativeCatalysis.AsymEnabling.Support",
+        "GRF.DissipativeCatalysis.IsActiveOrg",
+        "GRF.DissipativeCatalysis.poisonSys",
+        "GRF.DissipativeCatalysis.synergySys",
+        "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.ExclusionWorld.Forbids",
+        "GRF.CompetingEpistemologies.Hereditary",
+        "GRF.CompetingEpistemologies.Survives",
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.DissipativeCatalysis.AsymEnabling",
+        "GRF.DissipativeCatalysis.AsymEnabling.Inhib",
+        "GRF.DissipativeCatalysis.AsymEnabling.Support",
+        "GRF.DissipativeCatalysis.IsActiveOrg",
+        "GRF.DissipativeCatalysis.poisonSys",
+        "GRF.DissipativeCatalysis.synergySys",
+        "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.IsStableRole",
+        "GRF.CompetingEpistemologies.ProcessWorld",
+        "GRF.CompetingEpistemologies.ProcessWorld.comp",
+        "GRF.CompetingEpistemologies.nonAssocPW"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.IsStableRole",
+        "GRF.CompetingEpistemologies.ProcessWorld",
+        "GRF.CompetingEpistemologies.ProcessWorld.comp",
+        "GRF.CompetingEpistemologies.nonAssocPW"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem"
+      ]
+    },
+    {
+      "name": "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.Concurrent",
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.Hereditary",
+        "GRF.CompetingEpistemologies.IsHistory",
+        "GRF.CompetingEpistemologies.IsStableRole",
+        "GRF.CompetingEpistemologies.ProcessWorld.comp",
+        "GRF.CompetingEpistemologies.Survives",
+        "GRF.CompetingEpistemologies.diamondA",
+        "GRF.CompetingEpistemologies.nonAssocPW",
+        "GRF.CompetingEpistemologies.parEvents",
+        "GRF.CompetingEpistemologies.raceEvents",
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+        "GRF.DissipativeCatalysis.IsActiveOrg",
+        "GRF.DissipativeCatalysis.synergySys",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CompetingEpistemologies",
+      "module_sha256": "59c34d45b74367575a1432d0b5b6e2c5ddc1628777a8bb2e839eb2a180cc9377",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.Concurrent",
+        "GRF.CompetingEpistemologies.EventWorld",
+        "GRF.CompetingEpistemologies.EventWorld.Causes",
+        "GRF.CompetingEpistemologies.EventWorld.Conflict",
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.ExclusionWorld.Forbids",
+        "GRF.CompetingEpistemologies.Hereditary",
+        "GRF.CompetingEpistemologies.IsHistory",
+        "GRF.CompetingEpistemologies.IsStableRole",
+        "GRF.CompetingEpistemologies.ProcessWorld",
+        "GRF.CompetingEpistemologies.ProcessWorld.comp",
+        "GRF.CompetingEpistemologies.Survives",
+        "GRF.CompetingEpistemologies.diamondA",
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.CompetingEpistemologies.nonAssocPW",
+        "GRF.CompetingEpistemologies.parEvents",
+        "GRF.CompetingEpistemologies.raceEvents",
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states",
+        "GRF.DissipativeCatalysis.AsymEnabling",
+        "GRF.DissipativeCatalysis.AsymEnabling.Inhib",
+        "GRF.DissipativeCatalysis.AsymEnabling.Support",
+        "GRF.DissipativeCatalysis.IsActiveOrg",
+        "GRF.DissipativeCatalysis.poisonSys",
+        "GRF.DissipativeCatalysis.synergySys",
+        "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
@@ -4133,6 +5005,614 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.CrossCulturalEpistemologies.DeicticRole",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.DeicticRole.ctorElim",
+        "GRF.CrossCulturalEpistemologies.DeicticRole.ctorElimType"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.DeicticRole.ctorElim",
+        "GRF.CrossCulturalEpistemologies.DeicticRole.ctorElimType"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.DeicticRole.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.DeicticRole",
+        "GRF.CrossCulturalEpistemologies.DeicticRole.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.DeicticRole",
+        "GRF.CrossCulturalEpistemologies.DeicticRole.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.DeicticRole.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.DeicticRole"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.DeicticRole"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.DeicticRole.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.DeicticRole.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.FocusTransport",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport.Step",
+        "GRF.CrossCulturalEpistemologies.FocusTransport.mk.inj",
+        "GRF.CrossCulturalEpistemologies.FocusTransport.mk.injEq",
+        "GRF.CrossCulturalEpistemologies.mobiusFocus"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport.Step",
+        "GRF.CrossCulturalEpistemologies.FocusTransport.mk.inj",
+        "GRF.CrossCulturalEpistemologies.FocusTransport.mk.injEq",
+        "GRF.CrossCulturalEpistemologies.mobiusFocus",
+        "GRF.CrossCulturalEpistemologies.t7_ce40_deictic_focus_holonomy_obstruction"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.FocusTransport.Step",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t7_ce40_deictic_focus_holonomy_obstruction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t7_ce40_deictic_focus_holonomy_obstruction"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.FocusTransport.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.FocusTransport.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport",
+        "GRF.CrossCulturalEpistemologies.FocusTransport.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport",
+        "GRF.CrossCulturalEpistemologies.FocusTransport.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.IntervalField",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.IntervalField.ActiveInterval",
+        "GRF.CrossCulturalEpistemologies.IntervalField.Propensity",
+        "GRF.CrossCulturalEpistemologies.IntervalField.mk.inj",
+        "GRF.CrossCulturalEpistemologies.IntervalField.mk.injEq",
+        "GRF.CrossCulturalEpistemologies.intervalSysA",
+        "GRF.CrossCulturalEpistemologies.intervalSysB"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.IntervalField.ActiveInterval",
+        "GRF.CrossCulturalEpistemologies.IntervalField.Propensity",
+        "GRF.CrossCulturalEpistemologies.IntervalField.mk.inj",
+        "GRF.CrossCulturalEpistemologies.IntervalField.mk.injEq",
+        "GRF.CrossCulturalEpistemologies.intervalSysA",
+        "GRF.CrossCulturalEpistemologies.intervalSysB",
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.IntervalField.ActiveInterval",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.IntervalField.Propensity",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.IntervalField.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.IntervalField.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.IntervalField.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.IntervalField.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField",
+        "GRF.CrossCulturalEpistemologies.IntervalField.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField",
+        "GRF.CrossCulturalEpistemologies.IntervalField.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.NodeUnaryVerdict",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.ObviativeRel",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.Rel",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.mk.inj",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.mk.injEq",
+        "GRF.CrossCulturalEpistemologies.focusProfile",
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.Rel",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.mk.inj",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.mk.injEq",
+        "GRF.CrossCulturalEpistemologies.focusProfile",
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.ObviativeRel.Rel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.focusProfile",
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.focusProfile",
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.ObviativeRel.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.ObviativeRel.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.focusProfile",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.Rel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.ObviativeRel",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.Rel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.intervalSysA",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.intervalSysB",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.mobiusFocus",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t7_ce40_deictic_focus_holonomy_obstruction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t7_ce40_deictic_focus_holonomy_obstruction"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.mutuallyConditioned",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_instrumental_primitives_vs_ontological_commitment"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_instrumental_primitives_vs_ontological_commitment"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.noStandaloneSelf",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_instrumental_primitives_vs_ontological_commitment"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossCulturalEpistemologies.t6_instrumental_primitives_vs_ontological_commitment"
+      ]
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField.ActiveInterval",
+        "GRF.CrossCulturalEpistemologies.IntervalField.Propensity",
+        "GRF.CrossCulturalEpistemologies.NodeUnaryVerdict",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.Rel",
+        "GRF.CrossCulturalEpistemologies.focusProfile",
+        "GRF.CrossCulturalEpistemologies.intervalSysA",
+        "GRF.CrossCulturalEpistemologies.intervalSysB"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.IntervalField",
+        "GRF.CrossCulturalEpistemologies.IntervalField.ActiveInterval",
+        "GRF.CrossCulturalEpistemologies.IntervalField.Propensity",
+        "GRF.CrossCulturalEpistemologies.NodeUnaryVerdict",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel",
+        "GRF.CrossCulturalEpistemologies.ObviativeRel.Rel",
+        "GRF.CrossCulturalEpistemologies.focusProfile",
+        "GRF.CrossCulturalEpistemologies.intervalSysA",
+        "GRF.CrossCulturalEpistemologies.intervalSysB"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.t6_instrumental_primitives_vs_ontological_commitment",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.mutuallyConditioned",
+        "GRF.CrossCulturalEpistemologies.noStandaloneSelf"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.mutuallyConditioned",
+        "GRF.CrossCulturalEpistemologies.noStandaloneSelf"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossCulturalEpistemologies.t7_ce40_deictic_focus_holonomy_obstruction",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport.Step",
+        "GRF.CrossCulturalEpistemologies.mobiusFocus"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossCulturalEpistemologies",
+      "module_sha256": "323ef0b6390cda697b754ee878d26f3d439297fdf9132090fe8d061ed342db07",
+      "transitive_grf_deps": [
+        "GRF.CrossCulturalEpistemologies.FocusTransport",
+        "GRF.CrossCulturalEpistemologies.FocusTransport.Step",
+        "GRF.CrossCulturalEpistemologies.mobiusFocus"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
       "name": "GRF.DissipativeCatalysis.AsymEnabling",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -4156,9 +5636,12 @@
         "GRF.DissipativeCatalysis.toAsymFromCOT",
         "GRF.DissipativeCatalysis.toAsymFromMAS",
         "GRF.DissipativeCatalysis.u1_acyclic_dissipative_collapses_to_empty",
-        "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton"
+        "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
+        "GRF.GrammarAndReification.abundantSys"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
         "GRF.DissipativeCatalysis.AsymEnabling.Inhib",
         "GRF.DissipativeCatalysis.AsymEnabling.Support",
         "GRF.DissipativeCatalysis.AsymEnabling.mk.inj",
@@ -4172,7 +5655,10 @@
         "GRF.DissipativeCatalysis.u1_acyclic_dissipative_collapses_to_empty",
         "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
         "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
-        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism"
+        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism",
+        "GRF.GrammarAndReification.abundantSys",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
       ]
     },
     {
@@ -4192,19 +5678,25 @@
         "GRF.DissipativeCatalysis.AsymEnabling"
       ],
       "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
         "GRF.DissipativeCatalysis.IsActiveOrg",
         "GRF.DissipativeCatalysis.dissipativeGRF",
         "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
         "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
-        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism"
+        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
         "GRF.DissipativeCatalysis.IsActiveOrg",
         "GRF.DissipativeCatalysis.dissipativeGRF",
         "GRF.DissipativeCatalysis.u1_acyclic_dissipative_collapses_to_empty",
         "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
         "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
-        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism"
+        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
       ]
     },
     {
@@ -4224,20 +5716,26 @@
         "GRF.DissipativeCatalysis.AsymEnabling"
       ],
       "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
         "GRF.DissipativeCatalysis.IsActiveOrg",
         "GRF.DissipativeCatalysis.dissipativeGRF",
         "GRF.DissipativeCatalysis.u1_acyclic_dissipative_collapses_to_empty",
         "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
         "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
-        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism"
+        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
         "GRF.DissipativeCatalysis.IsActiveOrg",
         "GRF.DissipativeCatalysis.dissipativeGRF",
         "GRF.DissipativeCatalysis.u1_acyclic_dissipative_collapses_to_empty",
         "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
         "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
-        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism"
+        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
       ]
     },
     {
@@ -4307,16 +5805,24 @@
         "GRF.DissipativeCatalysis.AsymEnabling.Support"
       ],
       "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
         "GRF.DissipativeCatalysis.u1_acyclic_dissipative_collapses_to_empty",
         "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
         "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
-        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism"
+        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
         "GRF.DissipativeCatalysis.u1_acyclic_dissipative_collapses_to_empty",
         "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
         "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
-        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism"
+        "GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
       ]
     },
     {
@@ -4681,10 +6187,14 @@
         "GRF.DissipativeCatalysis.AsymEnabling"
       ],
       "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
         "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality"
       ],
       "transitive_reverse_dependents": [
-        "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality"
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
       ]
     },
     {
@@ -4704,10 +6214,16 @@
         "GRF.DissipativeCatalysis.AsymEnabling"
       ],
       "direct_reverse_dependents": [
-        "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality"
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
       ],
       "transitive_reverse_dependents": [
-        "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality"
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
       ]
     },
     {
@@ -4817,8 +6333,14 @@
         "GRF.DissipativeCatalysis.poisonSys",
         "GRF.DissipativeCatalysis.synergySys"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
+      ]
     },
     {
       "name": "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
@@ -8215,6 +9737,7 @@
       "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.diamondA",
         "GRF.CompositionalViability.CoupledGRF",
         "GRF.CompositionalViability.DiffViableKernel",
         "GRF.CompositionalViability.G_onlyFalse",
@@ -8256,12 +9779,14 @@
         "GRF.GRFWorldDynamics.W_parasite",
         "GRF.GRFWorldDynamics.W_viable",
         "GRF.GRFWorldDynamics.grfOrderSpace",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.OperationalQuotientSensitivity.IsBisimulation",
         "GRF.OperationalQuotientSensitivity.coarse3",
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "GRF.SecondOrderConstitution.flattenSecondOrder",
         "GRF.SecondOrderConstitution.openSpawnGRF",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world",
         "GRF.StructuralViabilityTheory.ForwardSim",
         "GRF.StructuralViabilityTheory.FullBisim",
         "GRF.StructuralViabilityTheory.GuarViable",
@@ -8282,6 +9807,9 @@
         "GRF.TransformativeRenewal.u2_four_way_renewal_separation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.diamondA",
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
         "GRF.CompositionalViability.CoupledGRF",
         "GRF.CompositionalViability.DiffViableKernel",
         "GRF.CompositionalViability.G_onlyFalse",
@@ -8331,6 +9859,7 @@
         "GRF.GRFWorldDynamics.grfOrderSpace",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.OperationalQuotientSensitivity.IsBisimulation",
         "GRF.OperationalQuotientSensitivity.coarse3",
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
@@ -8340,6 +9869,7 @@
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world",
         "GRF.StructuralViabilityTheory.ForwardSim",
         "GRF.StructuralViabilityTheory.FullBisim",
         "GRF.StructuralViabilityTheory.GuarViable",
@@ -8380,6 +9910,8 @@
         "GRF.GRFWorldCore.GRFSpace"
       ],
       "direct_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
         "GRF.CompositionalViability.CoupledGRF",
         "GRF.CompositionalViability.ProdGRF",
         "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
@@ -8403,12 +9935,14 @@
         "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.OperationalQuotientSensitivity.IsBisimulation",
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world",
         "GRF.StructuralViabilityTheory.ForwardSim",
         "GRF.StructuralViabilityTheory.GuarViable",
         "GRF.StructuralViabilityTheory.reachN_symm",
@@ -8424,6 +9958,8 @@
         "GRF.TransformativeRenewal.u2_four_way_renewal_separation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency",
+        "GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem",
         "GRF.CompositionalViability.CoupledGRF",
         "GRF.CompositionalViability.DiffViableKernel",
         "GRF.CompositionalViability.ProdGRF",
@@ -8452,12 +9988,14 @@
         "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.OperationalQuotientSensitivity.IsBisimulation",
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
+        "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world",
         "GRF.StructuralViabilityTheory.ForwardSim",
         "GRF.StructuralViabilityTheory.FullBisim",
         "GRF.StructuralViabilityTheory.GuarViable",
@@ -8615,6 +10153,7 @@
       "direct_reverse_dependents": [
         "GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents",
         "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.StructuralViabilityTheory.reachN_symm",
         "GRF.StructuralViabilityTheory.reachN_trans",
         "GRF.StructuralViabilityTheory.s2_symmetric_inverse_hub_mutual_reachability",
@@ -8625,6 +10164,7 @@
       "transitive_reverse_dependents": [
         "GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents",
         "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.StructuralViabilityTheory.reachN_symm",
         "GRF.StructuralViabilityTheory.reachN_trans",
         "GRF.StructuralViabilityTheory.s2_symmetric_inverse_hub_mutual_reachability",
@@ -9118,6 +10658,168 @@
       "transitive_reverse_dependents": [
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes"
       ]
+    },
+    {
+      "name": "GRF.GrammarAndReification.PairwiseAdmits",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GrammarAndReification",
+      "module_sha256": "f6de552992d0fd4977bdda6170c370ce75aba8528bb04780afa806543578ae36",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.GrammarAndReification.t4_ce37_svo_signature_forces_auxiliary_reification"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GrammarAndReification.t4_ce37_svo_signature_forces_auxiliary_reification"
+      ]
+    },
+    {
+      "name": "GRF.GrammarAndReification.abundantSys",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DissipativeCatalysis.AsymEnabling"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GrammarAndReification",
+      "module_sha256": "f6de552992d0fd4977bdda6170c370ce75aba8528bb04780afa806543578ae36",
+      "transitive_grf_deps": [
+        "GRF.DissipativeCatalysis.AsymEnabling"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations"
+      ]
+    },
+    {
+      "name": "GRF.GrammarAndReification.borromeanTri",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GrammarAndReification",
+      "module_sha256": "f6de552992d0fd4977bdda6170c370ce75aba8528bb04780afa806543578ae36",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.GrammarAndReification.t4_ce37_svo_signature_forces_auxiliary_reification"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GrammarAndReification.t4_ce37_svo_signature_forces_auxiliary_reification"
+      ]
+    },
+    {
+      "name": "GRF.GrammarAndReification.synergyTri",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GrammarAndReification",
+      "module_sha256": "f6de552992d0fd4977bdda6170c370ce75aba8528bb04780afa806543578ae36",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.GrammarAndReification.t4_ce37_svo_signature_forces_auxiliary_reification"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GrammarAndReification.t4_ce37_svo_signature_forces_auxiliary_reification"
+      ]
+    },
+    {
+      "name": "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DissipativeCatalysis.AsymEnabling.Inhib",
+        "GRF.DissipativeCatalysis.AsymEnabling.Support",
+        "GRF.DissipativeCatalysis.IsActiveOrg",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.GrammarAndReification.abundantSys"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.GrammarAndReification",
+      "module_sha256": "f6de552992d0fd4977bdda6170c370ce75aba8528bb04780afa806543578ae36",
+      "transitive_grf_deps": [
+        "GRF.DissipativeCatalysis.AsymEnabling",
+        "GRF.DissipativeCatalysis.AsymEnabling.Inhib",
+        "GRF.DissipativeCatalysis.AsymEnabling.Support",
+        "GRF.DissipativeCatalysis.IsActiveOrg",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.GrammarAndReification.abundantSys"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.GrammarAndReification.t3_re_description_vs_genuine_expansion_criterion",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.Hereditary"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.GrammarAndReification",
+      "module_sha256": "f6de552992d0fd4977bdda6170c370ce75aba8528bb04780afa806543578ae36",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.Hereditary"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.GrammarAndReification.t4_ce37_svo_signature_forces_auxiliary_reification",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GrammarAndReification.PairwiseAdmits",
+        "GRF.GrammarAndReification.borromeanTri",
+        "GRF.GrammarAndReification.synergyTri"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.GrammarAndReification",
+      "module_sha256": "f6de552992d0fd4977bdda6170c370ce75aba8528bb04780afa806543578ae36",
+      "transitive_grf_deps": [
+        "GRF.GrammarAndReification.PairwiseAdmits",
+        "GRF.GrammarAndReification.borromeanTri",
+        "GRF.GrammarAndReification.synergyTri"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
     },
     {
       "name": "GRF.InformationalOrganization.ComprehensiveModalInfo",
@@ -14543,6 +16245,248 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderSelfAudit.ContrastField",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderSelfAudit",
+      "module_sha256": "fadb278899e86673d88b670541bf681bd5bdf30d357e8200ec44624c9df2c405",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderSelfAudit.ContrastField.Diff",
+        "GRF.SecondOrderSelfAudit.ContrastField.mk.inj",
+        "GRF.SecondOrderSelfAudit.ContrastField.mk.injEq",
+        "GRF.SecondOrderSelfAudit.fieldE",
+        "GRF.SecondOrderSelfAudit.t5_non_exhaustiveness_fifth_world_witness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderSelfAudit.ContrastField.Diff",
+        "GRF.SecondOrderSelfAudit.ContrastField.mk.inj",
+        "GRF.SecondOrderSelfAudit.ContrastField.mk.injEq",
+        "GRF.SecondOrderSelfAudit.fieldE",
+        "GRF.SecondOrderSelfAudit.t5_non_exhaustiveness_fifth_world_witness"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderSelfAudit.ContrastField.Diff",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SecondOrderSelfAudit.ContrastField"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderSelfAudit",
+      "module_sha256": "fadb278899e86673d88b670541bf681bd5bdf30d357e8200ec44624c9df2c405",
+      "transitive_grf_deps": [
+        "GRF.SecondOrderSelfAudit.ContrastField"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderSelfAudit.t5_non_exhaustiveness_fifth_world_witness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderSelfAudit.t5_non_exhaustiveness_fifth_world_witness"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderSelfAudit.ContrastField.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SecondOrderSelfAudit.ContrastField"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderSelfAudit",
+      "module_sha256": "fadb278899e86673d88b670541bf681bd5bdf30d357e8200ec44624c9df2c405",
+      "transitive_grf_deps": [
+        "GRF.SecondOrderSelfAudit.ContrastField"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderSelfAudit.ContrastField.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderSelfAudit.ContrastField.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderSelfAudit.ContrastField.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SecondOrderSelfAudit.ContrastField",
+        "GRF.SecondOrderSelfAudit.ContrastField.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SecondOrderSelfAudit",
+      "module_sha256": "fadb278899e86673d88b670541bf681bd5bdf30d357e8200ec44624c9df2c405",
+      "transitive_grf_deps": [
+        "GRF.SecondOrderSelfAudit.ContrastField",
+        "GRF.SecondOrderSelfAudit.ContrastField.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SecondOrderSelfAudit.fieldE",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SecondOrderSelfAudit.ContrastField"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderSelfAudit",
+      "module_sha256": "fadb278899e86673d88b670541bf681bd5bdf30d357e8200ec44624c9df2c405",
+      "transitive_grf_deps": [
+        "GRF.SecondOrderSelfAudit.ContrastField"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderSelfAudit.t5_non_exhaustiveness_fifth_world_witness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderSelfAudit.t5_non_exhaustiveness_fifth_world_witness"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld",
+        "GRF.CompetingEpistemologies.EventWorld.Causes",
+        "GRF.CompetingEpistemologies.EventWorld.Conflict",
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.ExclusionWorld.Forbids",
+        "GRF.CompetingEpistemologies.ProcessWorld",
+        "GRF.CompetingEpistemologies.ProcessWorld.comp",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderSelfAudit",
+      "module_sha256": "fadb278899e86673d88b670541bf681bd5bdf30d357e8200ec44624c9df2c405",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.EventWorld",
+        "GRF.CompetingEpistemologies.EventWorld.Causes",
+        "GRF.CompetingEpistemologies.EventWorld.Conflict",
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.ExclusionWorld.Forbids",
+        "GRF.CompetingEpistemologies.ProcessWorld",
+        "GRF.CompetingEpistemologies.ProcessWorld.comp",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SecondOrderSelfAudit.t5_non_exhaustiveness_fifth_world_witness",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SecondOrderSelfAudit.ContrastField",
+        "GRF.SecondOrderSelfAudit.ContrastField.Diff",
+        "GRF.SecondOrderSelfAudit.fieldE"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SecondOrderSelfAudit",
+      "module_sha256": "fadb278899e86673d88b670541bf681bd5bdf30d357e8200ec44624c9df2c405",
+      "transitive_grf_deps": [
+        "GRF.SecondOrderSelfAudit.ContrastField",
+        "GRF.SecondOrderSelfAudit.ContrastField.Diff",
+        "GRF.SecondOrderSelfAudit.fieldE"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.Hereditary",
+        "GRF.CompetingEpistemologies.Survives",
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.DissipativeCatalysis.IsActiveOrg",
+        "GRF.DissipativeCatalysis.synergySys",
+        "GRF.SecondOrderSelfAudit.trivialExclusion"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderSelfAudit",
+      "module_sha256": "fadb278899e86673d88b670541bf681bd5bdf30d357e8200ec44624c9df2c405",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld",
+        "GRF.CompetingEpistemologies.ExclusionWorld.Forbids",
+        "GRF.CompetingEpistemologies.Hereditary",
+        "GRF.CompetingEpistemologies.Survives",
+        "GRF.CompetingEpistemologies.exclusion_world_always_hereditary",
+        "GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover",
+        "GRF.DissipativeCatalysis.AsymEnabling",
+        "GRF.DissipativeCatalysis.AsymEnabling.Inhib",
+        "GRF.DissipativeCatalysis.AsymEnabling.Support",
+        "GRF.DissipativeCatalysis.IsActiveOrg",
+        "GRF.DissipativeCatalysis.poisonSys",
+        "GRF.DissipativeCatalysis.synergySys",
+        "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
+        "GRF.SecondOrderSelfAudit.trivialExclusion"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SecondOrderSelfAudit.trivialExclusion",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderSelfAudit",
+      "module_sha256": "fadb278899e86673d88b670541bf681bd5bdf30d357e8200ec44624c9df2c405",
+      "transitive_grf_deps": [
+        "GRF.CompetingEpistemologies.ExclusionWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
       ]
     },
     {

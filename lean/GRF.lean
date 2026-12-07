@@ -38,3 +38,7 @@ import GRF.EmergentGenerativeCapacity
 import GRF.DissipativeCatalysis
 import GRF.TransformativeRenewal
 import GRF.EndogenousBoundaries
+import GRF.CompetingEpistemologies
+import GRF.GrammarAndReification
+import GRF.SecondOrderSelfAudit
+import GRF.CrossCulturalEpistemologies

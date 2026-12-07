@@ -229,3 +229,24 @@ import GRF
 #print axioms GRF.EndogenousBoundaries.u3_endogenous_closure_detects_self_undermining_parasite
 #print axioms GRF.EndogenousBoundaries.u3_ce33_local_viability_blind_to_asymmetric_extraction
 #print axioms GRF.EndogenousBoundaries.u3_ce34_insulated_external_harm_proves_irreducible_evaluative_horizon
+
+-- Phase T2: Competing Epistemologies Worlds A-D (CE35-CE36)
+#print axioms GRF.CompetingEpistemologies.t2_ce35_sequential_state_world_flattens_true_concurrency
+#print axioms GRF.CompetingEpistemologies.t2_ce36_exclusion_world_blind_to_path_turnover
+#print axioms GRF.CompetingEpistemologies.t2_process_world_recovers_identities_without_states
+#print axioms GRF.CompetingEpistemologies.t2_world_comparison_non_collapse_theorem
+
+-- Phase T1, T3 & T4: Grammar-Constrained Reification & Phase U Archaeology (CE37)
+#print axioms GRF.GrammarAndReification.t4_ce37_svo_signature_forces_auxiliary_reification
+#print axioms GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations
+#print axioms GRF.GrammarAndReification.t3_re_description_vs_genuine_expansion_criterion
+
+-- Phase T5: Second-Order Recursive Self-Audit & ContrastField World E (CE38)
+#print axioms GRF.SecondOrderSelfAudit.t5_ce38_no_assumption_free_formal_world
+#print axioms GRF.SecondOrderSelfAudit.t5_non_exhaustiveness_fifth_world_witness
+#print axioms GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary
+
+-- Phase T6 & T7: Cross-Cultural Epistemologies, Instrumental Primitives & Focus Holonomy (CE39-CE40)
+#print axioms GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity
+#print axioms GRF.CrossCulturalEpistemologies.t6_instrumental_primitives_vs_ontological_commitment
+#print axioms GRF.CrossCulturalEpistemologies.t7_ce40_deictic_focus_holonomy_obstruction
