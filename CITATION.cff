@@ -18,5 +18,8 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24894955"
     description: "Zenodo version-specific DOI for release v0.2.0-workbench"
+  - type: doi
+    value: "10.5281/zenodo.24918564"
+    description: "Zenodo version-specific DOI for release v0.3.0-foundation"
 version: v0.3.0-foundation
 date-released: 2026-12-07

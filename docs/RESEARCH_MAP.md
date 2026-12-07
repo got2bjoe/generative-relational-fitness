@@ -13,12 +13,14 @@ The papers are independent manuscripts within one research program; later papers
 7. **Can GRF Ground Quantum Correlations?** tests a positive-semidefinite Gram representation and examines what remains underived *(pending v2 alignment)*.
 8. **Relational Admissibility and the Quantum Middle** distinguishes independent extension, global classical gluing, and positive-type compatibility.
 
-## Separated / Out-of-Scope Companion Drafts (Removed From Public Tree Prior to `v0.3.0-foundation`)
+## Companion Public Research Program — *Spirituality and Process Ontology*
 
-Private spiritual, theological, linguistic, and historical investigations are excluded from the active public scientific and philosophical publication programme (`docs/FOUNDATIONAL_RESEARCH_CHARTER.md` §2.4). Beginning with `v0.3.0-foundation`, the eight earlier drafts listed below were archived locally with verified SHA-256 parity and removed from the active public tree without rewriting research history (pre-`v0.3.0` git commits and prior Zenodo snapshots `v0.1.1-audited` / `v0.2.0-workbench` remain historically intact; see [`docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md`](CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md) and [`docs/RELEASE_AUDIT_v0.3.0.md`](RELEASE_AUDIT_v0.3.0.md)):
-- **2b. *Wisdom and Logos: The Unity of Generative Differentiation*** (previously `papers/philosophy/wisdom-and-logos-unity-of-generative-differentiation.*`) — combined formal single-relation notes (§5) with Hebrew/Greek theological-linguistic hypotheses.
-- **3. *The Divine as Primordial Wisdom*** (previously `papers/spirituality/divine-as-primordial-wisdom.*`) — spiritual-metaphysical treatise.
-- **4. *The Spirit Is Not a Thing*** (previously `papers/spirituality/spirit-is-not-a-thing.*`) — spirituality companion treatise.
+**Generative Relational Fitness** (formal mathematics, scientific investigations, and foundational philosophy) and **[Spirituality and Process Ontology](https://github.com/got2bjoe/spirituality-and-process-ontology)** (the broader investigation of relational reality, becoming, participation, and spirituality outside the assumptions of substance ontology) are complementary, equally legitimate public research programs distinguished by methods and subject matter rather than any hierarchy of legitimacy. Spirituality is investigated on its own epistemological and ontological terms rather than as a derivative of Western theology, psychology, or supernatural belief.
+
+Prior to `v0.3.0-foundation`, the eight companion manuscripts below were migrated with verified `8/8` SHA-256 parity into **[got2bjoe/spirituality-and-process-ontology](https://github.com/got2bjoe/spirituality-and-process-ontology)** without rewriting research history (pre-`v0.3.0` git commits and prior Zenodo snapshots `v0.1.1-audited` / `v0.2.0-workbench` remain historically intact; see [`docs/RELEASE_AUDIT_v0.3.0.md`](RELEASE_AUDIT_v0.3.0.md)):
+- **2b. *Wisdom and Logos: The Unity of Generative Differentiation*** (`manuscripts/wisdom-and-logos-unity-of-generative-differentiation.*` in companion repo) — relational study of generative differentiation alongside Hebrew/Greek textual-philosophical motifs.
+- **3. *The Divine as Primordial Wisdom*** (`manuscripts/divine-as-primordial-wisdom.*` in companion repo) — non-substantialist process-ontological inquiry into primordial relationality and spirit.
+- **4. *The Spirit Is Not a Thing*** (`manuscripts/spirit-is-not-a-thing.*` in companion repo) — critique of reifying spirit as an object or super-entity.
 
 ## Research questions requiring independent results
 

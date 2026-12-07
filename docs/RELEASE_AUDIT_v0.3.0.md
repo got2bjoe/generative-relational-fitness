@@ -67,3 +67,13 @@ Per [`docs/REVIEW_CHECKLIST.md`](REVIEW_CHECKLIST.md), the author approved Optio
 git tag -a v0.3.0-foundation -m "Release v0.3.0-foundation: Phases A-W+ verified corpus, Wisdom Beyond Substrate & Open Problems"
 git push origin v0.3.0-foundation
 ```
+
+---
+
+## 6. Post-Release Archival & Companion Repository Record
+
+*(Recorded on `main` after `v0.3.0-foundation` published; the `v0.3.0-foundation` release tag and Zenodo record remain preserved unmodified as released.)*
+
+- **Published GitHub Release:** [`v0.3.0-foundation`](https://github.com/got2bjoe/generative-relational-fitness/releases/tag/v0.3.0-foundation) (tagged at commit `fafc704`, HTTP `201`)
+- **Confirmed Zenodo Permanent DOI (`v0.3.0-foundation`):** [`10.5281/zenodo.24918564`](https://doi.org/10.5281/zenodo.24918564) (indexed `2026-12-07T06:58:27Z`; Concept DOI [`10.5281/zenodo.24891864`](https://doi.org/10.5281/zenodo.24891864))
+- **Public Companion Repository Created:** [`got2bjoe/spirituality-and-process-ontology`](https://github.com/got2bjoe/spirituality-and-process-ontology) (initial commit `23511d0`), preserving all eight process-spiritual manuscripts (`8/8` verified SHA-256 parity) on their own epistemological and ontological terms alongside `generative-relational-fitness` as complementary, equally legitimate public research programs.
