@@ -43,3 +43,8 @@ import GRF.GrammarAndReification
 import GRF.SecondOrderSelfAudit
 import GRF.CrossCulturalEpistemologies
 import GRF.RootModulationAlgebra
+import GRF.StructuralSelectivity
+import GRF.AtemporalRenewal
+import GRF.CompositionalCatalysisTheory
+import GRF.RelationalDiscernment
+import GRF.CrossDomainInvariance

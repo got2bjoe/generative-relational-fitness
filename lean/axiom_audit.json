@@ -8,12 +8,14 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 41,
+  "files_checked": 46,
   "files": [
     "GRF/AdversarialReconstruction.lean",
+    "GRF/AtemporalRenewal.lean",
     "GRF/AxiomAudit.lean",
     "GRF/BellAndGhostworldAudit.lean",
     "GRF/CompetingEpistemologies.lean",
+    "GRF/CompositionalCatalysisTheory.lean",
     "GRF/CompositionalExtension.lean",
     "GRF/CompositionalViability.lean",
     "GRF/ConstitutiveDependence.lean",
@@ -21,6 +23,7 @@
     "GRF/ConstitutivePriority.lean",
     "GRF/CounterexampleAudit.lean",
     "GRF/CrossCulturalEpistemologies.lean",
+    "GRF/CrossDomainInvariance.lean",
     "GRF/DependencyExport.lean",
     "GRF/DissipativeCatalysis.lean",
     "GRF/DistillationAndSymmetry.lean",
@@ -43,19 +46,21 @@
     "GRF/PrincipleConstitution.lean",
     "GRF/QuantitativeConstitution.lean",
     "GRF/RedundantSupports.lean",
+    "GRF/RelationalDiscernment.lean",
     "GRF/RelationalNonseparability.lean",
     "GRF/RootModulationAlgebra.lean",
     "GRF/SecondOrderConstitution.lean",
     "GRF/SecondOrderSelfAudit.lean",
+    "GRF/StructuralSelectivity.lean",
     "GRF/StructuralViabilityTheory.lean",
     "GRF/TransformativeRenewal.lean",
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 169,
+  "theorem_count": 184,
   "category_counts": {
-    "pure_constructive_0_axioms": 106,
-    "intuitionistic_quotient_no_choice": 60,
+    "pure_constructive_0_axioms": 119,
+    "intuitionistic_quotient_no_choice": 62,
     "classical_choice": 3
   },
   "theorems": [
@@ -1068,6 +1073,85 @@
     },
     {
       "theorem": "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.StructuralSelectivity.v1_reversible_permissiveness_forces_universal_viability",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.StructuralSelectivity.v1_emergent_scarcity_and_four_tier_separation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.AtemporalRenewal.v2_clock_free_relational_continuity_under_dissolution",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.AtemporalRenewal.v2_productive_dissonance_vs_destructive_incompatibility",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.AtemporalRenewal.v2_ce43_change_alone_and_rigid_macro_fail_becoming",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.AtemporalRenewal.v2_six_way_renewal_taxonomy",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CompositionalCatalysisTheory.v3_endogenous_vs_exogenous_food_collapse",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CompositionalCatalysisTheory.v3_ce44_contextual_ambivalence_refutes_intrinsic_labels",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CompositionalCatalysisTheory.v3_ce45_non_scalar_generative_capacity_and_activity_separation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalDiscernment.v4_six_way_dependency_distinction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalDiscernment.v4_ce46_naive_closure_over_inclusion_and_dynamic_boundary_shift",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalDiscernment.v4_joint_identity_boundary_dependency_coconstitution",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CrossDomainInvariance.v5_shared_enabling_invariant_across_domains",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CrossDomainInvariance.v5_ce47_stoichiometric_rivalry_and_rule_agency_break_isomorphism",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }

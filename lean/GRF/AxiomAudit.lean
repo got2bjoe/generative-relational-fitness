@@ -254,3 +254,28 @@ import GRF
 -- Phase T8: Voice-Modulated Potential Algebra (CE41)
 #print axioms GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative
 #print axioms GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence
+
+-- Phase V1: Structural Selectivity & Emergent Scarcity (CE42)
+#print axioms GRF.StructuralSelectivity.v1_reversible_permissiveness_forces_universal_viability
+#print axioms GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness
+#print axioms GRF.StructuralSelectivity.v1_emergent_scarcity_and_four_tier_separation
+
+-- Phase V2: Atemporal Transformative Renewal & Dissonance (CE43)
+#print axioms GRF.AtemporalRenewal.v2_clock_free_relational_continuity_under_dissolution
+#print axioms GRF.AtemporalRenewal.v2_productive_dissonance_vs_destructive_incompatibility
+#print axioms GRF.AtemporalRenewal.v2_ce43_change_alone_and_rigid_macro_fail_becoming
+#print axioms GRF.AtemporalRenewal.v2_six_way_renewal_taxonomy
+
+-- Phase V3: Compositional Catalysis, Contextual Ambivalence & Non-Scalar Capacity (CE44-CE45)
+#print axioms GRF.CompositionalCatalysisTheory.v3_endogenous_vs_exogenous_food_collapse
+#print axioms GRF.CompositionalCatalysisTheory.v3_ce44_contextual_ambivalence_refutes_intrinsic_labels
+#print axioms GRF.CompositionalCatalysisTheory.v3_ce45_non_scalar_generative_capacity_and_activity_separation
+
+-- Phase V4: Endogenous Boundaries & Relational Discernment (CE46)
+#print axioms GRF.RelationalDiscernment.v4_six_way_dependency_distinction
+#print axioms GRF.RelationalDiscernment.v4_ce46_naive_closure_over_inclusion_and_dynamic_boundary_shift
+#print axioms GRF.RelationalDiscernment.v4_joint_identity_boundary_dependency_coconstitution
+
+-- Phase V5: Cross-Domain Invariance & Mechanistic Divergence (CE47)
+#print axioms GRF.CrossDomainInvariance.v5_shared_enabling_invariant_across_domains
+#print axioms GRF.CrossDomainInvariance.v5_ce47_stoichiometric_rivalry_and_rule_agency_break_isomorphism

@@ -1,0 +1,352 @@
+{
+  "phase": "V",
+  "V1_selectivity_scaling": {
+    "reversible_universal_viability": {
+      "n4": "100/100 (100% universal viable)",
+      "n6": "100/100 (100% universal viable)",
+      "n8": "100/100 (100% universal viable)",
+      "n10": "100/100 (100% universal viable)"
+    },
+    "ce42_rare_trap_scaling": {
+      "n4": {
+        "singleton_prevalence": 0.0625,
+        "differentiation_rate": 0.0,
+        "expansion_rate": 0.0
+      },
+      "n6": {
+        "singleton_prevalence": 0.015625,
+        "differentiation_rate": 0.0,
+        "expansion_rate": 0.0
+      },
+      "n8": {
+        "singleton_prevalence": 0.003906,
+        "differentiation_rate": 0.0,
+        "expansion_rate": 0.0
+      },
+      "n10": {
+        "singleton_prevalence": 0.000977,
+        "differentiation_rate": 0.0,
+        "expansion_rate": 0.0
+      }
+    },
+    "decay_free_four_tier_scaling": {
+      "n4": [
+        {
+          "p": 0.1,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.99,
+          "differentiated_rate": 0.555,
+          "generative_fit_rate": 0.05
+        },
+        {
+          "p": 0.3,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.945,
+          "differentiated_rate": 0.805,
+          "generative_fit_rate": 0.26
+        },
+        {
+          "p": 0.5,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.895,
+          "differentiated_rate": 0.83,
+          "generative_fit_rate": 0.475
+        },
+        {
+          "p": 0.7,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.725,
+          "differentiated_rate": 0.7,
+          "generative_fit_rate": 0.465
+        },
+        {
+          "p": 0.9,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.33,
+          "differentiated_rate": 0.33,
+          "generative_fit_rate": 0.295
+        }
+      ],
+      "n6": [
+        {
+          "p": 0.1,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.995,
+          "differentiated_rate": 0.855,
+          "generative_fit_rate": 0.14
+        },
+        {
+          "p": 0.3,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 1.0,
+          "differentiated_rate": 0.965,
+          "generative_fit_rate": 0.515
+        },
+        {
+          "p": 0.5,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.985,
+          "differentiated_rate": 0.965,
+          "generative_fit_rate": 0.72
+        },
+        {
+          "p": 0.7,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.92,
+          "differentiated_rate": 0.91,
+          "generative_fit_rate": 0.725
+        },
+        {
+          "p": 0.9,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.68,
+          "differentiated_rate": 0.665,
+          "generative_fit_rate": 0.605
+        }
+      ],
+      "n8": [
+        {
+          "p": 0.1,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 1.0,
+          "differentiated_rate": 0.91,
+          "generative_fit_rate": 0.2
+        },
+        {
+          "p": 0.3,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 1.0,
+          "differentiated_rate": 0.99,
+          "generative_fit_rate": 0.73
+        },
+        {
+          "p": 0.5,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 1.0,
+          "differentiated_rate": 1.0,
+          "generative_fit_rate": 0.915
+        },
+        {
+          "p": 0.7,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.995,
+          "differentiated_rate": 0.995,
+          "generative_fit_rate": 0.945
+        },
+        {
+          "p": 0.9,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.87,
+          "differentiated_rate": 0.87,
+          "generative_fit_rate": 0.79
+        }
+      ],
+      "n10": [
+        {
+          "p": 0.1,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 1.0,
+          "differentiated_rate": 0.99,
+          "generative_fit_rate": 0.33
+        },
+        {
+          "p": 0.3,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 1.0,
+          "differentiated_rate": 1.0,
+          "generative_fit_rate": 0.895
+        },
+        {
+          "p": 0.5,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 1.0,
+          "differentiated_rate": 1.0,
+          "generative_fit_rate": 0.99
+        },
+        {
+          "p": 0.7,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 1.0,
+          "differentiated_rate": 1.0,
+          "generative_fit_rate": 0.965
+        },
+        {
+          "p": 0.9,
+          "possible_rate": 1.0,
+          "coherent_pair_plus_rate": 0.955,
+          "differentiated_rate": 0.955,
+          "generative_fit_rate": 0.935
+        }
+      ]
+    }
+  },
+  "V2_atemporal_renewal": {
+    "clock_free_tree_nodes_checked": 127,
+    "tree_cycles_detected": 0,
+    "tree_role_bisimulation_verified": true,
+    "ce43_churn_period": 2,
+    "dissonance_unlocked_attractor_size": 3,
+    "six_way_distinct_regime_count": 6
+  },
+  "V3_compositional_catalysis": {
+    "exogenous_pools_collapsed_without_food": "16/16",
+    "ce44_ambiv_p_a_active": true,
+    "ce44_ambiv_p_b_active": false,
+    "ce44_intrinsic_predicates_valid": "0/8",
+    "ce45_cycle2_to_cycle3_maps": "0/9",
+    "ce45_cycle3_to_cycle2_maps": "0/8"
+  },
+  "V4_endogenous_boundaries": {
+    "disjunctive_cases_evaluated": 12,
+    "cases_separating_may_from_must": 6,
+    "sample_profiles": [
+      {
+        "case": "single_chain",
+        "may_count": 1,
+        "must_count": 1,
+        "min_hitting_cut": 1
+      },
+      {
+        "case": "redundant_pair",
+        "may_count": 2,
+        "must_count": 0,
+        "min_hitting_cut": 2
+      },
+      {
+        "case": "diamond_and_or",
+        "may_count": 3,
+        "must_count": 1,
+        "min_hitting_cut": 1
+      },
+      {
+        "case": "reciprocal_core",
+        "may_count": 1,
+        "must_count": 1,
+        "min_hitting_cut": 1
+      },
+      {
+        "case": "asymmetric_extractor",
+        "may_count": 1,
+        "must_count": 1,
+        "min_hitting_cut": 1
+      },
+      {
+        "case": "borromean_3way",
+        "may_count": 3,
+        "must_count": 0,
+        "min_hitting_cut": 2
+      },
+      {
+        "case": "pre_shift_boundary",
+        "may_count": 1,
+        "must_count": 1,
+        "min_hitting_cut": 1
+      },
+      {
+        "case": "post_shift_boundary",
+        "may_count": 1,
+        "must_count": 1,
+        "min_hitting_cut": 1
+      },
+      {
+        "case": "two_alt_loops",
+        "may_count": 4,
+        "must_count": 0,
+        "min_hitting_cut": 2
+      },
+      {
+        "case": "coupled_host_parasite",
+        "may_count": 1,
+        "must_count": 1,
+        "min_hitting_cut": 1
+      },
+      {
+        "case": "tri_redundant",
+        "may_count": 3,
+        "must_count": 0,
+        "min_hitting_cut": 3
+      },
+      {
+        "case": "mixed_must_and_may",
+        "may_count": 4,
+        "must_count": 1,
+        "min_hitting_cut": 1
+      }
+    ],
+    "joint_coconstitution_s4_equivariant": "24/24"
+  },
+  "V5_cross_domain_benchmarks": {
+    "cot_petri_models": 32,
+    "mas_environments": 32,
+    "qualitative_asym_enabling_matches": "32/32",
+    "ce47_rivalrous_vs_broadcast_divergences": "4/32",
+    "ce47_siphon_vs_adaptive_recond_divergences": "4/32",
+    "total_mechanistic_divergences": 8
+  },
+  "V6_V7_epistemology_and_originality": {
+    "phase_t_interruption_checks": {
+      "StructuralSelectivity.lean": {
+        "no_step_counter_ReachN": true,
+        "no_decay_rate_stipulated": true,
+        "no_scalar_fitness_score": true,
+        "uses_inductive_relations": true
+      },
+      "AtemporalRenewal.lean": {
+        "no_step_counter_ReachN": true,
+        "no_decay_rate_stipulated": true,
+        "no_scalar_fitness_score": true,
+        "uses_inductive_relations": true
+      },
+      "CompositionalCatalysisTheory.lean": {
+        "no_step_counter_ReachN": true,
+        "no_decay_rate_stipulated": true,
+        "no_scalar_fitness_score": true,
+        "uses_inductive_relations": true
+      },
+      "RelationalDiscernment.lean": {
+        "no_step_counter_ReachN": true,
+        "no_decay_rate_stipulated": true,
+        "no_scalar_fitness_score": true,
+        "uses_inductive_relations": true
+      },
+      "CrossDomainInvariance.lean": {
+        "no_step_counter_ReachN": true,
+        "no_decay_rate_stipulated": true,
+        "no_scalar_fitness_score": true,
+        "uses_inductive_relations": true
+      }
+    },
+    "v7_six_category_originality_audit": {
+      "1_established_results_reproduced": [
+        "COT/RAF closed self-maintaining core (Dittrich & Speroni di Fenizio 2007; Hordijk & Steel 2004/2017)",
+        "Petri-net empty-siphon irreversibility (Murata 1989)",
+        "Aubin viability kernel union closure (Aubin 1991)",
+        "Minimum hitting sets / hypergraph transversals for disjunctive dependencies (Berge)"
+      ],
+      "2_novel_combinations": [
+        "Pairwise coupling of Core Lean 4 viability kernels + COT/RAF support-gated enabling + multi-agent protocol contention",
+        "Integration of Montevil-Mossio (2015) constraint turnover with formal bidirectional bisimulation continuity"
+      ],
+      "3_original_theorems_and_counterexamples": [
+        "v1_reversible_permissiveness_forces_universal_viability & CE42 (rarity != relational fitness)",
+        "v1_emergent_scarcity_and_four_tier_separation (4-tier separation without exogenous decay/clocks)",
+        "v2_clock_free_relational_continuity_under_dissolution, productive dissonance, & CE43",
+        "CE44 (contextual participant ambivalence refuting intrinsic catalyst/parasite predicates)",
+        "CE45 (strict partial-order non-scalar incomparability Cycle2 vs Cycle3 + activity/fitness separation)",
+        "v4_six_way_dependency_distinction, CE46 (disjunctive hitting cut & dynamic shift), & joint co-constitution",
+        "CE47 (formal separation between qualitative AsymEnabling equivalence and stoichiometric rivalry / adaptive reconditioning)"
+      ],
+      "4_new_explanatory_and_predictive_capabilities": [
+        "Explains both reversible saturation (V1.1) and how decay-free incompatibility filters multi-tier organization",
+        "Distinguishes rivalrous vs broadcast interfaces across domains sharing identical qualitative enabling graphs"
+      ],
+      "5_philosophical_interpretations": [
+        "Interprets relational scarcity, boundaries, and fittingness as relationally & contextually constituted rather than substance attributes"
+      ],
+      "6_unresolved_hypotheses": [
+        "Whether large-scale real-world metabolic and multi-agent traces display non-monotonic Goldilocks ridges without imposed decay constants remains open empirically beyond finite model families",
+        "Stage-2 Mathlib proofs for continuous real-convex exposed faces (E2.1-E2.2) and transcendental KL bounds (C1)"
+      ]
+    }
+  }
+}
