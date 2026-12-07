@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite an explicitly dated release or the relevant paper rather than an unversioned working branch. Original source code in experiments/ is MIT-licensed (see experiments/LICENSE); manuscripts, proofs, and documentation remain All Rights Reserved (see LICENSE_PENDING.md)."
+message: "Please cite an explicitly dated release or the relevant paper rather than an unversioned working branch. Original verification code in experiments/ and lean/ is MIT-licensed (see experiments/LICENSE and lean/LICENSE); manuscripts, proofs, submissions, and documentation remain All Rights Reserved (see LICENSE_PENDING.md)."
 authors:
   - family-names: Garrity
     given-names: Joseph Michael
@@ -15,5 +15,8 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24891865"
     description: "Zenodo version-specific DOI for release v0.1.1-audited"
-version: v0.2.0-workbench
-date-released: 2026-12-06
+  - type: doi
+    value: "10.5281/zenodo.24894955"
+    description: "Zenodo version-specific DOI for release v0.2.0-workbench"
+version: v0.3.0-foundation
+date-released: 2026-12-07

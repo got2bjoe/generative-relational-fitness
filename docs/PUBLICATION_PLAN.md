@@ -1,11 +1,13 @@
-# Publication plan — draft
+# Publication plan — post-Phase W+ consolidation (`a946efb` / `dc565d6`)
 
-1. Audit every manuscript for bibliographic correctness, theorem accuracy, prior art, AI assistance, author approval and source rights.
-2. Give each sufficiently mature *distinct paper* its own archived version and persistent scholarly identifier (e.g. Zenodo DOI); use versioning for substantive revisions to the **same** paper.
-3. Consider PhilArchive for philosophy; suitable scholarly journals for the philosophical papers. Check editorial and preprint policies before posting.
-4. Treat the current quantum-founds manuscripts as **working research notes**, not discoveries. Seek mathematical review before a physics-journal submission.
-5. On GitHub, tag a release once the author approves content. Zenodo can archive GitHub releases, but the repo DOI and distinct paper DOIs serve different citation purposes.
-6. Update this plan whenever independent reviews change the research status.
-7. Maintain a strict **Publication Boundary**: keep private spiritual, theological, linguistic, and historical investigations strictly separate from the active public scientific and philosophical publication programme (`docs/FOUNDATIONAL_RESEARCH_CHARTER.md` §2.4, `docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md`). Public arguments must stand independently in secular mathematical and philosophical terms.
+1. Audit every manuscript for bibliographic correctness, theorem accuracy, prior art, AI assistance disclosure, author approval, and dual-scope source rights (`LICENSE_PENDING.md`).
+2. Give each sufficiently mature *distinct paper* its own archived version and persistent scholarly identifier (e.g., Zenodo DOI); reserve GitHub release versioning for consolidated repository snapshots (`v0.1.1-audited`, `v0.2.0-workbench`, pending `v0.3.0-foundation`).
+3. Maintain a three-track modular publication strategy:
+   - **Track 1 — Flagship Philosophy Synthesis (`papers/philosophy/wisdom-beyond-substrate.md`, companion `docs/GRF_OPEN_PROBLEMS_AND_FUTURE_RESEARCH.md`):** Staged in [`submissions/wisdom-beyond-substrate/`](../submissions/wisdom-beyond-substrate/) (preprint PDF/DOCX, double-blind anonymized PDF/DOCX, title page & AI/Lean disclosure, and cover-letter template) for PhilArchive preprint posting and target submission in philosophy of science / metaphysics / relational ontology—while preserving the frozen [`submissions/process-studies/`](../submissions/process-studies/) package untouched.
+   - **Track 2 — Formal-Methods & Machine-Checked Counterexample Artifact Paper:** Prospective standalone engineering/logic paper documenting the `52`-file Core Lean 4 (`v4.36.0`) corpus, `0`-axiom constructive archaeology (`137/202`), `CE1–CE56` counterexample-driven methodology, and `dependency_registry.json` (`--impact` tracking).
+   - **Track 3 — Specialist Mathematical & Quantum-Foundations Working Notes (`papers/math/`, `papers/quantum/`):** Retained as **working research notes** rather than physics claims; require specialist mathematical review prior to any physics-journal submission.
+4. Preserve a strict **Publication Boundary**: keep private spiritual, theological, linguistic, and historical investigations strictly separate from the active public scientific and philosophical publication programme (`docs/FOUNDATIONAL_RESEARCH_CHARTER.md` §2.4, `docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md`). Public arguments must stand independently in secular mathematical and philosophical terms.
+5. On GitHub, create tag **`v0.3.0-foundation`** only after explicit author sign-off on [`docs/RELEASE_AUDIT_v0.3.0.md`](RELEASE_AUDIT_v0.3.0.md) and [`docs/REVIEW_CHECKLIST.md`](REVIEW_CHECKLIST.md), letting Zenodo archive the approved release cleanly.
+6. Update this plan whenever independent reviews change the research or submission status.
 
-**Do not claim peer review from GitHub stars, issue discussions, repository visibility or Zenodo archiving.**
+**Do not claim peer review from GitHub stars, issue discussions, repository visibility, Lean CI passes, or Zenodo archiving.**

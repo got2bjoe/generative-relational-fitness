@@ -6,7 +6,7 @@
 
 **Research direction and human author:** Joseph Michael Garrity (Independent Scholar, [ORCID: 0009-0001-7569-1964](https://orcid.org/0009-0001-7569-1964))  
 **Status:** Working manuscripts / preprints; **not peer reviewed**.  
-**Assistance:** Substantial literature research, mathematical drafting, coding and synthesis have been assisted by OpenAI ChatGPT under the author's direction. Human verification of every proof, citation, and originality claim is required before formal scholarly submission.
+**Assistance:** Substantial literature research, mathematical exploration, adversarial counterexample critique, Core Lean 4 / Python coding, and manuscript drafting have been assisted by OpenAI ChatGPT and Google Antigravity (Gemini) under the author's direction. Deductive proofs under [`lean/`](lean/) are checked by the Core Lean 4 (`v4.36.0`) kernel, which is still **not peer review**; human verification and external scholarly review remain required prior to formal publication. See [`docs/AI_DISCLOSURE.md`](docs/AI_DISCLOSURE.md).
 
 > **Wisdom is the relational fitness through which possibilities can become coherent, consequential, and capable of further becoming.**
 
@@ -32,6 +32,11 @@ The central **philosophical and formal research program** investigates three dis
 **Publication Boundary & Preserved Archive Notice:** Private spiritual, theological, linguistic, and historical investigations are kept strictly separate from the active public scientific and philosophical programme. Earlier spiritual/theological-linguistic drafts retained unmodified in repository history (`papers/spirituality/divine-as-primordial-wisdom.*`, `papers/spirituality/spirit-is-not-a-thing.*`, and `papers/philosophy/wisdom-and-logos-unity-of-generative-differentiation.*`) are excluded from the active scientific publication table pending author review and separation (see [`docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md`](docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md)).
 
 For a guided reading map, standing charter, open research agenda, and Lean 4 machine-checked proofs (`lean/`), see [`docs/RESEARCH_MAP.md`](docs/RESEARCH_MAP.md), [`docs/FOUNDATIONAL_RESEARCH_CHARTER.md`](docs/FOUNDATIONAL_RESEARCH_CHARTER.md), [`docs/GRF_OPEN_PROBLEMS_AND_FUTURE_RESEARCH.md`](docs/GRF_OPEN_PROBLEMS_AND_FUTURE_RESEARCH.md), [`docs/LEAN4_FORMALIZATION_REPORT.md`](docs/LEAN4_FORMALIZATION_REPORT.md), and [`docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md`](docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md).
+
+## Verified Formal Corpus Snapshot (`Phases A–W+`)
+
+- **Core Lean 4 Kernel Audit (snapshot [`a946efb`](https://github.com/got2bjoe/generative-relational-fitness/tree/a946efb), [CI run `47763715388`](https://github.com/got2bjoe/generative-relational-fitness/actions/runs/47763715388) `4/4` green):** **`52`** clean `.lean` files (`-DwarningAsError=true`, `0` `sorry`/`admit`/`axiom`/`opaque`/`constant`), **`886`** kernel declarations (**`331`** theorems), **`202`** `#print axioms`-audited theorems (**`137`** at `0` additional axioms `[]`, **`62`** intuitionistic choice-free, **`3`** legacy `Classical.choice` with **`0` across Phases L–W+**), and **`56`** formal counterexample refutations (**`CE1–CE56`**).
+- **Specialist Mathematical Notes (`papers/math/`):** Four technical working notes document Phase G/H results (`four-setting-nonlocality-and-observational-blindness.md`, `recursive-compositional-obstructions-in-ghostworld.md`, `dynamical-symmetry-and-limits-of-strong-self-duality.md`, `generative-unity-operational-quotients-and-compositional-identity.md`), held explicitly distinct from empirical physics claims until independent mathematical review.
 
 ## Independent checking is central
 
