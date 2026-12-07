@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 409,
-  "total_kernel_theorems": 186,
+  "total_kernel_declarations": 448,
+  "total_kernel_theorems": 200,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -173,6 +173,42 @@
       "corrected_theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
       "missing_assumption": "Operational No-Restriction Hypothesis (NRH: E = C_st*) and continuous connected symmetric cones.",
       "philosophical_consequence": "Spekkens' restricted-effect octahedron model is locally tomographic with reversible CNOT entangling, yet violates NRH via dual cube corners and fails SSD (6 != 8 rays)."
+    },
+    {
+      "id": "CE20",
+      "phase_ref": "Q2 (closed second-order meta-dynamics vs larger predetermined state space)",
+      "original_statement": "Any second-order rule-reconditioning dynamics automatically transcends representation as first-order transitions over a larger predetermined carrier.",
+      "counterexample_theorem": "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+      "corrected_theorem": "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
+      "missing_assumption": "Open variable-carrier generation (beyond finite fixed W x Phi) or projection to base carrier W alone.",
+      "philosophical_consequence": "Closed predetermined second-order systems flatten losslessly onto W x Phi, yet yield genuine non-Markovianity relative to base W and escape fixed conservation when open."
+    },
+    {
+      "id": "CE21",
+      "phase_ref": "Q2/Q3 (open generative GRF World implies static conservation)",
+      "original_statement": "Indefinite viability and continuation in GRF World automatically preserve a fixed conserved quantity across participations.",
+      "counterexample_theorem": "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
+      "corrected_theorem": "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+      "missing_assumption": "Explicit fixed-total closure or additive balance normalization over bounded alternatives.",
+      "philosophical_consequence": "Open carrier-generating worlds sustain indefinite viability while violating every fixed static total; conservation laws are additional structural conditions."
+    },
+    {
+      "id": "CE22",
+      "phase_ref": "Q4 (relational fitness vs persistence, maximal growth, or information gain)",
+      "original_statement": "Relational fitness reduces without loss to indefinite persistence, maximal relational connectivity, or immediate consequential differentiation.",
+      "counterexample_theorem": "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+      "corrected_theorem": "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+      "missing_assumption": "Joint satisfaction of viability kernel persistence, differentiated non-triviality (role multiplicity >= 2), and coherent further continuation.",
+      "philosophical_consequence": "Separates generative relational fitness strictly from dead loops (W_dead), collapsed cliques (W_clique), and self-undermining greedy extraction (W_parasite)."
+    },
+    {
+      "id": "CE23",
+      "phase_ref": "Q5 (GRF World vs static fixed-effect no-signaling GPTs)",
+      "original_statement": "Active reconditioning systems in GRF World always satisfy fixed-effect no-signaling commutativity and the static Tsirelson CHSH bound.",
+      "counterexample_theorem": "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+      "corrected_theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+      "missing_assumption": "Commuting static measurement contexts, no-signaling parameter invariance, and complex quantum GPT postulates.",
+      "philosophical_consequence": "GRF World natively exhibits non-commuting causal order asymmetry, admissibility reconditioning, many-to-one irreversibility, and deterministic CHSH = 4 outside static GPTs."
     }
   ],
   "unproved_or_external_items": [
@@ -5371,6 +5407,806 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.GRFWorldCore.Admissible",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldCore.RoleQuot",
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.CompFit",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.Differentiates",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.RelFitStep",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.RelFitStep",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.GRFSpace",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.CompFit",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.GRFSpace.mk.inj",
+        "GRF.GRFWorldCore.GRFSpace.mk.injEq",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldCore.RelFitStep",
+        "GRF.GRFWorldCore.RoleQuot",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.GRFWorldCore.coreDemo",
+        "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
+        "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
+        "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
+        "GRF.GRFWorldDynamics.W_clique",
+        "GRF.GRFWorldDynamics.W_dead",
+        "GRF.GRFWorldDynamics.W_parasite",
+        "GRF.GRFWorldDynamics.W_viable",
+        "GRF.GRFWorldDynamics.grfOrderSpace",
+        "GRF.SecondOrderConstitution.flattenSecondOrder",
+        "GRF.SecondOrderConstitution.openSpawnGRF",
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.CompFit",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.GRFSpace.mk.inj",
+        "GRF.GRFWorldCore.GRFSpace.mk.injEq",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldCore.RelFitStep",
+        "GRF.GRFWorldCore.RoleQuot",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.GRFWorldCore.coreDemo",
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
+        "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
+        "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
+        "GRF.GRFWorldDynamics.W_clique",
+        "GRF.GRFWorldDynamics.W_dead",
+        "GRF.GRFWorldDynamics.W_parasite",
+        "GRF.GRFWorldDynamics.W_viable",
+        "GRF.GRFWorldDynamics.grfOrderSpace",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.SecondOrderConstitution.flattenSecondOrder",
+        "GRF.SecondOrderConstitution.openSpawnGRF",
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.GRFSpace.Fit",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.CompFit",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldCore.RelFitStep",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
+        "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.CompFit",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldCore.RelFitStep",
+        "GRF.GRFWorldCore.RoleQuot",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
+        "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
+        "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.GRFSpace.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.GRFSpace.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.GRFSpace.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.GRFSpace.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.GRFWorldCore.HasFuture",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.ObsEquiv",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.RoleQuot",
+        "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.RoleQuot",
+        "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.ReachN",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.Reconditions",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.RelFitStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.GRFWorldCore.RoleQuot",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.ObsEquiv"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ObsEquiv"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.ViableKernel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
+        "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
+        "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.coreDemo",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.GRFWorldCore.coreDemo"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.GRFWorldCore.coreDemo"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.RoleQuot"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.RoleQuot"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldCore",
+      "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.GRFWorldDynamics.W_clique",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldDynamics",
+      "module_sha256": "a5148ff71ad1326f2ca89f71f7b2bb9198eeb6056be04285801652c87b2ad19e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldDynamics.W_dead",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldDynamics",
+      "module_sha256": "a5148ff71ad1326f2ca89f71f7b2bb9198eeb6056be04285801652c87b2ad19e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldDynamics.W_parasite",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldDynamics",
+      "module_sha256": "a5148ff71ad1326f2ca89f71f7b2bb9198eeb6056be04285801652c87b2ad19e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldDynamics.W_viable",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldDynamics",
+      "module_sha256": "a5148ff71ad1326f2ca89f71f7b2bb9198eeb6056be04285801652c87b2ad19e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldDynamics.grfOrderSpace",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldDynamics",
+      "module_sha256": "a5148ff71ad1326f2ca89f71f7b2bb9198eeb6056be04285801652c87b2ad19e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes"
+      ]
+    },
+    {
+      "name": "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.GRFWorldDynamics.W_clique",
+        "GRF.GRFWorldDynamics.W_dead",
+        "GRF.GRFWorldDynamics.W_parasite",
+        "GRF.GRFWorldDynamics.W_viable"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldDynamics",
+      "module_sha256": "a5148ff71ad1326f2ca89f71f7b2bb9198eeb6056be04285801652c87b2ad19e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.GRFWorldDynamics.W_clique",
+        "GRF.GRFWorldDynamics.W_dead",
+        "GRF.GRFWorldDynamics.W_parasite",
+        "GRF.GRFWorldDynamics.W_viable"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.CompFit",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldDynamics.grfOrderSpace",
+        "GRF.GRFWorldDynamics.recondSign"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldDynamics",
+      "module_sha256": "a5148ff71ad1326f2ca89f71f7b2bb9198eeb6056be04285801652c87b2ad19e",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.CompFit",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.Reconditions",
+        "GRF.GRFWorldDynamics.grfOrderSpace",
+        "GRF.GRFWorldDynamics.recondSign"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.GRFWorldDynamics.recondSign",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.GRFWorldDynamics",
+      "module_sha256": "a5148ff71ad1326f2ca89f71f7b2bb9198eeb6056be04285801652c87b2ad19e",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes"
+      ]
+    },
+    {
       "name": "GRF.InformationalOrganization.ComprehensiveModalInfo",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -10374,6 +11210,304 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.RelationalNonseparability.n2_ce11_cut_relative_nonseparability_r_diag"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.SecondOrderGRF",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF.Step2",
+        "GRF.SecondOrderConstitution.SecondOrderGRF.mk.inj",
+        "GRF.SecondOrderConstitution.SecondOrderGRF.mk.injEq",
+        "GRF.SecondOrderConstitution.flattenSecondOrder",
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.step2Base"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF.Step2",
+        "GRF.SecondOrderConstitution.SecondOrderGRF.mk.inj",
+        "GRF.SecondOrderConstitution.SecondOrderGRF.mk.injEq",
+        "GRF.SecondOrderConstitution.flattenSecondOrder",
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
+        "GRF.SecondOrderConstitution.step2Base"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.SecondOrderGRF.Step2",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderConstitution.flattenSecondOrder",
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderConstitution.flattenSecondOrder",
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.SecondOrderGRF.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.SecondOrderGRF.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF",
+        "GRF.SecondOrderConstitution.SecondOrderGRF.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF",
+        "GRF.SecondOrderConstitution.SecondOrderGRF.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.atempCond",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderConstitution.q2_atemporal_second_order_context_constitution"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderConstitution.q2_atemporal_second_order_context_constitution"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.flattenSecondOrder",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.SecondOrderConstitution.SecondOrderGRF",
+        "GRF.SecondOrderConstitution.SecondOrderGRF.Step2"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.SecondOrderConstitution.SecondOrderGRF",
+        "GRF.SecondOrderConstitution.SecondOrderGRF.Step2"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.openSpawnGRF",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation"
+      ]
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.q2_atemporal_second_order_context_constitution",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SecondOrderConstitution.atempCond"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [
+        "GRF.SecondOrderConstitution.atempCond"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.SecondOrderConstitution.SecondOrderGRF",
+        "GRF.SecondOrderConstitution.SecondOrderGRF.Step2",
+        "GRF.SecondOrderConstitution.flattenSecondOrder"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.SecondOrderConstitution.SecondOrderGRF",
+        "GRF.SecondOrderConstitution.SecondOrderGRF.Step2",
+        "GRF.SecondOrderConstitution.flattenSecondOrder"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.SecondOrderConstitution.openSpawnGRF"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.SecondOrderConstitution.openSpawnGRF"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.SecondOrderConstitution.flattenSecondOrder",
+        "GRF.SecondOrderConstitution.step2Base"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.SecondOrderConstitution.SecondOrderGRF",
+        "GRF.SecondOrderConstitution.SecondOrderGRF.Step2",
+        "GRF.SecondOrderConstitution.flattenSecondOrder",
+        "GRF.SecondOrderConstitution.step2Base"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SecondOrderConstitution.step2Base",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SecondOrderConstitution",
+      "module_sha256": "76ad999833d706723f0c07ca3f1b8ccdc5353ce770b3e02678b8b22776c5dac6",
+      "transitive_grf_deps": [
+        "GRF.SecondOrderConstitution.SecondOrderGRF"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
       ]
     },
     {

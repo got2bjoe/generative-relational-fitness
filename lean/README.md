@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`409` declarations, `186` theorems, `CE1–CE19` refuted-claim records, and isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`448` declarations, `200` theorems, `CE1–CE23` refuted-claim records, and isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -51,8 +51,11 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/QuantitativeConstitution.lean`](GRF/QuantitativeConstitution.lean) | Phase P1: `CE16` (`boolQualMonoid` collapse), cancellation complement uniqueness, constructive `ℕ ↪ α` from strict monotonicity (`0` axioms), & `CE17` non-Archimedean `Nat × Nat` |
 | [`GRF/PrincipleConstitution.lean`](GRF/PrincipleConstitution.lean) | Phase P2: All-dimension Jordan local-tomography defect identity & `r = 2` iff equivalence (`C-QT` vs. `R-QT` surplus & `H-QT` deficit, `0` `Classical.choice`) |
 | [`GRF/AdversarialReconstruction.lean`](GRF/AdversarialReconstruction.lean) | Phase P3: `CE18` (`C-QT_super` local tomography vs. purification failure) & `CE19` (Spekkens octahedron Farkas separation of dual `cubeCorner` + CNOT involution, `0` `Classical.choice`) |
+| [`GRF/GRFWorldCore.lean`](GRF/GRFWorldCore.lean) | Phase Q1: Minimal GRF World (`Fit : W → P → W → Prop`), `RoleQuot` admissibility, `ViableKernel` union closure (`0` axioms), unbounded `ReachN` (`0` axioms), `coreDemo` reconditioning |
+| [`GRF/SecondOrderConstitution.lean`](GRF/SecondOrderConstitution.lean) | Phase Q2: `CE20` closed second-order flattening (`0` axioms), base non-Markovianity, atemporal context switching, and `CE21` open `Nat` carrier breaking static conservation (`0` axioms) |
+| [`GRF/GRFWorldDynamics.lean`](GRF/GRFWorldDynamics.lean) | Phase Q3–Q5: `CE22` separating `W_viable` from dead persistence/cliques/parasitism (`0` axioms) & `CE23` active reconditioning non-commuting causal order + `CHSH = 4` (`0` axioms) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `110` audited theorems (`64` `0`-axiom, `43` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `120` audited theorems (`73` `0`-axiom, `44` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

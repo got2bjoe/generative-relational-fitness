@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 24,
+  "files_checked": 27,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AxiomAudit.lean",
@@ -24,6 +24,8 @@
     "GRF/FiberFactorization.lean",
     "GRF/FoundationalInvariance.lean",
     "GRF/Foundations.lean",
+    "GRF/GRFWorldCore.lean",
+    "GRF/GRFWorldDynamics.lean",
     "GRF/InformationalOrganization.lean",
     "GRF/OpenHierarchyAndLimits.lean",
     "GRF/OrganizationOfOrganization.lean",
@@ -32,13 +34,14 @@
     "GRF/QuantitativeConstitution.lean",
     "GRF/RedundantSupports.lean",
     "GRF/RelationalNonseparability.lean",
+    "GRF/SecondOrderConstitution.lean",
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 110,
+  "theorem_count": 120,
   "category_counts": {
-    "pure_constructive_0_axioms": 64,
-    "intuitionistic_quotient_no_choice": 43,
+    "pure_constructive_0_axioms": 73,
+    "intuitionistic_quotient_no_choice": 44,
     "classical_choice": 3
   },
   "theorems": [
@@ -711,6 +714,59 @@
         "Quot.sound"
       ],
       "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.SecondOrderConstitution.q2_atemporal_second_order_context_constitution",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
     }
   ]
 }

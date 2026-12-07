@@ -1,0 +1,85 @@
+{
+  "phase": "Q",
+  "GRF_Core": {
+    "reachable_unlabeled_configs": 41,
+    "terminal_disconnected_sinks": 12,
+    "aubin_viability_kernel_size": 29,
+    "viable_multi_role_configs": 24,
+    "differentiated_viability_kernel_size": 23,
+    "complete_cliques_collapsed_to_1_role": [
+      3,
+      4,
+      5
+    ],
+    "non_commuting_ordered_action_pairs": 36
+  },
+  "GRF_SecondOrder": {
+    "ce20_flattened_state_count": 28,
+    "g_star_expand_admissible": [
+      "close_bridge",
+      "spawn_mediator"
+    ],
+    "g_star_prune_admissible": [
+      "prune_chord"
+    ],
+    "base_carrier_non_markovian": true,
+    "atemporal_context_flip_verified": true
+  },
+  "GRF_Quant": {
+    "bool_saturated": true,
+    "count_exponential_layers": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "lex_infinitesimal_count": 101,
+    "prob_normalized_layers": [
+      [
+        "1"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ],
+      [
+        "1/4",
+        "1/4",
+        "1/2"
+      ],
+      [
+        "1/8",
+        "1/8",
+        "1/4",
+        "1/2"
+      ]
+    ],
+    "q3_ten_feature_audit": {
+      "1_distinguishable_identities": "Emerges natively (`RoleQuot G` via `ObsEquiv`)",
+      "2_ordering_and_counting": "Counting `N -> alpha` emerges under P1 strict monotonicity; weak monotonicity collapses (`CE16`)",
+      "3_quantitative_structures": "Admits Boolean, Tropical, Lexicographic (`CE17`), and Additive realizations",
+      "4_conservation_normalization": "NOT automatic in open worlds (`CE21`); requires explicit balance / closure",
+      "5_probability": "Requires P1 strict monotonicity + Archimedean comparability (`CE17`) + unit normalization",
+      "6_geometry_and_dimensionality": "Requires NRH + SSD + Local Tomography (`r = 2`, Phase P2)",
+      "7_causal_order_asymmetry": "Emerges natively from non-commuting context reconditioning (`CE23`)",
+      "8_reversible_transformations": "Non-generic (`grfOrderSpace` is many-to-one); requires automorphism restriction",
+      "9_nonseparable_relationships": "Cut-invariant `R_nand` emerges relationally (`Phase N2`)",
+      "10_recursively_generative_org": "Emerges inside differentiated viability kernel + open carrier (`Phase M2`)"
+    }
+  },
+  "GRF_Corr_and_Comparative": {
+    "static_det_max_chsh": 2,
+    "commuting_ns_pr_chsh": 4,
+    "viability_fragile_bridge_max_chsh": 2,
+    "active_recond_chsh_A_to_B": 4,
+    "active_recond_chsh_B_to_A": 2,
+    "causal_order_asymmetry_at_11": 2,
+    "q5_literature_comparison": {
+      "Static_Classical_Boxworld_GW1_AQ_CQT": "Fixed state/effect cones & no-signaling; GRF World adds endogenous admissibility reconditioning & viability selection (`CE23`).",
+      "Categorical_Process_Theories_HOPTs": "Symmetric monoidal string diagrams / supermaps over fixed wire types (Coecke-Kissinger 2017; Kissinger-Uijlen 2019); GRF World models variable-carrier reconditioning without background Hilbert/probabilistic enrichment.",
+      "Causal_Graph_Dynamics_DPO_Rewriting": "Fixed external rewrite grammar with bounded propagation (Arrighi-Dowek 2012; Ehrig DPO); GRF World pairs relational reconditioning with Aubin viability kernels and role quotients (`RoleQuot G`).",
+      "Adaptive_Coevolutionary_Networks": "Couple continuous node dynamics and rewiring topologies (Gross-Blasius 2008); GRF World strips continuous dynamics/clocks down to minimal ternary incidence `Fit` and tests quantitative constitution boundaries (`P1-Q3`).",
+      "Aubin_Viability_Theory": "Controlled dynamical inclusions preserving constraint set K (Aubin 1991); GRF World instantiates discrete relational viability kernels (`ViableKernel`) union-closed in 0-axiom Lean 4 and distinguishes viable persistence from differentiated relational fitness (`CE22`)."
+    }
+  }
+}

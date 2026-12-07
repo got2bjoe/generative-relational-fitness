@@ -128,21 +128,37 @@ Following Google DeepMind's *Formal Papers* counterexample-driven methodology (a
 - **Original Over-Broad Hypothesis:** Local tomography plus discrete reversible CNOT entangling suffice for No-Restriction closure and Strong Self-Duality.
 - **Lean Counterexample (`p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd`, `[propext, Quot.sound]`, zero `Classical.choice`):** Dual `cubeCorner = (1, 1, 1, 1)` satisfies `0 ≤ dot4 ≤ 2` across all `6` octahedron rays while lying strictly outside `cone(octRay)` (`6 ≠ 8` extremal rays), alongside exact CNOT involution mapping product `inSIn` to non-factorizable `inSOut`.
 
+### CE20 — Closed Predetermined Second-Order Systems Flatten Losslessly (`Q2`)
+- **Original Over-Broad Hypothesis:** Closed second-order rule reconditioning transcends first-order transition systems over a larger predetermined carrier.
+- **Lean Counterexample (`q2_ce20_closed_second_order_flattens_to_first_order`, `0` axioms):** Any `SecondOrderGRF W Φ P` is bi-directionally identical across transitions, admissibility, and viability kernels to `flattenSecondOrder` on `W × Φ` (`28` states in `GRF-SecondOrder`), whereas genuine non-Markovianity appears relative to base `W` (`q2_second_order_non_markovian_on_base_carrier`).
+
+### CE21 — Open Generative Spawning Breaks Static Fixed-Total Conservation (`Q2/Q3`)
+- **Original Over-Broad Hypothesis:** Indefinite viability and continuation automatically conserve a fixed static quantity.
+- **Lean Counterexample (`q2_ce21_open_reconditioning_breaks_static_conservation`, `0` axioms):** `openSpawnGRF : GRFSpace Nat Unit` (`m = n + 1`) satisfies `ViableKernel openSpawnGRF (fun _ => True)` while breaking `m = n` at every participation step.
+
+### CE22 — Persistence, Maximal Growth & Greedy Gain Fail Relational Fitness (`Q4`)
+- **Original Over-Broad Hypothesis:** Relational fitness reduces to persistence, maximal connectivity, or immediate consequential differentiation.
+- **Lean Counterexample (`q4_ce22_persistence_and_max_growth_fail_relational_fitness`, `0` axioms):** `W_dead` persists with zero differentiation; `W_clique` maximizes edges yet collapses to `1` role (`K_3..K_5` in `GRF-Core`); `W_parasite` attains immediate differentiation into a non-viable sink; `W_viable` uniquely sustains `2` differentiated viable roles + reconditioning.
+
+### CE23 — Active GRF World Separates From Fixed-Effect Static GPTs (`Q5`)
+- **Original Over-Broad Hypothesis:** Reconditioning GRF World systems always obey fixed-effect no-signaling commutativity and the Tsirelson CHSH bound.
+- **Lean Counterexample (`q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes`, `0` axioms):** `grfOrderSpace` and `recondSign` exhibit non-commuting causal order (`p0;p1` vs `p1;p0`), admissibility reconditioning, many-to-one irreversibility, and deterministic `CHSH = 4` (`16 > 8`) without entanglement.
+
 ---
 
 ## 2. Targeted Proof Tightenings
 
 1. **Exact Minimal Overflow Stage (`open_doubling_tight_log2_bound`):** Tightened `K3.1` (`open_doubling_beats_all_finite_r3`, which used `n = M`) by proving `nat_log2_bounds : ∀ M ≥ 1, 2 ^ M.log2 ≤ M ∧ M < 2 ^ (M.log2 + 1)` and deriving collision at the **exact minimal overflow stage `n* = Nat.log2 M`** constructively (`[propext, Quot.sound]`, zero `Classical.choice`).
-2. **Exact Axiom Footprint Audit (`110` explicit `#print axioms` checks, `0` unverified):**
-   - `64` **Pure Constructive (`0` axioms: `[]`)** (`12` M, `10` N, `6` O, `3` P)
-   - `43` **Intuitionistic Quotient / Arithmetic (`propext`, `Quot.sound` only; zero `Classical.choice`)** (`7` M, `4` N, `5` O, `9` P)
-   - `3` **`Classical.choice`** (`fiber_factorization_surjective` where choice is mathematically essential; plus internal `decide`/`omega` kernel steps in `exact_minimal_supports_k1_k2` and `ce1_infinite_enabling_no_minimal_support`; **0 in Phases L, M, N, O, and P**)
+2. **Exact Axiom Footprint Audit (`120` explicit `#print axioms` checks, `0` unverified):**
+   - `73` **Pure Constructive (`0` axioms: `[]`)** (`12` M, `10` N, `6` O, `3` P, `9` Q)
+   - `44` **Intuitionistic Quotient / Arithmetic (`propext`, `Quot.sound` only; zero `Classical.choice`)** (`7` M, `4` N, `5` O, `9` P, `1` Q)
+   - `3` **`Classical.choice`** (`fiber_factorization_surjective` where choice is mathematically essential; plus internal `decide`/`omega` kernel steps in `exact_minimal_supports_k1_k2` and `ce1_infinite_enabling_no_minimal_support`; **0 in Phases L, M, N, O, P, and Q**)
 
 ---
 
 ## 3. Machine-Readable Theorem Dependency Registry & Reverification Triggers
 
-[`lean/dependency_registry.json`](../lean/dependency_registry.json) records every exported `GRF.*` declaration (`409` total declarations, `186` theorems) extracted directly from Lean 4's compiled kernel via `ConstantInfo.getUsedConstantsAsSet` and `Lean.collectAxioms`:
+[`lean/dependency_registry.json`](../lean/dependency_registry.json) records every exported `GRF.*` declaration (`448` total declarations, `200` theorems) extracted directly from Lean 4's compiled kernel via `ConstantInfo.getUsedConstantsAsSet` and `Lean.collectAxioms`:
 
 - **Reverification Trigger CLI:** Editing a foundational definition immediately lists every downstream theorem needing audit:
   ```bash

@@ -12,7 +12,7 @@ Features:
   3. Runs `lake env lean GRF/AxiomAudit.lean` -> exports `lean/axiom_audit.json`.
   4. Runs `lake env lean GRF/DependencyExport.lean` -> builds kernel-extracted
      `lean/dependency_registry.json` with forward/transitive dependencies,
-     reverse-dependent reverification triggers, `CE1-CE19` refuted-claim records,
+     reverse-dependent reverification triggers, `CE1-CE23` refuted-claim records,
      and strict isolation of Stage-2 Mathlib targets & open conjectures.
   5. Supports `--impact <DeclarationName>` to list every downstream theorem/definition
      triggered for reverification when `<DeclarationName>` is edited.
@@ -208,6 +208,42 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "corrected_theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
         "missing_assumption": "Operational No-Restriction Hypothesis (NRH: E = C_st*) and continuous connected symmetric cones.",
         "philosophical_consequence": "Spekkens' restricted-effect octahedron model is locally tomographic with reversible CNOT entangling, yet violates NRH via dual cube corners and fails SSD (6 != 8 rays).",
+    },
+    {
+        "id": "CE20",
+        "phase_ref": "Q2 (closed second-order meta-dynamics vs larger predetermined state space)",
+        "original_statement": "Any second-order rule-reconditioning dynamics automatically transcends representation as first-order transitions over a larger predetermined carrier.",
+        "counterexample_theorem": "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
+        "corrected_theorem": "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
+        "missing_assumption": "Open variable-carrier generation (beyond finite fixed W x Phi) or projection to base carrier W alone.",
+        "philosophical_consequence": "Closed predetermined second-order systems flatten losslessly onto W x Phi, yet yield genuine non-Markovianity relative to base W and escape fixed conservation when open.",
+    },
+    {
+        "id": "CE21",
+        "phase_ref": "Q2/Q3 (open generative GRF World implies static conservation)",
+        "original_statement": "Indefinite viability and continuation in GRF World automatically preserve a fixed conserved quantity across participations.",
+        "counterexample_theorem": "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
+        "corrected_theorem": "GRF.QuantitativeConstitution.p1_strict_monotonicity_forces_non_idempotent_accumulation",
+        "missing_assumption": "Explicit fixed-total closure or additive balance normalization over bounded alternatives.",
+        "philosophical_consequence": "Open carrier-generating worlds sustain indefinite viability while violating every fixed static total; conservation laws are additional structural conditions.",
+    },
+    {
+        "id": "CE22",
+        "phase_ref": "Q4 (relational fitness vs persistence, maximal growth, or information gain)",
+        "original_statement": "Relational fitness reduces without loss to indefinite persistence, maximal relational connectivity, or immediate consequential differentiation.",
+        "counterexample_theorem": "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "corrected_theorem": "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
+        "missing_assumption": "Joint satisfaction of viability kernel persistence, differentiated non-triviality (role multiplicity >= 2), and coherent further continuation.",
+        "philosophical_consequence": "Separates generative relational fitness strictly from dead loops (W_dead), collapsed cliques (W_clique), and self-undermining greedy extraction (W_parasite).",
+    },
+    {
+        "id": "CE23",
+        "phase_ref": "Q5 (GRF World vs static fixed-effect no-signaling GPTs)",
+        "original_statement": "Active reconditioning systems in GRF World always satisfy fixed-effect no-signaling commutativity and the static Tsirelson CHSH bound.",
+        "counterexample_theorem": "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "corrected_theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
+        "missing_assumption": "Commuting static measurement contexts, no-signaling parameter invariance, and complex quantum GPT postulates.",
+        "philosophical_consequence": "GRF World natively exhibits non-commuting causal order asymmetry, admissibility reconditioning, many-to-one irreversibility, and deterministic CHSH = 4 outside static GPTs.",
     },
 ]
 

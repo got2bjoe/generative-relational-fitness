@@ -161,3 +161,19 @@ import GRF
 -- Phase P3: Adversarial Physical Reconstruction (CE18–CE19)
 #print axioms GRF.AdversarialReconstruction.p3_ce18_superselected_cqt_beats_po3_po4_po5_and_ssd
 #print axioms GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd
+
+-- Phase Q1: GRF World Core Foundations
+#print axioms GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility
+#print axioms GRF.GRFWorldCore.q1_viable_kernel_union_closed
+#print axioms GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation
+#print axioms GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains
+
+-- Phase Q2: Second-Order Constitution (CE20–CE21)
+#print axioms GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order
+#print axioms GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier
+#print axioms GRF.SecondOrderConstitution.q2_atemporal_second_order_context_constitution
+#print axioms GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation
+
+-- Phase Q3–Q5: GRF World Archetypes, Viability & Static GPT Separation (CE22–CE23)
+#print axioms GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness
+#print axioms GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes
