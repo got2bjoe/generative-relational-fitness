@@ -35,3 +35,6 @@ import GRF.EmergentCorrelationBounds
 import GRF.DistillationAndSymmetry
 import GRF.StructuralViabilityTheory
 import GRF.EmergentGenerativeCapacity
+import GRF.DissipativeCatalysis
+import GRF.TransformativeRenewal
+import GRF.EndogenousBoundaries

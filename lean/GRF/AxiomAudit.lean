@@ -213,3 +213,19 @@ import GRF
 #print axioms GRF.EmergentGenerativeCapacity.s6_emergent_differentiation_from_symmetric_parts
 #print axioms GRF.EmergentGenerativeCapacity.s6_recursive_enabling_unbounded_ladder
 #print axioms GRF.EmergentGenerativeCapacity.s6_cross_scale_constitution_vs_one_way_aggregation
+
+-- Phase U1 & U4: Support-Gated Dissipative Catalysis & COT/MAS Unification (CE31)
+#print axioms GRF.DissipativeCatalysis.u1_acyclic_dissipative_collapses_to_empty
+#print axioms GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton
+#print axioms GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality
+#print axioms GRF.DissipativeCatalysis.u4_unified_cot_and_multiagent_isomorphism
+
+-- Phase U2: Transformative Renewal & Dissonance Separation (CE32)
+#print axioms GRF.TransformativeRenewal.u2_ce32_static_viability_misses_turnover_renewal
+#print axioms GRF.TransformativeRenewal.u2_dissonant_dissolution_unlocks_wider_fitness
+#print axioms GRF.TransformativeRenewal.u2_four_way_renewal_separation
+
+-- Phase U3: Endogenous Boundaries & Evaluative Horizon (CE33-CE34)
+#print axioms GRF.EndogenousBoundaries.u3_endogenous_closure_detects_self_undermining_parasite
+#print axioms GRF.EndogenousBoundaries.u3_ce33_local_viability_blind_to_asymmetric_extraction
+#print axioms GRF.EndogenousBoundaries.u3_ce34_insulated_external_harm_proves_irreducible_evaluative_horizon

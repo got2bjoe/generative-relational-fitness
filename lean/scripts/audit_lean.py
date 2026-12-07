@@ -308,6 +308,42 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "missing_assumption": "Additive one-way state projection without downward contextual reconditioning.",
         "philosophical_consequence": "Separates genuinely reciprocal cross-scale constitution from passive bottom-up aggregation.",
     },
+    {
+        "id": "CE31",
+        "phase_ref": "U1 (dissipative compositional catalysis vs. cross-inhibition poisoning)",
+        "original_statement": "Under support-gated enabling, organizational viability composes additively from individual pool viability (preserving viable components and failing on non-viable ones).",
+        "counterexample_theorem": "GRF.DissipativeCatalysis.u1_ce31_compositional_catalysis_vs_poisoning_duality",
+        "corrected_theorem": "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
+        "missing_assumption": "Cross-pool catalytic closure and absence of reciprocal inhibitory conflicts.",
+        "philosophical_consequence": "In dissipative systems, composition is doubly non-additive: dead pools co-catalyze to life while individually viable pools poison each other under incompatible interfaces.",
+    },
+    {
+        "id": "CE32",
+        "phase_ref": "U2 (static ViableKernel captures all continuing generative renewal)",
+        "original_statement": "Indefinite differentiated persistence requires a revisited state or bounded invariant subset ViableKernel.",
+        "counterexample_theorem": "GRF.TransformativeRenewal.u2_ce32_static_viability_misses_turnover_renewal",
+        "corrected_theorem": "GRF.TransformativeRenewal.u2_four_way_renewal_separation",
+        "missing_assumption": "Role-level FullBisim equivalence across strict concrete turnover rather than static state-set invariance.",
+        "philosophical_consequence": "Separates transformative generative renewal (every local realization turns over and dissolves while relational roles persist and expand) from static stagnation.",
+    },
+    {
+        "id": "CE33",
+        "phase_ref": "U3 (local 1-step survival detects asymmetric parasitic extraction)",
+        "original_statement": "Local survival admissibility suffices without checking reciprocal dependency closure to distinguish mutualistic cooperation from one-way extraction.",
+        "counterexample_theorem": "GRF.EndogenousBoundaries.u3_ce33_local_viability_blind_to_asymmetric_extraction",
+        "corrected_theorem": "GRF.EndogenousBoundaries.u3_endogenous_closure_detects_self_undermining_parasite",
+        "missing_assumption": "Reciprocal inclusion in endogenous dependency closure (InDepClosure) rather than incoming-only local safety.",
+        "philosophical_consequence": "Resolves part of the Boundary Selection Problem structurally: asymmetric extraction fails mutual enabling closure without stipulating an arbitrary outer scope S2.",
+    },
+    {
+        "id": "CE34",
+        "phase_ref": "U3 (endogenous structural closure absorbs all evaluative harm)",
+        "original_statement": "Endogenous enabling dependency closure alone detects every downstream harm caused by a self-maintaining actor.",
+        "counterexample_theorem": "GRF.EndogenousBoundaries.u3_ce34_insulated_external_harm_proves_irreducible_evaluative_horizon",
+        "corrected_theorem": "GRF.EndogenousBoundaries.u3_endogenous_closure_detects_self_undermining_parasite",
+        "missing_assumption": "Coupled dependency path connecting the harmed party into the actor's enabling loop.",
+        "philosophical_consequence": "Establishes the permanent formal boundary between structural self-undermining (catchable endogenously) and harm to insulated external bystanders (requiring situated evaluative discernment).",
+    },
 ]
 
 UNPROVED_OR_EXTERNAL_ITEMS: List[Dict[str, object]] = [

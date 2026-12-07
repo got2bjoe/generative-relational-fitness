@@ -1,0 +1,348 @@
+{
+  "phase": "U",
+  "U1": {
+    "acyclic_collapse": {
+      "4": {
+        "trials": 250,
+        "nonempty_active": 0
+      },
+      "6": {
+        "trials": 250,
+        "nonempty_active": 0
+      },
+      "8": {
+        "trials": 250,
+        "nonempty_active": 0
+      },
+      "10": {
+        "trials": 250,
+        "nonempty_active": 0
+      }
+    },
+    "reversible_grf_core_saturation": {
+      "n3": "0/2 (0.000)",
+      "n4": "4/6 (0.667)",
+      "n5": "19/21 (0.905)",
+      "n6": "107/112 (0.955)"
+    },
+    "quorum1_size3_ridge": {
+      "n8": [
+        {
+          "p_cat": 0.05,
+          "p_inh": 0.0425,
+          "size_ge2_rate": 0.0733,
+          "size_ge3_rate": 0.04
+        },
+        {
+          "p_cat": 0.15,
+          "p_inh": 0.1275,
+          "size_ge2_rate": 0.5633,
+          "size_ge3_rate": 0.4733
+        },
+        {
+          "p_cat": 0.25,
+          "p_inh": 0.2125,
+          "size_ge2_rate": 0.83,
+          "size_ge3_rate": 0.7667
+        },
+        {
+          "p_cat": 0.35,
+          "p_inh": 0.2975,
+          "size_ge2_rate": 0.95,
+          "size_ge3_rate": 0.86
+        },
+        {
+          "p_cat": 0.45,
+          "p_inh": 0.3825,
+          "size_ge2_rate": 0.9933,
+          "size_ge3_rate": 0.9267
+        },
+        {
+          "p_cat": 0.6,
+          "p_inh": 0.51,
+          "size_ge2_rate": 0.9967,
+          "size_ge3_rate": 0.8967
+        },
+        {
+          "p_cat": 0.75,
+          "p_inh": 0.6375,
+          "size_ge2_rate": 0.9967,
+          "size_ge3_rate": 0.74
+        },
+        {
+          "p_cat": 0.9,
+          "p_inh": 0.765,
+          "size_ge2_rate": 0.9967,
+          "size_ge3_rate": 0.4633
+        }
+      ],
+      "n10": [
+        {
+          "p_cat": 0.05,
+          "p_inh": 0.0425,
+          "size_ge2_rate": 0.14,
+          "size_ge3_rate": 0.0833
+        },
+        {
+          "p_cat": 0.15,
+          "p_inh": 0.1275,
+          "size_ge2_rate": 0.7333,
+          "size_ge3_rate": 0.67
+        },
+        {
+          "p_cat": 0.25,
+          "p_inh": 0.2125,
+          "size_ge2_rate": 0.9467,
+          "size_ge3_rate": 0.93
+        },
+        {
+          "p_cat": 0.35,
+          "p_inh": 0.2975,
+          "size_ge2_rate": 1.0,
+          "size_ge3_rate": 0.9867
+        },
+        {
+          "p_cat": 0.45,
+          "p_inh": 0.3825,
+          "size_ge2_rate": 1.0,
+          "size_ge3_rate": 0.9933
+        },
+        {
+          "p_cat": 0.6,
+          "p_inh": 0.51,
+          "size_ge2_rate": 1.0,
+          "size_ge3_rate": 0.9933
+        },
+        {
+          "p_cat": 0.75,
+          "p_inh": 0.6375,
+          "size_ge2_rate": 1.0,
+          "size_ge3_rate": 0.95
+        },
+        {
+          "p_cat": 0.9,
+          "p_inh": 0.765,
+          "size_ge2_rate": 1.0,
+          "size_ge3_rate": 0.67
+        }
+      ]
+    },
+    "goldilocks_ridge": {
+      "n8": [
+        {
+          "p_cat": 0.1,
+          "p_inh": 0.1,
+          "active_rate": 0.0,
+          "diff_active_rate": 0.0
+        },
+        {
+          "p_cat": 0.2,
+          "p_inh": 0.2,
+          "active_rate": 0.0033,
+          "diff_active_rate": 0.0033
+        },
+        {
+          "p_cat": 0.3,
+          "p_inh": 0.3,
+          "active_rate": 0.03,
+          "diff_active_rate": 0.03
+        },
+        {
+          "p_cat": 0.4,
+          "p_inh": 0.4,
+          "active_rate": 0.0633,
+          "diff_active_rate": 0.0633
+        },
+        {
+          "p_cat": 0.5,
+          "p_inh": 0.5,
+          "active_rate": 0.13,
+          "diff_active_rate": 0.13
+        },
+        {
+          "p_cat": 0.6,
+          "p_inh": 0.6,
+          "active_rate": 0.1233,
+          "diff_active_rate": 0.1233
+        },
+        {
+          "p_cat": 0.75,
+          "p_inh": 0.75,
+          "active_rate": 0.1233,
+          "diff_active_rate": 0.1233
+        },
+        {
+          "p_cat": 0.9,
+          "p_inh": 0.9,
+          "active_rate": 0.03,
+          "diff_active_rate": 0.03
+        }
+      ],
+      "n10": [
+        {
+          "p_cat": 0.1,
+          "p_inh": 0.1,
+          "active_rate": 0.0,
+          "diff_active_rate": 0.0
+        },
+        {
+          "p_cat": 0.2,
+          "p_inh": 0.2,
+          "active_rate": 0.0167,
+          "diff_active_rate": 0.0167
+        },
+        {
+          "p_cat": 0.3,
+          "p_inh": 0.3,
+          "active_rate": 0.06,
+          "diff_active_rate": 0.06
+        },
+        {
+          "p_cat": 0.4,
+          "p_inh": 0.4,
+          "active_rate": 0.1833,
+          "diff_active_rate": 0.1833
+        },
+        {
+          "p_cat": 0.5,
+          "p_inh": 0.5,
+          "active_rate": 0.2333,
+          "diff_active_rate": 0.2333
+        },
+        {
+          "p_cat": 0.6,
+          "p_inh": 0.6,
+          "active_rate": 0.3,
+          "diff_active_rate": 0.3
+        },
+        {
+          "p_cat": 0.75,
+          "p_inh": 0.75,
+          "active_rate": 0.24,
+          "diff_active_rate": 0.24
+        },
+        {
+          "p_cat": 0.9,
+          "p_inh": 0.9,
+          "active_rate": 0.0733,
+          "diff_active_rate": 0.0733
+        }
+      ]
+    }
+  },
+  "U2": {
+    "turnover_20_steps_zero_repeats": true,
+    "dissonance_regime_verified": true,
+    "four_way_separation": {
+      "static_frozen": {
+        "turnover": false,
+        "multi_role_diff": false,
+        "partner_sustained": true
+      },
+      "rigid_homeostasis": {
+        "turnover": true,
+        "multi_role_diff": false,
+        "partner_sustained": true
+      },
+      "parasitic_turnover": {
+        "turnover": true,
+        "multi_role_diff": true,
+        "partner_sustained": false
+      },
+      "transformative_renewal": {
+        "turnover": true,
+        "multi_role_diff": true,
+        "partner_sustained": true
+      }
+    }
+  },
+  "U3": {
+    "cases": [
+      {
+        "name": "symmetric_mutualism",
+        "closure_of_actor": [
+          "A",
+          "B"
+        ],
+        "mutual_reciprocity": true,
+        "self_undermining_caught_endogenously": false,
+        "insulated_external_harm_detected": false
+      },
+      {
+        "name": "redundant_backup_mutualism",
+        "closure_of_actor": [
+          "A",
+          "B",
+          "H1",
+          "H2"
+        ],
+        "mutual_reciprocity": false,
+        "self_undermining_caught_endogenously": true,
+        "insulated_external_harm_detected": false
+      },
+      {
+        "name": "chain_parasite",
+        "closure_of_actor": [
+          "A",
+          "S1",
+          "S2"
+        ],
+        "mutual_reciprocity": false,
+        "self_undermining_caught_endogenously": true,
+        "insulated_external_harm_detected": false
+      },
+      {
+        "name": "direct_extractor",
+        "closure_of_actor": [
+          "A",
+          "B"
+        ],
+        "mutual_reciprocity": false,
+        "self_undermining_caught_endogenously": false,
+        "insulated_external_harm_detected": false
+      },
+      {
+        "name": "cross_scale_catalyst",
+        "closure_of_actor": [
+          "Macro",
+          "Micro"
+        ],
+        "mutual_reciprocity": true,
+        "self_undermining_caught_endogenously": false,
+        "insulated_external_harm_detected": false
+      },
+      {
+        "name": "insulated_bystander_victim",
+        "closure_of_actor": [
+          "A",
+          "H"
+        ],
+        "mutual_reciprocity": true,
+        "self_undermining_caught_endogenously": false,
+        "insulated_external_harm_detected": true
+      }
+    ],
+    "total_cases": 6
+  },
+  "U4": {
+    "cot_raf_24_benchmarks": {
+      "total": 24,
+      "counts": {
+        "synergistic_cocatalysis": 6,
+        "preserved_mutualism": 6,
+        "cross_inhibition_poisoning": 6,
+        "asymmetric_exclusion": 6
+      }
+    },
+    "multiagent_16_benchmarks": {
+      "total": 16,
+      "counts": {
+        "synergistic_cocatalysis": 4,
+        "preserved_mutualism": 4,
+        "cross_inhibition_poisoning": 4,
+        "asymmetric_exclusion": 4
+      }
+    },
+    "unified_asym_enabling_isomorphism_verified": true
+  }
+}

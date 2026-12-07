@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`530` declarations, `228` theorems, `CE1–CE30` refuted-claim records, and isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`578` declarations, `246` theorems, `CE1–CE34` refuted-claim records, and isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -60,8 +60,11 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/DistillationAndSymmetry.lean`](GRF/DistillationAndSymmetry.lean) | Phase S1, S3 & S5: Exact 16-entry BS09 Eqs. 5–6 (`ε(3-ε)/2`, `767651/250000`) vs. biased `P_{11}` (`ε(2-ε)`), free-orbit choice impossibility (`0` axioms), `CE28` (`AllClose` & `SymProbe` invariance), & factorized intrinsic classicality (`0` `Classical.choice`) |
 | [`GRF/StructuralViabilityTheory.lean`](GRF/StructuralViabilityTheory.lean) | Phase S2 & S4: Reversible inverse hub single-SCC/viability (`0` axioms), non-regular multi-orbit forcing (`0` axioms), `CE29` differentiation decay, & `FullBisim` coupled congruence (`0` axioms) |
 | [`GRF/EmergentGenerativeCapacity.lean`](GRF/EmergentGenerativeCapacity.lean) | Phase S6: Emergent viability (`IsoA/IsoB → MutualAB`), emergent differentiation (`SymPart → RelComp`), unbounded `enablingLadder`, & `CE30` reciprocal cross-scale constitution (`0` axioms) |
+| [`GRF/DissipativeCatalysis.lean`](GRF/DissipativeCatalysis.lean) | Phase U1 & U4: Acyclic dissipative collapse (`0` axioms), `IsActiveOrg ↔ ViableKernel` (`0` axioms), `CE31` co-catalysis vs. poisoning (`0` axioms), & unified `ReactionPool ↔ MultiAgentInterface` isomorphism (`0` axioms) |
+| [`GRF/TransformativeRenewal.lean`](GRF/TransformativeRenewal.lean) | Phase U2: `CE32` turnover renewal (`0` cycles, `0` bounded static kernels, `FullBisim` preserved), productive dissonance (`{0} → {1,2}`), & 4-way persistence separation (`0` `Classical.choice`) |
+| [`GRF/EndogenousBoundaries.lean`](GRF/EndogenousBoundaries.lean) | Phase U3: Endogenous backward dependency closure (`InDepClosure`, `0` axioms), `CE33` asymmetric extraction detection (`0` axioms), & `CE34` insulated bystander horizon limit (`['propext']`) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `144` audited theorems (`90` `0`-axiom, `51` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `154` audited theorems (`97` `0`-axiom, `54` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 
