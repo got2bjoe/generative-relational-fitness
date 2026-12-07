@@ -3,11 +3,11 @@
   "chronology_note": "Executed chronologically post-Phase U to fill S->U slot and audit Phases A\u2013S + U.",
   "T1": {
     "epistemic_category": "ontological_and_epistemological_archaeology",
-    "total_domain_modules_audited": 37,
+    "total_domain_modules_audited": 38,
     "primitive_prevalence_counts": {
       "state_transition_GRFSpace": 17,
-      "typed_carrier_Type_or_indexed": 36,
-      "indexed_finite_carrier_Fin_Nat": 36,
+      "typed_carrier_Type_or_indexed": 37,
+      "indexed_finite_carrier_Fin_Nat": 37,
       "clock_or_step_counter": 13,
       "dissipation_or_scarcity": 3,
       "quotient_or_bisimulation": 11,
@@ -292,5 +292,33 @@
       "4. Non-Translation Integrity Check: preserve cross-cultural and indigenous conceptual distinctions without flattening into English substance-nouns.",
       "5. Holonomy & Boundary Stress Test: probe for global-assignment obstructions (CE37, CE40) and insulated-horizon limits (CE34)."
     ]
+  },
+  "T8_root_modulation": {
+    "epistemic_category": "kernel_paired_discovery_secular_process_algebra",
+    "unary_factorizations_matching_reciprocal_toggle": 0,
+    "exhaustive_relation_enumeration": {
+      "n2": {
+        "total_relations": 16,
+        "reflexive_causative_non_commuting": 3,
+        "emergent_self_coherence_via_alterity": 1,
+        "reciprocal_causative_non_commuting": 0,
+        "emergent_indirect_reciprocity": 0
+      },
+      "n3": {
+        "total_relations": 512,
+        "reflexive_causative_non_commuting": 232,
+        "emergent_self_coherence_via_alterity": 37,
+        "reciprocal_causative_non_commuting": 56,
+        "emergent_indirect_reciprocity": 0
+      }
+    },
+    "seed_cycle4_witness": {
+      "direct_reciprocal_pairs": 0,
+      "causative_of_reciprocal_pairs": 0,
+      "reciprocal_of_causative_pairs": 4,
+      "causative_non_idempotent_disjoint": true,
+      "s4_permutation_equivariant_all_4_voices": 24
+    },
+    "public_private_boundary_note": "Expressed strictly as secular voice-modulated potential algebra; private linguistic investigations remain separate."
   }
 }

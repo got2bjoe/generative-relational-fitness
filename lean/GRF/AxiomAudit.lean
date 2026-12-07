@@ -250,3 +250,7 @@ import GRF
 #print axioms GRF.CrossCulturalEpistemologies.t6_ce39_obviative_invariance_and_interval_propensity
 #print axioms GRF.CrossCulturalEpistemologies.t6_instrumental_primitives_vs_ontological_commitment
 #print axioms GRF.CrossCulturalEpistemologies.t7_ce40_deictic_focus_holonomy_obstruction
+
+-- Phase T8: Voice-Modulated Potential Algebra (CE41)
+#print axioms GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative
+#print axioms GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence

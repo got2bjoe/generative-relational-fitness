@@ -398,6 +398,15 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "missing_assumption": "Zero holonomy / trivial cohomological twist around closed focus-shift cycles (analogous to Mobius / sheaf non-gluing).",
         "philosophical_consequence": "Interrupting fixed standalone-node ontology uncovers genuine mathematical holonomy (0/8 global sections on mobiusFocus despite 3/3 local involutions), bridging deictic perspective-shifting with contextuality obstructions.",
     },
+    {
+        "id": "CE41",
+        "phase_ref": "T8 (static standalone noun factorization & voice-order commutativity)",
+        "original_statement": "Mutual relational articulation factorizes into independent standalone unary noun viabilities, and generative voice modulations (reflexive, reciprocal, causative) commute or flatten onto voice-blind state transitions.",
+        "counterexample_theorem": "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+        "corrected_theorem": "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence",
+        "missing_assumption": "Explicit non-factorizable relational voice operators (ModVoiceProp) tracking order-sensitive composition of mediated enabling (causative) with reflexive and reciprocal articulation.",
+        "philosophical_consequence": "Formalizes root-and-template process modulation purely algebraically: self-coherence (reflexive) and indirect reciprocity (reciprocal) can emerge strictly through mediated causative alterity where standalone self-identity and direct reciprocity are both empty.",
+    },
 ]
 
 UNPROVED_OR_EXTERNAL_ITEMS: List[Dict[str, object]] = [

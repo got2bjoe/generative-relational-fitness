@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 647,
-  "total_kernel_theorems": 274,
+  "total_kernel_declarations": 659,
+  "total_kernel_theorems": 277,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -362,6 +362,15 @@
       "corrected_theorem": "GRF.CrossCulturalEpistemologies.t6_instrumental_primitives_vs_ontological_commitment",
       "missing_assumption": "Zero holonomy / trivial cohomological twist around closed focus-shift cycles (analogous to Mobius / sheaf non-gluing).",
       "philosophical_consequence": "Interrupting fixed standalone-node ontology uncovers genuine mathematical holonomy (0/8 global sections on mobiusFocus despite 3/3 local involutions), bridging deictic perspective-shifting with contextuality obstructions."
+    },
+    {
+      "id": "CE41",
+      "phase_ref": "T8 (static standalone noun factorization & voice-order commutativity)",
+      "original_statement": "Mutual relational articulation factorizes into independent standalone unary noun viabilities, and generative voice modulations (reflexive, reciprocal, causative) commute or flatten onto voice-blind state transitions.",
+      "counterexample_theorem": "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+      "corrected_theorem": "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence",
+      "missing_assumption": "Explicit non-factorizable relational voice operators (ModVoiceProp) tracking order-sensitive composition of mediated enabling (causative) with reflexive and reciprocal articulation.",
+      "philosophical_consequence": "Formalizes root-and-template process modulation purely algebraically: self-coherence (reflexive) and indirect reciprocity (reciprocal) can emerge strictly through mediated causative alterity where standalone self-identity and direct reciprocity are both empty."
     }
   ],
   "unproved_or_external_items": [
@@ -15948,6 +15957,300 @@
       "transitive_reverse_dependents": [
         "GRF.RelationalNonseparability.n2_ce11_cut_relative_nonseparability_r_diag"
       ]
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.GenVoice",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RootModulationAlgebra.GenVoice.ctorElim",
+        "GRF.RootModulationAlgebra.GenVoice.ctorElimType",
+        "GRF.RootModulationAlgebra.ModVoiceProp",
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+        "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RootModulationAlgebra.GenVoice.ctorElim",
+        "GRF.RootModulationAlgebra.GenVoice.ctorElimType",
+        "GRF.RootModulationAlgebra.ModVoiceProp",
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+        "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
+      ]
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.GenVoice.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RootModulationAlgebra.GenVoice",
+        "GRF.RootModulationAlgebra.GenVoice.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [
+        "GRF.RootModulationAlgebra.GenVoice",
+        "GRF.RootModulationAlgebra.GenVoice.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.GenVoice.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RootModulationAlgebra.GenVoice"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [
+        "GRF.RootModulationAlgebra.GenVoice"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RootModulationAlgebra.GenVoice.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RootModulationAlgebra.GenVoice.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.ModVoiceProp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RootModulationAlgebra.GenVoice"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [
+        "GRF.RootModulationAlgebra.GenVoice"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+        "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+        "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
+      ]
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.Node4",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RootModulationAlgebra.Node4.ctorElim",
+        "GRF.RootModulationAlgebra.Node4.ctorElimType",
+        "GRF.RootModulationAlgebra.seedCycle4Prop",
+        "GRF.RootModulationAlgebra.seedCycle4_no_reciprocal",
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+        "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RootModulationAlgebra.Node4.ctorElim",
+        "GRF.RootModulationAlgebra.Node4.ctorElimType",
+        "GRF.RootModulationAlgebra.seedCycle4Prop",
+        "GRF.RootModulationAlgebra.seedCycle4_no_reciprocal",
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+        "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
+      ]
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.Node4.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RootModulationAlgebra.Node4",
+        "GRF.RootModulationAlgebra.Node4.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [
+        "GRF.RootModulationAlgebra.Node4",
+        "GRF.RootModulationAlgebra.Node4.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.Node4.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RootModulationAlgebra.Node4"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [
+        "GRF.RootModulationAlgebra.Node4"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RootModulationAlgebra.Node4.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RootModulationAlgebra.Node4.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.seedCycle4Prop",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RootModulationAlgebra.Node4"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [
+        "GRF.RootModulationAlgebra.Node4"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RootModulationAlgebra.seedCycle4_no_reciprocal",
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+        "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RootModulationAlgebra.seedCycle4_no_reciprocal",
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+        "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
+      ]
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.seedCycle4_no_reciprocal",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RootModulationAlgebra.Node4",
+        "GRF.RootModulationAlgebra.seedCycle4Prop"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [
+        "GRF.RootModulationAlgebra.Node4",
+        "GRF.RootModulationAlgebra.seedCycle4Prop"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative"
+      ]
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.seedToggleProp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative"
+      ]
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RootModulationAlgebra.GenVoice",
+        "GRF.RootModulationAlgebra.ModVoiceProp",
+        "GRF.RootModulationAlgebra.Node4",
+        "GRF.RootModulationAlgebra.seedCycle4Prop",
+        "GRF.RootModulationAlgebra.seedCycle4_no_reciprocal",
+        "GRF.RootModulationAlgebra.seedToggleProp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [
+        "GRF.RootModulationAlgebra.GenVoice",
+        "GRF.RootModulationAlgebra.ModVoiceProp",
+        "GRF.RootModulationAlgebra.Node4",
+        "GRF.RootModulationAlgebra.seedCycle4Prop",
+        "GRF.RootModulationAlgebra.seedCycle4_no_reciprocal",
+        "GRF.RootModulationAlgebra.seedToggleProp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RootModulationAlgebra.GenVoice",
+        "GRF.RootModulationAlgebra.ModVoiceProp",
+        "GRF.RootModulationAlgebra.Node4",
+        "GRF.RootModulationAlgebra.seedCycle4Prop"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RootModulationAlgebra",
+      "module_sha256": "f936bff98350363bf377fc1ee2503856ef943564b1696dccf8bcbfce6d19334f",
+      "transitive_grf_deps": [
+        "GRF.RootModulationAlgebra.GenVoice",
+        "GRF.RootModulationAlgebra.ModVoiceProp",
+        "GRF.RootModulationAlgebra.Node4",
+        "GRF.RootModulationAlgebra.seedCycle4Prop"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
     },
     {
       "name": "GRF.SecondOrderConstitution.SecondOrderGRF",

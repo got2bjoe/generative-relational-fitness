@@ -69,3 +69,14 @@ Interrupting standalone node-state ontology and shifting directly to **deictic f
 1. Every individual shift is locally an exact involution (`Step u v (Step u v s) = s`);
 2. Closed-loop focus shift `0 → 1 → 2 → 0` flips stance (`!s`);
 3. **Zero global standalone assignments exist (`¬ ∃ g : Fin 3 → Bool, ...`)**—confirmed `0/8` exhaustively in `phase_t_epistemological_audit.py`.
+
+---
+
+## T8 Addendum — Voice-Modulated Potential Algebra (`CE41`)
+
+### Counterexample CE41 (`t8_ce41_voice_modulation_non_factorizable_and_non_commutative`, `0` axioms) & Structural Theorem (`t8_voice_modulation_bijection_invariance_and_idempotence`, `0` axioms)
+In [`lean/GRF/RootModulationAlgebra.lean`](../lean/GRF/RootModulationAlgebra.lean), instead of starting from static unary noun-states `P(x)` acted upon by external arrows, an unfixed relational potential `R : X → X → Prop` is modulated through four generative voices (`GenVoice`: `.simple`, `.reflexive`, `.reciprocal`, `.causative`). Structurally motivated by root-and-template process grammars alongside Phase T's other grammatical starting points—and expressed **strictly as secular, domain-general process algebra** while keeping private linguistic investigations separate:
+1. **Non-Factorizability Into Standalone Noun Viabilities:** `ModVoiceProp .reciprocal seedToggleProp` resists **all** unary factorizations `P x ∧ Q y` (`0/16` exhaustive matches in `phase_t_epistemological_audit.py`).
+2. **Emergent Self-Coherence Through Mediated Alterity:** On `seedToggleProp`, `reflexive` and `causative(reflexive)` are both empty everywhere, whereas `reflexive(causative)` holds at **every** realization `x : Bool` (occurring in `3/16` non-commuting pairs and `1/16` strict emergent case at `n=2`; `232/512` non-commuting and `37/512` strict emergent cases at `n=3`).
+3. **Emergent Indirect Reciprocity & Strict Minimal `n = 4` Threshold:** Exhaustive search confirms `emergent_indirect_reciprocity = 0` across all `16` relations on `n=2` and all `512` relations on `n=3`, making `seedCycle4Prop` on `Node4` (`n=4`) strictly minimal: `causative(reciprocal)` is empty everywhere while `reciprocal(causative)` has `4` realized pairs (`{(0,2),(2,0),(1,3),(3,1)}`).
+4. **Bijection Invariance & Idempotence Classification:** Every `GenVoice` commutes with relation-preserving bijections `(σ, σInv)` (`24/24` `S_4` equivariance verified); `.reflexive` and `.reciprocal` are universally idempotent, while `.causative` is strictly non-idempotent on `seedCycle4Prop`.

@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 40,
+  "files_checked": 41,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AxiomAudit.lean",
@@ -44,6 +44,7 @@
     "GRF/QuantitativeConstitution.lean",
     "GRF/RedundantSupports.lean",
     "GRF/RelationalNonseparability.lean",
+    "GRF/RootModulationAlgebra.lean",
     "GRF/SecondOrderConstitution.lean",
     "GRF/SecondOrderSelfAudit.lean",
     "GRF/StructuralViabilityTheory.lean",
@@ -51,9 +52,9 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 167,
+  "theorem_count": 169,
   "category_counts": {
-    "pure_constructive_0_axioms": 104,
+    "pure_constructive_0_axioms": 106,
     "intuitionistic_quotient_no_choice": 60,
     "classical_choice": 3
   },
@@ -1057,6 +1058,16 @@
     },
     {
       "theorem": "GRF.CrossCulturalEpistemologies.t7_ce40_deictic_focus_holonomy_obstruction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }

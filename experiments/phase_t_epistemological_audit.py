@@ -18,6 +18,7 @@ Licensed under the MIT License (see experiments/LICENSE).
 from __future__ import annotations
 
 import argparse
+import itertools
 import json
 import random
 import re
@@ -541,6 +542,132 @@ def run_stage_t7_focus_holonomy() -> Dict[str, object]:
     }
 
 
+# ---------------------------------------------------------------------------
+# Stage T8 — Voice-Modulated Potential Algebra (CE41)
+# ---------------------------------------------------------------------------
+
+def run_stage_t8_root_modulation() -> Dict[str, object]:
+    """
+    Exhaustively verifies the algebraic separation between voice-modulated
+    relational potentials (`simple`, `reflexive`, `reciprocal`, `causative`)
+    and factorized static unary viability, plus non-commutativity of voices
+    over `n=2` (all 16 relations), `n=3` (all 512 relations), and `seedCycle4`
+    on `n=4` (including full 24-permutation S_4 equivariance).
+    """
+    def v_simple(rel: Set[Tuple[int, int]]) -> Set[Tuple[int, int]]:
+        return set(rel)
+
+    def v_reflexive(rel: Set[Tuple[int, int]]) -> Set[Tuple[int, int]]:
+        return {(i, j) for (i, j) in rel if i == j}
+
+    def v_reciprocal(rel: Set[Tuple[int, int]]) -> Set[Tuple[int, int]]:
+        return {(i, j) for (i, j) in rel if (j, i) in rel}
+
+    def v_causative(rel: Set[Tuple[int, int]], n: int) -> Set[Tuple[int, int]]:
+        return {
+            (i, j)
+            for i in range(n)
+            for j in range(n)
+            if any((i, z) in rel and (z, j) in rel for z in range(n))
+        }
+
+    # 1. Exhaustive check that reciprocal(seedToggle) fails unary factorization (0/16)
+    seed_toggle = {(0, 1), (1, 0)}
+    recip_toggle = v_reciprocal(seed_toggle)
+    assert recip_toggle == seed_toggle
+    factorized_matches = 0
+    for p_mask in range(4):
+        for q_mask in range(4):
+            prod = {
+                (x, y)
+                for x in range(2)
+                for y in range(2)
+                if ((p_mask >> x) & 1) and ((q_mask >> y) & 1)
+            }
+            if prod == recip_toggle:
+                factorized_matches += 1
+    assert factorized_matches == 0
+
+    # 2. Exhaustive enumeration over all binary relations on n=2 (16) and n=3 (512)
+    enum_stats: Dict[str, Dict[str, int]] = {}
+    for n in (2, 3):
+        pairs = [(i, j) for i in range(n) for j in range(n)]
+        total_rels = 1 << len(pairs)
+        refl_caus_non_comm = 0
+        emergent_self = 0
+        recip_caus_non_comm = 0
+        emergent_recip = 0
+        for mask in range(total_rels):
+            rel = {pairs[k] for k in range(len(pairs)) if (mask >> k) & 1}
+            if n == 3:
+                assert v_reflexive(v_reflexive(rel)) == v_reflexive(rel)
+                assert v_reciprocal(v_reciprocal(rel)) == v_reciprocal(rel)
+            refl_r = v_reflexive(rel)
+            recip_r = v_reciprocal(rel)
+            caus_r = v_causative(rel, n)
+            refl_caus = v_reflexive(caus_r)
+            caus_refl = v_causative(refl_r, n)
+            recip_caus = v_reciprocal(caus_r)
+            caus_recip = v_causative(recip_r, n)
+            if refl_caus != caus_refl:
+                refl_caus_non_comm += 1
+            if len(refl_r) == 0 and len(refl_caus) > 0:
+                emergent_self += 1
+            if recip_caus != caus_recip:
+                recip_caus_non_comm += 1
+            if len(recip_r) == 0 and len(recip_caus) > 0:
+                emergent_recip += 1
+        assert refl_caus_non_comm > 0 and emergent_self > 0
+        assert emergent_recip == 0
+        if n == 3:
+            assert recip_caus_non_comm > 0
+        enum_stats[f"n{n}"] = {
+            "total_relations": total_rels,
+            "reflexive_causative_non_commuting": refl_caus_non_comm,
+            "emergent_self_coherence_via_alterity": emergent_self,
+            "reciprocal_causative_non_commuting": recip_caus_non_comm,
+            "emergent_indirect_reciprocity": emergent_recip,
+        }
+
+    # 3. Directed 4-cycle witness & full S_4 equivariance verification
+    seed_cycle4 = {(0, 1), (1, 2), (2, 3), (3, 0)}
+    recip_cycle4 = v_reciprocal(seed_cycle4)
+    caus_recip_cycle4 = v_causative(recip_cycle4, 4)
+    caus_cycle4 = v_causative(seed_cycle4, 4)
+    recip_caus_cycle4 = v_reciprocal(caus_cycle4)
+    caus_caus_cycle4 = v_causative(caus_cycle4, 4)
+    assert len(recip_cycle4) == 0
+    assert len(caus_recip_cycle4) == 0
+    assert recip_caus_cycle4 == {(0, 2), (2, 0), (1, 3), (3, 1)}
+    assert caus_caus_cycle4 == {(0, 0), (1, 1), (2, 2), (3, 3)}
+    assert caus_cycle4.isdisjoint(caus_caus_cycle4)
+
+    equivariant_perms = 0
+    for perm in itertools.permutations(range(4)):
+        rel_p = {(perm[i], perm[j]) for (i, j) in seed_cycle4}
+        s_ok = v_simple(rel_p) == {(perm[i], perm[j]) for (i, j) in v_simple(seed_cycle4)}
+        rf_ok = v_reflexive(rel_p) == {(perm[i], perm[j]) for (i, j) in v_reflexive(seed_cycle4)}
+        rc_ok = v_reciprocal(rel_p) == {(perm[i], perm[j]) for (i, j) in v_reciprocal(seed_cycle4)}
+        ca_ok = v_causative(rel_p, 4) == {(perm[i], perm[j]) for (i, j) in caus_cycle4}
+        if s_ok and rf_ok and rc_ok and ca_ok:
+            equivariant_perms += 1
+    assert equivariant_perms == 24
+
+    return {
+        "epistemic_category": "kernel_paired_discovery_secular_process_algebra",
+        "unary_factorizations_matching_reciprocal_toggle": factorized_matches,
+        "exhaustive_relation_enumeration": enum_stats,
+        "seed_cycle4_witness": {
+            "direct_reciprocal_pairs": len(recip_cycle4),
+            "causative_of_reciprocal_pairs": len(caus_recip_cycle4),
+            "reciprocal_of_causative_pairs": len(recip_caus_cycle4),
+            "causative_non_idempotent_disjoint": True,
+            "s4_permutation_equivariant_all_4_voices": equivariant_perms,
+        },
+        "public_private_boundary_note": "Expressed strictly as secular voice-modulated potential algebra; private linguistic investigations remain separate.",
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Run Phase T epistemological audit suite.")
     parser.add_argument(
@@ -567,6 +694,7 @@ def main() -> None:
         ("T5_phase_u_ablation", run_stage_t5),
         ("T6_linguistic_epistemology", run_stage_t6_linguistic_epistemology),
         ("T7_focus_holonomy", run_stage_t7_focus_holonomy),
+        ("T8_root_modulation", run_stage_t8_root_modulation),
     ]
     for key, fn in stages:
         if key not in results:
@@ -582,6 +710,14 @@ def main() -> None:
     print(f"  T5 Phase U ablation (p=0.50 -> 0.90): {results['T5_phase_u_ablation']['ablations']}")
     print(f"  T6 cross-cultural & English archaeology: {len(results['T6_linguistic_epistemology']['alternative_grammars_preserving_untranslated_terms'])} traditions verified")
     print(f"  T7 mobiusFocus holonomy: {results['T7_focus_holonomy']['global_assignments_satisfying_mobius_focus']}/8 global assignments")
+    t8 = results["T8_root_modulation"]
+    print(
+        f"  T8 voice algebra: {t8['unary_factorizations_matching_reciprocal_toggle']}/16 factorizations, "
+        f"n3 emergent_self={t8['exhaustive_relation_enumeration']['n3']['emergent_self_coherence_via_alterity']}, "
+        f"n2/n3 emergent_recip={t8['exhaustive_relation_enumeration']['n2']['emergent_indirect_reciprocity']}/"
+        f"{t8['exhaustive_relation_enumeration']['n3']['emergent_indirect_reciprocity']} (proving n=4 seedCycle4 minimal), "
+        f"S4 equivariant={t8['seed_cycle4_witness']['s4_permutation_equivariant_all_4_voices']}/24"
+    )
 
 
 if __name__ == "__main__":
