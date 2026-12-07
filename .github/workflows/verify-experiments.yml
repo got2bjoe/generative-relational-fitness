@@ -59,6 +59,8 @@ jobs:
           python experiments/phase_q_grf_world.py
           python experiments/phase_r_unified_grf_world.py
           python experiments/phase_s_structural_closure.py
+
+  verify-lean4-proofs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -130,6 +132,8 @@ jobs:
           python experiments/phase_q_grf_world.py
           python experiments/phase_r_unified_grf_world.py
           python experiments/phase_s_structural_closure.py
+
+  verify-legacy-phases-a-to-d:
     runs-on: macos-latest
     steps:
       - name: Check out repository
