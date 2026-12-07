@@ -4,7 +4,7 @@
 **Repository:** `https://github.com/got2bjoe/generative-relational-fitness`  
 **Zenodo Concept DOI (All Versions):** [`10.5281/zenodo.24891864`](https://doi.org/10.5281/zenodo.24891864)  
 **Previous Version DOIs:** [`v0.1.1-audited`](https://doi.org/10.5281/zenodo.24891865) (`10.5281/zenodo.24891865`), [`v0.2.0-workbench`](https://doi.org/10.5281/zenodo.24894955) (`10.5281/zenodo.24894955`)  
-**Target Release Tag:** `v0.3.0-foundation` *(staged and ready; awaiting explicit author sign-off prior to `git tag` & Zenodo archival)*  
+**Release Tag:** `v0.3.0-foundation` *(author-approved after separating the 8 out-of-scope spiritual/theological-linguistic drafts from the public tree; release published on GitHub for Zenodo archival)*  
 **Author & Steward:** Joseph Michael Garrity (ORCID [`0009-0001-7569-1964`](https://orcid.org/0009-0001-7569-1964))
 
 ---
@@ -22,7 +22,7 @@ Under explicit author policy (`LICENSE_PENDING.md`), software verification code 
 ## 2. Corpus Integrity, Preservation & Boundaries
 
 - **Preserved Earlier Manuscripts & Submissions:** Zero edits to `papers/philosophy/primal-metaphysics.*`, `wisdom-as-relational-fitness.*`, `before-information-*`, `primacy-without-separation-*`, `intelligence-invariant-ontology-*`, `papers/systems/`, `papers/quantum/`, or `submissions/process-studies/`.
-- **Strict Public/Private Boundary:** Earlier spiritual and theological-linguistic archives (`papers/spirituality/divine-as-primordial-wisdom.*`, `papers/spirituality/spirit-is-not-a-thing.*`, and `papers/philosophy/wisdom-and-logos-unity-of-generative-differentiation.*`) remain preserved untouched and excluded from active scientific publication packages (`docs/FOUNDATIONAL_RESEARCH_CHARTER.md` §2.4).
+- **Strict Public/Private Boundary (Separated Without History Rewrite):** All eight earlier spiritual and theological-linguistic files (`papers/spirituality/divine-as-primordial-wisdom.{md,docx,pdf}`, `papers/spirituality/spirit-is-not-a-thing.{md,docx}`, and `papers/philosophy/wisdom-and-logos-unity-of-generative-differentiation.{md,docx,pdf}`) were copied to a private local archive (`/Users/joseph/antigravity/grf-private-spiritual-archive/`), verified `8/8` for exact SHA-256 parity against commit `7344358`, and removed cleanly from the active `main` tree prior to tagging `v0.3.0-foundation`. No git history was rewritten; earlier snapshots (`v0.1.1-audited`, `v0.2.0-workbench`) remain in historical records while `v0.3.0-foundation` and subsequent releases contain strictly the secular mathematical, scientific, and philosophical GRF corpus (`docs/FOUNDATIONAL_RESEARCH_CHARTER.md` §2.4).
 - **Verified Formal Corpus Baseline (`Phases A–W+`, Commit [`a946efb`](https://github.com/got2bjoe/generative-relational-fitness/tree/a946efb)):**
   - **Core Lean 4 (`v4.36.0`, `-DwarningAsError=true`):** `52` clean `.lean` files (`0` `sorry`/`admit`/`axiom`/`opaque`/`constant`), `886` kernel declarations (`331` theorems), `202` `#print axioms`-audited theorems (`137` at `0` additional axioms `[]`, `62` intuitionistic choice-free, `3` legacy `Classical.choice` with `0` across Phases L–W+), `56` formal counterexample refutations (`CE1–CE56`), and `3` cleanly isolated non-kernel Stage-2 / open conjectures (`E2.1–E2.2`, `C1`, `H3_open`).
   - **GitHub Actions CI ([Run `47763715388`](https://github.com/got2bjoe/generative-relational-fitness/actions/runs/47763715388)):** `4/4` jobs `completed | success` (`verify-lean4-proofs`, `verify-pure-stdlib-certificates`, `verify-phases-e-to-h`, `verify-legacy-phases-a-to-d`).
@@ -59,9 +59,9 @@ Under explicit author policy (`LICENSE_PENDING.md`), software verification code 
 
 ---
 
-## 5. Pending Author Sign-Off for Tagging & Publication
+## 5. Author Approval & Release Tagging Record
 
-No release tag has been pushed yet per [`docs/REVIEW_CHECKLIST.md`](REVIEW_CHECKLIST.md). Once the author confirms target venues and approves the release state:
+Per [`docs/REVIEW_CHECKLIST.md`](REVIEW_CHECKLIST.md), the author approved Option 2 separation followed by tagging **`v0.3.0-foundation`** on `2026-12-07`:
 
 ```bash
 git tag -a v0.3.0-foundation -m "Release v0.3.0-foundation: Phases A-W+ verified corpus, Wisdom Beyond Substrate & Open Problems"

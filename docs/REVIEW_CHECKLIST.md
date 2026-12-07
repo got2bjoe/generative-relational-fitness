@@ -9,4 +9,4 @@
 - [x] Review formal claims involving pregeometry, time emergence, quantum reconstruction assumptions, and local-to-global obstructions for overinterpretation.
 - [x] Audit dual-scope licensing alignment (`experiments/LICENSE` and `lean/LICENSE` MIT for code; `LICENSE_PENDING.md` All Rights Reserved for texts; `CITATION.cff` omits root `license:` key; no protected files touched).
 - [ ] Confirm final journal target selection and author agreement (`submissions/wisdom-beyond-substrate/` staged for PhilArchive / journal target selection).
-- [ ] Publish only author-approved releases (pending author sign-off to tag `v0.3.0-foundation`).
+- [x] Publish only author-approved releases (`v0.3.0-foundation` approved by author on 2026-12-07 after separating the 8 spiritual/theological-linguistic drafts from `main`).

@@ -13,12 +13,12 @@ The papers are independent manuscripts within one research program; later papers
 7. **Can GRF Ground Quantum Correlations?** tests a positive-semidefinite Gram representation and examines what remains underived *(pending v2 alignment)*.
 8. **Relational Admissibility and the Quantum Middle** distinguishes independent extension, global classical gluing, and positive-type compatibility.
 
-## Archived / Out-of-Scope Companion Drafts (Pending Author Separation)
+## Separated / Out-of-Scope Companion Drafts (Removed From Public Tree Prior to `v0.3.0-foundation`)
 
-Private spiritual, theological, linguistic, and historical investigations are excluded from the active public scientific and philosophical publication programme (`docs/FOUNDATIONAL_RESEARCH_CHARTER.md` §2.4). The earlier repository files listed below remain **preserved untouched** (no silent deletions or history rewriting) pending explicit author separation (see [`docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md`](CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md)):
-- **2b. *Wisdom and Logos: The Unity of Generative Differentiation*** (`papers/philosophy/wisdom-and-logos-unity-of-generative-differentiation.*`) — combines formal single-relation notes (§5) with Hebrew/Greek theological-linguistic hypotheses.
-- **3. *The Divine as Primordial Wisdom*** (`papers/spirituality/divine-as-primordial-wisdom.*`) — spiritual-metaphysical treatise.
-- **4. *The Spirit Is Not a Thing*** (`papers/spirituality/spirit-is-not-a-thing.*`) — spirituality companion treatise.
+Private spiritual, theological, linguistic, and historical investigations are excluded from the active public scientific and philosophical publication programme (`docs/FOUNDATIONAL_RESEARCH_CHARTER.md` §2.4). Beginning with `v0.3.0-foundation`, the eight earlier drafts listed below were archived locally with verified SHA-256 parity and removed from the active public tree without rewriting research history (pre-`v0.3.0` git commits and prior Zenodo snapshots `v0.1.1-audited` / `v0.2.0-workbench` remain historically intact; see [`docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md`](CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md) and [`docs/RELEASE_AUDIT_v0.3.0.md`](RELEASE_AUDIT_v0.3.0.md)):
+- **2b. *Wisdom and Logos: The Unity of Generative Differentiation*** (previously `papers/philosophy/wisdom-and-logos-unity-of-generative-differentiation.*`) — combined formal single-relation notes (§5) with Hebrew/Greek theological-linguistic hypotheses.
+- **3. *The Divine as Primordial Wisdom*** (previously `papers/spirituality/divine-as-primordial-wisdom.*`) — spiritual-metaphysical treatise.
+- **4. *The Spirit Is Not a Thing*** (previously `papers/spirituality/spirit-is-not-a-thing.*`) — spirituality companion treatise.
 
 ## Research questions requiring independent results
 
