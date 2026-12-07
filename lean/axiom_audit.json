@@ -8,13 +8,16 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 14,
+  "files_checked": 18,
   "files": [
     "GRF/AxiomAudit.lean",
     "GRF/BellAndGhostworldAudit.lean",
+    "GRF/ConstitutiveDependence.lean",
+    "GRF/ConstitutiveDifferentiation.lean",
     "GRF/ConstitutivePriority.lean",
     "GRF/CounterexampleAudit.lean",
     "GRF/DependencyExport.lean",
+    "GRF/ExplanatoryPowerLimits.lean",
     "GRF/FiberFactorization.lean",
     "GRF/FoundationalInvariance.lean",
     "GRF/Foundations.lean",
@@ -22,13 +25,14 @@
     "GRF/OpenHierarchyAndLimits.lean",
     "GRF/OrganizationOfOrganization.lean",
     "GRF/RedundantSupports.lean",
+    "GRF/RelationalNonseparability.lean",
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 73,
+  "theorem_count": 87,
   "category_counts": {
-    "pure_constructive_0_axioms": 45,
-    "intuitionistic_quotient_no_choice": 25,
+    "pure_constructive_0_axioms": 55,
+    "intuitionistic_quotient_no_choice": 29,
     "classical_choice": 3
   },
   "theorems": [
@@ -470,6 +474,85 @@
       "theorem": "GRF.FoundationalInvariance.m4_lossy_coarse_graining_breaks_articulation",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ConstitutiveDifferentiation.n1_quotient_is_already_separated",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ConstitutiveDifferentiation.n1_subsingleton_zero_differentiation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ConstitutiveDifferentiation.n1_trivial_relation_zero_differentiation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ConstitutiveDifferentiation.n1_ce10_weak_discernibility_without_automorphism_individuation",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RelationalNonseparability.n2_separable_iff_rectangular",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalNonseparability.n2_nonseparability_iso_invariant",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RelationalNonseparability.n2_ce11_cut_relative_nonseparability_r_diag",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalNonseparability.n2_absolute_nonseparability_r_nand",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ConstitutiveDependence.n3_nonseparable_entails_mutual_differentiation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ConstitutiveDependence.n3_differentiation_does_not_entail_nonseparability",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ConstitutiveDependence.n3_diff_without_nontrivial_organization",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ConstitutiveDependence.n3_ce12_fitness_vs_organization_underdetermined_on_closed_system",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ExplanatoryPowerLimits.n4_info_probe_presupposes_selective_compatibility",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ExplanatoryPowerLimits.n4_law_alone_underdetermines_continuation",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
     }
   ]
 }

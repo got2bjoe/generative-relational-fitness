@@ -12,7 +12,7 @@ Features:
   3. Runs `lake env lean GRF/AxiomAudit.lean` -> exports `lean/axiom_audit.json`.
   4. Runs `lake env lean GRF/DependencyExport.lean` -> builds kernel-extracted
      `lean/dependency_registry.json` with forward/transitive dependencies,
-     reverse-dependent reverification triggers, `CE1-CE9` refuted-claim records,
+     reverse-dependent reverification triggers, `CE1-CE12` refuted-claim records,
      and strict isolation of Stage-2 Mathlib targets & open conjectures.
   5. Supports `--impact <DeclarationName>` to list every downstream theorem/definition
      triggered for reverification when `<DeclarationName>` is edited.
@@ -118,6 +118,33 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "corrected_theorem": "GRF.FoundationalInvariance.m4_full_triad_transport_invariance",
         "missing_assumption": "Extra-formal ontological specification beyond structure-preserving isomorphism.",
         "philosophical_consequence": "Structural invariants survive across arbitrary isomorphic realizations, separating formal invariance from ontological priority claims.",
+    },
+    {
+        "id": "CE10",
+        "phase_ref": "N1 (relational differentiation = standalone individual identity)",
+        "original_statement": "Relational differentiation between two participants requires at least one automorphism-breaking intrinsic monadic property distinguishing them.",
+        "counterexample_theorem": "GRF.ConstitutiveDifferentiation.n1_ce10_weak_discernibility_without_automorphism_individuation",
+        "corrected_theorem": "GRF.ConstitutiveDifferentiation.n1_quotient_is_already_separated",
+        "missing_assumption": "Asymmetric external labeling / rigid automorphism-free structure beyond symmetric opposition (Quine/Saunders weak discernibility).",
+        "philosophical_consequence": "Consequential relational differentiation can be constituted purely by irreflexive opposition without presupposing pre-existing individual labels.",
+    },
+    {
+        "id": "CE11",
+        "phase_ref": "N2 (every nonseparable relation is cut-invariant)",
+        "original_statement": "Any binary relation that fails product factorization in one coordinate presentation remains nonseparable under arbitrary global bijections of the product space.",
+        "counterexample_theorem": "GRF.RelationalNonseparability.n2_ce11_cut_relative_nonseparability_r_diag",
+        "corrected_theorem": "GRF.RelationalNonseparability.n2_absolute_nonseparability_r_nand",
+        "missing_assumption": "Intrinsic prime-cardinality / cut-invariant obstruction across all global bijections (e.g., 3-of-4 R_nand), rather than cut-relative diagonal correlation.",
+        "philosophical_consequence": "Distinguishes representation-relative correlation (which vanishes under global coordinate rotation) from genuine cut-invariant relational nonseparability.",
+    },
+    {
+        "id": "CE12",
+        "phase_ref": "N3 (closed compatibility uniquely deduces priority)",
+        "original_statement": "Formal compatibility on a closed deterministic system uniquely establishes asymmetric explanatory priority between admissibility-first relation G and organizing law op.",
+        "counterexample_theorem": "GRF.ConstitutiveDependence.n3_ce12_fitness_vs_organization_underdetermined_on_closed_system",
+        "corrected_theorem": "GRF.ExplanatoryPowerLimits.n4_law_alone_underdetermines_continuation",
+        "missing_assumption": "Openness / further-continuation asymmetry beyond closed static compatibility.",
+        "philosophical_consequence": "On fixed closed compatible systems, relational admissibility and organizing law are mutually inter-definable; asymmetry emerges only around continuation / selective boundary presuppositions.",
     },
 ]
 

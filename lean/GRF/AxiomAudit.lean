@@ -104,3 +104,25 @@ import GRF
 #print axioms GRF.FoundationalInvariance.m4_full_triad_transport_invariance
 #print axioms GRF.FoundationalInvariance.m4_ce9_representational_equiv_not_ontological_uniqueness
 #print axioms GRF.FoundationalInvariance.m4_lossy_coarse_graining_breaks_articulation
+
+-- Phase N1: Constitutive Differentiation
+#print axioms GRF.ConstitutiveDifferentiation.n1_quotient_is_already_separated
+#print axioms GRF.ConstitutiveDifferentiation.n1_subsingleton_zero_differentiation
+#print axioms GRF.ConstitutiveDifferentiation.n1_trivial_relation_zero_differentiation
+#print axioms GRF.ConstitutiveDifferentiation.n1_ce10_weak_discernibility_without_automorphism_individuation
+
+-- Phase N2: Relational Nonseparability
+#print axioms GRF.RelationalNonseparability.n2_separable_iff_rectangular
+#print axioms GRF.RelationalNonseparability.n2_nonseparability_iso_invariant
+#print axioms GRF.RelationalNonseparability.n2_ce11_cut_relative_nonseparability_r_diag
+#print axioms GRF.RelationalNonseparability.n2_absolute_nonseparability_r_nand
+
+-- Phase N3: Constitutive Dependence
+#print axioms GRF.ConstitutiveDependence.n3_nonseparable_entails_mutual_differentiation
+#print axioms GRF.ConstitutiveDependence.n3_differentiation_does_not_entail_nonseparability
+#print axioms GRF.ConstitutiveDependence.n3_diff_without_nontrivial_organization
+#print axioms GRF.ConstitutiveDependence.n3_ce12_fitness_vs_organization_underdetermined_on_closed_system
+
+-- Phase N4: Foundational Explanatory Power & Limits
+#print axioms GRF.ExplanatoryPowerLimits.n4_info_probe_presupposes_selective_compatibility
+#print axioms GRF.ExplanatoryPowerLimits.n4_law_alone_underdetermines_continuation

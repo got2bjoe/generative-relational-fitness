@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`292` declarations, `126` theorems, `CE1–CE9` refuted-claim records, and isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`323` declarations, `140` theorems, `CE1–CE12` refuted-claim records, and isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -41,8 +41,12 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/OrganizationOfOrganization.lean`](GRF/OrganizationOfOrganization.lean) | Phase M2: fixed-rule ceiling vs. endogenous `2 → 4` rule switch, choice-free `constructive_pigeonhole_fin`, `CE7` finite cycling, open `Nat` contrast |
 | [`GRF/WisdomLogosPolarity.lean`](GRF/WisdomLogosPolarity.lean) | Phase M3 (historical filename retained): single-occurrence `GenRel C E` deriving provisional predicates `FitProj`, `ArticDistinguishes`, & `OrgCompatible`; formal separation `CE8` (`G_id` vs. `G_swap`) |
 | [`GRF/FoundationalInvariance.lean`](GRF/FoundationalInvariance.lean) | Phase M4: choice-free full-triad `RelIso` invariance, `CE9` (`StaticIncidence ↔ DynamicTransition`), and lossy `Unit` collapse |
+| [`GRF/ConstitutiveDifferentiation.lean`](GRF/ConstitutiveDifferentiation.lean) | Phase N1: one-step `ExtQuot R` separation (`[propext, Quot.sound]`, zero choice), cardinality/selectivity limits (`0` axioms), and `CE10` weak discernibility (`K2Rel`) |
+| [`GRF/RelationalNonseparability.lean`](GRF/RelationalNonseparability.lean) | Phase N2: constructive rectangularity equivalence (`0` axioms), cut-preserving invariance, `CE11` cut-relative `R_diag`, and global bijection-invariant nonseparability (`R_nand`) |
+| [`GRF/ConstitutiveDependence.lean`](GRF/ConstitutiveDependence.lean) | Phase N3: nonseparability forces mutual differentiation (`0` axioms), separable & `op`-free differentiation, and `CE12` closed-system priority underdetermination (`G_from_org ↔ G_id`) |
+| [`GRF/ExplanatoryPowerLimits.lean`](GRF/ExplanatoryPowerLimits.lean) | Phase N4: probe-induced selective compatibility (`0` axioms) & `n4_law_alone_underdetermines_continuation` (`G_loop` vs. `G_dead` sharing `Adm` & `op01`) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `73` audited theorems (`45` `0`-axiom, `25` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `87` audited theorems (`55` `0`-axiom, `29` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

@@ -16,3 +16,7 @@ import GRF.ConstitutivePriority
 import GRF.OrganizationOfOrganization
 import GRF.WisdomLogosPolarity
 import GRF.FoundationalInvariance
+import GRF.ConstitutiveDifferentiation
+import GRF.RelationalNonseparability
+import GRF.ConstitutiveDependence
+import GRF.ExplanatoryPowerLimits
