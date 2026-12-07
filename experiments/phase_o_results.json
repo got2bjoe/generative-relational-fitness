@@ -1,0 +1,67 @@
+{
+  "phase": "O",
+  "exact_benchmarks": {
+    "aq_gap_lower_bound": "2402399340627459338978440957747786856101650884795622313/59279134222590479561589902305510421432143881032105514084",
+    "gw1_tripartite_nrh_W": "-1/10",
+    "gw1_sim442_I4422_max": "1/4",
+    "g1_1_trace_Z_int_P_star": "-18",
+    "g1_1_min_ldl_pivot": "3557/958",
+    "gw2_sim442_farkas_bound": "0",
+    "gw2_sim442_n_vars": 1024,
+    "h3_1_P5_star_I5522": "1/2",
+    "h3_1_P5_star_sub332_nonlocal": 0,
+    "h3_1_P5_star_sub442_nonlocal": 12,
+    "h4_2_bfw_crosstalk_paradoxes": 339,
+    "h4_2_fixed123_crosstalk_paradoxes": 0,
+    "visibility_squared_ordering": [
+      "1/4",
+      "1/2",
+      "1"
+    ]
+  },
+  "discrimination_matrix": {
+    "P-O1_local_context_admissibility": {
+      "Classical": true,
+      "C-QT": true,
+      "R-QT": true,
+      "AQ": true,
+      "GW_1": true,
+      "Boxworld": true
+    },
+    "P-O2_symmetric_copy_extension_1_to_2": {
+      "Classical": true,
+      "C-QT": false,
+      "R-QT": false,
+      "AQ": false,
+      "GW_1": false,
+      "Boxworld": false
+    },
+    "P-O3_compositional_nrh_interface_closure": {
+      "Classical": true,
+      "C-QT": true,
+      "R-QT": true,
+      "AQ": false,
+      "GW_1": false,
+      "Boxworld": true
+    },
+    "P-O4_bilateral_coherent_continuation_reversible_entangling": {
+      "Classical": false,
+      "C-QT": true,
+      "R-QT": true,
+      "AQ": "Undefined",
+      "GW_1": "Undefined",
+      "Boxworld": false
+    },
+    "P-O5_non_holistic_joint_determination_local_tomography": {
+      "Classical": true,
+      "C-QT": true,
+      "R-QT": false,
+      "AQ": "N/A",
+      "GW_1": true,
+      "Boxworld": true
+    }
+  },
+  "models_satisfying_PO3_PO4_PO5": [
+    "C-QT"
+  ]
+}

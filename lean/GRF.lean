@@ -20,3 +20,6 @@ import GRF.ConstitutiveDifferentiation
 import GRF.RelationalNonseparability
 import GRF.ConstitutiveDependence
 import GRF.ExplanatoryPowerLimits
+import GRF.CompositionalExtension
+import GRF.PhysicalDiscrimination
+import GRF.ExplanatoryNecessity

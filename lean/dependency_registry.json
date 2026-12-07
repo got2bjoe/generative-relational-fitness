@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 323,
-  "total_kernel_theorems": 140,
+  "total_kernel_declarations": 355,
+  "total_kernel_theorems": 156,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -110,6 +110,33 @@
       "corrected_theorem": "GRF.ExplanatoryPowerLimits.n4_law_alone_underdetermines_continuation",
       "missing_assumption": "Openness / further-continuation asymmetry beyond closed static compatibility.",
       "philosophical_consequence": "On fixed closed compatible systems, relational admissibility and organizing law are mutually inter-definable; asymmetry emerges only around continuation / selective boundary presuppositions."
+    },
+    {
+      "id": "CE13",
+      "phase_ref": "O2 (unrestricted 1->2 symmetric Bob-extension vs. C-QT)",
+      "original_statement": "Demanding unrestricted 1->2 symmetric no-signaling copy extension (P-O2) excludes post-quantum correlations while preserving legitimate complex quantum correlations.",
+      "counterexample_theorem": "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+      "corrected_theorem": "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
+      "missing_assumption": "Separating shareability/monogamy (which excludes quantum entanglement and PR alike) from projective/quantum compositional closure (RCA-1 + RCA-2/3).",
+      "philosophical_consequence": "Excessively strong symmetric copy-extension collapses legitimate quantum correlations back to classical CHSH <= 2 (Terhal-Doherty-Spedalieri / Toner Bell monogamy)."
+    },
+    {
+      "id": "CE14",
+      "phase_ref": "O3 (qualitative fitness excludes PR box)",
+      "original_statement": "Qualitative relational fitness (coherence + continuation FitProj + differentiation HasArticulation) suffices without quantitative axioms to exclude post-quantum PR correlations.",
+      "counterexample_theorem": "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+      "corrected_theorem": "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
+      "missing_assumption": "Independent quantitative probabilistic frame valuation and convex/inner-product positivity (e.g. Gram/RCA-3 or Information Causality).",
+      "philosophical_consequence": "Qualitative relational fitness admits both Tsirelson and PR support relations alike; excluding PR requires independent quantitative postulates."
+    },
+    {
+      "id": "CE15",
+      "phase_ref": "O3 (possibilistic Boolean fitness detects NRH)",
+      "original_statement": "Possibilistic / Boolean relational fitness can detect and exclude Ghostworld / Almost-Quantum No-Restriction violations (W < 0).",
+      "counterexample_theorem": "GRF.ExplanatoryNecessity.o3_ce15_boolean_fitness_blind_to_nrh_obstruction",
+      "corrected_theorem": "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
+      "missing_assumption": "Non-idempotent additive conservation in R_>=0 beyond idempotent Boolean (||/&&) compatibility.",
+      "philosophical_consequence": "Proves Ghostworld and Almost-Quantum NRH obstructions rely fundamentally on probabilistic conservation rather than qualitative logic alone."
     }
   ],
   "unproved_or_external_items": [
@@ -945,6 +972,285 @@
       "module_sha256": "4af2dfed2546bb5b5828a14433455a2ecb14a32487f3438c725261f1f2fc402a",
       "transitive_grf_deps": [
         "GRF.BellAndGhostworldAudit.zInt"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalExtension.applyBit",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalExtension.bfwSingleFP"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalExtension.bfwSingleFP",
+        "GRF.CompositionalExtension.o1_bfw_single_copy_consistent"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalExtension.bfw",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalExtension.bfwSingleFP",
+        "GRF.CompositionalExtension.bfwTwoCopyFP"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalExtension.bfwSingleFP",
+        "GRF.CompositionalExtension.bfwTwoCopyFP",
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_bootstrap_paradox",
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_grandfather_paradox",
+        "GRF.CompositionalExtension.o1_bfw_single_copy_consistent"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalExtension.bfwSingleFP",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalExtension.applyBit",
+        "GRF.CompositionalExtension.bfw"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [
+        "GRF.CompositionalExtension.applyBit",
+        "GRF.CompositionalExtension.bfw"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_bfw_single_copy_consistent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_bfw_single_copy_consistent"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalExtension.bfwTwoCopyFP",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalExtension.bfw"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [
+        "GRF.CompositionalExtension.bfw"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_bootstrap_paradox",
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_grandfather_paradox"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_bootstrap_paradox",
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_grandfather_paradox"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalExtension.ctNotBothSwap",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_bootstrap_paradox"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_bootstrap_paradox"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalExtension.ctSwap",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_bootstrap_paradox",
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_grandfather_paradox"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_bootstrap_paradox",
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_grandfather_paradox"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalExtension.ctSwapNot",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_bootstrap_paradox",
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_grandfather_paradox"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_bootstrap_paradox",
+        "GRF.CompositionalExtension.o1_bfw_cross_copy_grandfather_paradox"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalExtension.dagTwoCopyFixedPt",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_fixed_dag_survives_all_cross_talk"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalExtension.o1_fixed_dag_survives_all_cross_talk"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalExtension.o1_bfw_cross_copy_bootstrap_paradox",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalExtension.bfwTwoCopyFP",
+        "GRF.CompositionalExtension.ctNotBothSwap",
+        "GRF.CompositionalExtension.ctSwap",
+        "GRF.CompositionalExtension.ctSwapNot"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [
+        "GRF.CompositionalExtension.bfw",
+        "GRF.CompositionalExtension.bfwTwoCopyFP",
+        "GRF.CompositionalExtension.ctNotBothSwap",
+        "GRF.CompositionalExtension.ctSwap",
+        "GRF.CompositionalExtension.ctSwapNot"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalExtension.o1_bfw_cross_copy_grandfather_paradox",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalExtension.bfwTwoCopyFP",
+        "GRF.CompositionalExtension.ctSwap",
+        "GRF.CompositionalExtension.ctSwapNot"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [
+        "GRF.CompositionalExtension.bfw",
+        "GRF.CompositionalExtension.bfwTwoCopyFP",
+        "GRF.CompositionalExtension.ctSwap",
+        "GRF.CompositionalExtension.ctSwapNot"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalExtension.o1_bfw_single_copy_consistent",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalExtension.bfwSingleFP"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [
+        "GRF.CompositionalExtension.applyBit",
+        "GRF.CompositionalExtension.bfw",
+        "GRF.CompositionalExtension.bfwSingleFP"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalExtension.o1_copy_extension_threshold_lower_bound",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalExtension.o1_fixed_dag_survives_all_cross_talk",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalExtension.dagTwoCopyFixedPt"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalExtension",
+      "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
+      "transitive_grf_deps": [
+        "GRF.CompositionalExtension.dagTwoCopyFixedPt"
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
@@ -2600,6 +2906,208 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ExplanatoryNecessity.G_PR",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.WisdomLogosPolarity.GenRel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ExplanatoryNecessity",
+      "module_sha256": "742fc47816b7dff44e2d98890242968bc0fe6339592aaabb71de72f428863cce",
+      "transitive_grf_deps": [
+        "GRF.WisdomLogosPolarity.GenRel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises"
+      ]
+    },
+    {
+      "name": "GRF.ExplanatoryNecessity.boolBilinear",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ExplanatoryNecessity",
+      "module_sha256": "742fc47816b7dff44e2d98890242968bc0fe6339592aaabb71de72f428863cce",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce15_boolean_fitness_blind_to_nrh_obstruction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce15_boolean_fitness_blind_to_nrh_obstruction"
+      ]
+    },
+    {
+      "name": "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ExplanatoryNecessity.G_PR",
+        "GRF.ExplanatoryNecessity.sgnOut",
+        "GRF.WisdomLogosPolarity.Adm",
+        "GRF.WisdomLogosPolarity.ArticDistinguishes",
+        "GRF.WisdomLogosPolarity.FitProj",
+        "GRF.WisdomLogosPolarity.HasArticulation"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ExplanatoryNecessity",
+      "module_sha256": "742fc47816b7dff44e2d98890242968bc0fe6339592aaabb71de72f428863cce",
+      "transitive_grf_deps": [
+        "GRF.ExplanatoryNecessity.G_PR",
+        "GRF.ExplanatoryNecessity.sgnOut",
+        "GRF.WisdomLogosPolarity.Adm",
+        "GRF.WisdomLogosPolarity.ArticDistinguishes",
+        "GRF.WisdomLogosPolarity.FitProj",
+        "GRF.WisdomLogosPolarity.GenRel",
+        "GRF.WisdomLogosPolarity.HasArticulation"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises"
+      ]
+    },
+    {
+      "name": "GRF.ExplanatoryNecessity.o3_ce15_boolean_fitness_blind_to_nrh_obstruction",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ExplanatoryNecessity.boolBilinear",
+        "GRF.ExplanatoryNecessity.triAdditiveMarginal",
+        "GRF.ExplanatoryNecessity.triBoolSupport"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ExplanatoryNecessity",
+      "module_sha256": "742fc47816b7dff44e2d98890242968bc0fe6339592aaabb71de72f428863cce",
+      "transitive_grf_deps": [
+        "GRF.ExplanatoryNecessity.boolBilinear",
+        "GRF.ExplanatoryNecessity.triAdditiveMarginal",
+        "GRF.ExplanatoryNecessity.triBoolSupport"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ExplanatoryNecessity.G_PR",
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.sgnOut",
+        "GRF.ExplanatoryNecessity.triAdditiveMarginal",
+        "GRF.WisdomLogosPolarity.FitProj",
+        "GRF.WisdomLogosPolarity.HasArticulation"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ExplanatoryNecessity",
+      "module_sha256": "742fc47816b7dff44e2d98890242968bc0fe6339592aaabb71de72f428863cce",
+      "transitive_grf_deps": [
+        "GRF.ExplanatoryNecessity.G_PR",
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.sgnOut",
+        "GRF.ExplanatoryNecessity.triAdditiveMarginal",
+        "GRF.WisdomLogosPolarity.Adm",
+        "GRF.WisdomLogosPolarity.ArticDistinguishes",
+        "GRF.WisdomLogosPolarity.FitProj",
+        "GRF.WisdomLogosPolarity.GenRel",
+        "GRF.WisdomLogosPolarity.HasArticulation"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ExplanatoryNecessity.sgnOut",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ExplanatoryNecessity",
+      "module_sha256": "742fc47816b7dff44e2d98890242968bc0fe6339592aaabb71de72f428863cce",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises"
+      ]
+    },
+    {
+      "name": "GRF.ExplanatoryNecessity.triAdditiveMarginal",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ExplanatoryNecessity",
+      "module_sha256": "742fc47816b7dff44e2d98890242968bc0fe6339592aaabb71de72f428863cce",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce15_boolean_fitness_blind_to_nrh_obstruction",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce15_boolean_fitness_blind_to_nrh_obstruction",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises"
+      ]
+    },
+    {
+      "name": "GRF.ExplanatoryNecessity.triBoolSupport",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ExplanatoryNecessity",
+      "module_sha256": "742fc47816b7dff44e2d98890242968bc0fe6339592aaabb71de72f428863cce",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce15_boolean_fitness_blind_to_nrh_obstruction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce15_boolean_fitness_blind_to_nrh_obstruction"
+      ]
     },
     {
       "name": "GRF.ExplanatoryPowerLimits.G_dead",
@@ -6961,6 +7469,318 @@
       ]
     },
     {
+      "name": "GRF.PhysicalDiscrimination.SymBobExt",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhysicalDiscrimination",
+      "module_sha256": "b335e2c1f88f7cbcfeba7215846facedc02714d3f03e0431b1de3c8079bfe3ad",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.SymBobExt.nonneg0",
+        "GRF.PhysicalDiscrimination.SymBobExt.nonneg1",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm0",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm1",
+        "GRF.PhysicalDiscrimination.SymBobExt.ns",
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.SymBobExt.nonneg0",
+        "GRF.PhysicalDiscrimination.SymBobExt.nonneg1",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm0",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm1",
+        "GRF.PhysicalDiscrimination.SymBobExt.ns",
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ]
+    },
+    {
+      "name": "GRF.PhysicalDiscrimination.SymBobExt.nonneg0",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhysicalDiscrimination",
+      "module_sha256": "b335e2c1f88f7cbcfeba7215846facedc02714d3f03e0431b1de3c8079bfe3ad",
+      "transitive_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext"
+      ]
+    },
+    {
+      "name": "GRF.PhysicalDiscrimination.SymBobExt.nonneg1",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhysicalDiscrimination",
+      "module_sha256": "b335e2c1f88f7cbcfeba7215846facedc02714d3f03e0431b1de3c8079bfe3ad",
+      "transitive_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext"
+      ]
+    },
+    {
+      "name": "GRF.PhysicalDiscrimination.SymBobExt.norm0",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhysicalDiscrimination",
+      "module_sha256": "b335e2c1f88f7cbcfeba7215846facedc02714d3f03e0431b1de3c8079bfe3ad",
+      "transitive_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ]
+    },
+    {
+      "name": "GRF.PhysicalDiscrimination.SymBobExt.norm1",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhysicalDiscrimination",
+      "module_sha256": "b335e2c1f88f7cbcfeba7215846facedc02714d3f03e0431b1de3c8079bfe3ad",
+      "transitive_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ]
+    },
+    {
+      "name": "GRF.PhysicalDiscrimination.SymBobExt.ns",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhysicalDiscrimination",
+      "module_sha256": "b335e2c1f88f7cbcfeba7215846facedc02714d3f03e0431b1de3c8079bfe3ad",
+      "transitive_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ]
+    },
+    {
+      "name": "GRF.PhysicalDiscrimination.chshExt",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhysicalDiscrimination.sgnBool"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhysicalDiscrimination",
+      "module_sha256": "b335e2c1f88f7cbcfeba7215846facedc02714d3f03e0431b1de3c8079bfe3ad",
+      "transitive_grf_deps": [
+        "GRF.PhysicalDiscrimination.sgnBool"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ]
+    },
+    {
+      "name": "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt",
+        "GRF.PhysicalDiscrimination.SymBobExt.nonneg0",
+        "GRF.PhysicalDiscrimination.SymBobExt.nonneg1",
+        "GRF.PhysicalDiscrimination.chshExt",
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhysicalDiscrimination",
+      "module_sha256": "b335e2c1f88f7cbcfeba7215846facedc02714d3f03e0431b1de3c8079bfe3ad",
+      "transitive_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt",
+        "GRF.PhysicalDiscrimination.SymBobExt.nonneg0",
+        "GRF.PhysicalDiscrimination.SymBobExt.nonneg1",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm0",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm1",
+        "GRF.PhysicalDiscrimination.SymBobExt.ns",
+        "GRF.PhysicalDiscrimination.chshExt",
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities",
+        "GRF.PhysicalDiscrimination.sgnBool"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext"
+      ]
+    },
+    {
+      "name": "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt",
+        "GRF.PhysicalDiscrimination.chshExt",
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhysicalDiscrimination",
+      "module_sha256": "b335e2c1f88f7cbcfeba7215846facedc02714d3f03e0431b1de3c8079bfe3ad",
+      "transitive_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt",
+        "GRF.PhysicalDiscrimination.SymBobExt.nonneg0",
+        "GRF.PhysicalDiscrimination.SymBobExt.nonneg1",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm0",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm1",
+        "GRF.PhysicalDiscrimination.SymBobExt.ns",
+        "GRF.PhysicalDiscrimination.chshExt",
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities",
+        "GRF.PhysicalDiscrimination.sgnBool"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm0",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm1",
+        "GRF.PhysicalDiscrimination.SymBobExt.ns",
+        "GRF.PhysicalDiscrimination.chshExt"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhysicalDiscrimination",
+      "module_sha256": "b335e2c1f88f7cbcfeba7215846facedc02714d3f03e0431b1de3c8079bfe3ad",
+      "transitive_grf_deps": [
+        "GRF.PhysicalDiscrimination.SymBobExt",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm0",
+        "GRF.PhysicalDiscrimination.SymBobExt.norm1",
+        "GRF.PhysicalDiscrimination.SymBobExt.ns",
+        "GRF.PhysicalDiscrimination.chshExt",
+        "GRF.PhysicalDiscrimination.sgnBool"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext"
+      ]
+    },
+    {
+      "name": "GRF.PhysicalDiscrimination.sgnBool",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhysicalDiscrimination",
+      "module_sha256": "b335e2c1f88f7cbcfeba7215846facedc02714d3f03e0431b1de3c8079bfe3ad",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.chshExt"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhysicalDiscrimination.chshExt",
+        "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
+        "GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities"
+      ]
+    },
+    {
       "name": "GRF.RedundantSupports.EnablingSystem",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -7997,6 +8817,7 @@
         "GRF.WisdomLogosPolarity.GenRel"
       ],
       "direct_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
         "GRF.ExplanatoryPowerLimits.n4_law_alone_underdetermines_continuation",
         "GRF.FoundationalInvariance.m4_full_triad_transport_invariance",
         "GRF.FoundationalInvariance.m4_lossy_coarse_graining_breaks_articulation",
@@ -8011,6 +8832,8 @@
         "GRF.WisdomLogosPolarity.m3_triad_co_instantiated_without_hierarchy"
       ],
       "transitive_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
         "GRF.ExplanatoryPowerLimits.n4_law_alone_underdetermines_continuation",
         "GRF.FoundationalInvariance.m4_full_triad_transport_invariance",
         "GRF.FoundationalInvariance.m4_lossy_coarse_graining_breaks_articulation",
@@ -8045,6 +8868,7 @@
         "GRF.WisdomLogosPolarity.GenRel"
       ],
       "direct_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
         "GRF.FoundationalInvariance.m4_full_triad_transport_invariance",
         "GRF.FoundationalInvariance.m4_lossy_coarse_graining_breaks_articulation",
         "GRF.WisdomLogosPolarity.HasArticulation",
@@ -8056,6 +8880,8 @@
         "GRF.WisdomLogosPolarity.m3_triad_co_instantiated_without_hierarchy"
       ],
       "transitive_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
         "GRF.FoundationalInvariance.m4_full_triad_transport_invariance",
         "GRF.FoundationalInvariance.m4_lossy_coarse_graining_breaks_articulation",
         "GRF.WisdomLogosPolarity.HasArticulation",
@@ -8086,6 +8912,8 @@
         "GRF.WisdomLogosPolarity.GenRel"
       ],
       "direct_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
         "GRF.ExplanatoryPowerLimits.n4_law_alone_underdetermines_continuation",
         "GRF.FoundationalInvariance.m4_full_triad_transport_invariance",
         "GRF.WisdomLogosPolarity.m3_articulation_does_not_imply_further_becoming",
@@ -8095,6 +8923,8 @@
         "GRF.WisdomLogosPolarity.m3_triad_co_instantiated_without_hierarchy"
       ],
       "transitive_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
         "GRF.ExplanatoryPowerLimits.n4_law_alone_underdetermines_continuation",
         "GRF.FoundationalInvariance.m4_full_triad_transport_invariance",
         "GRF.WisdomLogosPolarity.m3_articulation_does_not_imply_further_becoming",
@@ -8220,6 +9050,7 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.ConstitutiveDependence.G_from_org",
+        "GRF.ExplanatoryNecessity.G_PR",
         "GRF.ExplanatoryPowerLimits.G_dead",
         "GRF.ExplanatoryPowerLimits.G_loop",
         "GRF.FoundationalInvariance.DynamicTransition",
@@ -8264,6 +9095,9 @@
       "transitive_reverse_dependents": [
         "GRF.ConstitutiveDependence.G_from_org",
         "GRF.ConstitutiveDependence.n3_ce12_fitness_vs_organization_underdetermined_on_closed_system",
+        "GRF.ExplanatoryNecessity.G_PR",
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
         "GRF.ExplanatoryPowerLimits.G_dead",
         "GRF.ExplanatoryPowerLimits.G_loop",
         "GRF.ExplanatoryPowerLimits.n4_law_alone_underdetermines_continuation",
@@ -8331,6 +9165,8 @@
         "GRF.WisdomLogosPolarity.GenRel"
       ],
       "direct_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
         "GRF.FoundationalInvariance.m4_full_triad_transport_invariance",
         "GRF.FoundationalInvariance.m4_lossy_coarse_graining_breaks_articulation",
         "GRF.WisdomLogosPolarity.m3_articulation_requires_selective_G",
@@ -8339,6 +9175,8 @@
         "GRF.WisdomLogosPolarity.m3_triad_co_instantiated_without_hierarchy"
       ],
       "transitive_reverse_dependents": [
+        "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
         "GRF.FoundationalInvariance.m4_full_triad_transport_invariance",
         "GRF.FoundationalInvariance.m4_lossy_coarse_graining_breaks_articulation",
         "GRF.WisdomLogosPolarity.m3_articulation_requires_selective_G",

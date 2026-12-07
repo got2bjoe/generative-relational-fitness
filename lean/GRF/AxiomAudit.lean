@@ -126,3 +126,20 @@ import GRF
 -- Phase N4: Foundational Explanatory Power & Limits
 #print axioms GRF.ExplanatoryPowerLimits.n4_info_probe_presupposes_selective_compatibility
 #print axioms GRF.ExplanatoryPowerLimits.n4_law_alone_underdetermines_continuation
+
+-- Phase O1: Atemporal Compositional Extension
+#print axioms GRF.CompositionalExtension.o1_copy_extension_threshold_lower_bound
+#print axioms GRF.CompositionalExtension.o1_bfw_single_copy_consistent
+#print axioms GRF.CompositionalExtension.o1_bfw_cross_copy_grandfather_paradox
+#print axioms GRF.CompositionalExtension.o1_bfw_cross_copy_bootstrap_paradox
+#print axioms GRF.CompositionalExtension.o1_fixed_dag_survives_all_cross_talk
+
+-- Phase O2: Physical Discrimination & Bell Monogamy
+#print axioms GRF.PhysicalDiscrimination.o2_sym_bob_ext_exact_identities
+#print axioms GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two
+#print axioms GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext
+
+-- Phase O3: Explanatory Necessity & Quantitative Prerequisites
+#print axioms GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box
+#print axioms GRF.ExplanatoryNecessity.o3_ce15_boolean_fitness_blind_to_nrh_obstruction
+#print axioms GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises

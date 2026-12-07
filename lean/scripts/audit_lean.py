@@ -12,7 +12,7 @@ Features:
   3. Runs `lake env lean GRF/AxiomAudit.lean` -> exports `lean/axiom_audit.json`.
   4. Runs `lake env lean GRF/DependencyExport.lean` -> builds kernel-extracted
      `lean/dependency_registry.json` with forward/transitive dependencies,
-     reverse-dependent reverification triggers, `CE1-CE12` refuted-claim records,
+     reverse-dependent reverification triggers, `CE1-CE15` refuted-claim records,
      and strict isolation of Stage-2 Mathlib targets & open conjectures.
   5. Supports `--impact <DeclarationName>` to list every downstream theorem/definition
      triggered for reverification when `<DeclarationName>` is edited.
@@ -145,6 +145,33 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "corrected_theorem": "GRF.ExplanatoryPowerLimits.n4_law_alone_underdetermines_continuation",
         "missing_assumption": "Openness / further-continuation asymmetry beyond closed static compatibility.",
         "philosophical_consequence": "On fixed closed compatible systems, relational admissibility and organizing law are mutually inter-definable; asymmetry emerges only around continuation / selective boundary presuppositions.",
+    },
+    {
+        "id": "CE13",
+        "phase_ref": "O2 (unrestricted 1->2 symmetric Bob-extension vs. C-QT)",
+        "original_statement": "Demanding unrestricted 1->2 symmetric no-signaling copy extension (P-O2) excludes post-quantum correlations while preserving legitimate complex quantum correlations.",
+        "counterexample_theorem": "GRF.PhysicalDiscrimination.o2_ce13_symmetric_bob_extension_forces_chsh_le_two",
+        "corrected_theorem": "GRF.PhysicalDiscrimination.o2_quantum_tsirelson_and_pr_exclude_sym_bob_ext",
+        "missing_assumption": "Separating shareability/monogamy (which excludes quantum entanglement and PR alike) from projective/quantum compositional closure (RCA-1 + RCA-2/3).",
+        "philosophical_consequence": "Excessively strong symmetric copy-extension collapses legitimate quantum correlations back to classical CHSH <= 2 (Terhal-Doherty-Spedalieri / Toner Bell monogamy).",
+    },
+    {
+        "id": "CE14",
+        "phase_ref": "O3 (qualitative fitness excludes PR box)",
+        "original_statement": "Qualitative relational fitness (coherence + continuation FitProj + differentiation HasArticulation) suffices without quantitative axioms to exclude post-quantum PR correlations.",
+        "counterexample_theorem": "GRF.ExplanatoryNecessity.o3_ce14_qualitative_fitness_admits_pr_box",
+        "corrected_theorem": "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
+        "missing_assumption": "Independent quantitative probabilistic frame valuation and convex/inner-product positivity (e.g. Gram/RCA-3 or Information Causality).",
+        "philosophical_consequence": "Qualitative relational fitness admits both Tsirelson and PR support relations alike; excluding PR requires independent quantitative postulates.",
+    },
+    {
+        "id": "CE15",
+        "phase_ref": "O3 (possibilistic Boolean fitness detects NRH)",
+        "original_statement": "Possibilistic / Boolean relational fitness can detect and exclude Ghostworld / Almost-Quantum No-Restriction violations (W < 0).",
+        "counterexample_theorem": "GRF.ExplanatoryNecessity.o3_ce15_boolean_fitness_blind_to_nrh_obstruction",
+        "corrected_theorem": "GRF.ExplanatoryNecessity.o3_qualitative_fitness_requires_independent_quantitative_premises",
+        "missing_assumption": "Non-idempotent additive conservation in R_>=0 beyond idempotent Boolean (||/&&) compatibility.",
+        "philosophical_consequence": "Proves Ghostworld and Almost-Quantum NRH obstructions rely fundamentally on probabilistic conservation rather than qualitative logic alone.",
     },
 ]
 

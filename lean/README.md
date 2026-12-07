@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`323` declarations, `140` theorems, `CE1–CE12` refuted-claim records, and isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`355` declarations, `156` theorems, `CE1–CE15` refuted-claim records, and isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -45,8 +45,11 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/RelationalNonseparability.lean`](GRF/RelationalNonseparability.lean) | Phase N2: constructive rectangularity equivalence (`0` axioms), cut-preserving invariance, `CE11` cut-relative `R_diag`, and global bijection-invariant nonseparability (`R_nand`) |
 | [`GRF/ConstitutiveDependence.lean`](GRF/ConstitutiveDependence.lean) | Phase N3: nonseparability forces mutual differentiation (`0` axioms), separable & `op`-free differentiation, and `CE12` closed-system priority underdetermination (`G_from_org ↔ G_id`) |
 | [`GRF/ExplanatoryPowerLimits.lean`](GRF/ExplanatoryPowerLimits.lean) | Phase N4: probe-induced selective compatibility (`0` axioms) & `n4_law_alone_underdetermines_continuation` (`G_loop` vs. `G_dead` sharing `Adm` & `op01`) |
+| [`GRF/CompositionalExtension.lean`](GRF/CompositionalExtension.lean) | Phase O1: `m_crit(k) ≥ k + 2` lower bound (`0` axioms), `bfw` `64/64` single-copy check (`0` axioms), `bfw ⊗ bfw` paradoxes, and DAG cross-talk uniqueness |
+| [`GRF/PhysicalDiscrimination.lean`](GRF/PhysicalDiscrimination.lean) | Phase O2: tripartite `SymBobExt` identities & `CE13` Bell monogamy (`|CHSH| ≤ 2 * D`, choice-free) blocking quantum `2828` (`D = 1000`) & PR (`4 * D`) |
+| [`GRF/ExplanatoryNecessity.lean`](GRF/ExplanatoryNecessity.lean) | Phase O3: `CE14` (`G_PR` admits `FitProj` + `HasArticulation` at `CHSH = 4`, `0` axioms) & `CE15` (`boolBilinear` blind to signed `9 - 10 = -1 < 0`) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `87` audited theorems (`55` `0`-axiom, `29` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `98` audited theorems (`61` `0`-axiom, `34` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 
