@@ -92,7 +92,7 @@ import GRF
 #print axioms GRF.OrganizationOfOrganization.m2_ce7_finite_closed_endogenous_must_cycle
 #print axioms GRF.OrganizationOfOrganization.m2_open_carrier_unbounded_novelty
 
--- Phase M3: Wisdom & Logos Polarity & Triad Relations
+-- Phase M3: Single-Occurrence Projections & Predicate Separations
 #print axioms GRF.WisdomLogosPolarity.m3_empty_G_collapses_both_poles
 #print axioms GRF.WisdomLogosPolarity.m3_total_G_collapses_articulation
 #print axioms GRF.WisdomLogosPolarity.m3_articulation_requires_selective_G

@@ -103,12 +103,12 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
     },
     {
         "id": "CE8",
-        "phase_ref": "M3 (Logos = Intelligence / pole reconstruction)",
-        "original_statement": "Consequential articulation (Logos D_G) equals informational organization (Intelligence), or the pair (F_G, D_G) uniquely reconstructs generative occurrence G.",
+        "phase_ref": "M3 (1-step projections vs. sequential compatibility & G reconstruction)",
+        "original_statement": "Candidate formal hypothesis: 1-step admissibility and discrimination projections (FitProj, ArticDistinguishes) uniquely determine sequential composition compatibility (OrgCompatible) or reconstruct the full ternary transition relation G.",
         "counterexample_theorem": "GRF.WisdomLogosPolarity.m3_ce8_articulation_not_equivalent_to_organization",
         "corrected_theorem": "GRF.WisdomLogosPolarity.m3_triad_co_instantiated_without_hierarchy",
-        "missing_assumption": "Transition-preserving compositional compatibility across sequential occurrences, beyond 1-step admissibility.",
-        "philosophical_consequence": "Logos (consequential articulation) and Intelligence (informational organization) are genuinely distinct projections, and neither pole nor their 1-step pair replaces full occurrence G.",
+        "missing_assumption": "Explicit multi-step compositional compatibility (OrgCompatible) and full ternary transition data beyond 1-step admissibility/discrimination.",
+        "philosophical_consequence": "Formal predicate separation only: distinguishes provisional 1-step discrimination/continuation predicates from sequential composition compatibility over GenRel without equating intelligence with wisdom/Logos or asserting ontological irreducibility.",
     },
     {
         "id": "CE9",

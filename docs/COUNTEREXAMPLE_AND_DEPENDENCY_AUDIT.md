@@ -63,11 +63,10 @@ Following Google DeepMind's *Formal Papers* counterexample-driven methodology (a
 - **Corrected Contrast:** Local `2 → 4` class expansion (`m2_endogenous_constraint_transformation`) vs. open unbounded `Nat` (`m2_open_carrier_unbounded_novelty`).
 - **Philosophical Consequence:** Self-reconditioning beats fixed-rule ceilings locally, yet genuinely unbounded novelty requires open generative media or external coupling.
 
-### CE8 — Non-Identity of Logos (`D_G`), Intelligence (`OrgCompatible`), and `G`-Reconstruction (`M3`)
-- **Original Over-Broad Claim:** Consequential articulation (Logos `D_G`) equals informational organization (Intelligence), or the 1-step projections `(F_G, D_G)` reconstruct full occurrence `G`.
-- **Lean Counterexample (`m3_ce8_articulation_not_equivalent_to_organization`, `[propext]`, zero `Classical.choice`):** `G_id` (`0→0, 1→1`) and `G_swap` (`0→1, 1→0`) share **identical `Adm`, identical Logos `D_G`, and identical Wisdom `F_G`**, yet differ relationally (`G_id ≠ G_swap`) and invert `opId` organizational compatibility (`OrgCompatible G_id opId ∧ ¬ OrgCompatible G_swap opId`).
-- **Corrected Framework:** Simultaneous co-instantiation without hierarchy from one primitive `G` (`m3_triad_co_instantiated_without_hierarchy`) recognizing three distinct roles (`F_G`, `D_G`, `O_G`).
-- **Philosophical Consequence:** Confirms Intelligence, Wisdom, and Logos as genuinely non-collapsible aspects of generative participation even when rooted in one occurrence relation.
+### CE8 — Non-Determination of Sequential Compatibility (`OrgCompatible`) and `G` from 1-Step Projections (`M3`)
+- **Candidate Formal Hypothesis Tested:** 1-step admissibility and discrimination projections (`FitProj`, `ArticDistinguishes`) uniquely reconstruct `G` or determine sequential composition compatibility (`OrgCompatible`).
+- **Lean Counterexample (`m3_ce8_articulation_not_equivalent_to_organization`, `[propext]`, zero `Classical.choice`):** `G_id` (`0→0, 1→1`) and `G_swap` (`0→1, 1→0`) share **identical `Adm`, identical 1-step discrimination `ArticDistinguishes` (`D_G`), and identical 1-step continuation `FitProj` (`F_G`)**, yet differ relationally (`G_id ≠ G_swap`) and invert `opId` compatibility (`OrgCompatible G_id opId ∧ ¬ OrgCompatible G_swap opId`).
+- **Corrected Formal Scope & Corrective Clarification:** `m3_triad_co_instantiated_without_hierarchy` (`[propext]`): one relation `G_id` simultaneously satisfies all three provisional formal predicates (`FitProj`, `HasArticulation`, `OrgCompatible`) without chronological ordering. *(Corrective audit note: Joseph never equated intelligence with Logos or wisdom, and `CE8` demonstrates purely a formal separation among provisional ternary-relation predicates—not ontological irreducibility.)*
 
 ### CE9 — Representational Isomorphism Does Not Fix Ontological Priority (`M4`)
 - **Original Over-Broad Claim:** Lossless representational isomorphism / bi-interpretability fixes which ontological interpretation of the substrate is uniquely fundamental.

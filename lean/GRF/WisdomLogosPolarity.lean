@@ -1,31 +1,45 @@
 /-
   GRF/WisdomLogosPolarity.lean
 
-  Phase M3 — Intelligence, Wisdom, Information & the Complementary Polarity
-  of *Wisdom and Logos: The Unity of Generative Differentiation*.
+  Phase M3 — Single-Occurrence Relational Projections & Formal Predicate Separations.
 
-  Implements the non-separable formulation (§5 of *Wisdom and Logos*):
-    - Instead of positing independent Wisdom and Logos sets `W`, `L` and
-      coupling them afterward, start from ONE single primitive generative
-      occurrence `G : C → E → C → Prop`.
-    - Derive simultaneously from `G`:
-        1. `FitProj G c e` (Relational Fitness / Wisdom projection `F_G`):
-           coherence (admissibility) + continuation (further becoming).
-        2. `ArticDistinguishes G e c₁ c₂` (Consequential Articulation / Logos
-           projection `D_G`): context discrimination induced by `G`.
-        3. `OrgCompatible G op` (Informational Organization / Intelligence):
-           organizing composition over `E` compatible with `G`.
+  Continuity Note:
+    The historical module/namespace name `GRF.WisdomLogosPolarity` is preserved
+    without deleting files or breaking downstream dependencies. Per the repository
+    Publication Boundary and Corrective Audit (`docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md`),
+    all active mathematical definitions and interpretations below are strictly secular
+    and distinguish provisional formal predicates from the broader philosophical
+    concepts they provisionally model.
 
-  Key theorems & refutations (0 axioms throughout):
-    - Trivial empty (`False`) OR unconstrained total (`True`) `G` annihilates
-      consequential articulation: Logos strictly requires selective compatibility.
-    - Counterexample CE8: Even identical `F_G` AND identical `D_G` do NOT
-      reconstruct `G`, and identical consequential articulation `D_G` strictly
-      fails to equate with informational organization `OrgCompatible G op`
-      (Logos ≠ Intelligence).
-    - One-step articulation does not guarantee further becoming (`FitProj`).
-    - On non-trivial selective `G_id`, Wisdom, Logos, and Intelligence are
-      co-instantiated without chronological priority or predetermined hierarchy.
+  Formal Setup:
+    Start from ONE primitive ternary transition/compatibility relation
+    `G : C → E → C → Prop` and define three distinct mathematical projections:
+      1. `FitProj G c e`: provisional 1-step admissibility + continuation predicate
+         (a partial formal analogue of relational fitness — NOT an exhaustive
+         definition of Wisdom).
+      2. `ArticDistinguishes G e c₁ c₂`: provisional 1-step context-discrimination
+         predicate (a partial formal analogue of consequential articulation —
+         NOT synonymous with Intelligence, Wisdom, or philosophical Logos).
+      3. `OrgCompatible G op`: provisional sequential composition-compatibility
+         predicate on `E` (a restricted formal analogue of informational
+         organization — NOT exhausting Intelligence).
+
+  Key Formal Theorems & Separations (`0` `Classical.choice` throughout):
+    - Empty (`False`) OR unconstrained total (`True`) `G` yields zero 1-step
+      context discrimination (`¬ HasArticulation`), proving discrimination
+      requires selective admissibility boundaries.
+    - Counterexample CE8 (Formal Predicate Separation): `G_id` and `G_swap`
+      share identical `Adm`, identical 1-step discrimination `ArticDistinguishes`,
+      and identical 1-step continuation `FitProj`, yet differ relationally
+      (`G_id ≠ G_swap`) and invert `OrgCompatible · opId`. Thus the 1-step
+      pair `(FitProj, ArticDistinguishes)` neither reconstructs `G` nor
+      determines sequential composition compatibility `OrgCompatible`.
+      (Note: this tests a purely mathematical sufficiency question; neither
+      `ArticDistinguishes` nor intelligence was equated with Logos by Joseph,
+      and CE8 does not assert ontological irreducibility.)
+    - 1-step discrimination alone does not imply continuation (`FitProj`).
+    - Selective `G_id` jointly satisfies `FitProj`, `HasArticulation`, and
+      `OrgCompatible` without chronological ordering.
 
   Copyright (c) 2026 Joseph Michael Garrity
   Licensed under the MIT License (see lean/LICENSE).
@@ -42,23 +56,23 @@ abbrev GenRel (C : Type u) (E : Type v) := C → E → C → Prop
 def Adm (G : GenRel C E) (c : C) (e : E) : Prop :=
   ∃ c' : C, G c e c'
 
-/-- Wisdom projection (`F_G`): `e` is relationally fitting at `c` when `e` is
-    both coherently admissible from `c` AND keeps every realized outcome `c'`
-    open to further becoming (continuation in `G`). -/
+/-- Provisional continuation-fitness projection (`F_G`): `e` is coherently
+    admissible from `c` AND keeps every realized outcome `c'` open to at least
+    one further transition in `G`. Represents a minimal formal analogue only. -/
 def FitProj (G : GenRel C E) (c : C) (e : E) : Prop :=
   Adm G c e ∧ ∀ c' : C, G c e c' → ∃ (e' : E) (c'' : C), G c' e' c''
 
-/-- Logos projection (`D_G`): participation `e` performs a consequential
-    articulation between contexts `c₁` and `c₂` within `G`. -/
+/-- Provisional 1-step context-discrimination projection (`D_G`): participation
+    `e` distinguishes admissibility between contexts `c₁` and `c₂` within `G`. -/
 def ArticDistinguishes (G : GenRel C E) (e : E) (c₁ c₂ : C) : Prop :=
   ¬ (Adm G c₁ e ↔ Adm G c₂ e)
 
-/-- `G` possesses non-trivial consequential articulation (`D_G ≠ ∅`). -/
+/-- `G` possesses non-trivial 1-step context discrimination (`D_G ≠ ∅`). -/
 def HasArticulation (G : GenRel C E) : Prop :=
   ∃ (e : E) (c₁ c₂ : C), ArticDistinguishes G e c₁ c₂
 
-/-- Intelligence projection (`O_G`): a partial organizing operation `op` on `E`
-    that respects multi-step relational composition inside `G`. -/
+/-- Provisional sequential organization compatibility (`O_G`): a partial binary
+    operation `op` on `E` whose defined compositions match 2-step transitions in `G`. -/
 def OrgCompatible (G : GenRel C E) (op : E → E → Option E) : Prop :=
   ∀ e₁ e₂ e₃ : E, op e₁ e₂ = some e₃ →
     ∀ c : C, Adm G c e₃ ↔ ∃ c₁ : C, G c e₁ c₁ ∧ Adm G c₁ e₂
@@ -75,9 +89,9 @@ theorem m3_empty_G_collapses_both_poles (C : Type u) (E : Type v) :
     apply hdist
     constructor <;> rintro ⟨_, hc'⟩ <;> exact False.elim hc'
 
-/-- M3.1b (Unconstrained Chaos Collapses Logos, 0 axioms):
-    A totally permissive occurrence `G := True` makes everything trivially
-    fitting (`FitProj`) yet annihilates ALL consequential articulation (`¬ HasArticulation`). -/
+/-- M3.1b (Unconstrained Chaos Collapses 1-Step Discrimination, 0 axioms):
+    A totally permissive occurrence `G := True` satisfies `FitProj` everywhere
+    yet annihilates ALL 1-step context discrimination (`¬ HasArticulation`). -/
 theorem m3_total_G_collapses_articulation {C : Type u} {E : Type v} (c₀ : C) (e₀ : E) :
     let Gtot : GenRel C E := fun _ _ _ => True
     (∀ c e, FitProj Gtot c e) ∧ ¬ HasArticulation Gtot := by
@@ -147,15 +161,19 @@ private theorem g_id_fit_iff_g_swap_fit (c e : Fin 2) :
     · exact ⟨⟨0, by decide⟩, ⟨0, by decide⟩, Or.inl ⟨hc', rfl, rfl⟩⟩
     · exact ⟨⟨1, by decide⟩, ⟨1, by decide⟩, Or.inr ⟨hc', rfl, rfl⟩⟩
 
-/-- Counterexample CE8 (0 axioms — Refutes the unqualified claims that
-    consequential articulation `D_G` equates to informational organization
-    (Logos = Intelligence), or that `(F_G, D_G)` reconstructs `G`):
-    `G_id` and `G_swap` share IDENTICAL admissibility `Adm`, IDENTICAL Logos
-    projection `ArticDistinguishes` (`D_G`), and IDENTICAL Wisdom projection
-    `FitProj` (`F_G`), yet:
-      (a) `G_id ≠ G_swap` relationally (`(F_G, D_G)` underdetermines `G`);
-      (b) `opId` organizes `G_id` compatibly while failing on `G_swap`
-          (`D_G` does NOT determine `OrgCompatible` / Intelligence). -/
+/-- Counterexample CE8 (Formal Predicate Separation — Refutes the candidate claim
+    that 1-step discrimination `ArticDistinguishes` and continuation `FitProj`
+    uniquely determine `G` or determine sequential composition compatibility
+    `OrgCompatible`):
+    `G_id` and `G_swap` share IDENTICAL `Adm`, IDENTICAL `ArticDistinguishes`
+    (`D_G`), and IDENTICAL `FitProj` (`F_G`), yet:
+      (a) `G_id ≠ G_swap` relationally (1-step projections underdetermine `G`);
+      (b) `opId` satisfies `OrgCompatible G_id opId` while failing
+          `OrgCompatible G_swap opId` (1-step discrimination does not determine
+          multi-step compositional compatibility).
+    Note: This is strictly a mathematical separation among provisional ternary-
+    relation predicates, not a conflation of intelligence with wisdom/Logos or
+    an ontological claim of irreducible substances. -/
 theorem m3_ce8_articulation_not_equivalent_to_organization :
     (∀ c e, Adm G_id c e ↔ Adm G_swap c e) ∧
     (∀ e c₁ c₂, ArticDistinguishes G_id e c₁ c₂ ↔ ArticDistinguishes G_swap e c₁ c₂) ∧
@@ -245,10 +263,10 @@ theorem m3_articulation_does_not_imply_further_becoming :
     rcases hnext ⟨2, by decide⟩ ⟨rfl, rfl, rfl⟩ with ⟨_, _, hc2, _⟩
     exact absurd hc2 (by decide)
 
-/-- M3.3 (Simultaneous Triad Co-Instantiation Without Hierarchy, 0 axioms):
-    One single occurrence `G_id` simultaneously instantiates Wisdom (`FitProj`),
-    Logos (`HasArticulation`), and Intelligence (`OrgCompatible`) without
-    chronological succession or separate coupled domains. -/
+/-- M3.3 (Simultaneous Co-Instantiation Without Hierarchy, 0 axioms / `propext`):
+    One single relation `G_id` simultaneously instantiates `FitProj`,
+    `HasArticulation`, and `OrgCompatible` without chronological succession or
+    separate coupled domains (provisional formal predicates only). -/
 theorem m3_triad_co_instantiated_without_hierarchy :
     FitProj G_id ⟨0, by decide⟩ ⟨0, by decide⟩ ∧
     HasArticulation G_id ∧

@@ -10,27 +10,27 @@
 
 > **Wisdom is the relational fitness through which possibilities can become coherent, consequential, and capable of further becoming.**
 
-The central **metaphysical proposal** is that generative relational admissibility is prior in *explanatory dependence*, not chronological time, to representable information, intelligence, spacetime descriptions and apparently independent entities. The systems and quantum papers explore whether a narrower technical framework called **generative relational fitness (GRF)** can formalize parts of this proposal.
+The central **philosophical and formal research program** investigates three distinct secular definitions without chronological or substance dualism: **information** (consequential differentiation), **intelligence** (the organization of information, without adaptive-regulation or consciousness prerequisites), and **wisdom** (the relational fitness through which possibilities can become coherent, consequential, and capable of further becoming). The systems and quantum papers explore whether a narrower technical framework called **generative relational fitness (GRF)** can formalize parts of this proposal.
 
 **We do not claim to have derived quantum mechanics, discovered new quantum laws, or proved that wisdom is a measurable physical quantity.** The currently supplied quantum calculations reproduce established Bell/CHSH results and articulate research limits and counterexamples. A new physical theory would require independently justified axioms plus new mathematical results and/or distinct, confirmed predictions.
 
-## Read the collection
+## Active Public Scientific & Philosophical Collection
 
 | Sequence | Study | Status | Files |
 |---|---|---|---|
-| 1 | Primal Metaphysics | Philosophical foundation; working treatise | [`papers/philosophy/`](papers/philosophy/) |
-| 2 | Wisdom as Relational Fitness | Core philosophical definition; working paper | [`papers/philosophy/`](papers/philosophy/) |
-| 2b | Wisdom and Logos: The Unity of Generative Differentiation | Foundational companion; working research draft | [`papers/philosophy/`](papers/philosophy/) |
+| 1 | Primal Metaphysics | Philosophical foundation; working treatise *(pending v2 secular/terminology revision — see audit)* | [`papers/philosophy/`](papers/philosophy/) |
+| 2 | Wisdom as Relational Fitness | Core philosophical definition; working paper *(pending v2 revision; submitted v1 frozen)* | [`papers/philosophy/`](papers/philosophy/) |
 | 2c | Before Information: Wisdom, GRF, and the Limits of Mathematical Representation | Foundational reorientation; working philosophical document (not for submission) | [`papers/philosophy/before-information-wisdom-grf-and-limits-of-math.md`](papers/philosophy/before-information-wisdom-grf-and-limits-of-math.md) |
 | 2d | Primacy Without Separation: Wisdom, Information, and Invariant Ontology | Foundational priority-without-division thesis; working manuscript (not for submission) | [`papers/philosophy/primacy-without-separation-wisdom-information-invariant-ontology.md`](papers/philosophy/primacy-without-separation-wisdom-information-invariant-ontology.md) |
-| 3 | The Divine as Primordial Wisdom | Spiritual-metaphysical companion; working treatise | [`papers/spirituality/`](papers/spirituality/) |
-| 4 | The Spirit Is Not a Thing | Spirituality companion; working treatise | [`papers/spirituality/`](papers/spirituality/) |
+| 2e | Intelligence: An Invariant Ontology of Informational Organization | Revised public working manuscript (canonical Markdown; substrate-independent organization of information) | [`papers/philosophy/intelligence-invariant-ontology-informational-organization.md`](papers/philosophy/intelligence-invariant-ontology-informational-organization.md) |
 | 5 | Wisdom as Generative Relational Fitness | Systems-theory formulation; working paper | [`papers/systems/`](papers/systems/) |
-| 6 | Generative Relational Fitness Before Information | Contextuality and pregeometry; working paper | [`papers/quantum/`](papers/quantum/) |
-| 7 | Can GRF Ground Quantum Correlations? | Candidate framework; working paper | [`papers/quantum/`](papers/quantum/) |
+| 6 | Generative Relational Fitness Before Information | Contextuality and pregeometry; working paper *(pending v2 alignment)* | [`papers/quantum/`](papers/quantum/) |
+| 7 | Can GRF Ground Quantum Correlations? | Candidate framework; working paper *(pending v2 alignment)* | [`papers/quantum/`](papers/quantum/) |
 | 8 | Relational Admissibility and the Quantum Middle | Boundary tests and counterexamples; working paper | [`papers/quantum/`](papers/quantum/) |
 
-For a guided reading and publication order see [docs/RESEARCH_MAP.md](docs/RESEARCH_MAP.md). For standing foundational guardrails before any future Phase I+, see [docs/FOUNDATIONAL_RESEARCH_CHARTER.md](docs/FOUNDATIONAL_RESEARCH_CHARTER.md) and [docs/BEFORE_INFORMATION_ASSESSMENT.md](docs/BEFORE_INFORMATION_ASSESSMENT.md).
+**Publication Boundary & Preserved Archive Notice:** Private spiritual, theological, linguistic, and historical investigations are kept strictly separate from the active public scientific and philosophical programme. Earlier spiritual/theological-linguistic drafts retained unmodified in repository history (`papers/spirituality/divine-as-primordial-wisdom.*`, `papers/spirituality/spirit-is-not-a-thing.*`, and `papers/philosophy/wisdom-and-logos-unity-of-generative-differentiation.*`) are excluded from the active scientific publication table pending author review and separation (see [`docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md`](docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md)).
+
+For a guided reading map, standing charter, and Lean 4 machine-checked proofs (`lean/`), see [`docs/RESEARCH_MAP.md`](docs/RESEARCH_MAP.md), [`docs/FOUNDATIONAL_RESEARCH_CHARTER.md`](docs/FOUNDATIONAL_RESEARCH_CHARTER.md), [`docs/LEAN4_FORMALIZATION_REPORT.md`](docs/LEAN4_FORMALIZATION_REPORT.md), and [`docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md`](docs/CORRECTIVE_AUDIT_AND_BOUNDARY_REVIEW.md).
 
 ## Independent checking is central
 
@@ -56,5 +56,5 @@ Individual papers should be reviewed separately; approved versions can be deposi
 ## Reuse and contribution policy
 
 This repository uses a **dual-scope licensing model** (not a repo-wide MIT license):
-- **Original verification code in [`experiments/`](experiments/):** Licensed under the **MIT License** (`Copyright (c) 2026 Joseph Michael Garrity`; see [experiments/LICENSE](experiments/LICENSE)).
+- **Original verification code in [`experiments/`](experiments/) and [`lean/`](lean/):** Licensed under the **MIT License** (`Copyright (c) 2026 Joseph Michael Garrity`; see [experiments/LICENSE](experiments/LICENSE) and [lean/LICENSE](lean/LICENSE)).
 - **Scholarly manuscripts, proofs, reports, submission packages, and prose (`papers/`, `submissions/`, `docs/`, `proofs/`, `axioms/`, `counterexamples/`, `literature/`, `research-log/`, and root prose):** **All Rights Reserved**; see [LICENSE_PENDING.md](LICENSE_PENDING.md). Public visibility does not grant permission to reuse or redistribute manuscripts or prose without the author's permission.

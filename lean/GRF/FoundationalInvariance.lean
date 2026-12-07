@@ -5,17 +5,18 @@
 
   Establishes exact boundaries separating invariant structural laws from
   formal/ontological commitments:
-    1. Pure-Transport Invariance (0 axioms): across ANY lossless relational
-       isomorphism `RelIso G₁ G₂` between distinct substrates, ALL triad roles
-       (`Adm`, `FitProj` / Wisdom, `ArticDistinguishes` & `HasArticulation` /
-       Logos, and `OrgCompatible` / Intelligence) are strictly invariant —
-       with ZERO metrics, ZERO probability, ZERO clocks, and ZERO Classical.choice.
+    1. Pure-Transport Invariance (zero `Classical.choice`): across ANY lossless
+       relational isomorphism `RelIso G₁ G₂` between distinct substrates, all
+       four provisional relational predicates (`Adm`, `FitProj`,
+       `ArticDistinguishes` & `HasArticulation`, and `OrgCompatible`) are
+       strictly preserved — with ZERO metrics, ZERO probability, ZERO clocks,
+       and ZERO Classical.choice.
     2. Counterexample CE9 (0 axioms): formal bi-interpretability / isomorphism
        cannot distinguish ontologically distinct interpretations (timeless
        static incidence vs. temporal state-transition dynamics).
     3. Lossy Coarse-Graining Contrast (0 axioms): unlike lossless isomorphisms,
-       collapsing context distinctions to a single `Unit` point destroys Logos
-       (`¬ HasArticulation`).
+       collapsing context distinctions to a single `Unit` point destroys 1-step
+       context discrimination (`¬ HasArticulation`).
 
   Copyright (c) 2026 Joseph Michael Garrity
   Licensed under the MIT License (see lean/LICENSE).
@@ -72,11 +73,10 @@ private theorem relIso_adm_rev_iff {G₁ : GenRel C₁ E₁} {G₂ : GenRel C₂
   rw [iso.rightC c₂, iso.rightE e₂] at h
   exact h
 
-/-- M4.1 (Substrate-Independent Full-Triad Invariance, 0 axioms):
-    Every lossless relational isomorphism preserves admissibility (`Adm`),
-    Wisdom (`FitProj`), Logos (`ArticDistinguishes` & `HasArticulation`),
-    and Intelligence (`OrgCompatible`), without metrics, probability, clocks,
-    or `Classical.choice`. -/
+/-- M4.1 (Substrate-Independent Predicate-Transport Invariance, `[propext]` only):
+    Every lossless relational isomorphism preserves `Adm`, `FitProj`,
+    `ArticDistinguishes` & `HasArticulation`, and `OrgCompatible`, without
+    metrics, probability, clocks, or `Classical.choice`. -/
 theorem m4_full_triad_transport_invariance {C₁ : Type u} {E₁ : Type v} {C₂ : Type w} {E₂ : Type x}
     {G₁ : GenRel C₁ E₁} {G₂ : GenRel C₂ E₂}
     (iso : RelIso G₁ G₂) (op₁ : E₁ → E₁ → Option E₁) :
@@ -205,13 +205,13 @@ theorem m4_ce9_representational_equiv_not_ontological_uniqueness {C E : Type u}
   }⟩
 
 /-- Lossy coarse-graining of `G_id` onto a single `Unit` context preserves
-    existence of participation (`Adm`) while destroying Logos (`¬ HasArticulation`). -/
+    existence of participation (`Adm`) while destroying 1-step discrimination (`¬ HasArticulation`). -/
 def G_unit_collapsed : GenRel Unit (Fin 2) :=
   fun _ e _ => ∃ c c' : Fin 2, G_id c e c'
 
 /-- M4.2 (Lossy Coarse-Graining Contrast, 0 axioms):
     Unlike lossless `RelIso`, collapsing contexts into `Unit` erases all
-    consequential articulation (`¬ HasArticulation`). -/
+    1-step context discrimination (`¬ HasArticulation`). -/
 theorem m4_lossy_coarse_graining_breaks_articulation :
     Adm G_unit_collapsed () ⟨0, by decide⟩ ∧
     ¬ HasArticulation G_unit_collapsed := by

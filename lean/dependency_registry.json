@@ -68,12 +68,12 @@
     },
     {
       "id": "CE8",
-      "phase_ref": "M3 (Logos = Intelligence / pole reconstruction)",
-      "original_statement": "Consequential articulation (Logos D_G) equals informational organization (Intelligence), or the pair (F_G, D_G) uniquely reconstructs generative occurrence G.",
+      "phase_ref": "M3 (1-step projections vs. sequential compatibility & G reconstruction)",
+      "original_statement": "Candidate formal hypothesis: 1-step admissibility and discrimination projections (FitProj, ArticDistinguishes) uniquely determine sequential composition compatibility (OrgCompatible) or reconstruct the full ternary transition relation G.",
       "counterexample_theorem": "GRF.WisdomLogosPolarity.m3_ce8_articulation_not_equivalent_to_organization",
       "corrected_theorem": "GRF.WisdomLogosPolarity.m3_triad_co_instantiated_without_hierarchy",
-      "missing_assumption": "Transition-preserving compositional compatibility across sequential occurrences, beyond 1-step admissibility.",
-      "philosophical_consequence": "Logos (consequential articulation) and Intelligence (informational organization) are genuinely distinct projections, and neither pole nor their 1-step pair replaces full occurrence G."
+      "missing_assumption": "Explicit multi-step compositional compatibility (OrgCompatible) and full ternary transition data beyond 1-step admissibility/discrimination.",
+      "philosophical_consequence": "Formal predicate separation only: distinguishes provisional 1-step discrimination/continuation predicates from sequential composition compatibility over GenRel without equating intelligence with wisdom/Logos or asserting ontological irreducibility."
     },
     {
       "id": "CE9",
@@ -2424,7 +2424,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.GenRel"
       ],
@@ -2458,7 +2458,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.DynamicTransition",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -2486,7 +2486,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.DynamicTransition",
         "GRF.FoundationalInvariance.DynamicTransition.mk.inj",
@@ -2508,7 +2508,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.DynamicTransition",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -2535,7 +2535,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.G_id",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -2559,7 +2559,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.GenRel"
       ],
@@ -2609,7 +2609,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -2640,7 +2640,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -2673,7 +2673,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -2702,7 +2702,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -2735,7 +2735,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.FoundationalInvariance.RelIso.fC",
@@ -2764,7 +2764,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.FoundationalInvariance.RelIso.fE",
@@ -2791,7 +2791,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -2819,7 +2819,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.FoundationalInvariance.RelIso.mk.inj",
@@ -2843,7 +2843,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.FoundationalInvariance.RelIso.fC",
@@ -2872,7 +2872,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.FoundationalInvariance.RelIso.fC",
@@ -2901,7 +2901,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.FoundationalInvariance.RelIso.fE",
@@ -2927,7 +2927,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.GenRel"
       ],
@@ -2961,7 +2961,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.StaticIncidence",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -2988,7 +2988,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.StaticIncidence",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -3016,7 +3016,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.StaticIncidence",
         "GRF.FoundationalInvariance.StaticIncidence.mk.inj",
@@ -3040,7 +3040,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.DynamicTransition",
         "GRF.FoundationalInvariance.DynamicTransition.step",
@@ -3073,7 +3073,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.DynamicTransition",
         "GRF.FoundationalInvariance.DynamicTransition.step",
@@ -3117,7 +3117,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.FoundationalInvariance.RelIso.fC",
@@ -3156,7 +3156,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.G_unit_collapsed",
         "GRF.WisdomLogosPolarity.Adm",
@@ -3183,7 +3183,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.DynamicTransition",
         "GRF.FoundationalInvariance.StaticIncidence",
@@ -3212,7 +3212,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.FoundationalInvariance",
-      "module_sha256": "d94a25e831c36bd8760ce09fdc631f75046b3302462e04836507bc9142e5c7e1",
+      "module_sha256": "1c6d6fe9673ba936e1ccf21eee6603d1b4fa4c347454557989773cda60fac75e",
       "transitive_grf_deps": [
         "GRF.FoundationalInvariance.RelIso",
         "GRF.FoundationalInvariance.RelIso.fE",
@@ -7244,7 +7244,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.GenRel"
       ],
@@ -7289,7 +7289,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.Adm",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -7330,7 +7330,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.Adm",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -7364,7 +7364,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.GenRel"
       ],
@@ -7387,7 +7387,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.GenRel"
       ],
@@ -7416,7 +7416,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.GenRel"
       ],
@@ -7441,7 +7441,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.GenRel"
       ],
@@ -7462,7 +7462,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.FoundationalInvariance.DynamicTransition",
@@ -7562,7 +7562,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.Adm",
         "GRF.WisdomLogosPolarity.ArticDistinguishes",
@@ -7598,7 +7598,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.Adm",
         "GRF.WisdomLogosPolarity.GenRel"
@@ -7630,7 +7630,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.Adm",
         "GRF.WisdomLogosPolarity.ArticDistinguishes",
@@ -7657,7 +7657,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.Adm",
         "GRF.WisdomLogosPolarity.ArticDistinguishes",
@@ -7687,7 +7687,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.Adm",
         "GRF.WisdomLogosPolarity.ArticDistinguishes",
@@ -7721,7 +7721,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.Adm",
         "GRF.WisdomLogosPolarity.ArticDistinguishes",
@@ -7748,7 +7748,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.Adm",
         "GRF.WisdomLogosPolarity.ArticDistinguishes",
@@ -7781,7 +7781,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [
         "GRF.WisdomLogosPolarity.Adm",
         "GRF.WisdomLogosPolarity.ArticDistinguishes",
@@ -7807,7 +7807,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.WisdomLogosPolarity",
-      "module_sha256": "7b7fa4c10e310305aff1e66461d3af57c26773c3dc0f23fc92ce7d9b87341a16",
+      "module_sha256": "9a58b49f604aca57ae33cd72002d99fd8fb99f0b477b059fea852b8ad19e30b2",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.WisdomLogosPolarity.m3_ce8_articulation_not_equivalent_to_organization",
