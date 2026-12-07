@@ -144,21 +144,37 @@ Following Google DeepMind's *Formal Papers* counterexample-driven methodology (a
 - **Original Over-Broad Hypothesis:** Reconditioning GRF World systems always obey fixed-effect no-signaling commutativity and the Tsirelson CHSH bound.
 - **Lean Counterexample (`q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes`, `0` axioms):** `grfOrderSpace` and `recondSign` exhibit non-commuting causal order (`p0;p1` vs `p1;p0`), admissibility reconditioning, many-to-one irreversibility, and deterministic `CHSH = 4` (`16 > 8`) without entanglement.
 
+### CE24 — Individual Viability Fails Coupled Composition (`R1`)
+- **Original Over-Broad Hypothesis:** Individually viable subsystems remain viable automatically under coupled composition.
+- **Lean Counterexample (`r1_ce24_individually_viable_fails_coupled_composition`, `0` axioms):** `G_onlyFalse` and `G_onlyTrue` are universally viable in isolation yet hit `¬ HasFuture` everywhere under equality coupling (`CoupledGRF`).
+
+### CE25 — Weak Opportunistic Viability Fails Intervention Robustness (`R1`)
+- **Original Over-Broad Hypothesis:** Existence of one viable trajectory suffices for robustness against independent interventions or invariance.
+- **Lean Counterexample (`r1_ce25_weak_viability_fails_independent_intervention`, `0` axioms):** Proves strict separation `RobustInv ⊂ DiscrimViable ⊂ WeakViable` via `I_fragile` and `I_adaptive`.
+
+### CE26 — Intermediate Correlated Cuts Collapse Under Wirings (`R3`)
+- **Original Over-Broad Hypothesis:** An intermediate non-signaling cutoff (`CHSH ≤ 2√2`) on the correlated noisy-PR family `P_ε` is closed under local wirings.
+- **Lean Counterexample (`r3_ce26_intermediate_correlated_cut_not_wiring_closed`, `['propext', 'Quot.sound']`):** Proves `D * p < 2 * D * p - p * p < D * D` for all `0 < p < D`, amplifying `707/250 = 2.828` to `414151/125000 = 3.313208 > 2√2` in 1 BS09 step unless blocked by `r3_inner_product_forbids_positive_correlated_facet`.
+
+### CE27 — Coarse 1-Step Quotient `ObsEquiv` Breaks Viability (`R2`)
+- **Original Over-Broad Hypothesis:** 1-step `ObsEquiv` in `RoleQuot` preserves long-run viability kernels.
+- **Lean Counterexample (`r2_ce27_coarse_quotient_breaks_viability_invariance`, `0` axioms):** In `coarse3`, `0` (`→ 0`) and `1` (`→ 2` sink) share identical 1-step `ObsEquiv` yet only `{0}` is viable (`r2_bisimulation_preserves_viability_kernel` requires full bisimulation).
+
 ---
 
 ## 2. Targeted Proof Tightenings
 
 1. **Exact Minimal Overflow Stage (`open_doubling_tight_log2_bound`):** Tightened `K3.1` (`open_doubling_beats_all_finite_r3`, which used `n = M`) by proving `nat_log2_bounds : ∀ M ≥ 1, 2 ^ M.log2 ≤ M ∧ M < 2 ^ (M.log2 + 1)` and deriving collision at the **exact minimal overflow stage `n* = Nat.log2 M`** constructively (`[propext, Quot.sound]`, zero `Classical.choice`).
-2. **Exact Axiom Footprint Audit (`120` explicit `#print axioms` checks, `0` unverified):**
-   - `73` **Pure Constructive (`0` axioms: `[]`)** (`12` M, `10` N, `6` O, `3` P, `9` Q)
-   - `44` **Intuitionistic Quotient / Arithmetic (`propext`, `Quot.sound` only; zero `Classical.choice`)** (`7` M, `4` N, `5` O, `9` P, `1` Q)
-   - `3` **`Classical.choice`** (`fiber_factorization_surjective` where choice is mathematically essential; plus internal `decide`/`omega` kernel steps in `exact_minimal_supports_k1_k2` and `ce1_infinite_enabling_no_minimal_support`; **0 in Phases L, M, N, O, P, and Q**)
+2. **Exact Axiom Footprint Audit (`131` explicit `#print axioms` checks, `0` unverified):**
+   - `81` **Pure Constructive (`0` axioms: `[]`)** (`12` M, `10` N, `6` O, `3` P, `9` Q, `8` R)
+   - `47` **Intuitionistic Quotient / Arithmetic (`propext`, `Quot.sound` only; zero `Classical.choice`)** (`7` M, `4` N, `5` O, `9` P, `1` Q, `3` R)
+   - `3` **`Classical.choice`** (`fiber_factorization_surjective` where choice is mathematically essential; plus internal `decide`/`omega` kernel steps in `exact_minimal_supports_k1_k2` and `ce1_infinite_enabling_no_minimal_support`; **0 in Phases L, M, N, O, P, Q, and R**)
 
 ---
 
 ## 3. Machine-Readable Theorem Dependency Registry & Reverification Triggers
 
-[`lean/dependency_registry.json`](../lean/dependency_registry.json) records every exported `GRF.*` declaration (`448` total declarations, `200` theorems) extracted directly from Lean 4's compiled kernel via `ConstantInfo.getUsedConstantsAsSet` and `Lean.collectAxioms`:
+[`lean/dependency_registry.json`](../lean/dependency_registry.json) records every exported `GRF.*` declaration (`481` total declarations, `213` theorems) extracted directly from Lean 4's compiled kernel via `ConstantInfo.getUsedConstantsAsSet` and `Lean.collectAxioms`:
 
 - **Reverification Trigger CLI:** Editing a foundational definition immediately lists every downstream theorem needing audit:
   ```bash

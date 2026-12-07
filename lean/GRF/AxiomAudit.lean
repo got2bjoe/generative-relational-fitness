@@ -177,3 +177,20 @@ import GRF
 -- Phase Q3–Q5: GRF World Archetypes, Viability & Static GPT Separation (CE22–CE23)
 #print axioms GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness
 #print axioms GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes
+
+-- Phase R1: Compositional Viability & Robustness Hierarchy (CE24–CE25)
+#print axioms GRF.CompositionalViability.r1_product_viability_iff
+#print axioms GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness
+#print axioms GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition
+#print axioms GRF.CompositionalViability.r1_robust_viability_strict_hierarchy
+#print axioms GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention
+#print axioms GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality
+
+-- Phase R2: Unified Operational Quotient Sensitivity & Bisimulation (CE27)
+#print axioms GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel
+#print axioms GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance
+
+-- Phase R3: Emergent Correlation Bounds, BS09 Wiring Collapse (CE26) & Inner-Product Exclusion
+#print axioms GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two
+#print axioms GRF.EmergentCorrelationBounds.r3_ce26_intermediate_correlated_cut_not_wiring_closed
+#print axioms GRF.EmergentCorrelationBounds.r3_inner_product_forbids_positive_correlated_facet

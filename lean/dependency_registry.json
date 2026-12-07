@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 448,
-  "total_kernel_theorems": 200,
+  "total_kernel_declarations": 481,
+  "total_kernel_theorems": 213,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -209,6 +209,42 @@
       "corrected_theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
       "missing_assumption": "Commuting static measurement contexts, no-signaling parameter invariance, and complex quantum GPT postulates.",
       "philosophical_consequence": "GRF World natively exhibits non-commuting causal order asymmetry, admissibility reconditioning, many-to-one irreversibility, and deterministic CHSH = 4 outside static GPTs."
+    },
+    {
+      "id": "CE24",
+      "phase_ref": "R1 (individual viability implies coupled composition viability)",
+      "original_statement": "Individually viable configurations automatically compose into a viable coupled system whenever product components are viable.",
+      "counterexample_theorem": "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+      "corrected_theorem": "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness",
+      "missing_assumption": "Compatibility of shared interface witnesses (existing joint participation satisfying C p1 p2 inside R) or uncoupled parallel product.",
+      "philosophical_consequence": "Compositional viability requires reciprocal fit across the interface, not merely isolated individual survivability."
+    },
+    {
+      "id": "CE25",
+      "phase_ref": "R1 (weak viability suffices for robust invariance under interventions)",
+      "original_statement": "Existence of a viable continuation path implies robustness under arbitrary external interventions or invariance of the viable domain.",
+      "counterexample_theorem": "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+      "corrected_theorem": "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy",
+      "missing_assumption": "Universal quantifier over disturbances (DiscrimViable) and closure across all admissible participations (RobustInv).",
+      "philosophical_consequence": "Distinguishes opportunistic survival (WeakViable) from Aubin-Cardaliaguet discriminating adaptation and unconditional robust invariance."
+    },
+    {
+      "id": "CE26",
+      "phase_ref": "R3 (intermediate correlated noisy-PR threshold is closed under wirings)",
+      "original_statement": "An intermediate non-signaling cutoff (e.g. CHSH <= 2*sqrt(2)) on the correlated noisy-PR family P_eps = eps * PR + (1-eps) * L_corr is closed under local wirings.",
+      "counterexample_theorem": "GRF.EmergentCorrelationBounds.r3_ce26_intermediate_correlated_cut_not_wiring_closed",
+      "corrected_theorem": "GRF.EmergentCorrelationBounds.r3_inner_product_forbids_positive_correlated_facet",
+      "missing_assumption": "Euclidean inner-product / Tsirelson Hilbert geometry preventing nonzero weight on the correlated PR facet.",
+      "philosophical_consequence": "Wiring distillation drives any nonzero correlated PR weight above Tsirelson's bound toward 4 unless blocked by inner-product positivity."
+    },
+    {
+      "id": "CE27",
+      "phase_ref": "R2 (1-step RoleQuot ObsEquiv preserves viability kernels)",
+      "original_statement": "Two configurations sharing identical 1-step operational admissibility (ObsEquiv in RoleQuot) necessarily share identical long-run viability.",
+      "counterexample_theorem": "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
+      "corrected_theorem": "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
+      "missing_assumption": "Full relational bisimulation preserving admissible transitions step-by-step rather than 1-step admissibility alone.",
+      "philosophical_consequence": "Immediate admissibility equivalence collapses future-bearing loops with dead-end traps unless upgraded to dynamical bisimulation."
     }
   ],
   "unproved_or_external_items": [
@@ -910,10 +946,14 @@
         "GRF.BellAndGhostworldAudit.signInt"
       ],
       "direct_reverse_dependents": [
-        "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two"
+        "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two",
+        "GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two",
+        "GRF.EmergentCorrelationBounds.sumWeightedChsh"
       ],
       "transitive_reverse_dependents": [
-        "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two"
+        "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two",
+        "GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two",
+        "GRF.EmergentCorrelationBounds.sumWeightedChsh"
       ]
     },
     {
@@ -933,8 +973,12 @@
         "GRF.BellAndGhostworldAudit.chshDet",
         "GRF.BellAndGhostworldAudit.signInt"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two"
+      ]
     },
     {
       "name": "GRF.BellAndGhostworldAudit.cw",
@@ -1248,7 +1292,9 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.BellAndGhostworldAudit.chshDet",
-        "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two"
+        "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two",
+        "GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two",
+        "GRF.EmergentCorrelationBounds.sumWeightedChsh"
       ]
     },
     {
@@ -1801,6 +1847,570 @@
       "module_sha256": "1f7112bf57509346e76701b665dcbc2bdbb2b50467b62bf70b3d774becab498e",
       "transitive_grf_deps": [
         "GRF.CompositionalExtension.dagTwoCopyFixedPt"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalViability.CoupledGRF",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+        "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+        "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.DiffViableKernel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.DiscrimViable",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.InterGRF",
+        "GRF.CompositionalViability.InterGRF.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.InterGRF",
+        "GRF.CompositionalViability.InterGRF.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+        "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+        "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.G_onlyFalse",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.G_onlyTrue",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.G_unit",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.I_adaptive",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.InterGRF"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.InterGRF"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.I_fragile",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.InterGRF"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.InterGRF"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.InterGRF",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.DiscrimViable",
+        "GRF.CompositionalViability.I_adaptive",
+        "GRF.CompositionalViability.I_fragile",
+        "GRF.CompositionalViability.InterGRF.Fit",
+        "GRF.CompositionalViability.InterGRF.mk.inj",
+        "GRF.CompositionalViability.InterGRF.mk.injEq",
+        "GRF.CompositionalViability.RobustInv",
+        "GRF.CompositionalViability.WeakViable",
+        "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.DiscrimViable",
+        "GRF.CompositionalViability.I_adaptive",
+        "GRF.CompositionalViability.I_fragile",
+        "GRF.CompositionalViability.InterGRF.Fit",
+        "GRF.CompositionalViability.InterGRF.mk.inj",
+        "GRF.CompositionalViability.InterGRF.mk.injEq",
+        "GRF.CompositionalViability.RobustInv",
+        "GRF.CompositionalViability.WeakViable",
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+        "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.InterGRF.Fit",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.InterGRF"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.InterGRF"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.DiscrimViable",
+        "GRF.CompositionalViability.RobustInv",
+        "GRF.CompositionalViability.WeakViable",
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+        "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.DiscrimViable",
+        "GRF.CompositionalViability.RobustInv",
+        "GRF.CompositionalViability.WeakViable",
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+        "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.InterGRF.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.InterGRF"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.InterGRF"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.InterGRF.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.InterGRF.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.InterGRF.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.InterGRF",
+        "GRF.CompositionalViability.InterGRF.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.InterGRF",
+        "GRF.CompositionalViability.InterGRF.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalViability.ProdGRF",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_product_viability_iff"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_product_viability_iff"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.RobustInv",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.InterGRF",
+        "GRF.CompositionalViability.InterGRF.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.InterGRF",
+        "GRF.CompositionalViability.InterGRF.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+        "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+        "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.WeakViable",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.InterGRF",
+        "GRF.CompositionalViability.InterGRF.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.InterGRF",
+        "GRF.CompositionalViability.InterGRF.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+        "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+        "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy"
+      ]
+    },
+    {
+      "name": "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.CoupledGRF",
+        "GRF.CompositionalViability.G_onlyFalse",
+        "GRF.CompositionalViability.G_onlyTrue",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.CoupledGRF",
+        "GRF.CompositionalViability.G_onlyFalse",
+        "GRF.CompositionalViability.G_onlyTrue",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.DiscrimViable",
+        "GRF.CompositionalViability.I_adaptive",
+        "GRF.CompositionalViability.I_fragile",
+        "GRF.CompositionalViability.InterGRF.Fit",
+        "GRF.CompositionalViability.RobustInv",
+        "GRF.CompositionalViability.WeakViable"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.DiscrimViable",
+        "GRF.CompositionalViability.I_adaptive",
+        "GRF.CompositionalViability.I_fragile",
+        "GRF.CompositionalViability.InterGRF",
+        "GRF.CompositionalViability.InterGRF.Fit",
+        "GRF.CompositionalViability.RobustInv",
+        "GRF.CompositionalViability.WeakViable"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.CoupledGRF",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.CoupledGRF",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.G_unit",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.G_unit",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalViability.r1_product_viability_iff",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.ProdGRF",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.ProdGRF",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CompositionalViability.DiscrimViable",
+        "GRF.CompositionalViability.InterGRF",
+        "GRF.CompositionalViability.InterGRF.Fit",
+        "GRF.CompositionalViability.RobustInv",
+        "GRF.CompositionalViability.WeakViable"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CompositionalViability",
+      "module_sha256": "9b06f8d12018d7ae0a98735106343daad8fae304cdd305efd650dbbe5cbebba0",
+      "transitive_grf_deps": [
+        "GRF.CompositionalViability.DiscrimViable",
+        "GRF.CompositionalViability.InterGRF",
+        "GRF.CompositionalViability.InterGRF.Fit",
+        "GRF.CompositionalViability.RobustInv",
+        "GRF.CompositionalViability.WeakViable"
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
@@ -3456,6 +4066,158 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EmergentCorrelationBounds.dotList",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EmergentCorrelationBounds",
+      "module_sha256": "b697986fbcc5ec844d350d279a8c21aeb1f77fb87cbfdd551e23269947da4d20",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EmergentCorrelationBounds.r3_inner_product_forbids_positive_correlated_facet"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EmergentCorrelationBounds.r3_inner_product_forbids_positive_correlated_facet"
+      ]
+    },
+    {
+      "name": "GRF.EmergentCorrelationBounds.r3_ce26_intermediate_correlated_cut_not_wiring_closed",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.EmergentCorrelationBounds",
+      "module_sha256": "b697986fbcc5ec844d350d279a8c21aeb1f77fb87cbfdd551e23269947da4d20",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.chshDet",
+        "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two",
+        "GRF.EmergentCorrelationBounds.sumWeightedChsh",
+        "GRF.EmergentCorrelationBounds.sumWeights"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.EmergentCorrelationBounds",
+      "module_sha256": "b697986fbcc5ec844d350d279a8c21aeb1f77fb87cbfdd551e23269947da4d20",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.chshDet",
+        "GRF.BellAndGhostworldAudit.chsh_local_bound_le_two",
+        "GRF.BellAndGhostworldAudit.signInt",
+        "GRF.EmergentCorrelationBounds.sumWeightedChsh",
+        "GRF.EmergentCorrelationBounds.sumWeights"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EmergentCorrelationBounds.r3_inner_product_forbids_positive_correlated_facet",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EmergentCorrelationBounds.dotList",
+        "GRF.EmergentCorrelationBounds.subList"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.EmergentCorrelationBounds",
+      "module_sha256": "b697986fbcc5ec844d350d279a8c21aeb1f77fb87cbfdd551e23269947da4d20",
+      "transitive_grf_deps": [
+        "GRF.EmergentCorrelationBounds.dotList",
+        "GRF.EmergentCorrelationBounds.subList"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EmergentCorrelationBounds.subList",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EmergentCorrelationBounds",
+      "module_sha256": "b697986fbcc5ec844d350d279a8c21aeb1f77fb87cbfdd551e23269947da4d20",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EmergentCorrelationBounds.r3_inner_product_forbids_positive_correlated_facet"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EmergentCorrelationBounds.r3_inner_product_forbids_positive_correlated_facet"
+      ]
+    },
+    {
+      "name": "GRF.EmergentCorrelationBounds.sumWeightedChsh",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.BellAndGhostworldAudit.chshDet"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EmergentCorrelationBounds",
+      "module_sha256": "b697986fbcc5ec844d350d279a8c21aeb1f77fb87cbfdd551e23269947da4d20",
+      "transitive_grf_deps": [
+        "GRF.BellAndGhostworldAudit.chshDet",
+        "GRF.BellAndGhostworldAudit.signInt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two"
+      ]
+    },
+    {
+      "name": "GRF.EmergentCorrelationBounds.sumWeights",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EmergentCorrelationBounds",
+      "module_sha256": "b697986fbcc5ec844d350d279a8c21aeb1f77fb87cbfdd551e23269947da4d20",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two"
+      ]
     },
     {
       "name": "GRF.ExplanatoryNecessity.G_PR",
@@ -5425,6 +6187,8 @@
         "GRF.GRFWorldCore.GRFSpace.Fit"
       ],
       "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
         "GRF.GRFWorldCore.HasFuture",
         "GRF.GRFWorldCore.ObsEquiv",
         "GRF.GRFWorldCore.Reconditions",
@@ -5432,10 +6196,14 @@
         "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
         "GRF.GRFWorldCore.HasFuture",
         "GRF.GRFWorldCore.ObsEquiv",
         "GRF.GRFWorldCore.Reconditions",
@@ -5444,6 +6212,7 @@
         "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
       ]
@@ -5492,10 +6261,14 @@
         "GRF.GRFWorldCore.GRFSpace.Fit"
       ],
       "direct_reverse_dependents": [
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
         "GRF.GRFWorldCore.RelFitStep",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
         "GRF.GRFWorldCore.RelFitStep",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
       ]
@@ -5513,6 +6286,15 @@
       "module_sha256": "cceda9c4c8bc5faecee9d8e248ad554e536b68c18315be49f2ba82aeb316bb1e",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.CompositionalViability.CoupledGRF",
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.G_onlyFalse",
+        "GRF.CompositionalViability.G_onlyTrue",
+        "GRF.CompositionalViability.G_unit",
+        "GRF.CompositionalViability.ProdGRF",
+        "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
+        "GRF.CompositionalViability.r1_product_viability_iff",
         "GRF.GRFWorldCore.Admissible",
         "GRF.GRFWorldCore.CompFit",
         "GRF.GRFWorldCore.Differentiates",
@@ -5535,11 +6317,24 @@
         "GRF.GRFWorldDynamics.W_parasite",
         "GRF.GRFWorldDynamics.W_viable",
         "GRF.GRFWorldDynamics.grfOrderSpace",
+        "GRF.OperationalQuotientSensitivity.IsBisimulation",
+        "GRF.OperationalQuotientSensitivity.coarse3",
+        "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "GRF.SecondOrderConstitution.flattenSecondOrder",
         "GRF.SecondOrderConstitution.openSpawnGRF",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.CoupledGRF",
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.G_onlyFalse",
+        "GRF.CompositionalViability.G_onlyTrue",
+        "GRF.CompositionalViability.G_unit",
+        "GRF.CompositionalViability.ProdGRF",
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+        "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
+        "GRF.CompositionalViability.r1_product_viability_iff",
         "GRF.GRFWorldCore.Admissible",
         "GRF.GRFWorldCore.CompFit",
         "GRF.GRFWorldCore.Differentiates",
@@ -5565,6 +6360,10 @@
         "GRF.GRFWorldDynamics.grfOrderSpace",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.OperationalQuotientSensitivity.IsBisimulation",
+        "GRF.OperationalQuotientSensitivity.coarse3",
+        "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
+        "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.SecondOrderConstitution.flattenSecondOrder",
         "GRF.SecondOrderConstitution.openSpawnGRF",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
@@ -5589,6 +6388,12 @@
         "GRF.GRFWorldCore.GRFSpace"
       ],
       "direct_reverse_dependents": [
+        "GRF.CompositionalViability.CoupledGRF",
+        "GRF.CompositionalViability.ProdGRF",
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+        "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
+        "GRF.CompositionalViability.r1_product_viability_iff",
         "GRF.GRFWorldCore.Admissible",
         "GRF.GRFWorldCore.CompFit",
         "GRF.GRFWorldCore.Differentiates",
@@ -5601,11 +6406,21 @@
         "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.OperationalQuotientSensitivity.IsBisimulation",
+        "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
+        "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.CoupledGRF",
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.ProdGRF",
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+        "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
+        "GRF.CompositionalViability.r1_product_viability_iff",
         "GRF.GRFWorldCore.Admissible",
         "GRF.GRFWorldCore.CompFit",
         "GRF.GRFWorldCore.Differentiates",
@@ -5622,6 +6437,9 @@
         "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.OperationalQuotientSensitivity.IsBisimulation",
+        "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
+        "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier"
@@ -5693,10 +6511,12 @@
         "GRF.GRFWorldCore.GRFSpace.Fit"
       ],
       "direct_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
       ]
@@ -5721,14 +6541,20 @@
         "GRF.GRFWorldCore.GRFSpace.Fit"
       ],
       "direct_reverse_dependents": [
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
         "GRF.GRFWorldCore.RoleQuot",
         "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
-        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
         "GRF.GRFWorldCore.RoleQuot",
         "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
-        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness"
+        "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance"
       ]
     },
     {
@@ -5856,18 +6682,32 @@
         "GRF.GRFWorldCore.GRFSpace.Fit"
       ],
       "direct_reverse_dependents": [
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+        "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
+        "GRF.CompositionalViability.r1_product_viability_iff",
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
         "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
+        "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CompositionalViability.DiffViableKernel",
+        "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+        "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness",
+        "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
+        "GRF.CompositionalViability.r1_product_viability_iff",
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
         "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
+        "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation"
       ]
@@ -8350,6 +9190,128 @@
       "module_sha256": "210f25c0b21a16d0f99a83a4a7e4cf5d75fe76aa70fdda84c9698071211a50c7",
       "transitive_grf_deps": [
         "GRF.OpenHierarchyAndLimits.RelInvariant"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OperationalQuotientSensitivity.IsBisimulation",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OperationalQuotientSensitivity",
+      "module_sha256": "2ea6fca86b44dd5981b08292b67d8f87acdcc5ddda0754eb0858e3ce6b47ae92",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel"
+      ]
+    },
+    {
+      "name": "GRF.OperationalQuotientSensitivity.SatR",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OperationalQuotientSensitivity",
+      "module_sha256": "2ea6fca86b44dd5981b08292b67d8f87acdcc5ddda0754eb0858e3ce6b47ae92",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel"
+      ]
+    },
+    {
+      "name": "GRF.OperationalQuotientSensitivity.coarse3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OperationalQuotientSensitivity",
+      "module_sha256": "2ea6fca86b44dd5981b08292b67d8f87acdcc5ddda0754eb0858e3ce6b47ae92",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance"
+      ]
+    },
+    {
+      "name": "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.OperationalQuotientSensitivity.IsBisimulation",
+        "GRF.OperationalQuotientSensitivity.SatR"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OperationalQuotientSensitivity",
+      "module_sha256": "2ea6fca86b44dd5981b08292b67d8f87acdcc5ddda0754eb0858e3ce6b47ae92",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.OperationalQuotientSensitivity.IsBisimulation",
+        "GRF.OperationalQuotientSensitivity.SatR"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.OperationalQuotientSensitivity.coarse3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OperationalQuotientSensitivity",
+      "module_sha256": "2ea6fca86b44dd5981b08292b67d8f87acdcc5ddda0754eb0858e3ce6b47ae92",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.OperationalQuotientSensitivity.coarse3"
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []

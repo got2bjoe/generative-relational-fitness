@@ -1,0 +1,117 @@
+{
+  "phase": "R",
+  "R1": {
+    "ce24_coupled_deadlock": true,
+    "ce25_strict_hierarchy": {
+      "fragile": {
+        "WeakViable": true,
+        "DiscrimViable": false
+      },
+      "adaptive": {
+        "DiscrimViable": true,
+        "RobustInv": false
+      }
+    }
+  },
+  "R2": {
+    "sensitivity_matrix": {
+      "P3_n4": {
+        "reachable": 12,
+        "sinks": 4,
+        "viable_kernel": 8,
+        "diff_viable_kernel": 4
+      },
+      "P3_n5": {
+        "reachable": 41,
+        "sinks": 12,
+        "viable_kernel": 29,
+        "diff_viable_kernel": 23
+      },
+      "P4_n5": {
+        "reachable": 38,
+        "sinks": 11,
+        "viable_kernel": 27,
+        "diff_viable_kernel": 23
+      },
+      "C4_n5": {
+        "reachable": 38,
+        "sinks": 11,
+        "viable_kernel": 27,
+        "diff_viable_kernel": 23
+      },
+      "Star4_n5": {
+        "reachable": 38,
+        "sinks": 11,
+        "viable_kernel": 27,
+        "diff_viable_kernel": 23
+      },
+      "P3_n5_no_spawn": {
+        "reachable": 3,
+        "sinks": 1,
+        "viable_kernel": 2,
+        "diff_viable_kernel": 0
+      },
+      "P3_n5_no_drain": {
+        "reachable": 29,
+        "sinks": 0,
+        "viable_kernel": 29,
+        "diff_viable_kernel": 23
+      }
+    },
+    "ce27_coarse_quotient_verified": true,
+    "derived_measurements": {
+      "disjoint_commuting_all_pairs": true,
+      "disjoint_ensemble_chsh": "-1",
+      "coupled_P6_order_AB_at_11": [
+        1,
+        1
+      ],
+      "coupled_P6_order_BA_at_11": [
+        0,
+        1
+      ],
+      "coupled_P6_signaling_BA_y0_vs_y1": [
+        1,
+        0
+      ]
+    }
+  },
+  "R3": {
+    "ce26_bs09_trajectory": [
+      {
+        "step": 0,
+        "eps_rat": "207/500",
+        "chsh_rat": "707/250",
+        "chsh_float": 2.828,
+        "exceeds_tsirelson_sq": false
+      },
+      {
+        "step": 1,
+        "eps_rat": "164151/250000",
+        "chsh_rat": "414151/125000",
+        "chsh_float": 3.313208,
+        "exceeds_tsirelson_sq": true
+      },
+      {
+        "step": 2,
+        "eps_rat": "55129949199/62500000000",
+        "chsh_rat": "117629949199/31250000000",
+        "chsh_float": 3.764158374368,
+        "exceeds_tsirelson_sq": true
+      },
+      {
+        "step": 3,
+        "eps_rat": "3851932351190679258399/3906250000000000000000",
+        "chsh_rat": "7758182351190679258399/1953125000000000000000",
+        "chsh_float": 3.972189363809628,
+        "exceeds_tsirelson_sq": true
+      }
+    ],
+    "four_regime_correlation_taxonomy": {
+      "Regime_1_Disjoint_Commuting_Concrete_Graphs": "Strict subset of Classical polytope L (|CHSH| <= 2, theorem R3.1).",
+      "Regime_2_Shared_Bridge_Reconditioning": "Outside static NS GPTs: genuine non-commutativity and signaling (P_6 witness & CE23).",
+      "Regime_3_Patch_Gluing_NS_Without_Global_Graph": "Supports full PR=4 / GW_1; subject to BS09 distillation (CE26) and NRH.",
+      "Regime_4_Inner_Product_and_GPT_Cones": "Euclidean inner product forbids correlated P_eps facet (R3.2); NRH + SSD + LT(r=2) + Purif -> C-QT."
+    }
+  }
+}

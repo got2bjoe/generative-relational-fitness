@@ -12,7 +12,7 @@ Features:
   3. Runs `lake env lean GRF/AxiomAudit.lean` -> exports `lean/axiom_audit.json`.
   4. Runs `lake env lean GRF/DependencyExport.lean` -> builds kernel-extracted
      `lean/dependency_registry.json` with forward/transitive dependencies,
-     reverse-dependent reverification triggers, `CE1-CE23` refuted-claim records,
+     reverse-dependent reverification triggers, `CE1-CE27` refuted-claim records,
      and strict isolation of Stage-2 Mathlib targets & open conjectures.
   5. Supports `--impact <DeclarationName>` to list every downstream theorem/definition
      triggered for reverification when `<DeclarationName>` is edited.
@@ -244,6 +244,42 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "corrected_theorem": "GRF.PrincipleConstitution.p2_jordan_local_tomography_iff_complex",
         "missing_assumption": "Commuting static measurement contexts, no-signaling parameter invariance, and complex quantum GPT postulates.",
         "philosophical_consequence": "GRF World natively exhibits non-commuting causal order asymmetry, admissibility reconditioning, many-to-one irreversibility, and deterministic CHSH = 4 outside static GPTs.",
+    },
+    {
+        "id": "CE24",
+        "phase_ref": "R1 (individual viability implies coupled composition viability)",
+        "original_statement": "Individually viable configurations automatically compose into a viable coupled system whenever product components are viable.",
+        "counterexample_theorem": "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+        "corrected_theorem": "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness",
+        "missing_assumption": "Compatibility of shared interface witnesses (existing joint participation satisfying C p1 p2 inside R) or uncoupled parallel product.",
+        "philosophical_consequence": "Compositional viability requires reciprocal fit across the interface, not merely isolated individual survivability.",
+    },
+    {
+        "id": "CE25",
+        "phase_ref": "R1 (weak viability suffices for robust invariance under interventions)",
+        "original_statement": "Existence of a viable continuation path implies robustness under arbitrary external interventions or invariance of the viable domain.",
+        "counterexample_theorem": "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+        "corrected_theorem": "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy",
+        "missing_assumption": "Universal quantifier over disturbances (DiscrimViable) and closure across all admissible participations (RobustInv).",
+        "philosophical_consequence": "Distinguishes opportunistic survival (WeakViable) from Aubin-Cardaliaguet discriminating adaptation and unconditional robust invariance.",
+    },
+    {
+        "id": "CE26",
+        "phase_ref": "R3 (intermediate correlated noisy-PR threshold is closed under wirings)",
+        "original_statement": "An intermediate non-signaling cutoff (e.g. CHSH <= 2*sqrt(2)) on the correlated noisy-PR family P_eps = eps * PR + (1-eps) * L_corr is closed under local wirings.",
+        "counterexample_theorem": "GRF.EmergentCorrelationBounds.r3_ce26_intermediate_correlated_cut_not_wiring_closed",
+        "corrected_theorem": "GRF.EmergentCorrelationBounds.r3_inner_product_forbids_positive_correlated_facet",
+        "missing_assumption": "Euclidean inner-product / Tsirelson Hilbert geometry preventing nonzero weight on the correlated PR facet.",
+        "philosophical_consequence": "Wiring distillation drives any nonzero correlated PR weight above Tsirelson's bound toward 4 unless blocked by inner-product positivity.",
+    },
+    {
+        "id": "CE27",
+        "phase_ref": "R2 (1-step RoleQuot ObsEquiv preserves viability kernels)",
+        "original_statement": "Two configurations sharing identical 1-step operational admissibility (ObsEquiv in RoleQuot) necessarily share identical long-run viability.",
+        "counterexample_theorem": "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
+        "corrected_theorem": "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
+        "missing_assumption": "Full relational bisimulation preserving admissible transitions step-by-step rather than 1-step admissibility alone.",
+        "philosophical_consequence": "Immediate admissibility equivalence collapses future-bearing loops with dead-end traps unless upgraded to dynamical bisimulation.",
     },
 ]
 

@@ -8,17 +8,19 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 27,
+  "files_checked": 30,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AxiomAudit.lean",
     "GRF/BellAndGhostworldAudit.lean",
     "GRF/CompositionalExtension.lean",
+    "GRF/CompositionalViability.lean",
     "GRF/ConstitutiveDependence.lean",
     "GRF/ConstitutiveDifferentiation.lean",
     "GRF/ConstitutivePriority.lean",
     "GRF/CounterexampleAudit.lean",
     "GRF/DependencyExport.lean",
+    "GRF/EmergentCorrelationBounds.lean",
     "GRF/ExplanatoryNecessity.lean",
     "GRF/ExplanatoryPowerLimits.lean",
     "GRF/FiberFactorization.lean",
@@ -28,6 +30,7 @@
     "GRF/GRFWorldDynamics.lean",
     "GRF/InformationalOrganization.lean",
     "GRF/OpenHierarchyAndLimits.lean",
+    "GRF/OperationalQuotientSensitivity.lean",
     "GRF/OrganizationOfOrganization.lean",
     "GRF/PhysicalDiscrimination.lean",
     "GRF/PrincipleConstitution.lean",
@@ -38,10 +41,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 120,
+  "theorem_count": 131,
   "category_counts": {
-    "pure_constructive_0_axioms": 73,
-    "intuitionistic_quotient_no_choice": 44,
+    "pure_constructive_0_axioms": 81,
+    "intuitionistic_quotient_no_choice": 47,
     "classical_choice": 3
   },
   "theorems": [
@@ -767,6 +770,70 @@
       "theorem": "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CompositionalViability.r1_product_viability_iff",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CompositionalViability.r1_coupled_viability_iff_shared_witness",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CompositionalViability.r1_robust_viability_strict_hierarchy",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CompositionalViability.r1_ce25_weak_viability_fails_independent_intervention",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.EmergentCorrelationBounds.r3_ce26_intermediate_correlated_cut_not_wiring_closed",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.EmergentCorrelationBounds.r3_inner_product_forbids_positive_correlated_facet",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
     }
   ]
 }
