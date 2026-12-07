@@ -1,0 +1,24 @@
+{
+  "phase": "W+",
+  "WPlus_CE53": {
+    "loop_dot_passes_weak_siw": true,
+    "loop_dot_passes_strong_siw": false,
+    "cycle3_passes_strong_siw": true,
+    "chem_exch_passes_strong_siw": true
+  },
+  "WPlus_CE54": {
+    "branches_checked": 20,
+    "max_depth_differentiated": 20,
+    "infinite_trajectories_in_dying_tree": 0
+  },
+  "WPlus_CE55": {
+    "stagnant_distinct_output_probes": 1,
+    "coupled_dest_distinct_output_probes": 2
+  },
+  "WPlus_CE56": {
+    "tree_nodes_checked": 127,
+    "tree_operational_role_classes": 3,
+    "rule_emerg_stages_checked": 20,
+    "rule_emerg_distinct_pairs": "190/190"
+  }
+}

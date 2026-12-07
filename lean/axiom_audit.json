@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 51,
+  "files_checked": 52,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AtemporalRenewal.lean",
@@ -34,6 +34,7 @@
     "GRF/ExplanatoryNecessity.lean",
     "GRF/ExplanatoryPowerLimits.lean",
     "GRF/FiberFactorization.lean",
+    "GRF/FormalHardening.lean",
     "GRF/FoundationalInvariance.lean",
     "GRF/Foundations.lean",
     "GRF/GRFWorldCore.lean",
@@ -62,9 +63,9 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 197,
+  "theorem_count": 202,
   "category_counts": {
-    "pure_constructive_0_axioms": 132,
+    "pure_constructive_0_axioms": 137,
     "intuitionistic_quotient_no_choice": 62,
     "classical_choice": 3
   },
@@ -1222,6 +1223,31 @@
     },
     {
       "theorem": "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }

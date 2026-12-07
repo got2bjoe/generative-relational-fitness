@@ -506,6 +506,42 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "missing_assumption": "Explicit separation between substrate invariance (preserving IsSIW across Cycle3Rel, ChemExch, TreeStep) and within-substrate contextual relativity (AmbivSys).",
         "philosophical_consequence": "Establishes substrate-independent wisdom as a genuinely universal cross-realization relational principle whose concrete manifestations remain contextually constituted.",
     },
+    {
+        "id": "CE53",
+        "phase_ref": "W+1 (weak IsSIW loop+dot loophole)",
+        "original_statement": "Weak IsSIW excludes stagnant self-loop + isolated bystander systems without requiring differentiation inside the continuing viable core.",
+        "counterexample_theorem": "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
+        "corrected_theorem": "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
+        "missing_assumption": "Core-internal differentiation and non-trivial transitions inside the continuing invariant core (IsSIW_Strong).",
+        "philosophical_consequence": "Closes the stagnant LoopDot loophole while re-establishing non-isomorphic realizations (Cycle3Rel, ChemExch, TreeStep) and universal bijection invariance under the hardened criterion.",
+    },
+    {
+        "id": "CE54",
+        "phase_ref": "W+2 (depth-existential SustainedInfo vs continuing trajectory)",
+        "original_statement": "Differentiation reachable at every finite depth n unconditionally yields an infinite continuing trajectory or ViableKernel.",
+        "counterexample_theorem": "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+        "corrected_theorem": "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+        "missing_assumption": "Existence of a single unending history (TrajectorySustainedInfo) rather than unboundedly long terminating branches (dyingGRF).",
+        "philosophical_consequence": "Distinguishes arbitrary finite-depth branching from genuine infinite continuation, proving TrajectorySustainedInfo constructs an active differentiated ViableKernel.",
+    },
+    {
+        "id": "CE55",
+        "phase_ref": "W+3 (uncoupled InfoOrg & boundary compounding)",
+        "original_statement": "Any InfoOrg with differentiated probes and a defined operation makes operative use of probe distinctions (and compounds without domain compatibility).",
+        "counterexample_theorem": "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "corrected_theorem": "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "missing_assumption": "Output-to-probe coupling (IsCoupledInfoOrg) plus Phase L2 boundary compatibility (C1) for compounding.",
+        "philosophical_consequence": "Tightens intelligence analysis to coupled organization while showing coupled intelligence can still be destructive (coupledDestIntel) and needs (C1) relational fitting to compound.",
+    },
+    {
+        "id": "CE56",
+        "phase_ref": "W+4 (fixed-rule infinite trees vs condition-expanding renewal)",
+        "original_statement": "Acyclic infinite tree branching expands operational role classes rather than unrolling bounded roles under a fixed rule.",
+        "counterexample_theorem": "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "corrected_theorem": "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
+        "missing_assumption": "Unbounded expansion of newly admissible participations across stages (ruleEmergGRF: j < k -> not Admissible j k).",
+        "philosophical_consequence": "Distinguishes fixed-rule syntactic branching (3 TreeSameRole classes forever) from clock-free transformative renewal that genuinely expands the conditions of possibility.",
+    },
 ]
 
 UNPROVED_OR_EXTERNAL_ITEMS: List[Dict[str, object]] = [

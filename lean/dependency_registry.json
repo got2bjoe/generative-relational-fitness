@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 867,
-  "total_kernel_theorems": 324,
+  "total_kernel_declarations": 886,
+  "total_kernel_theorems": 331,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -470,6 +470,42 @@
       "corrected_theorem": "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom",
       "missing_assumption": "Explicit separation between substrate invariance (preserving IsSIW across Cycle3Rel, ChemExch, TreeStep) and within-substrate contextual relativity (AmbivSys).",
       "philosophical_consequence": "Establishes substrate-independent wisdom as a genuinely universal cross-realization relational principle whose concrete manifestations remain contextually constituted."
+    },
+    {
+      "id": "CE53",
+      "phase_ref": "W+1 (weak IsSIW loop+dot loophole)",
+      "original_statement": "Weak IsSIW excludes stagnant self-loop + isolated bystander systems without requiring differentiation inside the continuing viable core.",
+      "counterexample_theorem": "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
+      "corrected_theorem": "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
+      "missing_assumption": "Core-internal differentiation and non-trivial transitions inside the continuing invariant core (IsSIW_Strong).",
+      "philosophical_consequence": "Closes the stagnant LoopDot loophole while re-establishing non-isomorphic realizations (Cycle3Rel, ChemExch, TreeStep) and universal bijection invariance under the hardened criterion."
+    },
+    {
+      "id": "CE54",
+      "phase_ref": "W+2 (depth-existential SustainedInfo vs continuing trajectory)",
+      "original_statement": "Differentiation reachable at every finite depth n unconditionally yields an infinite continuing trajectory or ViableKernel.",
+      "counterexample_theorem": "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+      "corrected_theorem": "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+      "missing_assumption": "Existence of a single unending history (TrajectorySustainedInfo) rather than unboundedly long terminating branches (dyingGRF).",
+      "philosophical_consequence": "Distinguishes arbitrary finite-depth branching from genuine infinite continuation, proving TrajectorySustainedInfo constructs an active differentiated ViableKernel."
+    },
+    {
+      "id": "CE55",
+      "phase_ref": "W+3 (uncoupled InfoOrg & boundary compounding)",
+      "original_statement": "Any InfoOrg with differentiated probes and a defined operation makes operative use of probe distinctions (and compounds without domain compatibility).",
+      "counterexample_theorem": "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+      "corrected_theorem": "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+      "missing_assumption": "Output-to-probe coupling (IsCoupledInfoOrg) plus Phase L2 boundary compatibility (C1) for compounding.",
+      "philosophical_consequence": "Tightens intelligence analysis to coupled organization while showing coupled intelligence can still be destructive (coupledDestIntel) and needs (C1) relational fitting to compound."
+    },
+    {
+      "id": "CE56",
+      "phase_ref": "W+4 (fixed-rule infinite trees vs condition-expanding renewal)",
+      "original_statement": "Acyclic infinite tree branching expands operational role classes rather than unrolling bounded roles under a fixed rule.",
+      "counterexample_theorem": "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+      "corrected_theorem": "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
+      "missing_assumption": "Unbounded expansion of newly admissible participations across stages (ruleEmergGRF: j < k -> not Admissible j k).",
+      "philosophical_consequence": "Distinguishes fixed-rule syntactic branching (3 TreeSameRole classes forever) from clock-free transformative renewal that genuinely expands the conditions of possibility."
     }
   ],
   "unproved_or_external_items": [
@@ -1414,6 +1450,9 @@
         "GRF.AtemporalRenewal.TreeStep",
         "GRF.AtemporalRenewal.treeDepth",
         "GRF.AtemporalRenewal.v2_clock_free_relational_continuity_under_dissolution",
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.SubstrateIndependentWisdom.transOpRel",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
@@ -1436,6 +1475,9 @@
         "GRF.AtemporalRenewal.TreeStep",
         "GRF.AtemporalRenewal.treeDepth",
         "GRF.AtemporalRenewal.v2_clock_free_relational_continuity_under_dissolution",
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.SubstrateIndependentWisdom.transOpRel",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
@@ -1515,6 +1557,7 @@
       "direct_reverse_dependents": [
         "GRF.AtemporalRenewal.TreeNode.left.inj",
         "GRF.AtemporalRenewal.TreeNode.right.inj",
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority"
       ],
@@ -1523,6 +1566,7 @@
         "GRF.AtemporalRenewal.TreeNode.left.injEq",
         "GRF.AtemporalRenewal.TreeNode.right.inj",
         "GRF.AtemporalRenewal.TreeNode.right.injEq",
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority"
       ]
@@ -1552,6 +1596,7 @@
         "GRF.AtemporalRenewal.TreeNode.left.injEq",
         "GRF.AtemporalRenewal.TreeNode.right.inj",
         "GRF.AtemporalRenewal.TreeNode.right.injEq",
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority"
       ]
@@ -1677,10 +1722,14 @@
         "GRF.AtemporalRenewal.TreeNode"
       ],
       "direct_reverse_dependents": [
-        "GRF.AtemporalRenewal.v2_clock_free_relational_continuity_under_dissolution"
+        "GRF.AtemporalRenewal.v2_clock_free_relational_continuity_under_dissolution",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
       ],
       "transitive_reverse_dependents": [
-        "GRF.AtemporalRenewal.v2_clock_free_relational_continuity_under_dissolution"
+        "GRF.AtemporalRenewal.v2_clock_free_relational_continuity_under_dissolution",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
       ]
     },
     {
@@ -1701,10 +1750,12 @@
       ],
       "direct_reverse_dependents": [
         "GRF.AtemporalRenewal.v2_clock_free_relational_continuity_under_dissolution",
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom"
       ],
       "transitive_reverse_dependents": [
         "GRF.AtemporalRenewal.v2_clock_free_relational_continuity_under_dissolution",
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom"
       ]
     },
@@ -3803,10 +3854,12 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CompositionalCatalysisTheory.v3_ce45_non_scalar_generative_capacity_and_activity_separation",
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom"
       ],
       "transitive_reverse_dependents": [
         "GRF.CompositionalCatalysisTheory.v3_ce45_non_scalar_generative_capacity_and_activity_separation",
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom"
       ]
     },
@@ -3854,6 +3907,7 @@
         "GRF.CompositionalCatalysisTheory.Mode3.ctorElim",
         "GRF.CompositionalCatalysisTheory.Mode3.ctorElimType",
         "GRF.CompositionalCatalysisTheory.v3_ce45_non_scalar_generative_capacity_and_activity_separation",
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom"
       ],
       "transitive_reverse_dependents": [
@@ -3861,6 +3915,7 @@
         "GRF.CompositionalCatalysisTheory.Mode3.ctorElim",
         "GRF.CompositionalCatalysisTheory.Mode3.ctorElimType",
         "GRF.CompositionalCatalysisTheory.v3_ce45_non_scalar_generative_capacity_and_activity_separation",
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom"
       ]
     },
@@ -6298,10 +6353,14 @@
         "GRF.CounterexampleAudit.WeakPartialCompat"
       ],
       "direct_reverse_dependents": [
-        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient"
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
       ],
       "transitive_reverse_dependents": [
-        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient"
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
       ]
     },
     {
@@ -6318,11 +6377,14 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.CounterexampleAudit.OriginalWeakCompoundingClaim",
-        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient"
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding"
       ],
       "transitive_reverse_dependents": [
         "GRF.CounterexampleAudit.OriginalWeakCompoundingClaim",
-        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient"
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
       ]
     },
     {
@@ -6408,8 +6470,13 @@
         "GRF.InformationalOrganization.partialBreakOp",
         "GRF.InformationalOrganization.xorPair"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ]
     },
     {
       "name": "GRF.CounterexampleAudit.ce4_forward_only_bisimulation_collapses",
@@ -10898,6 +10965,601 @@
       ]
     },
     {
+      "name": "GRF.FormalHardening.BranchState",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.BranchState.ctorElim",
+        "GRF.FormalHardening.BranchState.ctorElimType",
+        "GRF.FormalHardening.BranchState.node.inj",
+        "GRF.FormalHardening.BranchState.node.injEq",
+        "GRF.FormalHardening.DyingFit",
+        "GRF.FormalHardening.dyingGRF",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.BranchState.ctorElim",
+        "GRF.FormalHardening.BranchState.ctorElimType",
+        "GRF.FormalHardening.BranchState.node.inj",
+        "GRF.FormalHardening.BranchState.node.injEq",
+        "GRF.FormalHardening.DyingFit",
+        "GRF.FormalHardening.dyingGRF",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.BranchState.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.BranchState",
+        "GRF.FormalHardening.BranchState.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.BranchState",
+        "GRF.FormalHardening.BranchState.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FormalHardening.BranchState.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.BranchState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.BranchState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.BranchState.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.BranchState.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.BranchState.node.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.BranchState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.BranchState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.BranchState.node.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.BranchState.node.injEq"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.BranchState.node.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.BranchState",
+        "GRF.FormalHardening.BranchState.node.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.BranchState",
+        "GRF.FormalHardening.BranchState.node.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FormalHardening.DyingFit",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.BranchState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.BranchState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.dyingGRF",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.dyingGRF",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.IsCoupledInfoOrg",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.IsSIW_Strong",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.LoopDot",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.TrajectorySustainedInfo",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.coupledDestIntel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.coupledDestOp",
+        "GRF.Foundations.InfoOrg",
+        "GRF.WisdomAndIntelligence.DestNode",
+        "GRF.WisdomAndIntelligence.destProbe"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.coupledDestOp",
+        "GRF.Foundations.InfoOrg",
+        "GRF.WisdomAndIntelligence.DestNode",
+        "GRF.WisdomAndIntelligence.destProbe"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.coupledDestOp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.WisdomAndIntelligence.DestNode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.WisdomAndIntelligence.DestNode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.coupledDestIntel"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.coupledDestIntel",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.dyingGRF",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.BranchState",
+        "GRF.FormalHardening.DyingFit",
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.BranchState",
+        "GRF.FormalHardening.DyingFit",
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.ruleEmergGRF",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AtemporalRenewal.TreeNode",
+        "GRF.AtemporalRenewal.TreeNode.ctorElim",
+        "GRF.AtemporalRenewal.TreeStep",
+        "GRF.CompositionalCatalysisTheory.Cycle3Rel",
+        "GRF.CompositionalCatalysisTheory.Mode3",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.FormalHardening.LoopDot",
+        "GRF.SubstrateIndependentWisdom.ChemExch",
+        "GRF.SubstrateIndependentWisdom.IsSIW"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.AtemporalRenewal.TreeNode",
+        "GRF.AtemporalRenewal.TreeNode.ctorElim",
+        "GRF.AtemporalRenewal.TreeNode.ctorElimType",
+        "GRF.AtemporalRenewal.TreeStep",
+        "GRF.CompositionalCatalysisTheory.Cycle3Rel",
+        "GRF.CompositionalCatalysisTheory.Mode3",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.FormalHardening.LoopDot",
+        "GRF.SubstrateIndependentWisdom.ChemExch",
+        "GRF.SubstrateIndependentWisdom.IsSIW"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.BranchState",
+        "GRF.FormalHardening.DyingFit",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.dyingGRF",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.WisdomAndInformation.SustainedInfo"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.BranchState",
+        "GRF.FormalHardening.DyingFit",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.dyingGRF",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.WisdomAndInformation.SustainedInfo"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CounterexampleAudit.OriginalWeakCompoundingClaim",
+        "GRF.CounterexampleAudit.WeakPartialCompat",
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.FormalHardening.coupledDestIntel",
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.InformationalOrganization.partialBreakOp",
+        "GRF.InformationalOrganization.xorPair",
+        "GRF.WisdomAndIntelligence.DestFit",
+        "GRF.WisdomAndIntelligence.DestNode",
+        "GRF.WisdomAndIntelligence.IsGenuineIntel",
+        "GRF.WisdomAndIntelligence.destructiveGRF",
+        "GRF.WisdomAndIntelligence.stagnantIntel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.CounterexampleAudit.OriginalWeakCompoundingClaim",
+        "GRF.CounterexampleAudit.WeakPartialCompat",
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.FormalHardening.coupledDestIntel",
+        "GRF.FormalHardening.coupledDestOp",
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.l1_xor_pair_hom",
+        "GRF.InformationalOrganization.partialBreakOp",
+        "GRF.InformationalOrganization.xorPair",
+        "GRF.WisdomAndIntelligence.DestFit",
+        "GRF.WisdomAndIntelligence.DestNode",
+        "GRF.WisdomAndIntelligence.IsGenuineIntel",
+        "GRF.WisdomAndIntelligence.destProbe",
+        "GRF.WisdomAndIntelligence.destructiveGRF",
+        "GRF.WisdomAndIntelligence.stagnantIntel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AtemporalRenewal.TreeNode",
+        "GRF.AtemporalRenewal.TreeSameRole",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.ruleEmergGRF",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ReachN"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.AtemporalRenewal.TreeNode",
+        "GRF.AtemporalRenewal.TreeSameRole",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.ruleEmergGRF",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ReachN"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge"
+      ]
+    },
+    {
+      "name": "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AtemporalRenewal.TreeNode",
+        "GRF.AtemporalRenewal.TreeSameRole",
+        "GRF.CounterexampleAudit.OriginalWeakCompoundingClaim",
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.coupledDestIntel",
+        "GRF.FormalHardening.ruleEmergGRF",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.WisdomAndIntelligence.DestNode",
+        "GRF.WisdomAndIntelligence.IsGenuineIntel",
+        "GRF.WisdomAndIntelligence.destructiveGRF",
+        "GRF.WisdomAndIntelligence.stagnantIntel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FormalHardening",
+      "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
+      "transitive_grf_deps": [
+        "GRF.AtemporalRenewal.TreeNode",
+        "GRF.AtemporalRenewal.TreeSameRole",
+        "GRF.CounterexampleAudit.OriginalWeakCompoundingClaim",
+        "GRF.CounterexampleAudit.WeakPartialCompat",
+        "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.coupledDestIntel",
+        "GRF.FormalHardening.coupledDestOp",
+        "GRF.FormalHardening.ruleEmergGRF",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.InformationalOrganization.compXor",
+        "GRF.InformationalOrganization.l1_xor_pair_hom",
+        "GRF.InformationalOrganization.partialBreakOp",
+        "GRF.InformationalOrganization.xorPair",
+        "GRF.WisdomAndIntelligence.DestFit",
+        "GRF.WisdomAndIntelligence.DestNode",
+        "GRF.WisdomAndIntelligence.IsGenuineIntel",
+        "GRF.WisdomAndIntelligence.destProbe",
+        "GRF.WisdomAndIntelligence.destructiveGRF",
+        "GRF.WisdomAndIntelligence.stagnantIntel"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
       "name": "GRF.FoundationalInvariance.DynamicTransition",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -11906,6 +12568,10 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.ConstitutiveDependence.inertOrg",
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.FormalHardening.coupledDestIntel",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.Foundations.InfoOrg.mk.inj",
         "GRF.Foundations.InfoOrg.mk.injEq",
         "GRF.Foundations.InfoOrg.op",
@@ -11925,6 +12591,10 @@
       "transitive_reverse_dependents": [
         "GRF.ConstitutiveDependence.inertOrg",
         "GRF.ConstitutiveDependence.n3_diff_without_nontrivial_organization",
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.FormalHardening.coupledDestIntel",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.Foundations.InfoOrg.mk.inj",
         "GRF.Foundations.InfoOrg.mk.injEq",
         "GRF.Foundations.InfoOrg.op",
@@ -12012,6 +12682,9 @@
       ],
       "direct_reverse_dependents": [
         "GRF.ConstitutiveDependence.n3_diff_without_nontrivial_organization",
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.Foundations.SharesBinaryQuotient",
         "GRF.Foundations.simple_toggle_is_intelligence",
         "GRF.SubstrateIndependentWisdom.destOpRel",
@@ -12025,6 +12698,9 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.ConstitutiveDependence.n3_diff_without_nontrivial_organization",
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.Foundations.SharesBinaryQuotient",
         "GRF.Foundations.simple_toggle_is_intelligence",
         "GRF.SubstrateIndependentWisdom.destOpRel",
@@ -12055,6 +12731,8 @@
       ],
       "direct_reverse_dependents": [
         "GRF.ConstitutiveDependence.n3_diff_without_nontrivial_organization",
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
         "GRF.Foundations.SharesBinaryQuotient",
         "GRF.Foundations.simple_toggle_is_intelligence",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
@@ -12065,6 +12743,9 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.ConstitutiveDependence.n3_diff_without_nontrivial_organization",
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.Foundations.SharesBinaryQuotient",
         "GRF.Foundations.simple_toggle_is_intelligence",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
@@ -12379,6 +13060,9 @@
         "GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents",
         "GRF.EmergentGenerativeCapacity.s6_recursive_enabling_unbounded_ladder",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.GRFWorldCore.HasFuture",
         "GRF.GRFWorldCore.ObsEquiv",
         "GRF.GRFWorldCore.Reconditions",
@@ -12407,6 +13091,9 @@
         "GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents",
         "GRF.EmergentGenerativeCapacity.s6_recursive_enabling_unbounded_ladder",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.GRFWorldCore.HasFuture",
         "GRF.GRFWorldCore.ObsEquiv",
         "GRF.GRFWorldCore.Reconditions",
@@ -12474,6 +13161,9 @@
         "GRF.CompositionalViability.DiffViableKernel",
         "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
         "GRF.EmergentGenerativeCapacity.s6_emergent_differentiation_from_symmetric_parts",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
         "GRF.GRFWorldCore.RelFitStep",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
@@ -12490,6 +13180,10 @@
         "GRF.CompositionalViability.DiffViableKernel",
         "GRF.CompositionalViability.r1_diff_viability_strictly_stronger_and_min_cardinality",
         "GRF.EmergentGenerativeCapacity.s6_emergent_differentiation_from_symmetric_parts",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.GRFWorldCore.RelFitStep",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
@@ -12543,6 +13237,10 @@
         "GRF.ExplanatoryAsymmetry.loopGRF",
         "GRF.ExplanatoryAsymmetry.toModal",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.dyingGRF",
+        "GRF.FormalHardening.ruleEmergGRF",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
         "GRF.GRFWorldCore.Admissible",
         "GRF.GRFWorldCore.CompFit",
         "GRF.GRFWorldCore.Differentiates",
@@ -12636,6 +13334,13 @@
         "GRF.ExplanatoryAsymmetry.loopGRF",
         "GRF.ExplanatoryAsymmetry.toModal",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.dyingGRF",
+        "GRF.FormalHardening.ruleEmergGRF",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.GRFWorldCore.Admissible",
         "GRF.GRFWorldCore.CompFit",
         "GRF.GRFWorldCore.Differentiates",
@@ -12740,6 +13445,10 @@
         "GRF.EmergentGenerativeCapacity.s6_recursive_enabling_unbounded_ladder",
         "GRF.ExplanatoryAsymmetry.toModal",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
         "GRF.GRFWorldCore.Admissible",
         "GRF.GRFWorldCore.CompFit",
         "GRF.GRFWorldCore.Differentiates",
@@ -12799,6 +13508,11 @@
         "GRF.EmergentGenerativeCapacity.s6_recursive_enabling_unbounded_ladder",
         "GRF.ExplanatoryAsymmetry.toModal",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.GRFWorldCore.Admissible",
         "GRF.GRFWorldCore.CompFit",
         "GRF.GRFWorldCore.Differentiates",
@@ -12917,6 +13631,8 @@
         "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
         "GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
@@ -12931,6 +13647,8 @@
         "GRF.CompositionalViability.r1_ce24_individually_viable_fails_coupled_composition",
         "GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
@@ -13001,6 +13719,9 @@
       ],
       "direct_reverse_dependents": [
         "GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
         "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.StructuralSelectivity.v1_reversible_permissiveness_forces_universal_viability",
@@ -13016,6 +13737,9 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
+        "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
         "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.StructuralSelectivity.v1_reversible_permissiveness_forces_universal_viability",
@@ -13139,6 +13863,7 @@
         "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
         "GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents",
         "GRF.EmergentGenerativeCapacity.s6_recursive_enabling_unbounded_ladder",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
         "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
@@ -13169,6 +13894,7 @@
         "GRF.DissipativeCatalysis.u1_closed_org_iff_dissipative_viable_singleton",
         "GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents",
         "GRF.EmergentGenerativeCapacity.s6_recursive_enabling_unbounded_ladder",
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
         "GRF.GRFWorldCore.q1_viable_kernel_union_closed",
@@ -14592,6 +15318,8 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.InformationalOrganization.l1_spurious_split_inert",
         "GRF.InformationalOrganization.l1_xor_pair_hom",
         "GRF.InformationalOrganization.l2_case_a_xor_congruent",
@@ -14756,6 +15484,8 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.InformationalOrganization.l2_case_a_xor_congruent"
       ]
     },
@@ -15329,10 +16059,13 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
         "GRF.InformationalOrganization.l2_case_d_partial_domain_break"
       ],
       "transitive_reverse_dependents": [
         "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.InformationalOrganization.l2_case_d_partial_domain_break"
       ]
     },
@@ -15513,6 +16246,7 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
         "GRF.InformationalOrganization.l1_spurious_split_inert",
         "GRF.InformationalOrganization.l1_xor_pair_hom",
         "GRF.InformationalOrganization.l2_case_a_mid_probe_splits",
@@ -15521,6 +16255,8 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.CounterexampleAudit.ce3_weak_partial_congruence_insufficient",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.InformationalOrganization.l1_spurious_split_inert",
         "GRF.InformationalOrganization.l1_xor_pair_hom",
         "GRF.InformationalOrganization.l2_case_a_mid_probe_splits",
@@ -21860,9 +22596,11 @@
       "module_sha256": "f5b2a857053d0603de3a78c3022375161d9c3bae6cec001aaf57b83e2600abdf",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom"
       ],
       "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom"
       ]
     },
@@ -21879,11 +22617,13 @@
       "module_sha256": "f5b2a857053d0603de3a78c3022375161d9c3bae6cec001aaf57b83e2600abdf",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_ce52_substrate_independence_does_not_imply_contextual_independence",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority"
       ],
       "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.SubstrateIndependentWisdom.w8_ce52_substrate_independence_does_not_imply_contextual_independence",
         "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority"
@@ -22457,10 +23197,12 @@
         "GRF.GRFWorldCore.ReachN"
       ],
       "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
         "GRF.WisdomAndInformation.w2_sustained_information_requires_generative_wisdom",
         "GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory",
         "GRF.WisdomAndInformation.w2_sustained_information_requires_generative_wisdom",
         "GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation"
       ]
@@ -22697,12 +23439,15 @@
         "GRF.WisdomAndIntelligence.DestNode"
       ],
       "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
         "GRF.WisdomAndIntelligence.destructiveGRF",
         "GRF.WisdomAndIntelligence.w3_ce50_intelligence_does_not_constitutively_require_full_wisdom",
         "GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation",
         "GRF.WisdomAndIntelligence.w3_five_pathological_and_transformative_intelligences"
       ],
       "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.WisdomAndIntelligence.destructiveGRF",
         "GRF.WisdomAndIntelligence.w3_ce50_intelligence_does_not_constitutively_require_full_wisdom",
         "GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation",
@@ -22722,6 +23467,10 @@
       "module_sha256": "9107e0e2062633483a81cb7b19933e485cf1a80be58ec2586ec238afa7aa7875",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.FormalHardening.coupledDestIntel",
+        "GRF.FormalHardening.coupledDestOp",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.SubstrateIndependentWisdom.destOpRel",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
         "GRF.WisdomAndIntelligence.DestFit",
@@ -22736,6 +23485,10 @@
         "GRF.WisdomAndIntelligence.w3_five_pathological_and_transformative_intelligences"
       ],
       "transitive_reverse_dependents": [
+        "GRF.FormalHardening.coupledDestIntel",
+        "GRF.FormalHardening.coupledDestOp",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.SubstrateIndependentWisdom.destOpRel",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
         "GRF.WisdomAndIntelligence.DestFit",
@@ -22840,12 +23593,16 @@
         "GRF.Foundations.InfoOrg.probe"
       ],
       "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
         "GRF.WisdomAndIntelligence.w3_ce50_intelligence_does_not_constitutively_require_full_wisdom",
         "GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation",
         "GRF.WisdomAndIntelligence.w3_five_pathological_and_transformative_intelligences"
       ],
       "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
         "GRF.WisdomAndIntelligence.w3_ce50_intelligence_does_not_constitutively_require_full_wisdom",
         "GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation",
@@ -22911,9 +23668,13 @@
         "GRF.WisdomAndIntelligence.DestNode"
       ],
       "direct_reverse_dependents": [
+        "GRF.FormalHardening.coupledDestIntel",
         "GRF.WisdomAndIntelligence.destructiveIntel"
       ],
       "transitive_reverse_dependents": [
+        "GRF.FormalHardening.coupledDestIntel",
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.SubstrateIndependentWisdom.destOpRel",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
         "GRF.WisdomAndIntelligence.destructiveIntel",
@@ -22943,11 +23704,15 @@
         "GRF.WisdomAndIntelligence.DestNode"
       ],
       "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.WisdomAndIntelligence.w3_ce50_intelligence_does_not_constitutively_require_full_wisdom",
         "GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation",
         "GRF.WisdomAndIntelligence.w3_five_pathological_and_transformative_intelligences"
       ],
       "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.WisdomAndIntelligence.w3_ce50_intelligence_does_not_constitutively_require_full_wisdom",
         "GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation",
         "GRF.WisdomAndIntelligence.w3_five_pathological_and_transformative_intelligences"
@@ -23058,9 +23823,13 @@
         "GRF.Foundations.InfoOrg"
       ],
       "direct_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.WisdomAndIntelligence.w3_five_pathological_and_transformative_intelligences"
       ],
       "transitive_reverse_dependents": [
+        "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
+        "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.WisdomAndIntelligence.w3_five_pathological_and_transformative_intelligences"
       ]
     },

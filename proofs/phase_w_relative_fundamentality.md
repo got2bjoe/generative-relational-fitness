@@ -58,3 +58,22 @@
    `IsSIW` is universally bijection-invariant across substrates, while `.p` in `AmbivSys` thrives in `{.p, .a}` and fails in `{.p, .b}` (`0/8` context-free labels): substrate independence does NOT flatten contextual dependence.
 3. **Theorem `w8_substrate_independent_wisdom_vs_intelligence_priority` (`0` axioms):**
    Separates `transformativeIntel` (`IsSIW transOpRel`) from `destructiveIntel` (`¬ IsSIW destOpRel`) across substrates without shrinking `IsGenuineIntel`.
+
+---
+
+## Phase W+ Formal Hardening Addendum (`CE53–CE56`)
+
+**Lean 4 Kernel Module (All `5/5` theorems `0` axioms `[]`, `0` `Classical.choice`):** [`lean/GRF/FormalHardening.lean`](../lean/GRF/FormalHardening.lean)
+
+Phase W+ closes four formal definitional loosenesses identified during post-W cybernetic audit:
+
+1. **Counterexample `CE53` (`wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw`, `0` axioms):**
+   Weak `IsSIW` allows a degenerate isolated self-loop (`LoopDot`: `false → false`, `true` isolated) by differentiating `false` against `true` outside the continuing subset. Tightened `IsSIW_Strong` requires an invariant continuing `Core` containing internal differentiation (`x1, x2 ∈ Core` with `R x1 y ∧ ¬ R x2 y`) and a non-trivial transition (`x, y ∈ Core` with `x ≠ y ∧ R x y`). `LoopDot` satisfies weak `IsSIW` and fails `IsSIW_Strong`, whereas `Cycle3Rel`, `ChemExch`, and `TreeStep` all satisfy `IsSIW_Strong`, which preserves universally across relation-preserving bijections.
+2. **Counterexample `CE54` (`wplus_ce54_depth_existential_allows_dying_branches_vs_trajectory`, `0` axioms):**
+   Constructs infinitely branching dying tree `dyingGRF` where depth-existential `SustainedInfo dyingGRF .root` holds (arbitrarily long finite branches of length `n+1`) while ZERO infinite continuing trajectories exist (`¬ TrajectorySustainedInfo dyingGRF .root`). Proves universally that single-history `TrajectorySustainedInfo G w0` strictly entails both `SustainedInfo G w0` and an explicit differentiated `ViableKernel` along `traj`.
+3. **Counterexample `CE55` (`wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding`, `0` axioms):**
+   Weak `IsGenuineIntel` permits inert/uncoupled `stagnantIntel` (constant output `false` unrelated to two `probe` values). Hardened `IsCoupledInfoOrg` requires `op` outputs to realize genuinely different `probe` outcomes (`probe z1 ≠ probe z2`), yet even `coupledDestIntel` halts at `.sink` (`¬ HasFuture`), while higher-order compounding remains governed by Phase L2's `(C1)` domain compatibility (`ce3_weak_partial_congruence_insufficient.2`).
+4. **Counterexample `CE56` (`wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal`, `0` axioms):**
+   Proves `TreeStep` collapses operationally to at most `3` `TreeSameRole` classes despite infinite nodes, whereas `ruleEmergGRF` (`Fit k p k' := k' = k + 1 ∧ p ≤ k`) dissolves every stage irreversibly (`¬ ReachN ruleEmergGRF (n+1) k k`), satisfies `TrajectorySustainedInfo ruleEmergGRF 1`, and strictly expands admissible participations (`j < k → Admissible k k ∧ ¬ Admissible j k`).
+5. **Theorem `wplus_hardened_synthesis_bridge` (`0` axioms):**
+   Unites `IsSIW_Strong (fun k k' => k' = k + 1)`, `TrajectorySustainedInfo ruleEmergGRF 1`, and evaluative separation from `IsCoupledInfoOrg coupledDestIntel`.

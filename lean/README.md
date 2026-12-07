@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`867` declarations, `324` theorems, `CE1–CE52` refuted-claim records, and isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`886` declarations, `331` theorems, `CE1–CE56` refuted-claim records, and isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -78,8 +78,9 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/WisdomAndIntelligence.lean`](GRF/WisdomAndIntelligence.lean) | Phase W3: Five `InfoOrg` archetypes, `CE50` bare intelligence vs full wisdom, & evaluative vs constitutive priority (`0` axioms) |
 | [`GRF/ExplanatoryAsymmetry.lean`](GRF/ExplanatoryAsymmetry.lean) | Phase W4 & W6: `CE51` restricted-`Adm` blindness vs lossless `CompleteModalInfo` & 6-foundation matrix (`0` axioms) |
 | [`GRF/SubstrateIndependentWisdom.lean`](GRF/SubstrateIndependentWisdom.lean) | Phase W8: Independent `IsSIW` realizations across non-isomorphic substrates (`0/81` `TreeNode[4]→Mode3`) & `CE52` contextuality (`0` axioms) |
+| [`GRF/FormalHardening.lean`](GRF/FormalHardening.lean) | Phase W+: `CE53–CE56` formal hardening (`IsSIW_Strong` vs `LoopDot`, `TrajectorySustainedInfo` vs `dyingGRF`, `IsCoupledInfoOrg` vs `stagnantIntel` + `(C1)`, `ruleEmergGRF` vs `TreeStep`) + `wplus_hardened_synthesis_bridge` (`0` axioms) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `197` audited theorems (`132` `0`-axiom, `62` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `202` audited theorems (`137` `0`-axiom, `62` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 
