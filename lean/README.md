@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`481` declarations, `213` theorems, `CE1–CE27` refuted-claim records, and isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`530` declarations, `228` theorems, `CE1–CE30` refuted-claim records, and isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -56,9 +56,12 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/GRFWorldDynamics.lean`](GRF/GRFWorldDynamics.lean) | Phase Q3–Q5: `CE22` separating `W_viable` from dead persistence/cliques/parasitism (`0` axioms) & `CE23` active reconditioning non-commuting causal order + `CHSH = 4` (`0` axioms) |
 | [`GRF/CompositionalViability.lean`](GRF/CompositionalViability.lean) | Phase R1: `ProdGRF`/`CoupledGRF` iff theorems (`0` axioms), `CE24` coupled deadlock (`0` axioms), `RobustInv ⊂ DiscrimViable ⊂ WeakViable` (`CE25`), & `DiffViableKernel` cardinality bound |
 | [`GRF/OperationalQuotientSensitivity.lean`](GRF/OperationalQuotientSensitivity.lean) | Phase R2: Universal bisimulation viability preservation (`0` axioms) vs. `CE27` coarse 1-step `ObsEquiv` failure (`0` axioms) |
-| [`GRF/EmergentCorrelationBounds.lean`](GRF/EmergentCorrelationBounds.lean) | Phase R3: Commuting weighted CHSH bound (`|S| ≤ 2 * ∑ c`), `CE26` BS09 wiring amplification (`707/250 → 414151/125000`), & all-dimension Euclidean inner-product `P_ε` exclusion (`0` `Classical.choice`) |
+| [`GRF/EmergentCorrelationBounds.lean`](GRF/EmergentCorrelationBounds.lean) | Phase R3: Commuting weighted CHSH bound (`|S| ≤ 2 * ∑ c`), `CE26` parity wiring amplification (`707/250 → 414151/125000`), & all-dimension Euclidean inner-product `P_ε` exclusion (`0` `Classical.choice`) |
+| [`GRF/DistillationAndSymmetry.lean`](GRF/DistillationAndSymmetry.lean) | Phase S1, S3 & S5: Exact 16-entry BS09 Eqs. 5–6 (`ε(3-ε)/2`, `767651/250000`) vs. biased `P_{11}` (`ε(2-ε)`), free-orbit choice impossibility (`0` axioms), `CE28` (`AllClose` & `SymProbe` invariance), & factorized intrinsic classicality (`0` `Classical.choice`) |
+| [`GRF/StructuralViabilityTheory.lean`](GRF/StructuralViabilityTheory.lean) | Phase S2 & S4: Reversible inverse hub single-SCC/viability (`0` axioms), non-regular multi-orbit forcing (`0` axioms), `CE29` differentiation decay, & `FullBisim` coupled congruence (`0` axioms) |
+| [`GRF/EmergentGenerativeCapacity.lean`](GRF/EmergentGenerativeCapacity.lean) | Phase S6: Emergent viability (`IsoA/IsoB → MutualAB`), emergent differentiation (`SymPart → RelComp`), unbounded `enablingLadder`, & `CE30` reciprocal cross-scale constitution (`0` axioms) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `131` audited theorems (`81` `0`-axiom, `47` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `144` audited theorems (`90` `0`-axiom, `51` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

@@ -58,8 +58,7 @@ jobs:
           python experiments/phase_p_constitution_audit.py
           python experiments/phase_q_grf_world.py
           python experiments/phase_r_unified_grf_world.py
-
-  verify-lean4-proofs:
+          python experiments/phase_s_structural_closure.py
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -130,8 +129,7 @@ jobs:
           python experiments/phase_p_constitution_audit.py
           python experiments/phase_q_grf_world.py
           python experiments/phase_r_unified_grf_world.py
-
-  verify-legacy-phases-a-to-d:
+          python experiments/phase_s_structural_closure.py
     runs-on: macos-latest
     steps:
       - name: Check out repository

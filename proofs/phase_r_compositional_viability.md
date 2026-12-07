@@ -52,9 +52,10 @@ Differentiated viability (`DiffViableKernel`: viable + locally differentiating e
 Every nonnegative integer-weighted ensemble `ws` over commuting local deterministic GRF strategies obeys `-(2 * W) ≤ S ≤ 2 * W` unconditionally for arbitrary ensemble lengths.
 
 ### Counterexample CE26 (`r3_ce26_intermediate_correlated_cut_not_wiring_closed`, `['propext', 'Quot.sound']`)
-Following Allcock–Brunner–Linden–Popescu–Skrzypczyk–Vértesi (2009) and Brunner–Skrzypczyk (2009), two-copy parity wiring on `P_ε = ε PR + (1 - ε) L_corr` yields the map `ε' = ε(2 - ε)`:
-- **All-scale strict amplification:** For any `0 < p < D`, `D * p < 2 * D * p - p * p < D * D`.
-- **Concrete witness (`p_0 = 414, D_0 = 1000`):** Starts at `CHSH_0 = 707/250 = 2.828 < 2√2`, jumps in ONE step to `414151/125000 = 3.313208 > 2√2`, and reaches `~3.9722` by step `3`, proving **no intermediate cutoff on the correlated noisy-PR facet is closed under wirings**.
+Two-copy parity wiring preserves non-signaling structure and amplifies correlated PR mixtures beyond Tsirelson in a single step:
+- **All-scale strict amplification (`ε(2 - ε)` algebra):** For any `0 < p < D`, `D * p < 2 * D * p - p * p < D * D`.
+- **Concrete witness (`p_0 = 414, D_0 = 1000`):** Starts at `CHSH_0 = 707/250 = 2.828 < 2√2`, jumps in ONE step to `414151/125000 = 3.313208 > 2√2`, and reaches `~3.9722` by step `3`, proving **no intermediate cutoff on that correlated noisy-PR family is closed under wirings**.
+- **Phase S1 Attribution Erratum (2026-12-06):** Algebraic theorem `r3_ce26_intermediate_correlated_cut_not_wiring_closed` (`ε' = ε(2 - ε)`) is mathematically valid and is realized operationally on the biased deterministic-local family `ε PR + (1 - ε) P_{11}` under flipped parity wiring; Equations 5–6 of Brunner & Skrzypczyk (2009, *PRL* 102, 160403) on symmetric correlated noise `P_C` instead yield `ε' = ε(3 - ε)/2` (`CHSH_1 = 767651/250000 = 3.070604 > 2√2`). Both recurrences are proven on 16-entry distributions in [`proofs/phase_s_structural_closure.md`](phase_s_structural_closure.md) §S1 (`GRF/DistillationAndSymmetry.lean`), and `local_probe` above is upgraded to permutation-invariant `AllClose` and `SymProbe` (`CE28`).
 
 ### Theorem R3.2 (`r3_inner_product_forbids_positive_correlated_facet`, `['propext', 'Quot.sound']`)
 For ALL finite dimensions `d` simultaneously, normalized Euclidean inner-product vectors (`‖u_x‖² = ‖v_y‖² = D`) satisfying `⟨u_0, v_0⟩ = ⟨u_0, v_1⟩ = ⟨u_1, v_0⟩ = D` force `u_1 = v_1` and `⟨u_1, v_1⟩ = D` (`CHSH = 2`), explaining why quantum inner-product geometry forbids `ε > 0` on the correlated PR facet and escapes `CE26` distillation.

@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 30,
+  "files_checked": 33,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AxiomAudit.lean",
@@ -20,7 +20,9 @@
     "GRF/ConstitutivePriority.lean",
     "GRF/CounterexampleAudit.lean",
     "GRF/DependencyExport.lean",
+    "GRF/DistillationAndSymmetry.lean",
     "GRF/EmergentCorrelationBounds.lean",
+    "GRF/EmergentGenerativeCapacity.lean",
     "GRF/ExplanatoryNecessity.lean",
     "GRF/ExplanatoryPowerLimits.lean",
     "GRF/FiberFactorization.lean",
@@ -38,13 +40,14 @@
     "GRF/RedundantSupports.lean",
     "GRF/RelationalNonseparability.lean",
     "GRF/SecondOrderConstitution.lean",
+    "GRF/StructuralViabilityTheory.lean",
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 131,
+  "theorem_count": 144,
   "category_counts": {
-    "pure_constructive_0_axioms": 81,
-    "intuitionistic_quotient_no_choice": 47,
+    "pure_constructive_0_axioms": 90,
+    "intuitionistic_quotient_no_choice": 51,
     "classical_choice": 3
   },
   "theorems": [
@@ -834,6 +837,83 @@
         "Quot.sound"
       ],
       "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.DistillationAndSymmetry.s1_bs09_symmetric_distillation_exact",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.DistillationAndSymmetry.s1_biased_p11_flipped_wiring_realizes_two_minus_eps",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.DistillationAndSymmetry.s3_symmetry_obstruction_no_equivariant_choice",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.DistillationAndSymmetry.s3_ce28_lex_probe_breaks_relabeling_invariance",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.DistillationAndSymmetry.s5_factorized_intrinsic_symprobe_forces_classical_chsh_le_two",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.StructuralViabilityTheory.s2_symmetric_inverse_hub_mutual_reachability",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.StructuralViabilityTheory.s2_non_regular_implies_multi_orbit",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.StructuralViabilityTheory.s4_full_bisim_preserves_guar_viable_and_coupled_congruence",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.EmergentGenerativeCapacity.s6_emergent_differentiation_from_symmetric_parts",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.EmergentGenerativeCapacity.s6_recursive_enabling_unbounded_ladder",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.EmergentGenerativeCapacity.s6_cross_scale_constitution_vs_one_way_aggregation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
     }
   ]
 }

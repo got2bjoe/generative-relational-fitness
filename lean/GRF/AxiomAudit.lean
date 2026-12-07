@@ -194,3 +194,22 @@ import GRF
 #print axioms GRF.EmergentCorrelationBounds.r3_commuting_local_grf_forces_classical_chsh_le_two
 #print axioms GRF.EmergentCorrelationBounds.r3_ce26_intermediate_correlated_cut_not_wiring_closed
 #print axioms GRF.EmergentCorrelationBounds.r3_inner_product_forbids_positive_correlated_facet
+
+-- Phase S1, S3 & S5: BS09 Distillation, Symmetry Obstruction (CE28) & Intrinsic Classicality
+#print axioms GRF.DistillationAndSymmetry.s1_bs09_symmetric_distillation_exact
+#print axioms GRF.DistillationAndSymmetry.s1_biased_p11_flipped_wiring_realizes_two_minus_eps
+#print axioms GRF.DistillationAndSymmetry.s3_symmetry_obstruction_no_equivariant_choice
+#print axioms GRF.DistillationAndSymmetry.s3_ce28_lex_probe_breaks_relabeling_invariance
+#print axioms GRF.DistillationAndSymmetry.s5_factorized_intrinsic_symprobe_forces_classical_chsh_le_two
+
+-- Phase S2 & S4: Structural Graph Viability & Equivalence Hierarchy (CE29)
+#print axioms GRF.StructuralViabilityTheory.s2_symmetric_inverse_hub_mutual_reachability
+#print axioms GRF.StructuralViabilityTheory.s2_non_regular_implies_multi_orbit
+#print axioms GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation
+#print axioms GRF.StructuralViabilityTheory.s4_full_bisim_preserves_guar_viable_and_coupled_congruence
+
+-- Phase S6: Emergent Generative Capacity & Cross-Scale Constitution (CE30)
+#print axioms GRF.EmergentGenerativeCapacity.s6_emergent_viability_from_nonviable_constituents
+#print axioms GRF.EmergentGenerativeCapacity.s6_emergent_differentiation_from_symmetric_parts
+#print axioms GRF.EmergentGenerativeCapacity.s6_recursive_enabling_unbounded_ladder
+#print axioms GRF.EmergentGenerativeCapacity.s6_cross_scale_constitution_vs_one_way_aggregation

@@ -32,3 +32,6 @@ import GRF.GRFWorldDynamics
 import GRF.CompositionalViability
 import GRF.OperationalQuotientSensitivity
 import GRF.EmergentCorrelationBounds
+import GRF.DistillationAndSymmetry
+import GRF.StructuralViabilityTheory
+import GRF.EmergentGenerativeCapacity

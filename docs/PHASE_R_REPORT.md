@@ -29,7 +29,8 @@ Here is what the machine-checked proofs (`11` new Lean 4 theorems, `0` `Classica
      - **Shared-bridge path (`P_6`, `E_{AB} = {(2,3)}`):** Naturally creates **order non-commutativity** (`(1, 1)` vs `(0, 1)`) and **genuine causal signaling** (`a_{BA}|y=0 = 1 != 0 = a_{BA}|y=1`).
 
 4. **Wiring Distillation (`CE26`) & Where Quantum Bounds Enter (`R3–R4`):**
-   - In non-signaling patch extensions on the correlated noisy-PR family (`P_ε`), parity wiring `ε ↦ ε(2 - ε)` amplifies `CHSH_0 = 2.828 < 2√2` in **one wiring step** to `414151/125000 = 3.313208 > 2√2` (**`CE26`**), showing no intermediate cutoff on `P_ε` is wiring-closed.
+   - In non-signaling patch extensions on correlated noisy-PR boxes, parity wiring collapses intermediate cutoffs above Tsirelson in **one wiring step** (**`CE26`**).
+   - **Phase S1 Attribution Erratum (2026-12-06):** Phase R's algebraic recurrence $\varepsilon \mapsto \varepsilon(2 - \varepsilon)$ (`414151/125000 = 3.313208`) is mathematically valid (and realized operationally on biased deterministic $P_{11}$ under flipped parity wiring; see [`docs/PHASE_S_REPORT.md`](PHASE_S_REPORT.md) §1), whereas Equations 5–6 of Brunner & Skrzypczyk (2009, *PRL* 102, 160403) on symmetric $P_C$ instead give $\varepsilon \mapsto \varepsilon(3 - \varepsilon)/2$ (`767651/250000 = 3.070604 > 2√2`). Phase S3 also upgrades Phase R's lexicographic `local_probe` (`CE28`) to permutation-invariant `AllClose` and `SymProbe`.
    - `r3_inner_product_forbids_positive_correlated_facet` proves in Lean 4 for **every** finite dimension `d` that Euclidean inner-product geometry (`‖u‖² = ‖v‖² = D`) blocks any nonzero weight `ε > 0` on that facet—showing cleanly why quantum correlations require independent inner-product / GPT structure rather than emerging from viability alone.
 
 ---

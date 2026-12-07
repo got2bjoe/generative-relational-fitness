@@ -12,7 +12,7 @@ Features:
   3. Runs `lake env lean GRF/AxiomAudit.lean` -> exports `lean/axiom_audit.json`.
   4. Runs `lake env lean GRF/DependencyExport.lean` -> builds kernel-extracted
      `lean/dependency_registry.json` with forward/transitive dependencies,
-     reverse-dependent reverification triggers, `CE1-CE27` refuted-claim records,
+     reverse-dependent reverification triggers, `CE1-CE30` refuted-claim records,
      and strict isolation of Stage-2 Mathlib targets & open conjectures.
   5. Supports `--impact <DeclarationName>` to list every downstream theorem/definition
      triggered for reverification when `<DeclarationName>` is edited.
@@ -265,11 +265,11 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
     },
     {
         "id": "CE26",
-        "phase_ref": "R3 (intermediate correlated noisy-PR threshold is closed under wirings)",
+        "phase_ref": "R3/S1 (intermediate correlated noisy-PR threshold is closed under wirings)",
         "original_statement": "An intermediate non-signaling cutoff (e.g. CHSH <= 2*sqrt(2)) on the correlated noisy-PR family P_eps = eps * PR + (1-eps) * L_corr is closed under local wirings.",
-        "counterexample_theorem": "GRF.EmergentCorrelationBounds.r3_ce26_intermediate_correlated_cut_not_wiring_closed",
+        "counterexample_theorem": "GRF.DistillationAndSymmetry.s1_bs09_symmetric_distillation_exact",
         "corrected_theorem": "GRF.EmergentCorrelationBounds.r3_inner_product_forbids_positive_correlated_facet",
-        "missing_assumption": "Euclidean inner-product / Tsirelson Hilbert geometry preventing nonzero weight on the correlated PR facet.",
+        "missing_assumption": "Euclidean inner-product / Tsirelson Hilbert geometry preventing nonzero weight on the correlated PR facet. (Phase S1 note: published BS09 symmetric P_C obeys eps' = eps*(3-eps)/2, whereas eps*(2-eps) in CE26 arises on biased P_{11} with flipped wiring, see s1_biased_p11_flipped_wiring_realizes_two_minus_eps.)",
         "philosophical_consequence": "Wiring distillation drives any nonzero correlated PR weight above Tsirelson's bound toward 4 unless blocked by inner-product positivity.",
     },
     {
@@ -280,6 +280,33 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "corrected_theorem": "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "missing_assumption": "Full relational bisimulation preserving admissible transitions step-by-step rather than 1-step admissibility alone.",
         "philosophical_consequence": "Immediate admissibility equivalence collapses future-bearing loops with dead-end traps unless upgraded to dynamical bisimulation.",
+    },
+    {
+        "id": "CE28",
+        "phase_ref": "S3 (arbitrary lexicographic probe is representation-independent)",
+        "original_statement": "A deterministic probe picking the lexicographically first eligible vertex pair yields isomorphism-equivariant outcomes across relabeled configurations.",
+        "counterexample_theorem": "GRF.DistillationAndSymmetry.s3_ce28_lex_probe_breaks_relabeling_invariance",
+        "corrected_theorem": "GRF.DistillationAndSymmetry.s3_symmetry_obstruction_no_equivariant_choice",
+        "missing_assumption": "Simultaneous closure (AllClose) or symmetry-preserving distribution (SymProbe); arbitrary order breaks symmetry unless replaced by intrinsic equivariant operations.",
+        "philosophical_consequence": "Arbitrary vertex numbering creates false operational differences (0 vs 1 on 0<->2 swap); true relational physics must be representation-invariant.",
+    },
+    {
+        "id": "CE29",
+        "phase_ref": "S4 (multi-role viable region preserves differentiation)",
+        "original_statement": "Having >= 2 distinct ObsEquiv roles inside a ViableKernel guarantees that differentiation is preserved along continuing participations.",
+        "counterexample_theorem": "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation",
+        "corrected_theorem": "GRF.StructuralViabilityTheory.s4_full_bisim_preserves_guar_viable_and_coupled_congruence",
+        "missing_assumption": "Sustained local differentiation across every state in S (SustainedDiffViable), not merely initial role multiplicity inside S.",
+        "philosophical_consequence": "Distinguishes transient multi-role regions that collapse into homogenous viable loops from genuinely sustained differentiated viability.",
+    },
+    {
+        "id": "CE30",
+        "phase_ref": "S6 (bidirectional cross-scale constitution reduces to one-way aggregation)",
+        "original_statement": "Macro-level configurations merely summarize micro-level admissibility passively without reciprocally reconditioning which micro transitions are possible.",
+        "counterexample_theorem": "GRF.EmergentGenerativeCapacity.s6_cross_scale_constitution_vs_one_way_aggregation",
+        "corrected_theorem": "GRF.StructuralViabilityTheory.s4_full_bisim_preserves_guar_viable_and_coupled_congruence",
+        "missing_assumption": "Additive one-way state projection without downward contextual reconditioning.",
+        "philosophical_consequence": "Separates genuinely reciprocal cross-scale constitution from passive bottom-up aggregation.",
     },
 ]
 
