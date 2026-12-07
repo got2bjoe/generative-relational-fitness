@@ -62,6 +62,7 @@ jobs:
           python experiments/phase_u_asymmetric_catalysis.py
           python experiments/phase_t_epistemological_audit.py
           python experiments/phase_v_relational_constitution.py
+          python experiments/phase_w_relative_fundamentality.py
 
   verify-lean4-proofs:
     runs-on: ubuntu-latest
@@ -138,6 +139,7 @@ jobs:
           python experiments/phase_u_asymmetric_catalysis.py
           python experiments/phase_t_epistemological_audit.py
           python experiments/phase_v_relational_constitution.py
+          python experiments/phase_w_relative_fundamentality.py
 
   verify-legacy-phases-a-to-d:
     runs-on: macos-latest

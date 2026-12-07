@@ -48,3 +48,8 @@ import GRF.AtemporalRenewal
 import GRF.CompositionalCatalysisTheory
 import GRF.RelationalDiscernment
 import GRF.CrossDomainInvariance
+import GRF.RelativeFundamentality
+import GRF.WisdomAndInformation
+import GRF.WisdomAndIntelligence
+import GRF.ExplanatoryAsymmetry
+import GRF.SubstrateIndependentWisdom

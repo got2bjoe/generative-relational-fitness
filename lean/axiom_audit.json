@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 46,
+  "files_checked": 51,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AtemporalRenewal.lean",
@@ -30,6 +30,7 @@
     "GRF/EmergentCorrelationBounds.lean",
     "GRF/EmergentGenerativeCapacity.lean",
     "GRF/EndogenousBoundaries.lean",
+    "GRF/ExplanatoryAsymmetry.lean",
     "GRF/ExplanatoryNecessity.lean",
     "GRF/ExplanatoryPowerLimits.lean",
     "GRF/FiberFactorization.lean",
@@ -48,18 +49,22 @@
     "GRF/RedundantSupports.lean",
     "GRF/RelationalDiscernment.lean",
     "GRF/RelationalNonseparability.lean",
+    "GRF/RelativeFundamentality.lean",
     "GRF/RootModulationAlgebra.lean",
     "GRF/SecondOrderConstitution.lean",
     "GRF/SecondOrderSelfAudit.lean",
     "GRF/StructuralSelectivity.lean",
     "GRF/StructuralViabilityTheory.lean",
+    "GRF/SubstrateIndependentWisdom.lean",
     "GRF/TransformativeRenewal.lean",
+    "GRF/WisdomAndInformation.lean",
+    "GRF/WisdomAndIntelligence.lean",
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 184,
+  "theorem_count": 197,
   "category_counts": {
-    "pure_constructive_0_axioms": 119,
+    "pure_constructive_0_axioms": 132,
     "intuitionistic_quotient_no_choice": 62,
     "classical_choice": 3
   },
@@ -1152,6 +1157,71 @@
     },
     {
       "theorem": "GRF.CrossDomainInvariance.v5_ce47_stoichiometric_rivalry_and_rule_agency_break_isomorphism",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.WisdomAndInformation.w2_ce48_terminal_information_refutes_full_wisdom_constitutive_priority",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.WisdomAndInformation.w2_ce49_selective_contrast_and_information_mutually_constitutive",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.WisdomAndInformation.w2_sustained_information_requires_generative_wisdom",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.WisdomAndIntelligence.w3_five_pathological_and_transformative_intelligences",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.WisdomAndIntelligence.w3_ce50_intelligence_does_not_constitutively_require_full_wisdom",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ExplanatoryAsymmetry.w4_six_competing_foundations_matrix",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.SubstrateIndependentWisdom.w8_ce52_substrate_independence_does_not_imply_contextual_independence",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }

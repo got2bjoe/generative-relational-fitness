@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`782` declarations, `307` theorems, `CE1–CE47` refuted-claim records, and isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`867` declarations, `324` theorems, `CE1–CE52` refuted-claim records, and isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -73,8 +73,13 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/CompositionalCatalysisTheory.lean`](GRF/CompositionalCatalysisTheory.lean) | Phase V3: Exogenous food collapse vs endogenous synergy (`0` axioms), `CE44` contextual ambivalence (`0` axioms), & `CE45` non-scalar Cycle2/Cycle3 incomparability (`0` axioms) |
 | [`GRF/RelationalDiscernment.lean`](GRF/RelationalDiscernment.lean) | Phase V4: Six-way disjunctive dependency (`0` axioms), `CE46` naive closure & dynamic boundary shift (`0` axioms), & joint co-constitution (`0` axioms) |
 | [`GRF/CrossDomainInvariance.lean`](GRF/CrossDomainInvariance.lean) | Phase V5: Cross-domain `AsymEnabling` invariance (`0` axioms) & `CE47` stoichiometric rivalry vs broadcast & siphon deadlock vs adaptive reconditioning (`0` axioms) |
+| [`GRF/RelativeFundamentality.lean`](GRF/RelativeFundamentality.lean) | Phase W1 & W5: 7-way fundamentality separation & non-well-founded `DescendingLayer` (`0` bottom, `6/6` `S_3`, `BranchL` vs `BranchR`, `0` axioms) |
+| [`GRF/WisdomAndInformation.lean`](GRF/WisdomAndInformation.lean) | Phase W2: `CE48` terminal info vs `SustainedInfo`, & `CE49` bare coherence vs `HasInfoContrast ↔ HasSelCompat` (`0` axioms) |
+| [`GRF/WisdomAndIntelligence.lean`](GRF/WisdomAndIntelligence.lean) | Phase W3: Five `InfoOrg` archetypes, `CE50` bare intelligence vs full wisdom, & evaluative vs constitutive priority (`0` axioms) |
+| [`GRF/ExplanatoryAsymmetry.lean`](GRF/ExplanatoryAsymmetry.lean) | Phase W4 & W6: `CE51` restricted-`Adm` blindness vs lossless `CompleteModalInfo` & 6-foundation matrix (`0` axioms) |
+| [`GRF/SubstrateIndependentWisdom.lean`](GRF/SubstrateIndependentWisdom.lean) | Phase W8: Independent `IsSIW` realizations across non-isomorphic substrates (`0/81` `TreeNode[4]→Mode3`) & `CE52` contextuality (`0` axioms) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `184` audited theorems (`119` `0`-axiom, `62` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `197` audited theorems (`132` `0`-axiom, `62` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

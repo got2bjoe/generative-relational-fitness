@@ -279,3 +279,26 @@ import GRF
 -- Phase V5: Cross-Domain Invariance & Mechanistic Divergence (CE47)
 #print axioms GRF.CrossDomainInvariance.v5_shared_enabling_invariant_across_domains
 #print axioms GRF.CrossDomainInvariance.v5_ce47_stoichiometric_rivalry_and_rule_agency_break_isomorphism
+
+-- Phase W1 & W5: Relative Fundamentality & Fundamentality Without Absolutism
+#print axioms GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation
+#print axioms GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism
+
+-- Phase W2: Wisdom & Information Constitution (CE48-CE49)
+#print axioms GRF.WisdomAndInformation.w2_ce48_terminal_information_refutes_full_wisdom_constitutive_priority
+#print axioms GRF.WisdomAndInformation.w2_ce49_selective_contrast_and_information_mutually_constitutive
+#print axioms GRF.WisdomAndInformation.w2_sustained_information_requires_generative_wisdom
+
+-- Phase W3: Wisdom & Intelligence Constitution (CE50)
+#print axioms GRF.WisdomAndIntelligence.w3_five_pathological_and_transformative_intelligences
+#print axioms GRF.WisdomAndIntelligence.w3_ce50_intelligence_does_not_constitutively_require_full_wisdom
+#print axioms GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation
+
+-- Phase W4 & W6: Explanatory Asymmetry & Complete Modal Information (CE51)
+#print axioms GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails
+#print axioms GRF.ExplanatoryAsymmetry.w4_six_competing_foundations_matrix
+
+-- Phase W8: Substrate-Independent Wisdom vs. Contextual Dependence (CE52)
+#print axioms GRF.SubstrateIndependentWisdom.w8_independent_substrate_realizations_of_wisdom
+#print axioms GRF.SubstrateIndependentWisdom.w8_ce52_substrate_independence_does_not_imply_contextual_independence
+#print axioms GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority
