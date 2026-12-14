@@ -1,4 +1,4 @@
-# Phase Y Report — Collective Relational Constitution, Three-Body Dynamics, and Higher-Order Organization (`Y1–Y10`, `CE63–CE68`)
+# Phase Y Report — Collective Relational Constitution, Three-Body Dynamics, and Higher-Order Organization (`Y1–Y10`, `CE63–CE68`, `CE71–CE72`, `CE76`)
 
 **Copyright (c) 2026 Joseph Michael Garrity. All Rights Reserved.**  
 **Status:** Canonical Foundational Research Report (Markdown — Integrated with Core Lean 4 `v4.36.0` + Pure-Stdlib Higher-Order Verification Suite).  
@@ -11,7 +11,7 @@
 
 When multiple participants enter sustained collective organization—three mutually gravitating bodies weaving along a shared figure-eight choreography, three quantum particles binding together cleanly while every two-particle pair fails to bind (Borromean/Efimov states), oscillators locking coherently via triadic coupling even at zero pairwise coupling, or multivariate distributions carrying pure informational synergy invisible to every single marginal variable—what makes those collective possibilities real?
 
-Following **`15` machine-checked Lean 4 theorems (`4` with `0` axioms `[]`, `11` choice-free intuitionistic, `0` `Classical.choice`, `CE63–CE68`)** and exhaustive pure-stdlib verification ([`phase_y_results.json`](../experiments/phase_y_results.json)), Phase Y establishes five disciplined answers while strictly guarding against overclaims:
+The original fifteen audited theorems (CE63–CE68) and the subsequent source-grounded constructions (CE71–CE72, CE76), together with the multiscale Phase X bridges, form a single investigation. Its current conclusions distinguish mathematical witnesses, numerical evidence, source reconstructions and open physical problems:
 
 1. **Higher-Order Structure Is Real Even When Pairwise Laws Fix Deterministic Evolution (`Y1–Y2`, `CE63–CE64`):**
    - Newton's pairwise antisymmetric central laws (`F_ij = -F_ji`, `r_ij × F_ij = 0`) conserve linear and angular momentum and uniquely fix the full 3-body trajectory whenever the initial state is well-posed (`y2_newtonian_three_body_conservation_and_determinism`). Non-integrability does **not** mean pairwise forces fail to determine trajectories. Yet pairwise laws still need *non-factorizable* joint state evolution (`coupledStep3`, `CE64`): no isolated single-body maps `(f0, f1, f2)` can reproduce the collective step.
@@ -22,14 +22,16 @@ Following **`15` machine-checked Lean 4 theorems (`4` with `0` axioms `[]`, `11`
    - Formalizing this relationally (`choreoGRF`) proves decentralized collective organization can achieve full hardened **`IsSIW_Strong` and `TrajectorySustainedInfo`** (`CE68`)—whereas mere periodic repetition, static Borromean ground-state binding, unanimous phase synchrony (`CE67`), or coherent yet self-terminating collapse (`destCollGRF`) all fail `IsSIW_Strong`.
 
 3. **Borromean Binding, Efimov Scaling, & Hypergraph Non-Injectivity (`Y4–Y5`):**
-   - Constructive `borromeanEnergy x y z` stays universally non-negative (`≥ 0`) across **every** 2-body subsystem while strictly binding (`-1 < 0`) at `(1, 1, 1)` (`y4_borromean_binding_and_discrete_scaling`), complementing Efimov's transcendental scaling ratio `exp(π / s0) ≈ 22.69438` (`s0 ≈ 1.00623783`).
-   - Exhaustive hypergraph enumeration proves **`9` distinct multi-edge 3-vertex hypergraphs** (and both simplicial complexes `filledTriangle` vs. `hollowTriangle`) collapse onto the exact same complete `K_3` pairwise 2-section (`y5_hypergraph_two_section_non_injectivity`), while pure triadic Skardal–Arenas oscillator coupling (`K_1 = 0, K_2 = 3.0`) sustains simultaneous bistable incoherent (`r = 0.0071`) and synchronized (`r = 1.0`) attractors where zero-coupling pairwise Kuramoto collapses.
+   - **Pairwise interaction can support a collective binding witness without a genuine cubic term (`CE71`).** The original `borromeanEnergy` gives a toy sign separation but is unbounded below even in normalized Rayleigh quotient and cannot serve as a bounded physical Hamiltonian. The later pairwise quadratic form has nonnegative two-coordinate subforms, a negative collective Rayleigh direction and a normalized lower bound of −2. This finite-dimensional witness is not a continuum three-body Schrödinger derivation. Efimov scaling is investigated separately; `Y_EF_CONT` remains open.
+   - Exhaustive hypergraph enumeration proves **`9` distinct multi-edge 3-vertex hypergraphs** (and both simplicial complexes `filledTriangle` vs. `hollowTriangle`) collapse onto the exact same complete `K_3` pairwise 2-section (`y5_hypergraph_two_section_non_injectivity`), while the source-grounded Skardal–Arenas reduced equation exhibits bistability under its stated detuned-frequency parameters (`Δ=1`, `K_1=0`, `K_2=10`, equilibria near 0 and 0.85065081). Zero coupling with identical frequencies is neutrally indifferent, not uniquely destabilized. Finite graph witnesses and numerical ODE evidence are separate.
 
 4. **Projection Loss vs. Constitutive Relational Differentiation (`Y6`, `CE65`):**
-   - On Williams–Beer `XOR` (`R = 0, U_1 = 0, U_2 = 0, S = 1.0` bits), zero single-variable mutual information reflects **information discarded by marginal projection**, not ex-nihilo creation (`CE65`). Genuine constitutive differentiation appears when changing the relational admissibility structure (`xorConstitutedGRF` vs. permissive `flatUniformGRF`) creates or erases `Differentiates` across identical underlying symbols.
+   - On Williams–Beer `XOR` (`R = 0, U_1 = 0, U_2 = 0, S = 1.0` bits), zero single-variable mutual information reflects **information discarded by marginal projection**, not ex-nihilo creation (`CE65`). Genuine constitutive differentiation in the formal model appears when changing the relational admissibility structure (`xorConstitutedGRF` vs. permissive `flatUniformGRF`) creates or erases `Differentiates` across identical underlying symbols. PID agreement on symmetric AND and XOR does not generalize: the two-bit COPY example separates BROJA from I_min/MMI as described below.
 
 5. **Local-to-Global Obstructions Have Distinct Irreducible Classes (`Y7`, `CE66`):**
-   - Specker sheaf contextuality (Abramsky–Brandenburger 2011: `3/3` pairwise local contexts valid, `0/8` global sections) and Borromean binding inversion both satisfy a shared interface `HasLocalGlobalGap`. However, **`CE66`** proves downward-hereditary sheaf admissibility (`7/8` subsets) and upward-emergent Borromean binding (`1/8` subsets) are **provably non-isomorphic**, forbidding collapse into one flat mechanism.
+   - Specker sheaf contextuality (Abramsky–Brandenburger 2011: `3/3` pairwise local contexts valid, `0/8` global sections) and the binding witness share `HasLocalGlobalGap`, but the modeled downward and upward obstruction profiles are distinct (`CE66`). `CE72` supplies actual presheaf restrictions and the CSW pentagon bounds. The Phase X/Y bridge distinguishes harmonic overlap disagreement from locally agreeing sections without a global extension (`CE95`). Shared obstruction vocabulary does not establish mechanism equivalence.
+
+6. **Collective descriptions preserve some distinctions and lose others (`CE76`, Y9).** The braid-word results distinguish canonical conjugacy classes and show that topology does not fix physical periods; symbolic non-backtracking is not a proof of gravitational collision avoidance. The cadence/choreography bridge is an isomorphism of specified discrete transition abstractions, not of continuous dynamics and pitch classes. These limits matter when applying higher-order operators to future Living Calculus work.
 
 ---
 
@@ -45,10 +47,10 @@ Following **`15` machine-checked Lean 4 theorems (`4` with `0` axioms `[]`, `11`
 - `y3_choreography_cyclic_symmetry_and_zero_com` proves `Z_3` cyclic phase invariance (`sum3V (q ∘ shift3) = 0`) and collision avoidance on `figureEightSnapshot`. Pure-stdlib Velocity-Verlet verifies Simó's initial conditions (`T = 6.32591398`, `12,000` steps) cleanly (`dE = 2.11e-7`, `min_pair_dist = 0.690526`, `T/3` cyclic shift error `1.13e-6`), tagged strictly as a numerical trajectory check rather than an analytic proof (`Y_CM_KZ` in Stage-2 Mathlib list).
 
 ### Y4 — Borromean Binding & Efimov Scaling
-- Constructive theorem `y4_borromean_binding_and_discrete_scaling` (`E ≥ 0` on all 2-body planes, `E(1,1,1) = -1 < 0`, geometric `lam^(2n)` ladder) paired with 80-step bisection of Efimov's transcendental equation (`s0 = 1.00623783`, residual `4.44e-16`, `exp(π / s0) = 22.694383`, continuous Schrödinger spectrum tracked as `Y_EF_CONT`).
+- The original `y4_borromean_binding_and_discrete_scaling` provides the toy sign separation and geometric ladder, not a bounded physical energy. CE71 supplies the bounded normalized pairwise quadratic witness described below. The separate 80-step bisection of Efimov's equation gives `s0 = 1.00623783`, residual `4.44e-16`, `exp(π / s0) = 22.694383`; continuous Schrödinger spectrum remains `Y_EF_CONT`.
 
 ### Y5 — Higher-Order Hypergraphs & Triadic Oscillators
-- `y5_hypergraph_two_section_non_injectivity` proves identical 2-sections between 2-simplex `filledTriangle` and 1-skeleton `hollowTriangle` (`9` multi-edge hypergraph preimages over `K_3`). `y5_triadic_oscillator_bistability_without_pairwise_coupling` + ODE relaxation confirm bistability at `K_1 = 0, K_2 = 3.0` (`r = 0.0071` vs. `1.0`).
+- `y5_hypergraph_two_section_non_injectivity` proves identical 2-sections between 2-simplex `filledTriangle` and 1-skeleton `hollowTriangle` (`9` multi-edge hypergraph preimages over `K_3`). `y5_triadic_oscillator_bistability_without_pairwise_coupling` supplies the finite formal witness. The source-grounded reduced ODE results and frequency-detuning qualification are presented below.
 
 ### Y6 — Multivariate Synergy (`XOR` PID) vs. Constitutive Differentiation (`CE65`)
 - Lean `y6_xor_pure_informational_synergy` (`0` axioms) + Python PID (`XOR` `S = 1.0`, `AND` `R = 0.311278, S = 0.5`, `COPY` `R = 1.0`) anchor **`CE65`** (`y6_ce65_projection_loss_vs_constitutive_differentiation`).
@@ -64,7 +66,7 @@ Following **`15` machine-checked Lean 4 theorems (`4` with `0` axioms `[]`, `11`
 
 ---
 
-## Phase Y Source-Grounded Hardening & Erratum Addendum (2026-12-14)
+## Source-grounded binding, contextuality, coupling and braid evidence
 
 Following verification against the primary Phase Y source PDFs on the DGX Spark (`Y-F1`, `Y-F4`, `Y-F6`, `Y-F7`, `Y-F10`, `Y-F12`, `Y-F13`, `Y-F14`, `Y-F15`), an independent **Phase Y source-grounded hardening pass** (`PairwiseBorromeanAndSheafPresheaf.lean` + `PhaseYHardening.lean` + `experiments/phase_y_plus_hardening.py`) closes five source-fidelity and scope gaps in the initial Phase Y pass without modifying any earlier theorem:
 
