@@ -19,11 +19,18 @@
         "joint_MI": 0.811278,
         "WB_I_min": 0.311278,
         "BROJA_SI": 0.311278,
-        "BROJA_CI": 0.5
+        "BROJA_CI": 0.5,
+        "note": "WB and BROJA agree on symmetric AND (SI=0.311278, CI=0.5)"
       },
       "copy_bits": {
         "joint_MI": 1.0,
         "BROJA_SI": 1.0,
+        "BROJA_CI": 0.0
+      },
+      "twobit_indep_copy_bits": {
+        "joint_MI": 2.0,
+        "WB_I_min": 1.0,
+        "BROJA_SI": 0.0,
         "BROJA_CI": 0.0
       },
       "seeley_2006_quorum_threshold": 15

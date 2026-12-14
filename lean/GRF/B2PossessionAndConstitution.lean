@@ -75,8 +75,9 @@ def coalitionRel {P W : Type} (roles : P → MatchedRole W) (S : P → Prop) : W
 def IndepExercises {P W : Type} (roles : P → MatchedRole W) (p : P) : Prop :=
   IsSIW_Recurrent (soloRel (roles p))
 
-/-- 2. Participation in realized capacity: `p` belongs to `S` and `coalitionRel roles S`
-    realizes `IsSIW_Recurrent`. -/
+/-- 2. Participation in realized capacity (membership + coalition realization): `p` belongs to `S`
+    and `coalitionRel roles S` realizes `IsSIW_Recurrent`. (Distinguished from active causal
+    contribution / restricted core reachability by `EnablesRealization` and `IsConsequentialIn`.) -/
 def ParticipatesIn {P W : Type} (roles : P → MatchedRole W) (S : P → Prop) (p : P) : Prop :=
   S p ∧ IsSIW_Recurrent (coalitionRel roles S)
 
@@ -156,11 +157,8 @@ structure PassiveCatWorld where
   catPresent : Bool
   deriving DecidableEq
 
-/-- Matched-interface transition over `PassiveCatWorld` for passive catalyst (`cat`) vs actor (`act`):
-    - Solo `act` sees `catPresent = false` so cycle transition `1 ↦ 0` is blocked;
-    - Solo `cat` sets zero transitions (`False`);
-    - Together `(act + cat)`: `cat` has ZERO `step` transitions (`step := False`), its sole
-      effect is supplying `catPresent = true` inside the coupled step, enabling `0 → 1 → 0`! -/
+/-- Conditional catalyst-presence witness on `Fin 3`: models a zero-step presence flag (`catActive`)
+    rather than an independently derived physical catalysis mechanism (`catSoloStep := False`). -/
 def actorStepCat (catActive : Bool) (u v : Fin 3) : Prop :=
   (u.val = 0 ∧ v.val = 1) ∨ (catActive = true ∧ u.val = 1 ∧ v.val = 0)
 
@@ -452,9 +450,6 @@ def uncoupledThresholdRel (u v : Bool × Bool) : Prop := u = v ∧ uncoupledAggS
     and `Bool` singletons `(2 each)`—no pairwise projection detects the global constraint! -/
 def xorTripleAdmissible (a b c : Bool) : Prop := (xor (xor a b) c) = false
 
-def xor3CountAB (a b : Bool) : Nat :=
-  (if xor a b = false then 1 else 0) -- exactly 1 value of c satisfies `xor (xor a b) c = false` for EVERY (a, b)
-
 /-- Heterogeneous complementarity (`partEven` + `partOdd`) vs. homogeneous doubling (`partEven` + `partEven`). -/
 def homoEvenRoles (_ : Fin 2) : MatchedRole (Fin 4) := partEven
 def heteroRoles (i : Fin 2) : MatchedRole (Fin 4) :=
@@ -581,7 +576,8 @@ structure HostCtx4 where
 def coupleFixed12 (H : HostCtx4) (u v : Fin 4) : Prop :=
   (u.val = 1 ∧ fixedEdge12 u v) ∨ (u.val ≠ 1 ∧ H.step u v)
 
--- Context 1 (Inert): host cycle `{0 ↔ 3}` already viable; `fixedEdge12` (`1 ↦ 2`) stays off-core.
+-- Context 1 (Inert relative to selected `{0, 3}` core): host cycle `{0 ↔ 3}` already viable;
+-- `fixedEdge12` (`1 ↦ 2`) stays off the `{0, 3}` continuing core (scoped core irrelevance).
 def ctxInert : HostCtx4 where
   step u v := (u.val = 0 ∧ v.val = 3) ∨ (u.val = 3 ∧ v.val = 0)
 
@@ -606,8 +602,8 @@ def ctxGenerative : HostCtx4 where
 def ctxNecessary : HostCtx4 where
   step u v := (u.val = 0 ∧ v.val = 1) ∨ (u.val = 2 ∧ v.val = 0) ∨ (u.val = 3 ∧ v.val = 3)
 
--- Context 6 (Redundant): host already has `{0 → 1 → 2 → 0}` AND `{0 ↔ 3}`;
--- coupling `fixedEdge12` preserves `IsSIW_Recurrent` cleanly without changing necessity.
+-- Context 6 (Redundant): host already contains `1 → 2` inside `{0 → 1 → 2 → 0}`;
+-- coupling `fixedEdge12` preserves `IsSIW_Recurrent` cleanly while leaving the relation unchanged.
 def ctxRedundant : HostCtx4 where
   step u v := (u.val = 0 ∧ v.val = 1) ∨ (u.val = 1 ∧ v.val = 2) ∨ (u.val = 2 ∧ v.val = 0)
 

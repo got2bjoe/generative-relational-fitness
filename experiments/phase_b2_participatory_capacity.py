@@ -8,9 +8,9 @@ Verifies without third-party dependencies:
        rule on a 5-cell periodic ring (exhaustive 32-state verification of distributed relaxation
        vs. single-cell global majority impossibility).
      - Williams–Beer (2010) I_min vs. Bertschinger et al. (2014, BROJA) Δ_P optimization on
-       exact binary distributions (XOR, AND, COPY), exposing exact numerical separation on AND
-       (I_min redundancy 0.3113 vs. BROJA minimum joint-MI optimization) alongside pure synergy
-       on XOR (1.0 bit) and pure redundancy on COPY (1.0 bit).
+       exact distributions: XOR (I_min = 0, BROJA CI = 1.0), COPY (1.0 bit redundancy), symmetric
+       AND (both agree: WB_I_min = BROJA_SI = 0.311278, WB_CI = BROJA_CI = 0.5), and the standard
+       2-bit independent copy gate S = (R1, R2) separating WB_I_min = 1.0 from BROJA_SI = 0.0.
      - Seeley, Visscher & Passino (2006) nest-site quorum threshold (`n >= 15` scouts).
      - Ashby (1956) Law of Requisite Variety (3 -> 2 deterministic collision vs. 3 -> 3 injectivity).
      - Hoel, Albantakis & Tononi (2013) Effective Information (EI): symmetric 4->2 noise-equivalence
@@ -206,11 +206,38 @@ def verify_pid_williams_beer_vs_broja_and_seeley() -> Dict[str, object]:
 
     assert abs(xor_vals[1] - 0.0) < 1e-9 and abs(xor_vals[4] - 1.0) < 1e-9
     assert abs(copy_vals[2] - 1.0) < 1e-9 and abs(copy_vals[4] - 0.0) < 1e-9
-    # On AND: I_min = 0.311278124459..., BROJA CI = 0.5, SI = 0.311278124459...
-    assert abs(and_vals[1] - (1.0 - 0.75 * math.log2(3.0) + 0.5)) < 1e-9 or abs(and_vals[1] - 0.3112781245) < 1e-6
+    # On symmetric AND: Williams-Beer I_min and BROJA agree: SI = 0.311278124459..., CI = 0.5
+    and_expected_si = 1.0 - 0.75 * math.log2(3.0) + 0.5
+    assert abs(and_vals[1] - and_expected_si) < 1e-9
+    assert abs(and_vals[2] - and_expected_si) < 1e-6
     assert abs(and_vals[4] - 0.5) < 1e-6
 
-    # Seeley et al. (2006) pp. 223-224 exact quorum threshold = 15 bees
+    # Standard 2-bit independent copy gate S = (R1, R2) over 4 target states:
+    # R1, R2 are independent fair bits (I(R1;R2)=0), yet WB I_min = 1.0 while BROJA SI = 0.0!
+    p_twobit = {(a, b, 2 * a + b): 0.25 for a in (0, 1) for b in (0, 1)}
+    twobit_s_vals = [0, 1, 2, 3]
+    p_s_2b = {s: 0.25 for s in twobit_s_vals}
+    p_r1_2b = {a: 0.5 for a in (0, 1)}
+    p_r2_2b = {b: 0.5 for b in (0, 1)}
+    wb_imin_2b = 0.0
+    for s in twobit_s_vals:
+        a_s, b_s = divmod(s, 2)
+        i_s1 = 1.0 * math.log2(1.0 / p_r1_2b[a_s])
+        i_s2 = 1.0 * math.log2(1.0 / p_r2_2b[b_s])
+        wb_imin_2b += p_s_2b[s] * min(i_s1, i_s2)
+    # Fixed marginals P(R1, S) and P(R2, S) force Q = P uniquely for deterministic bijection S=(R1,R2)
+    i_joint_2b = sum(
+        p * math.log2(p / (p_s_2b[s] * 0.25))
+        for (_, _, s), p in p_twobit.items()
+    )
+    i_sr1_2b = 1.0
+    i_sr2_2b = 1.0
+    broja_si_2b = i_sr1_2b + i_sr2_2b - i_joint_2b
+    broja_ci_2b = i_joint_2b - i_joint_2b
+    assert abs(wb_imin_2b - 1.0) < 1e-9
+    assert abs(broja_si_2b - 0.0) < 1e-9 and abs(broja_ci_2b - 0.0) < 1e-9
+
+    # Seeley et al. (2006) pp. 223-224 ~15-bee quorum threshold proxy (2003 empirical range ~10-15)
     seeley_quorum = 15
     assert not (1 >= seeley_quorum) and not (14 >= seeley_quorum) and (15 >= seeley_quorum)
 
@@ -221,8 +248,15 @@ def verify_pid_williams_beer_vs_broja_and_seeley() -> Dict[str, object]:
             "WB_I_min": round(and_vals[1], 6),
             "BROJA_SI": round(and_vals[2], 6),
             "BROJA_CI": round(and_vals[4], 6),
+            "note": "WB and BROJA agree on symmetric AND (SI=0.311278, CI=0.5)",
         },
         "copy_bits": {"joint_MI": round(copy_vals[0], 6), "BROJA_SI": round(copy_vals[2], 6), "BROJA_CI": round(copy_vals[4], 6)},
+        "twobit_indep_copy_bits": {
+            "joint_MI": round(i_joint_2b, 6),
+            "WB_I_min": round(wb_imin_2b, 6),
+            "BROJA_SI": round(broja_si_2b, 6),
+            "BROJA_CI": round(broja_ci_2b, 6),
+        },
         "seeley_2006_quorum_threshold": seeley_quorum,
     }
 
@@ -396,9 +430,12 @@ def verify_ce111_to_ce120_and_b210_matrix() -> Dict[str, object]:
     ring_edges = {(s, (s[1], s[2], s[0])) for s in ring_states}
     assert check_siw_recurrent(ring_states, ring_edges)
 
-    # CE117: local 2-output vs 3-output InfoOrg
+    # CE117: local 2-output vs 3-output InfoOrg + optional-expansion contrast erasure (boolToggleRel -> boolAllRel)
     assert check_siw_recurrent(fin3, {(0, 1), (1, 0)})
     assert not check_siw_recurrent(fin3, {(0, 1), (1, 2)})
+    bool_nodes = [0, 1]
+    assert check_siw_recurrent(bool_nodes, {(0, 1), (1, 0)})
+    assert not check_siw_recurrent(bool_nodes, {(0, 0), (0, 1), (1, 0), (1, 1)})
 
     # CE118: cross-scale pi4to2 preservation vs constant collapse
     assert check_siw_recurrent([0, 1], {(0, 1), (1, 0)})

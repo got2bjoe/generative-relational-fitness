@@ -23,11 +23,11 @@
       explicitly separating "no central organizer" from "zero local structure" and preserving
       `CE50` / `B2SourceFoundations` honesty.
     - `CE117` (`b2_ce117_local_intelligence_degrading_collective_continuation`):
-      Constructs two participants (`simpleOrg` vs `richDestOrg`) proving `IsCoupledInfoOrg`
+      Constructs two participants (`simpleLocalOrg` vs `richDestructiveOrg`) proving `IsCoupledInfoOrg`
       strictly preserves our charter intelligence definition ("organization of information")
-      even when richer `3`-output local `IsCoupledInfoOrg` degrades collective `IsSIW_Recurrent`
-      relative to a simpler `IsCoupledInfoOrg` participant (`B2.10 #6 & #9`), paired with its
-      optional non-interference control.
+      even when 3-output local `IsCoupledInfoOrg` degrades collective `IsSIW_Recurrent`
+      relative to a 2-output `IsCoupledInfoOrg` participant (`B2.10 #6 & #9`), paired with
+      `optional_expansion_can_erase_differentiation` (`CE60`-type contrast erasure without preemption).
 
   All theorems depend exclusively on Core Lean 4 (`0` `Classical.choice`).
 
@@ -58,12 +58,17 @@ private theorem fin3_neq {a b : Fin 3} (h : a.val ≠ b.val) : a ≠ b :=
 def HasRecurrentCore {X : Type} (R : X → X → Prop) (Core : X → Prop) : Prop :=
   ∀ x, Core x → ∃ y, R x y ∧ Core y ∧ x ≠ y
 
-/-- Elementary Inclusion Monotonicity Control (`0` axioms):
+/-- Elementary Inclusion Monotonicity & Contrast-Erasure Boundary (`0` axioms):
     1. Pure optional behavior union (`Ops1 ⊆ Ops2` under non-interfering `exec`) ALWAYS
-       preserves non-stagnant continuation `HasRecurrentCore` unconditionally!
+       preserves non-stagnant continuation `HasRecurrentCore` on the same core! (Note: `HasRecurrentCore`
+       alone permits an empty core, and does not guarantee every trajectory continues per `CE93`;
+       on an existing nonempty core it is substantive.)
     2. It preserves full `IsSIW_Recurrent` whenever at least one contrast witness `(x1, x2, y)`
-       in the continuing core remains un-erased under `Ops2` (contrast: universal non-selective
-       closure like `CE60` can erase differentiation by flooding `x2 ↦ y`). -/
+       in the continuing core remains un-erased under `Ops2` (sufficient, not necessary—another
+       core or contrast witness can also establish `IsSIW_Recurrent`).
+    3. Conversely (`optional_expansion_can_erase_differentiation`), even under pure optional
+       inclusion `R ⊆ R'` with all prior edges retained, indiscriminate expansion can erase
+       transition contrast (`boolToggleRel ⊆ boolAllRel`), destroying `IsSIW_Recurrent`! -/
 theorem optional_expansion_continuation_monotone {W Op : Type}
     (exec : Op → W → W → Prop) (Ops1 Ops2 : Op → Prop)
     (hSub : ∀ o, Ops1 o → Ops2 o) (Core : W → Prop) :
@@ -84,6 +89,31 @@ theorem optional_expansion_siw_recurrent_with_non_erasure {W Op : Type}
   rcases hDiff2 with ⟨x1, x2, y, hx1, hx2, ⟨o1, ho1, he1⟩, hNo2⟩
   exact ⟨Core, optional_expansion_continuation_monotone exec Ops1 Ops2 hSub Core hCont1,
     x1, x2, y, hx1, hx2, ⟨o1, hSub o1 ho1, he1⟩, hNo2⟩
+
+def boolToggleRel (x y : Bool) : Prop := x ≠ y
+def boolAllRel (_ _ : Bool) : Prop := True
+
+/-- Optional-Expansion Contrast-Erasure Witness (`0` axioms, `CE60` in B2):
+    `boolToggleRel ⊆ boolAllRel` preserves every prior transition and `HasRecurrentCore`,
+    yet indiscriminate edge addition erases all state differentiation (`¬ IsSIW_Recurrent boolAllRel`)
+    without any preemptive suppression of prior edges. -/
+theorem optional_expansion_can_erase_differentiation :
+    (∀ x y : Bool, boolToggleRel x y → boolAllRel x y) ∧
+    IsSIW_Recurrent boolToggleRel ∧
+    HasRecurrentCore boolAllRel (fun _ => True) ∧
+    ¬ IsSIW_Recurrent boolAllRel := by
+  refine ⟨fun _ _ _ => True.intro, ?_, ?_, ?_⟩
+  · refine ⟨fun _ => True, ?_, ⟨false, true, true, True.intro, True.intro, Bool.noConfusion, fun h => h rfl⟩⟩
+    intro x _
+    cases x
+    · exact ⟨true, Bool.noConfusion, True.intro, Bool.noConfusion⟩
+    · exact ⟨false, Bool.noConfusion, True.intro, Bool.noConfusion⟩
+  · intro x _
+    cases x
+    · exact ⟨true, True.intro, True.intro, Bool.noConfusion⟩
+    · exact ⟨false, True.intro, True.intro, Bool.noConfusion⟩
+  · rintro ⟨_, _, _, _, _, _, _, _, hNo⟩
+    exact hNo True.intro
 
 /-- Action repertoire identifiers (`Fin 3`) on a matched 3-state resource system (`0 ↔ 1`, trap `2`):
     - `0`: serve leg `0 ↦ 1`
@@ -304,13 +334,13 @@ private theorem singleNodeCannotDecideGlobal :
 
 /-- Counterexample & Theorem CE116 (`0` axioms — Distributed Organization Without Centralization):
     1. `distRingStep` realizes `IsSIW_Recurrent` across the distributed 3-node cycle
-       `ringSeedA → ringSeedB → ringSeedC → ringSeedA`, with zero central controller (each
-       node's update reads only its neighbor `(i+1)%3`, NOT a global coordinator);
+       `ringSeedA → ringSeedB → ringSeedC → ringSeedA` under a synchronous local neighbor shift
+       (`(i+1)%3`), with zero central coordinator;
     2. `distRingOrg` satisfies genuine probe-coupled `IsCoupledInfoOrg` (`true` at `ringSeedC ↦ ringSeedA`
        vs `false` at `ringSeedA ↦ ringSeedB`);
-    3. Reusing `B2SourceFoundations` §2 (`MCH` 5-cell ring), NO single local cell holds global majority
-       information (`singleNodeCannotDecideGlobal`), explicitly separating "no central organizer" from
-       "zero local organization" (while preserving `CE50` honesty: local state already encodes nodes). -/
+    3. Reusing `B2SourceFoundations` §2 (`MCH` 5-cell ring), NO static single-cell own-bit classifier
+       determines global majority (`singleNodeCannotDecideGlobal`), separating "no central
+       coordinator" from "zero local information processing" (preserving `CE50` honesty). -/
 theorem b2_ce116_distributed_infoorg_without_central_controller :
     IsSIW_Recurrent distRingStep ∧
     IsCoupledInfoOrg distRingOrg ∧
@@ -365,10 +395,10 @@ def simpleLocalOrg : InfoOrg DestNode Bool where
   probe x := match x with | .a => true | .b => false | .sink => false
   op x _ := match x with | .a => some .b | .b => some .a | .sink => none
 
-/-- Strictly richer `3`-output `InfoOrg` (`IsCoupledInfoOrg` over `DestNode` directly!) producing
-    ALL 3 distinct values `.a`, `.b`, `.sink`, whose preemptive branch routes `.b ↦ .sink`
-    (preserving `IsCoupledInfoOrg` per charter—"intelligence is organization of information"—
-    yet degrading the shared host cycle `0 ↔ 1` into trap state `2 → 2`). -/
+/-- `3`-output `InfoOrg` (`IsCoupledInfoOrg` over `DestNode` directly!) producing ALL 3 distinct
+    values `.a`, `.b`, `.sink`, whose preemptive `.b, .b ↦ .sink` branch routes `.b` into the
+    dead-end sink `.sink` (`op .sink _ = none`, zero outgoing step—not a self-loop), preserving
+    `IsCoupledInfoOrg` ("intelligence is organization of information") while degrading continuation. -/
 def richDestructiveOrg : InfoOrg DestNode DestNode where
   probe x := x
   op x y :=
@@ -383,12 +413,14 @@ def induceRelFromOrg {O : Type} (org : InfoOrg DestNode O) (ctrl : DestNode) (u 
 
 /-- Counterexample & Theorem CE117 (`0` axioms — Intelligence Without Generative Fitting):
     1. BOTH `simpleLocalOrg` (`2`-output) and `richDestructiveOrg` (`3`-output, distinguishing
-       `.a ≠ .b ≠ .sink`) satisfy `IsCoupledInfoOrg` (genuine informational organization);
+       `.a ≠ .b ≠ .sink`) satisfy `IsCoupledInfoOrg` (scoped finite witnesses; neither a global
+       intelligence ranking nor an optional-repertoire inclusion between these two);
     2. Coupled under shared operational control `.b`: `simpleLocalOrg` realizes `IsSIW_Recurrent`
-       (`.a ↔ .b`), whereas strictly richer `richDestructiveOrg` routes `.b ↦ .sink` and fails
-       `¬ IsSIW_Recurrent`!
-    3. Together with `optional_expansion_continuation_monotone`, this confirms richer intelligence
-       fails ONLY via destructive coupling/preemption, NEVER by mere richness alone (`B2.8`, `B2.10 #6,#9`). -/
+       (`.a ↔ .b`), whereas `richDestructiveOrg` routes `.b ↦ .sink` (terminal sink with zero
+       outgoing steps) and fails `¬ IsSIW_Recurrent`!
+    3. Note on mechanisms: richer capability can fail EITHER via destructive preemption (`CE115`,
+       `CE117`) OR via unselective optional flooding that erases relational differentiation
+       (`optional_expansion_can_erase_differentiation`, echoing `CE60`) (`B2.8`, `B2.10 #6,#9`). -/
 theorem b2_ce117_local_intelligence_degrading_collective_continuation :
     IsCoupledInfoOrg simpleLocalOrg ∧
     IsCoupledInfoOrg richDestructiveOrg ∧
@@ -427,6 +459,7 @@ theorem b2_ce117_local_intelligence_degrading_collective_continuation :
 section AxiomChecks
 #print axioms optional_expansion_continuation_monotone
 #print axioms optional_expansion_siw_recurrent_with_non_erasure
+#print axioms optional_expansion_can_erase_differentiation
 #print axioms b2_ce115_optional_monotonicity_and_capable_interference_controls
 #print axioms b2_ce116_distributed_infoorg_without_central_controller
 #print axioms b2_ce117_local_intelligence_degrading_collective_continuation

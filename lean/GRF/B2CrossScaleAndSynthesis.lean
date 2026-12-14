@@ -7,11 +7,11 @@
 
   Covers Phase B2 sections B2.6, B2.11 and investigations B2.10 (#7, #8):
     - `CE118` (`b2_ce118_cross_scale_participatory_compounding_and_collapse_split`):
-      Takes the Scale-1 constituted coalition `coal01` (`partEven` + `partOdd`, where neither
-      Exercises `IsSIW_Recurrent` individually) and lifts it via `pi4to2` into a genuinely
-      distinct macro Scale-2 `IsSIW_Recurrent` (`flip2Rel`), while proving `πUnit4` satisfies all
-      forward quotient conditions (`hSurj, hPres, hRefl`) yet collapses both `IsSIW_Strong` and
-      `IsSIW_Recurrent` AND probe-coupled `InfoOrg` (`B2.6`, `B2.10 #8`, preserving `CE89` & `CE94`).
+      Representation/coarse-graining test taking the Scale-1 constituted coalition `coal01`
+      (matching `cycle4Rel` where neither `partEven` nor `partOdd` exercises solo) and lifting it
+      via `pi4to2` into `flip2Rel` + `macroFlipOrg`, while proving `πUnit4` satisfies forward
+      quotient conditions (`CE89`/`CE94`) yet collapses both `IsSIW_Strong`/`IsSIW_Recurrent` AND
+      probe-coupled `InfoOrg` (`B2.6`, `B2.10 #8`).
     - `CE119` (`b2_ce119_a2_derivative_110_indispensable_to_scale2_flux_without_primordial_need`):
       Bridges directly to `A2SourceFoundations.hsdFullCrs` (`CE107`/Fig. 3 Hordijk–Steel–Dittrich):
       1. Derivative species `110` (`⟨7, _⟩`) is strictly absent from all `hsdFullFoodOnly` closures;
@@ -22,10 +22,10 @@
          (`zero active reactions`)—demonstrating post-formation participatory indispensability
          without primordial necessity (`B2.10 #7`).
     - `CE120` (`b2_ce120_cross_domain_quorum_catalytic_correspondence_and_honest_bounds`):
-      Establishes an explicit structural correspondence between Seeley `15`-scout quorum activation,
-      `partEven + partOdd` coalitional constitution, and `hsdFullCrs` autocatalytic closure—
-      listing preserved vs. non-transferred domain mechanics while preserving `CE51` (`CompleteModalInfo`)
-      and `CE106` (`W × D` equivalence + strong substance-first rival) without conflation (`B2.11`).
+      Records a shared 3-part logical pattern (`ParticipatorySignature`) across Seeley's quorum
+      threshold proxy (`15 ≤ n`; empirical ~10–15 range), `partEven + partOdd` coalitional roles,
+      and `hsdFullCrs` under a single matched catalyzed-flux predicate (`HasActiveCatalyzedFlux`)—
+      listing non-transferred mechanics and preserving `CE51` & `CE106` (`B2.11`).
 
   All theorems depend exclusively on Core Lean 4 (`0` `Classical.choice`).
 
@@ -253,12 +253,10 @@ theorem b2_ce119_a2_derivative_110_indispensable_to_scale2_flux_without_primordi
 
 /-! ### 3. B2.11: Cross-Domain Correspondence & Honest Rival Boundaries (`CE120`) -/
 
-/-- Structural interface capturing the cross-domain participatory invariant shared across
-    quorum decision systems (`Seeley` `15` bees), matched-role coalitions (`coal01`),
-    and autocatalytic networks (`hsdFullCrs` `r2, r3, r4`):
-      (i) isolated / sub-threshold singleton fails (`¬ soloOk`),
-      (ii) collective configuration realizes capacity (`collectiveOk`),
-      (iii) counterfactual removal of a required participant destroys realization (`¬ withoutKeyOk`). -/
+/-- Structural pattern interface comparing a uniform fail-alone / succeed-together / fail-without-key
+    pattern across heterogeneous domains (`Seeley` threshold proxy, matched-role coalitions,
+    and `hsdFullCrs` autocatalytic flux). This captures a shared logical pattern rather than
+    an operational equivalence or mechanism reduction across domains. -/
 structure ParticipatorySignature where
   soloOk : Prop
   collectiveOk : Prop
@@ -277,21 +275,32 @@ def coalitionSig : ParticipatorySignature where
   collectiveOk := IsSufficientFor b2Roles coal01
   withoutKeyOk := IsSIW_Recurrent (coalitionRel b2Roles (fun q => coal01 q ∧ q ≠ ⟨0, by decide⟩))
 
-def autocatSig : ParticipatorySignature where
-  soloOk := ∃ r : Fin 5, rxHasActiveCat hsdFullOrgWithout110 r
-  collectiveOk := HasExpandedFluxBalance hsdFullCrs hsdFullOrg2 hsdFullStrictFlux hsdFullInflow hsdFullOutflow
-  withoutKeyOk := IsFGenerated hsdFullCrs hsdSubRx
+/-- Singleton species mask containing only formed derivative catalyst `110` (`⟨7, _⟩ : Fin 10`). -/
+def hsdSolo110 (m : Fin 10) : Bool := decide (m.val = 7)
 
-/-- Counterexample & Theorem CE120 (`['propext', 'Quot.sound']` — Cross-Domain Structural Synthesis & Rival Bounds):
-    1. All three heterogeneous empirical/mathematical structures (`quorumSig` Seeley 2006 bees,
-       `coalitionSig` even/odd relational roles, and `autocatSig` Hordijk–Steel–Dittrich CRS)
-       satisfy the exact same invariant `IsStructuralParticipatory`;
-    2. Domain-specific kinematics/thresholds are explicitly NOT merged: `QuorumReached 15` is an
-       additive count threshold (`15 ≤ n`), whereas `coalitionSig` requires complementary alternation
-       and `autocatSig` requires stoichiometric flux balance;
+/-- Matched autocatalytic criterion evaluated uniformly across `soloOk`, `collectiveOk`, and
+    `withoutKeyOk`: an organization `Org` supports nonzero `HasExpandedFluxBalance` for at least
+    one reaction inside `hsdFullCrs`. -/
+def HasActiveCatalyzedFlux (Org : Fin 10 → Bool) : Prop :=
+  ∃ (flux : Fin 5 → Int) (inflow outflow : Fin 10 → Int),
+    HasExpandedFluxBalance hsdFullCrs Org flux inflow outflow ∧
+    ∃ r : Fin 5, 0 < flux r
+
+def autocatSig : ParticipatorySignature where
+  soloOk := HasActiveCatalyzedFlux hsdSolo110
+  collectiveOk := HasActiveCatalyzedFlux hsdFullOrg2
+  withoutKeyOk := HasActiveCatalyzedFlux hsdFullOrgWithout110
+
+/-- Counterexample & Theorem CE120 (`['propext', 'Quot.sound']` — Cross-Domain Logical Pattern & Rival Bounds):
+    1. All three systems (`quorumSig` threshold proxy for Seeley 2006 bees, `coalitionSig`
+       even/odd roles, and `autocatSig` `hsdFullCrs` under matched `HasActiveCatalyzedFlux` across
+       `hsdSolo110`, `hsdFullOrg2`, and `hsdFullOrgWithout110`) satisfy `IsStructuralParticipatory`;
+    2. Domain-specific kinematics are explicitly NOT conflated (`QuorumReached 15` models an
+       empirical ~10–15 threshold count proxy rather than actual bee nest fitness; `coalitionSig`
+       alternates steps; `autocatSig` requires stoichiometric flux balance);
     3. Explicitly preserves the two foundational honesty boundaries:
        - `CE51`: `fromModal (toModal G) = G` (complete modal records recover the GRF system),
-       - `CE106`: `stateAugToDeriv (derivToStateAug G) = G` and the strong substance-first rival
+       - `CE106`: `stateAugToDeriv (derivToStateAug G) = G` and strong substance-first rival
          `substFirstTransition` satisfies `IsSIW_Strong ∧ IsSIW_Recurrent` (`B2.11`). -/
 theorem b2_ce120_cross_domain_quorum_catalytic_correspondence_and_honest_bounds :
     (IsStructuralParticipatory quorumSig ∧
@@ -308,9 +317,30 @@ theorem b2_ce120_cross_domain_quorum_catalytic_correspondence_and_honest_bounds 
             by dsimp [quorumSig, QuorumReached, seeleyQuorum]; omega,
             by dsimp [quorumSig, QuorumReached, seeleyQuorum]; omega⟩
   · exact ⟨h111.1.1.1, h111.2.1.1, h111.1.2.2.1.2.2⟩
-  · refine ⟨?_, h119.2.1.2.2, h119.2.2.2.2⟩
-    rintro ⟨r, hcat⟩
-    exact h119.2.2.2.1 r hcat
+  · refine ⟨?_, ⟨hsdFullStrictFlux, hsdFullInflow, hsdFullOutflow, h119.2.1.2.2, ⟨⟨2, by decide⟩, by decide⟩⟩, ?_⟩
+    · rintro ⟨flux, inflow, outflow, hBal, ⟨rv, hrv⟩, hpos⟩
+      have hActive := (hBal.2.1 ⟨rv, hrv⟩).mpr hpos
+      have hReq := hActive.1
+      match rv with
+      | 0 => have h0 : (⟨0, hrv⟩ : Fin 5) = ⟨0, by decide⟩ := rfl
+             rw [h0] at hReq
+             exact absurd (hReq ⟨2, by decide⟩ (by decide)) (by decide)
+      | 1 => have h1 : (⟨1, hrv⟩ : Fin 5) = ⟨1, by decide⟩ := rfl
+             rw [h1] at hReq
+             exact absurd (hReq ⟨6, by decide⟩ (by decide)) (by decide)
+      | 2 => have h2 : (⟨2, hrv⟩ : Fin 5) = ⟨2, by decide⟩ := rfl
+             rw [h2] at hReq
+             exact absurd (hReq ⟨5, by decide⟩ (by decide)) (by decide)
+      | 3 => have h3 : (⟨3, hrv⟩ : Fin 5) = ⟨3, by decide⟩ := rfl
+             rw [h3] at hReq
+             exact absurd (hReq ⟨0, by decide⟩ (by decide)) (by decide)
+      | 4 => have h4 : (⟨4, hrv⟩ : Fin 5) = ⟨4, by decide⟩ := rfl
+             rw [h4] at hReq
+             exact absurd (hReq ⟨9, by decide⟩ (by decide)) (by decide)
+      | n + 5 => exact absurd hrv (Nat.not_lt_of_ge (Nat.le_add_left 5 n))
+    · rintro ⟨flux, inflow, outflow, hBal, r, hpos⟩
+      have hActive := (hBal.2.1 r).mpr hpos
+      exact h119.2.2.2.1 r hActive.2
 
 section AxiomChecks
 #print axioms b2_ce118_cross_scale_participatory_compounding_and_collapse_split

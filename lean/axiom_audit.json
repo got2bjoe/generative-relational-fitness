@@ -102,9 +102,9 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 324,
+  "theorem_count": 325,
   "category_counts": {
-    "pure_constructive_0_axioms": 177,
+    "pure_constructive_0_axioms": 178,
     "intuitionistic_quotient_no_choice": 144,
     "classical_choice": 3
   },
@@ -2071,6 +2071,11 @@
     },
     {
       "theorem": "GRF.B2GenerativeInnocenceAndIntelligence.optional_expansion_siw_recurrent_with_non_erasure",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.B2GenerativeInnocenceAndIntelligence.optional_expansion_can_erase_differentiation",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     },
