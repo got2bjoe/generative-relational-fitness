@@ -1,0 +1,109 @@
+{
+  "phase": "X/Y-Hexatonic-Braid-Upgrade",
+  "berry_fiore_hexatonic": {
+    "partitioned_triads": 24,
+    "hexatonic_cycles": [
+      [
+        "M3",
+        "m3",
+        "M11",
+        "m11",
+        "M7",
+        "m7"
+      ],
+      [
+        "M4",
+        "m4",
+        "M0",
+        "m0",
+        "M8",
+        "m8"
+      ],
+      [
+        "M5",
+        "m5",
+        "M1",
+        "m1",
+        "M9",
+        "m9"
+      ],
+      [
+        "M6",
+        "m6",
+        "M2",
+        "m2",
+        "M10",
+        "m10"
+      ]
+    ],
+    "all_edges_voice_lead_l1": 1,
+    "edges_verified": 24,
+    "ti_pl_commutativity_checks": 864
+  },
+  "suvakov_dmitrasinovic_braids": {
+    "orbits_verified": [
+      {
+        "orbit": "Figure-8 (Chenciner-Montgomery)",
+        "algebraic_class": "A",
+        "length": 4,
+        "symA_shift": true,
+        "symB_shift": false,
+        "period_T": 6.3259
+      },
+      {
+        "orbit": "I.A.1 Butterfly I",
+        "algebraic_class": "A",
+        "length": 8,
+        "symA_shift": true,
+        "symB_shift": false,
+        "period_T": 6.2356
+      },
+      {
+        "orbit": "I.A.2 Butterfly II",
+        "algebraic_class": "A",
+        "length": 8,
+        "symA_shift": true,
+        "symB_shift": false,
+        "period_T": 7.0039
+      },
+      {
+        "orbit": "I.B.1 Moth I",
+        "algebraic_class": "B",
+        "length": 10,
+        "symA_shift": false,
+        "symB_shift": true,
+        "period_T": 14.8939
+      },
+      {
+        "orbit": "I.B.7 Dragonfly",
+        "algebraic_class": "B",
+        "length": 16,
+        "symA_shift": false,
+        "symB_shift": true,
+        "period_T": 21.271
+      },
+      {
+        "orbit": "II.B.1 Yarn",
+        "algebraic_class": "B",
+        "length": 30,
+        "symA_shift": false,
+        "symB_shift": true,
+        "period_T": 55.5018
+      },
+      {
+        "orbit": "II.C.2 Yin-Yang I",
+        "algebraic_class": "C",
+        "length": 12,
+        "symA_shift": false,
+        "symB_shift": false,
+        "period_T": 17.3284
+      }
+    ],
+    "butterfly_shared_topology": "(ab)^2(AB)^2",
+    "butterfly_periods_distinct": [
+      6.2356,
+      7.0039
+    ]
+  },
+  "all_checks_passed": true
+}

@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 1212,
-  "total_kernel_theorems": 424,
+  "total_kernel_declarations": 1274,
+  "total_kernel_theorems": 432,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -668,6 +668,24 @@
       "corrected_theorem": "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance",
       "missing_assumption": "Replacing total group invertibility with Noll's 8-element non-invertible affine stabilizer monoid A({0,1,4}), preserving 3/12 triad selectivity while achieving IsSIW_Strong.",
       "philosophical_consequence": "Bridges transformational music theory to asymmetric GenVoice operators (CE41) via Noll's monoidal self-perspectives."
+    },
+    {
+      "id": "CE75",
+      "phase_ref": "X2 / X3 (Berry-Fiore hexatonic voice-leading smoothness independent of acoustic consonance)",
+      "original_statement": "Musical relational fitness reduces strictly to a single acoustic frequency-ratio criterion rather than sustaining independent smooth transition structure.",
+      "counterexample_theorem": "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+      "corrected_theorem": "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+      "missing_assumption": "Distinguishing maximal 1-semitone voice-leading smoothness (PL-group on HexTriad achieving IsSIW_Strong) from spectrum-dependent acoustic fifth/tritone consonance.",
+      "philosophical_consequence": "Establishes irreducible multidimensionality inside musical relational fitness (smooth transition fitness alongside acoustic fit)."
+    },
+    {
+      "id": "CE76",
+      "phase_ref": "Y3 (Suvakov-Dmitrasinovic free-group braid topology vs metrical dynamical period)",
+      "original_statement": "Identifying a collision-free three-body orbit's free-group topological word uniquely determines its physical period and dynamical trajectory scale.",
+      "counterexample_theorem": "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+      "corrected_theorem": "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes",
+      "missing_assumption": "Separating collisionless topological conjugacy class (shared by Butterfly I and II: (ab)^2(AB)^2) from quantitative initial velocities and period (T = 6.2356 vs 7.0039).",
+      "philosophical_consequence": "Distinguishes invariant topological organization of collision avoidance from continuous metrical/temporal realization."
     }
   ],
   "unproved_or_external_items": [
@@ -12881,6 +12899,8 @@
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
@@ -12894,6 +12914,8 @@
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
@@ -16775,6 +16797,1732 @@
         "GRF.RootModulationAlgebra.seedCycle4_no_reciprocal",
         "GRF.RootModulationAlgebra.seedToggleProp",
         "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidHardening.butterflyII_period_1e4",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidHardening",
+      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidHardening.butterflyI_period_1e4",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidHardening",
+      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidHardening.hexSmoothStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidHardening",
+      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidHardening.noBacktrackStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.invGen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidHardening",
+      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.invGen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.HexatonicAndBraidHardening.hexSmoothStep",
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.hexPitches",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
+        "GRF.HexatonicAndBraidOrbits.tripleMatchesUnordered",
+        "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidHardening",
+      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.HexatonicAndBraidHardening.hexSmoothStep",
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.circDist12",
+        "GRF.HexatonicAndBraidOrbits.hexPitches",
+        "GRF.HexatonicAndBraidOrbits.minTripleL1",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
+        "GRF.HexatonicAndBraidOrbits.tripleMatchesUnordered",
+        "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.HexatonicAndBraidHardening.butterflyII_period_1e4",
+        "GRF.HexatonicAndBraidHardening.butterflyI_period_1e4",
+        "GRF.HexatonicAndBraidHardening.noBacktrackStep",
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.invGen",
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.symA",
+        "GRF.HexatonicAndBraidOrbits.symB",
+        "GRF.HexatonicAndBraidOrbits.wordButterfly"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidHardening",
+      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.HexatonicAndBraidHardening.butterflyII_period_1e4",
+        "GRF.HexatonicAndBraidHardening.butterflyI_period_1e4",
+        "GRF.HexatonicAndBraidHardening.noBacktrackStep",
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.freeReduce",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.invGen",
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.rotAt",
+        "GRF.HexatonicAndBraidOrbits.symA",
+        "GRF.HexatonicAndBraidOrbits.symB",
+        "GRF.HexatonicAndBraidOrbits.wordButterfly"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.F2Gen",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.noBacktrackStep",
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ctorElim",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ctorElimType",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.freeReduce",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.instReprF2Gen",
+        "GRF.HexatonicAndBraidOrbits.instReprF2Gen.repr",
+        "GRF.HexatonicAndBraidOrbits.invGen",
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.rotAt",
+        "GRF.HexatonicAndBraidOrbits.symA",
+        "GRF.HexatonicAndBraidOrbits.symB",
+        "GRF.HexatonicAndBraidOrbits.wordButterfly",
+        "GRF.HexatonicAndBraidOrbits.wordFigure8",
+        "GRF.HexatonicAndBraidOrbits.wordMothI",
+        "GRF.HexatonicAndBraidOrbits.wordYinYangI",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.noBacktrackStep",
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ctorElim",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ctorElimType",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.freeReduce",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.instReprF2Gen",
+        "GRF.HexatonicAndBraidOrbits.instReprF2Gen.repr",
+        "GRF.HexatonicAndBraidOrbits.invGen",
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.rotAt",
+        "GRF.HexatonicAndBraidOrbits.symA",
+        "GRF.HexatonicAndBraidOrbits.symB",
+        "GRF.HexatonicAndBraidOrbits.wordButterfly",
+        "GRF.HexatonicAndBraidOrbits.wordFigure8",
+        "GRF.HexatonicAndBraidOrbits.wordMothI",
+        "GRF.HexatonicAndBraidOrbits.wordYinYangI",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.F2Gen.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.F2Gen.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.freeReduce",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.freeReduce",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.HexTriad",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.hexSmoothStep",
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ctorElim",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ctorElimType",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.hexPitches",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqHexTriad",
+        "GRF.HexatonicAndBraidOrbits.instReprHexTriad",
+        "GRF.HexatonicAndBraidOrbits.instReprHexTriad.repr",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.hexSmoothStep",
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ctorElim",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ctorElimType",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.hexPitches",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqHexTriad",
+        "GRF.HexatonicAndBraidOrbits.instReprHexTriad",
+        "GRF.HexatonicAndBraidOrbits.instReprHexTriad.repr",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.HexTriad.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.HexTriad.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqHexTriad"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqHexTriad"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqHexTriad"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqHexTriad"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.PLOp",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ctorElim",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ctorElimType",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqPLOp",
+        "GRF.HexatonicAndBraidOrbits.instReprPLOp",
+        "GRF.HexatonicAndBraidOrbits.instReprPLOp.repr",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ctorElim",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ctorElimType",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqPLOp",
+        "GRF.HexatonicAndBraidOrbits.instReprPLOp",
+        "GRF.HexatonicAndBraidOrbits.instReprPLOp.repr",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.PLOp.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.PLOp.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.PLOp.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.PLOp.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.PLOp.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqPLOp"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqPLOp"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.PLOp.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqPLOp"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqPLOp"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.TIStab",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ctorElim",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ctorElimType",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqTIStab",
+        "GRF.HexatonicAndBraidOrbits.instReprTIStab",
+        "GRF.HexatonicAndBraidOrbits.instReprTIStab.repr",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ctorElim",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ctorElimType",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqTIStab",
+        "GRF.HexatonicAndBraidOrbits.instReprTIStab",
+        "GRF.HexatonicAndBraidOrbits.instReprTIStab.repr",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.TIStab.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.TIStab.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.TIStab.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.TIStab.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.TIStab.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqTIStab"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqTIStab"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.TIStab.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqTIStab"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqTIStab"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.circDist12",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.minTripleL1"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.minTripleL1",
+        "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.freePush",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.invGen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.invGen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.freeReduce"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.freeReduce",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.freeReduce",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.freePush"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.invGen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.hexPitches",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.freeReduce",
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instDecidableEqHexTriad",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat",
+        "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instDecidableEqPLOp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat",
+        "GRF.HexatonicAndBraidOrbits.PLOp.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instDecidableEqTIStab",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat",
+        "GRF.HexatonicAndBraidOrbits.TIStab.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instReprF2Gen",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.instReprF2Gen.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.instReprF2Gen.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instReprF2Gen.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instReprF2Gen"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instReprF2Gen"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instReprHexTriad",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.instReprHexTriad.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.instReprHexTriad.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instReprHexTriad.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instReprHexTriad"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instReprHexTriad"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instReprPLOp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.instReprPLOp.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.instReprPLOp.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instReprPLOp.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instReprPLOp"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instReprPLOp"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instReprTIStab",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.instReprTIStab.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.instReprTIStab.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.instReprTIStab.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instReprTIStab"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.instReprTIStab"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.invGen",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.noBacktrackStep",
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.noBacktrackStep",
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.freeReduce",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.rotAt"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.rotAt"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.freeReduce",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.invGen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.freeReduce",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.invGen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.minTripleL1",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.circDist12"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.circDist12"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.voiceLeadL1"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.plAct",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.rotAt",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.stepL",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.hexSmoothStep",
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.hexSmoothStep",
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.stepP",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.hexSmoothStep",
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.hexSmoothStep",
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.symA",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.symB",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.tiAct",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.tripleMatchesUnordered",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.hexPitches",
+        "GRF.HexatonicAndBraidOrbits.minTripleL1"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.circDist12",
+        "GRF.HexatonicAndBraidOrbits.hexPitches",
+        "GRF.HexatonicAndBraidOrbits.minTripleL1"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.wordButterfly",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.wordFigure8",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.wordMothI",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.wordYinYangI",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.hexPitches",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
+        "GRF.HexatonicAndBraidOrbits.tripleMatchesUnordered",
+        "GRF.HexatonicAndBraidOrbits.voiceLeadL1"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.circDist12",
+        "GRF.HexatonicAndBraidOrbits.hexPitches",
+        "GRF.HexatonicAndBraidOrbits.minTripleL1",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
+        "GRF.HexatonicAndBraidOrbits.tripleMatchesUnordered",
+        "GRF.HexatonicAndBraidOrbits.voiceLeadL1"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.symA",
+        "GRF.HexatonicAndBraidOrbits.symB",
+        "GRF.HexatonicAndBraidOrbits.wordButterfly",
+        "GRF.HexatonicAndBraidOrbits.wordFigure8",
+        "GRF.HexatonicAndBraidOrbits.wordMothI",
+        "GRF.HexatonicAndBraidOrbits.wordYinYangI"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.F2Gen",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
+        "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat_ctorIdx",
+        "GRF.HexatonicAndBraidOrbits.freePush",
+        "GRF.HexatonicAndBraidOrbits.freeReduce",
+        "GRF.HexatonicAndBraidOrbits.instDecidableEqF2Gen",
+        "GRF.HexatonicAndBraidOrbits.invGen",
+        "GRF.HexatonicAndBraidOrbits.isCyclicShift",
+        "GRF.HexatonicAndBraidOrbits.isCyclicallyReduced",
+        "GRF.HexatonicAndBraidOrbits.rotAt",
+        "GRF.HexatonicAndBraidOrbits.symA",
+        "GRF.HexatonicAndBraidOrbits.symB",
+        "GRF.HexatonicAndBraidOrbits.wordButterfly",
+        "GRF.HexatonicAndBraidOrbits.wordFigure8",
+        "GRF.HexatonicAndBraidOrbits.wordMothI",
+        "GRF.HexatonicAndBraidOrbits.wordYinYangI"
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
@@ -32247,6 +33995,7 @@
       "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.PhaseXSourceHardening.timbreGRF",
         "GRF.PhaseXSourceHardening.timbreResolveStep",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
@@ -32262,6 +34011,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
       ],
       "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.PhaseXSourceHardening.timbreGRF",
         "GRF.PhaseXSourceHardening.timbreResolveStep",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
@@ -32384,6 +34134,7 @@
       "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.PhaseXSourceHardening.timbreGRF",
         "GRF.PhaseXSourceHardening.timbreResolveStep",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
@@ -32399,6 +34150,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
       ],
       "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.PhaseXSourceHardening.timbreGRF",
         "GRF.PhaseXSourceHardening.timbreResolveStep",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
@@ -32947,12 +34699,14 @@
         "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind"
       ],
       "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.PhaseXSourceHardening.timbreGRF",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
         "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
       ],
       "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.PhaseXSourceHardening.timbreGRF",
         "GRF.PhaseXSourceHardening.timbreResolveStep",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
@@ -33012,11 +34766,13 @@
         "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness"
       ],
       "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.PhaseXSourceHardening.timbreResolveStep",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
       ],
       "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.PhaseXSourceHardening.timbreResolveStep",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
@@ -33130,9 +34886,11 @@
         "GRF.ToposOfTriadsAndTimbreDuality.setharesStable"
       ],
       "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone"
       ],
       "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone"
       ]
     },

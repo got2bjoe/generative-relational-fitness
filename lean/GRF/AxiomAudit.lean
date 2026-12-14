@@ -385,3 +385,11 @@ import GRF
 -- Phase X++2 (Stage 2 — Source-Grounded Hardening): Consonance Co-Constitution (CE73) & Noll Non-Invertible Selectivity (CE74)
 #print axioms GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone
 #print axioms GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity
+
+-- Phase X/Y Source Upgrade (Stage 1 — Zero GRF Imports): Berry–Fiore Hexatonic Smoothness/Duality (X-F13) & Suvakov-Dmitrasinovic Braid Words (Y-F3)
+#print axioms GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality
+#print axioms GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes
+
+-- Phase X/Y Source Upgrade (Stage 2 — Adversarial Hardening): Voice-Leading vs Acoustics (CE75) & Braid Topology vs Period (CE76)
+#print axioms GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance
+#print axioms GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision

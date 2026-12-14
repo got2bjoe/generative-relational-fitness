@@ -70,3 +70,5 @@ import GRF.PairwiseBorromeanAndSheafPresheaf
 import GRF.PhaseYHardening
 import GRF.ToposOfTriadsAndTimbreDuality
 import GRF.PhaseXSourceHardening
+import GRF.HexatonicAndBraidOrbits
+import GRF.HexatonicAndBraidHardening

@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 68,
+  "files_checked": 70,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AncientHarmonicMatrices.lean",
@@ -46,6 +46,8 @@
     "GRF/GrammarAndReification.lean",
     "GRF/HarmonicProportionsAndClosure.lean",
     "GRF/HarmonicSelectivityAndObstruction.lean",
+    "GRF/HexatonicAndBraidHardening.lean",
+    "GRF/HexatonicAndBraidOrbits.lean",
     "GRF/HigherOrderAndSheafContextuality.lean",
     "GRF/InformationalOrganization.lean",
     "GRF/MusicTransformationalTheory.lean",
@@ -79,9 +81,9 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 248,
+  "theorem_count": 252,
   "category_counts": {
-    "pure_constructive_0_axioms": 152,
+    "pure_constructive_0_axioms": 156,
     "intuitionistic_quotient_no_choice": 93,
     "classical_choice": 3
   },
@@ -1577,6 +1579,26 @@
         "Quot.sound"
       ],
       "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
     }
   ]
 }

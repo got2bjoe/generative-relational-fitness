@@ -704,6 +704,24 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "missing_assumption": "Replacing total group invertibility with Noll's 8-element non-invertible affine stabilizer monoid A({0,1,4}), preserving 3/12 triad selectivity while achieving IsSIW_Strong.",
         "philosophical_consequence": "Bridges transformational music theory to asymmetric GenVoice operators (CE41) via Noll's monoidal self-perspectives.",
     },
+    {
+        "id": "CE75",
+        "phase_ref": "X2 / X3 (Berry-Fiore hexatonic voice-leading smoothness independent of acoustic consonance)",
+        "original_statement": "Musical relational fitness reduces strictly to a single acoustic frequency-ratio criterion rather than sustaining independent smooth transition structure.",
+        "counterexample_theorem": "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "corrected_theorem": "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "missing_assumption": "Distinguishing maximal 1-semitone voice-leading smoothness (PL-group on HexTriad achieving IsSIW_Strong) from spectrum-dependent acoustic fifth/tritone consonance.",
+        "philosophical_consequence": "Establishes irreducible multidimensionality inside musical relational fitness (smooth transition fitness alongside acoustic fit).",
+    },
+    {
+        "id": "CE76",
+        "phase_ref": "Y3 (Suvakov-Dmitrasinovic free-group braid topology vs metrical dynamical period)",
+        "original_statement": "Identifying a collision-free three-body orbit's free-group topological word uniquely determines its physical period and dynamical trajectory scale.",
+        "counterexample_theorem": "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "corrected_theorem": "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes",
+        "missing_assumption": "Separating collisionless topological conjugacy class (shared by Butterfly I and II: (ab)^2(AB)^2) from quantitative initial velocities and period (T = 6.2356 vs 7.0039).",
+        "philosophical_consequence": "Distinguishes invariant topological organization of collision avoidance from continuous metrical/temporal realization.",
+    },
 ]
 
 UNPROVED_OR_EXTERNAL_ITEMS: List[Dict[str, object]] = [

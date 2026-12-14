@@ -95,8 +95,10 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/PhaseYHardening.lean`](GRF/PhaseYHardening.lean) | Phase Y+2: `CE71` pairwise Borromean ground state refuting cubic necessity & unbounded cubic blowup, & `CE72` functorial presheaf restriction + CSW `C_5` exclusivity + `CE66` preservation (`2` choice-free theorems) |
 | [`GRF/ToposOfTriadsAndTimbreDuality.lean`](GRF/ToposOfTriadsAndTimbreDuality.lean) | Phase X++1 *(ZERO GRF Imports)*: Noll (2005) `8`-element affine monoid `A({0,1,4})` across `144` maps + unique `(1,11)` violator (`4 ↦ 9`), Sethares fifth/tritone role reversal (`0` axioms), & McClain *Pythagorean Plato* `256/243` + `2025:2048` (`0` axioms) |
 | [`GRF/PhaseXSourceHardening.lean`](GRF/PhaseXSourceHardening.lean) | Phase X++2: `CE73` Sethares timbre × interval co-constitution vs interval intrinsicism (`0` axioms) & `CE74` Noll non-invertible monoid `IsSIW_Strong` selectivity vs `GIS` saturation (`['propext', 'Quot.sound']`) |
+| [`GRF/HexatonicAndBraidOrbits.lean`](GRF/HexatonicAndBraidOrbits.lean) | Phase X/Y Source Upgrade *(ZERO GRF Imports)*: Berry–Fiore (`X-F13`) `PL × T/I` `216`-triple commutativity & L1 `= 1` smoothness (`0` axioms `[]`), plus Šuvakov–Dmitrašinović (`Y-F3`) `F_2` Class A/B/C orbit conjugacy (`0` axioms `[]`) |
+| [`GRF/HexatonicAndBraidHardening.lean`](GRF/HexatonicAndBraidHardening.lean) | Phase X/Y Hardening: `CE75` hexatonic smoothness `IsSIW_Strong` independent of Sethares acoustics (`0` axioms `[]`) & `CE76` collisionless braid topology vs Butterfly I/II period multiplicity (`0` axioms `[]`) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `248` audited theorems (`152` `0`-axiom, `93` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `252` audited theorems (`156` `0`-axiom, `93` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

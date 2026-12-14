@@ -69,6 +69,7 @@ jobs:
           python experiments/phase_x_pp_source_hardening.py
           python experiments/phase_y_collective_constitution.py
           python experiments/phase_y_plus_hardening.py
+          python experiments/phase_xy_hexatonic_and_braids.py
 
   verify-lean4-proofs:
     runs-on: ubuntu-latest
@@ -152,6 +153,7 @@ jobs:
           python experiments/phase_x_pp_source_hardening.py
           python experiments/phase_y_collective_constitution.py
           python experiments/phase_y_plus_hardening.py
+          python experiments/phase_xy_hexatonic_and_braids.py
 
   verify-legacy-phases-a-to-d:
     runs-on: macos-latest
