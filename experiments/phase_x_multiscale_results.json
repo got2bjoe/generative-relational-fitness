@@ -138,6 +138,17 @@
       "CE91_total_uniform_closure_siw": false,
       "CE92_reflDynamic4_recurrent_siw": true,
       "CE92_selfZeroOnly4_siw": false
+    },
+    "corrective_audit_ce93_to_ce96": {
+      "passed": true,
+      "CE93_branchIntoSink3_recurrent_true_has_trap": true,
+      "CE93_natSucc_strictly_increasing_no_return": true,
+      "CE94_unit_quotient_satisfies_hSurj_hPres_hRefl_but_destroys_siw": true,
+      "CE94_guarded_pi4to2_forward_preserved": true,
+      "CE95_bp_config_1_2_2_2_2_0_separates_unrestricted_catalytic_vs_direct": true,
+      "CE95_independent_tonalFuncCycle_bijection_matches_mmCycle3": true,
+      "CE95_pivot_overlap_disagrees_vs_sheaf_overlap_agrees": true,
+      "CE96_post_genesis_core_rec_is_siw_recurrent_and_hasSelfLoop_separates": true
     }
   },
   "all_checks_passed": true

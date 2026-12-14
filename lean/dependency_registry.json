@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 1648,
-  "total_kernel_theorems": 519,
+  "total_kernel_declarations": 1662,
+  "total_kernel_theorems": 524,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -797,39 +797,75 @@
     },
     {
       "id": "CE89",
-      "phase_ref": "X-MS WP4 (cross-scale quotient preservation/reflection split & Baez-Pollard black-box loss)",
+      "phase_ref": "X-MS WP4 (cross-scale quotient reflection/lifting & forward obstruction CE94)",
       "original_statement": "A coarse-graining or steady-state black-box map that preserves 1-step coherence automatically preserves consequential differentiation and internal becoming.",
       "counterexample_theorem": "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
       "corrected_theorem": "GRF.MultiscaleOrganizationalFitting.cross_scale_quotient_preserves_and_reflects_siw_strong",
-      "missing_assumption": "Transition reflection across fibers (hRefl) and preservation of fiber differentiation (pi4to2 vs unitCollapseRel), alongside Baez-Pollard steady-state black-box blindness to netCatalytic cyclic cofactors.",
+      "missing_assumption": "Lifts IsSIW_Strong RQ -> IsSIW_Strong R via surjective transition reflection (hRefl), while CE94 proves forward preservation (IsSIW_Strong R -> IsSIW_Strong RQ) FAILS under those same hypotheses and requires non-collapse witnesses.",
       "philosophical_consequence": "Coherence survival under coarse-graining does not safeguard differentiation or internal catalytic organization."
     },
     {
       "id": "CE90",
-      "phase_ref": "X-MS WP5 (four-level constraint transformation hierarchy & 4-way counterfactuals)",
-      "original_statement": "Contextual key modulation under a fixed grammar constitutes rule-family innovation, or endogenous constituent synthesis uniformly improves organizational becoming.",
+      "phase_ref": "X-MS WP5 (four-level constructed possibilities vs open rule transformation)",
+      "original_statement": "Contextual key modulation under a fixed grammar constitutes rule-family innovation, or constructed constituent presets derive a single endogenous mechanism.",
       "counterexample_theorem": "GRF.MultiscaleOrganizationalFitting.x_ms_ce90_four_level_constraint_transformation_hierarchy",
       "corrected_theorem": "GRF.MultiscaleOrganizationalFitting.x_ms_ce90_four_level_constraint_transformation_hierarchy",
-      "missing_assumption": "Separating Level 0 (fixed key), Level 1 (Rule 15 / Eq. 18 context shift), Level 2 (endogenous constituent formation across inert/harmful/preserving/enabling counterfactuals), and Level 3 (open rule-family emergence).",
-      "philosophical_consequence": "Distinguishes parametric modulation within a grammar from endogenous constraint transformation and open rule-space expansion."
+      "missing_assumption": "Explicitly separates Levels 0-3 as constructed comparison classes (fixed key, Rule 15/Eq. 18 context shift, predetermined endogRel alternatives, fixed-rule growth vs open rules) without claiming derivation of open-ended rule transformation from one fixed carrier.",
+      "philosophical_consequence": "Distinguishes constructed possibility witnesses and parametric modulation from genuinely derived endogenous or open-ended rule evolution."
     },
     {
       "id": "CE91",
-      "phase_ref": "X-MS WP6 (cross-domain map, uniform closure vs selectivity & CE51 boundary)",
-      "original_statement": "Cross-domain cyclic constraint closure establishes ontological identity, OR uniform closure suffices for selective becoming, OR finite witnesses refute CompleteModalInfo.",
+      "phase_ref": "X-MS WP6 (abstract 3-cycle correspondence, uniform closure vs selectivity & CE51 boundary)",
+      "original_statement": "Shared 3-cycle dependency establishes domain-level ontological identity, uniform closure suffices for selectivity, or finite witnesses refute CompleteModalInfo.",
       "counterexample_theorem": "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
-      "corrected_theorem": "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
-      "missing_assumption": "Separating shared 3-cycle structural correspondence (mmCycle3 <-> tonal cycle) from trivial uniform closure (totalRel3 fails selectivity) while preserving CE51 CompleteModalInfo equivalence.",
-      "philosophical_consequence": "Establishes domain-neutral cyclic correspondence and non-selective closure limits without overclaiming ontological priority over complete modal descriptions."
+      "corrected_theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
+      "missing_assumption": "Scoping cross-domain mapping to an explicit bijection between mmCycle3.DepOn and independent tonalFuncCycle (discarding timescales, conservation, keys), separating unrestricted Baez-Pollard CatalyticBlackBox (cE=2) vs cE=1, refuting totalRel3, and preserving CE51.",
+      "philosophical_consequence": "Distinguishes abstract finite-graph bijection from cross-domain ontological invariance while preserving CE51 priority underdetermination."
     },
     {
       "id": "CE92",
-      "phase_ref": "X-MS -> Y/Z (sheaf pivot-cover bridge, reflexive-admitting MutConst & unified counterfactuals)",
-      "original_statement": "CE83's MutConst fails whenever any self-loops exist on the carrier, or Phase Z lacks kernel bridges to Y presheaf covers and CE90 fourfold constituent interventions.",
+      "phase_ref": "X-MS -> Y/Z (pivot-cover overlap vs sheaf contextuality & conditional MutConst)",
+      "original_statement": "MutConst fails whenever self-loops exist on a finite carrier, or Phase Z lacks conditional reflexive-admitting dynamics and unified interventions.",
       "counterexample_theorem": "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
-      "corrected_theorem": "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
-      "missing_assumption": "DynamicCoreSys4 (reflDynamic4 with 0->0 loop alongside 1->2->3->1 cycle) proves non-stagnant MutConst without global irreflexivity, connects fourfold interventions to unifiedGenStep, and links Rohrmeier pivot overlap to Phase Y presheaf sections.",
-      "philosophical_consequence": "Hardens Phase Z against the Phase T irreflexive-carrier critique and establishes direct Lean kernel bridges from Multiscale Phase X into Phases Y and Z."
+      "corrected_theorem": "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
+      "missing_assumption": "Establishes conditional coextension of HasSelectiveCompat4 and HasNontrivialBecoming4 inside DynamicCoreSys4 (whose coreStep assumption explicitly supplies non-self-loop edges), alongside post-genesis Core_rec separation (CE96).",
+      "philosophical_consequence": "Demonstrates conditional mutual coextension with permitted self-loops without claiming unconditional ontological derivation of mutual constitution."
+    },
+    {
+      "id": "CE93",
+      "phase_ref": "Corrective Audit \u00a73 (core recurrence vs stagnant trap branch & acyclic state progression)",
+      "original_statement": "Any graph satisfying IsSIW_Recurrent guarantees non-stagnation along every trajectory or requires returning to previously occupied states.",
+      "counterexample_theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming",
+      "corrected_theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming",
+      "missing_assumption": "Distinguishing existence of an oscillating non-stagnant core ({0,1} in branchIntoSink3 despite trap 0->1->2->2) from universal per-branch non-stagnation, and non-stagnant continuation (natSuccRel) from state-return recurrence.",
+      "philosophical_consequence": "Aligns formal analysis with possibilities that CAN become coherent and further-becoming rather than demanding deterministic exhaustion or state repetition."
+    },
+    {
+      "id": "CE94",
+      "phase_ref": "Corrective Audit \u00a75 (refutation of quotient forward preservation & guarded forward theorem)",
+      "original_statement": "Surjectivity, forward preservation, and transition lifting (the hypotheses of cross_scale_quotient_preserves_and_reflects_siw_strong) preserve IsSIW_Strong from source R to quotient RQ.",
+      "counterexample_theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
+      "corrected_theorem": "GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse",
+      "missing_assumption": "Explicit non-collapse of a core transition (pi a != pi b) and non-collapse of a core distinction (not RQ (pi x2) (pi y)) on quotient RQ; unitCollapseRel obeys hSurj, hPres, hRefl yet destroys IsSIW_Strong.",
+      "philosophical_consequence": "Separates lifting from quotient to fine scale (which holds) from forward coarse-graining preservation (which fails without non-collapse conditions)."
+    },
+    {
+      "id": "CE95",
+      "phase_ref": "Corrective Audit \u00a77/\u00a710.2/\u00a710.4 (unrestricted black-box separation, independent 3-cycle & overlap vs contextuality)",
+      "original_statement": "Baez-Pollard direct and catalytic black-boxes coincide unconditionally, mmToFuncStep proves full biological-musical correspondence, and Bach pivot overlap equals Abramsky-Brandenburger contextuality.",
+      "counterexample_theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
+      "corrected_theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
+      "missing_assumption": "Unrestricted catalytic cofactor (cE=2, cC=2, I=2, O=2, cB=0) separates CatalyticBlackBox from DirectBlackBox; explicit bijection maps independent tonalFuncCycle <-> mmCycle3.DepOn only; phrase1/phrase2RoleSec disagree on ctxOne1 whereas sec01/sec12 agree on ctxOne1.",
+      "philosophical_consequence": "Enforces strict separation between conditional black-box coincidence, abstract graph isomorphism, overlap role collision, and true local-to-global sheaf contextuality."
+    },
+    {
+      "id": "CE96",
+      "phase_ref": "Corrective Audit \u00a74/\u00a79 (post-genesis embodied core separation & local self-loop observable)",
+      "original_statement": "Wait: unifiedCounterfactualStep enabling only witnesses the original origin core, or matched (out=1, in=1) graphs share every local 1-step observable.",
+      "counterexample_theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
+      "corrected_theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
+      "missing_assumption": "Verifying Core_rec (mode = .recursive, hasForm = true) independently satisfies IsSIW_Recurrent and IsSIW_Strong with stripForm collapse, while HasSelfLoop distinguishes idLoops4Rel from cycle4Rel despite matched vertex degrees.",
+      "philosophical_consequence": "Separates post-genesis derivative-form fitting cleanly from origin-only dynamics and scopes degree matching strictly to out/in degree counts."
     }
   ],
   "unproved_or_external_items": [
@@ -12892,6 +12928,7 @@
         "GRF.ExplanatoryAsymmetry.toModal",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -12920,6 +12957,7 @@
         "GRF.ExplanatoryAsymmetry.fromModal",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -12995,6 +13033,7 @@
         "GRF.ExplanatoryAsymmetry.deadGRF",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -13214,6 +13253,7 @@
         "GRF.ExplanatoryAsymmetry.loopGRF",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -13252,6 +13292,7 @@
         "GRF.ExplanatoryAsymmetry.loopGRF",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -13330,6 +13371,7 @@
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -13358,6 +13400,7 @@
       "direct_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -13365,6 +13408,7 @@
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -13399,6 +13443,7 @@
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -13427,6 +13472,7 @@
       "direct_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -13434,6 +13480,7 @@
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -13485,6 +13532,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -14259,6 +14307,9 @@
         "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.cross_scale_quotient_preserves_and_reflects_siw_strong",
         "GRF.MultiscaleOrganizationalFitting.interface_compatible_gluing_preserves_siw_strong",
@@ -14290,6 +14341,9 @@
         "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.cross_scale_quotient_preserves_and_reflects_siw_strong",
         "GRF.MultiscaleOrganizationalFitting.interface_compatible_gluing_preserves_siw_strong",
@@ -16275,6 +16329,7 @@
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce90_four_level_constraint_transformation_hierarchy",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
@@ -16471,6 +16526,7 @@
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.MusicalCompoundingAndIsomorphism.gisToGRF",
@@ -16594,6 +16650,7 @@
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce90_four_level_constraint_transformation_hierarchy",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
@@ -16793,6 +16850,7 @@
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce90_four_level_constraint_transformation_hierarchy",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
@@ -16931,6 +16989,7 @@
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
@@ -18619,6 +18678,7 @@
         "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
@@ -18640,6 +18700,7 @@
         "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -18778,6 +18839,7 @@
         "GRF.HexatonicAndBraidOrbits.plComp",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -18902,6 +18964,7 @@
         "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
@@ -18919,6 +18982,7 @@
         "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -19561,6 +19625,7 @@
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -19587,6 +19652,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -19638,6 +19704,7 @@
         "GRF.HexatonicAndBraidOrbits.plAct",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
@@ -19647,6 +19714,7 @@
         "GRF.HexatonicAndBraidOrbits.plAct",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -19673,6 +19741,7 @@
         "GRF.HexatonicAndBraidOrbits.plAct",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
@@ -19682,6 +19751,7 @@
         "GRF.HexatonicAndBraidOrbits.plAct",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -19758,6 +19828,7 @@
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
@@ -19765,6 +19836,7 @@
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -19791,6 +19863,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -20001,6 +20074,7 @@
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -23012,6 +23086,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
@@ -23078,6 +23153,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
@@ -23097,6 +23173,526 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.HasSelfLoop",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable"
+      ]
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.HasStagnantTrapBranch",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
+      ]
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.Steps",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
+      ]
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.branchIntoSink3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
+      ]
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.fin3ToFuncReg",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiscaleMusicAndComposition.FuncReg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [
+        "GRF.MultiscaleMusicAndComposition.FuncReg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map"
+      ]
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.funcRegToFin3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiscaleMusicAndComposition.FuncReg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [
+        "GRF.MultiscaleMusicAndComposition.FuncReg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map"
+      ]
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.natSuccRel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
+      ]
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem"
+      ]
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.tonalFuncCycle",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiscaleMusicAndComposition.FuncReg"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [
+        "GRF.MultiscaleMusicAndComposition.FuncReg"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map"
+      ]
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiscaleCorrectiveAudit.HasStagnantTrapBranch",
+        "GRF.MultiscaleCorrectiveAudit.Steps",
+        "GRF.MultiscaleCorrectiveAudit.branchIntoSink3",
+        "GRF.MultiscaleCorrectiveAudit.natSuccRel",
+        "GRF.MultiscaleOrganizationalFitting.IsSIW_Recurrent"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [
+        "GRF.MultiscaleCorrectiveAudit.HasStagnantTrapBranch",
+        "GRF.MultiscaleCorrectiveAudit.Steps",
+        "GRF.MultiscaleCorrectiveAudit.branchIntoSink3",
+        "GRF.MultiscaleCorrectiveAudit.natSuccRel",
+        "GRF.MultiscaleOrganizationalFitting.IsSIW_Recurrent"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse",
+        "GRF.MultiscaleCorrectiveAudit.\u03c0Unit4",
+        "GRF.MultiscaleOrganizationalFitting.cycle4Rel",
+        "GRF.MultiscaleOrganizationalFitting.flip2Rel",
+        "GRF.MultiscaleOrganizationalFitting.pi4to2",
+        "GRF.MultiscaleOrganizationalFitting.unitCollapseRel",
+        "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
+        "GRF.OpenNetworksAndConstraintClosure.HasInternalCatalystCycle",
+        "GRF.OpenNetworksAndConstraintClosure.netCatalytic",
+        "GRF.OpenNetworksAndConstraintClosure.netDirectGlued"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse",
+        "GRF.MultiscaleCorrectiveAudit.\u03c0Unit4",
+        "GRF.MultiscaleOrganizationalFitting.cross_scale_quotient_preserves_and_reflects_siw_strong",
+        "GRF.MultiscaleOrganizationalFitting.cycle4Rel",
+        "GRF.MultiscaleOrganizationalFitting.flip2Rel",
+        "GRF.MultiscaleOrganizationalFitting.pi4to2",
+        "GRF.MultiscaleOrganizationalFitting.unitCollapseRel",
+        "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
+        "GRF.OpenNetworksAndConstraintClosure.DirectBlackBox",
+        "GRF.OpenNetworksAndConstraintClosure.HasInternalCatalystCycle",
+        "GRF.OpenNetworksAndConstraintClosure.IsInternalSpecies",
+        "GRF.OpenNetworksAndConstraintClosure.OpenRxNet",
+        "GRF.OpenNetworksAndConstraintClosure.OpenRxNet.inp",
+        "GRF.OpenNetworksAndConstraintClosure.OpenRxNet.out",
+        "GRF.OpenNetworksAndConstraintClosure.OpenRxNet.rxns",
+        "GRF.OpenNetworksAndConstraintClosure.RxTransition",
+        "GRF.OpenNetworksAndConstraintClosure.RxTransition.dst",
+        "GRF.OpenNetworksAndConstraintClosure.RxTransition.src",
+        "GRF.OpenNetworksAndConstraintClosure.catalyticSteadyState",
+        "GRF.OpenNetworksAndConstraintClosure.directSteadyState",
+        "GRF.OpenNetworksAndConstraintClosure.glueSpeciesMap",
+        "GRF.OpenNetworksAndConstraintClosure.netCatalytic",
+        "GRF.OpenNetworksAndConstraintClosure.netDirectGlued",
+        "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiscaleCorrectiveAudit.fin3ToFuncReg",
+        "GRF.MultiscaleCorrectiveAudit.funcRegToFin3",
+        "GRF.MultiscaleCorrectiveAudit.tonalFuncCycle",
+        "GRF.MultiscaleDownstreamYZ.phrase1RoleSec",
+        "GRF.MultiscaleDownstreamYZ.phrase2RoleSec",
+        "GRF.MultiscaleDownstreamYZ.resPivotSec",
+        "GRF.MultiscaleMusicAndComposition.FuncReg",
+        "GRF.MultiscaleMusicAndComposition.FuncTerm",
+        "GRF.MultiscaleMusicAndComposition.TonalKey",
+        "GRF.OpenNetworksAndConstraintClosure.DirectBlackBox",
+        "GRF.OpenNetworksAndConstraintClosure.MMConstraintSys.DepOn",
+        "GRF.OpenNetworksAndConstraintClosure.catalyticSteadyState",
+        "GRF.OpenNetworksAndConstraintClosure.directSteadyState",
+        "GRF.OpenNetworksAndConstraintClosure.mmCycle3",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.EventSec",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.SecAntiCorr",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.ctx01",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.ctx02",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.ctx12",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.ctxAll",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.ctxOne1",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.resSec",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.sec01",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.sec12",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.sub01All",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.sub02All",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.sub12All",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.subCtxRefl",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.subCtxTrans",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.subOne1Of01",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.subOne1Of12",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [
+        "GRF.MultiscaleCorrectiveAudit.fin3ToFuncReg",
+        "GRF.MultiscaleCorrectiveAudit.funcRegToFin3",
+        "GRF.MultiscaleCorrectiveAudit.tonalFuncCycle",
+        "GRF.MultiscaleDownstreamYZ.PivotRoleSec",
+        "GRF.MultiscaleDownstreamYZ.phrase1RoleSec",
+        "GRF.MultiscaleDownstreamYZ.phrase2RoleSec",
+        "GRF.MultiscaleDownstreamYZ.resPivotSec",
+        "GRF.MultiscaleMusicAndComposition.FuncReg",
+        "GRF.MultiscaleMusicAndComposition.FuncTerm",
+        "GRF.MultiscaleMusicAndComposition.TonalKey",
+        "GRF.OpenNetworksAndConstraintClosure.DirectBlackBox",
+        "GRF.OpenNetworksAndConstraintClosure.MMConstraintSys",
+        "GRF.OpenNetworksAndConstraintClosure.MMConstraintSys.DepOn",
+        "GRF.OpenNetworksAndConstraintClosure.catalyticSteadyState",
+        "GRF.OpenNetworksAndConstraintClosure.directSteadyState",
+        "GRF.OpenNetworksAndConstraintClosure.mmCycle3",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.EventSec",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.SecAntiCorr",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.ctx01",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.ctx02",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.ctx12",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.ctxAll",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.ctxOne1",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.resSec",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.sec01",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.sec12",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.sub01All",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.sub02All",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.sub12All",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.subCtxRefl",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.subCtxTrans",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.subOne1Of01",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.subOne1Of12",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ExplanatoryAsymmetry.fromModal",
+        "GRF.ExplanatoryAsymmetry.toModal",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.MultiscaleCorrectiveAudit.HasSelfLoop",
+        "GRF.MultiscaleOrganizationalFitting.cycle4Rel",
+        "GRF.MultiscaleOrganizationalFitting.idLoops4Rel",
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit",
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.ltL",
+        "GRF.PhaseZSourceFoundations.strangeVec",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [
+        "GRF.ExplanatoryAsymmetry.CompleteModalInfo",
+        "GRF.ExplanatoryAsymmetry.CompleteModalInfo.ModalTrans",
+        "GRF.ExplanatoryAsymmetry.DeadRel",
+        "GRF.ExplanatoryAsymmetry.LoopRel",
+        "GRF.ExplanatoryAsymmetry.ObsNode",
+        "GRF.ExplanatoryAsymmetry.deadGRF",
+        "GRF.ExplanatoryAsymmetry.fromModal",
+        "GRF.ExplanatoryAsymmetry.loopGRF",
+        "GRF.ExplanatoryAsymmetry.toModal",
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.plComp",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiComp",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
+        "GRF.KappraffHarmonicLaw.kappraffTable2Entries",
+        "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads",
+        "GRF.MultiscaleCorrectiveAudit.HasSelfLoop",
+        "GRF.MultiscaleOrganizationalFitting.cycle4Rel",
+        "GRF.MultiscaleOrganizationalFitting.idLoops4Rel",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_csw_pentagon_fractional_upper_bound",
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit",
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.hex6Next",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.IsToposLT",
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.idealMask",
+        "GRF.PhaseZSourceFoundations.idealMeet",
+        "GRF.PhaseZSourceFoundations.isLeftIdealMask",
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.jFrom",
+        "GRF.PhaseZSourceFoundations.ltAll",
+        "GRF.PhaseZSourceFoundations.ltDense",
+        "GRF.PhaseZSourceFoundations.ltId",
+        "GRF.PhaseZSourceFoundations.ltL",
+        "GRF.PhaseZSourceFoundations.ltP",
+        "GRF.PhaseZSourceFoundations.ltR",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.PhaseZSourceFoundations.nollMulIdx",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.stabVec",
+        "GRF.PhaseZSourceFoundations.strangeVec",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.weylEntry",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zZero",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.MultiscaleCorrectiveAudit.\u03c0Unit4",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiscaleCorrectiveAudit",
+      "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem"
+      ]
     },
     {
       "name": "GRF.MultiscaleDownstreamYZ.DynamicCoreSys4",
@@ -23286,6 +23882,7 @@
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.phrase1RoleSec",
         "GRF.MultiscaleDownstreamYZ.phrase2RoleSec",
         "GRF.MultiscaleDownstreamYZ.resPivotSec",
@@ -23318,9 +23915,11 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.ctx01"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge"
       ]
     },
@@ -23350,9 +23949,11 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.ctx12"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge"
       ]
     },
@@ -23398,9 +23999,11 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge"
       ]
     },
@@ -23460,7 +24063,7 @@
     {
       "name": "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
       "decl_kind": "theorem",
-      "role": "corrected_theorem",
+      "role": "theorem",
       "status": "kernel_verified",
       "kernel_verified": true,
       "direct_grf_deps": [
@@ -23728,6 +24331,10 @@
       "module_sha256": "edd1ad6219d9541ace48585c55ef645a77bfeb3f11f23e797e52413affedfc40",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.fin3ToFuncReg",
+        "GRF.MultiscaleCorrectiveAudit.funcRegToFin3",
+        "GRF.MultiscaleCorrectiveAudit.tonalFuncCycle",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleMusicAndComposition.FuncReg.ctorElim",
         "GRF.MultiscaleMusicAndComposition.FuncReg.ctorElimType",
         "GRF.MultiscaleMusicAndComposition.FuncReg.ofNat",
@@ -23737,6 +24344,10 @@
         "GRF.MultiscaleMusicAndComposition.instReprFuncReg.repr"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.fin3ToFuncReg",
+        "GRF.MultiscaleCorrectiveAudit.funcRegToFin3",
+        "GRF.MultiscaleCorrectiveAudit.tonalFuncCycle",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleMusicAndComposition.FuncReg.ctorElim",
         "GRF.MultiscaleMusicAndComposition.FuncReg.ctorElimType",
         "GRF.MultiscaleMusicAndComposition.FuncReg.ofNat",
@@ -23853,6 +24464,7 @@
       "module_sha256": "edd1ad6219d9541ace48585c55ef645a77bfeb3f11f23e797e52413affedfc40",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.PivotRoleSec",
         "GRF.MultiscaleDownstreamYZ.phrase1RoleSec",
         "GRF.MultiscaleDownstreamYZ.phrase2RoleSec",
@@ -23888,6 +24500,7 @@
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce90_four_level_constraint_transformation_hierarchy"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.PivotRoleSec",
         "GRF.MultiscaleDownstreamYZ.phrase1RoleSec",
         "GRF.MultiscaleDownstreamYZ.phrase2RoleSec",
@@ -24723,6 +25336,7 @@
       "module_sha256": "edd1ad6219d9541ace48585c55ef645a77bfeb3f11f23e797e52413affedfc40",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.PivotRoleSec",
         "GRF.MultiscaleDownstreamYZ.phrase1RoleSec",
         "GRF.MultiscaleDownstreamYZ.phrase2RoleSec",
@@ -24763,6 +25377,7 @@
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce90_four_level_constraint_transformation_hierarchy"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.PivotRoleSec",
         "GRF.MultiscaleDownstreamYZ.phrase1RoleSec",
         "GRF.MultiscaleDownstreamYZ.phrase2RoleSec",
@@ -26042,11 +26657,13 @@
       "module_sha256": "61776aa85f0b649a6c24f7f252bfffa838e3ee68d8a23c0d6f9b186fba10b06c",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce87_phase_t_overlap_flattening_and_completed_work_scope",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce88_interface_composition_theorem_and_matched_local_obstruction"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce87_phase_t_overlap_flattening_and_completed_work_scope",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce88_interface_composition_theorem_and_matched_local_obstruction"
@@ -26353,6 +26970,7 @@
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"
       ]
     },
@@ -26369,10 +26987,14 @@
       "module_sha256": "61776aa85f0b649a6c24f7f252bfffa838e3ee68d8a23c0d6f9b186fba10b06c",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce88_interface_composition_theorem_and_matched_local_obstruction",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce88_interface_composition_theorem_and_matched_local_obstruction",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"
       ]
@@ -26432,9 +27054,11 @@
       "module_sha256": "61776aa85f0b649a6c24f7f252bfffa838e3ee68d8a23c0d6f9b186fba10b06c",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"
       ]
     },
@@ -26451,9 +27075,11 @@
       "module_sha256": "61776aa85f0b649a6c24f7f252bfffa838e3ee68d8a23c0d6f9b186fba10b06c",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce88_interface_composition_theorem_and_matched_local_obstruction"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce88_interface_composition_theorem_and_matched_local_obstruction"
       ]
     },
@@ -26652,9 +27278,11 @@
       "module_sha256": "61776aa85f0b649a6c24f7f252bfffa838e3ee68d8a23c0d6f9b186fba10b06c",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"
       ]
     },
@@ -26709,9 +27337,11 @@
       "module_sha256": "61776aa85f0b649a6c24f7f252bfffa838e3ee68d8a23c0d6f9b186fba10b06c",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"
       ]
     },
@@ -26906,8 +27536,12 @@
         "GRF.OpenNetworksAndConstraintClosure.netDirectGlued",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem"
+      ]
     },
     {
       "name": "GRF.MultiscaleOrganizationalFitting.x_ms_ce90_four_level_constraint_transformation_hierarchy",
@@ -30346,11 +30980,14 @@
         "GRF.OpenNetworksAndConstraintClosure.directSteadyState"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
@@ -30385,11 +31022,13 @@
         "GRF.OpenNetworksAndConstraintClosure.RxTransition.src"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
@@ -30456,6 +31095,7 @@
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.HasInternalCatalystCycle",
@@ -30551,6 +31191,7 @@
         "GRF.OpenNetworksAndConstraintClosure.mmCycle3"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleOrganizationalFitting.mmToFuncStep",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.IsClosedSubset",
@@ -30584,11 +31225,13 @@
         "GRF.OpenNetworksAndConstraintClosure.MMConstraintSys"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleOrganizationalFitting.mmToFuncStep",
         "GRF.OpenNetworksAndConstraintClosure.IsClosedSubset",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_montevil_mossio_multiscale_forcing"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleOrganizationalFitting.mmToFuncStep",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.IsClosedSubset",
@@ -30765,6 +31408,7 @@
         "GRF.OpenNetworksAndConstraintClosure.netDirectGlued"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.HasInternalCatalystCycle",
@@ -30801,6 +31445,7 @@
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.HasInternalCatalystCycle",
@@ -30880,6 +31525,7 @@
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.HasInternalCatalystCycle",
@@ -30910,6 +31556,7 @@
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.HasInternalCatalystCycle",
@@ -30943,6 +31590,7 @@
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.HasInternalCatalystCycle",
@@ -30983,6 +31631,7 @@
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.HasInternalCatalystCycle",
@@ -31056,6 +31705,7 @@
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.HasInternalCatalystCycle",
@@ -31075,11 +31725,14 @@
       "module_sha256": "4a3e58bad682d6c09a67b9b052b28561b78250fa59677af0b1a4dbb41186c41a",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
@@ -31098,10 +31751,13 @@
       "module_sha256": "4a3e58bad682d6c09a67b9b052b28561b78250fa59677af0b1a4dbb41186c41a",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.OpenNetworksAndConstraintClosure.DirectBlackBox",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.DirectBlackBox",
@@ -31126,6 +31782,7 @@
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
@@ -31148,11 +31805,13 @@
         "GRF.OpenNetworksAndConstraintClosure.MMConstraintSys"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleOrganizationalFitting.mmToFuncStep",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_montevil_mossio_multiscale_forcing"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleOrganizationalFitting.mmToFuncStep",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_montevil_mossio_multiscale_forcing"
@@ -31177,11 +31836,13 @@
         "GRF.OpenNetworksAndConstraintClosure.RxTransition"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
@@ -31206,11 +31867,13 @@
         "GRF.OpenNetworksAndConstraintClosure.RxTransition"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss"
@@ -31267,6 +31930,7 @@
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions"
       ]
@@ -31909,6 +32573,7 @@
       "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.PivotRoleSec",
         "GRF.MultiscaleDownstreamYZ.resPivotSec",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
@@ -31927,6 +32592,7 @@
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.PivotRoleSec",
         "GRF.MultiscaleDownstreamYZ.phrase1RoleSec",
         "GRF.MultiscaleDownstreamYZ.phrase2RoleSec",
@@ -31971,6 +32637,7 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.SecAntiCorr",
         "GRF.PairwiseBorromeanAndSheafPresheaf.resSec",
@@ -31980,6 +32647,7 @@
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.SecAntiCorr",
         "GRF.PairwiseBorromeanAndSheafPresheaf.resSec",
@@ -32033,11 +32701,13 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.EventSec"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
@@ -32060,6 +32730,7 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.resPivotSec",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.resSec",
@@ -32074,6 +32745,7 @@
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.resPivotSec",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.resSec",
@@ -32195,6 +32867,7 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.phrase1RoleSec",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.sec01",
@@ -32204,6 +32877,7 @@
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.phrase1RoleSec",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.sec01",
@@ -32232,12 +32906,14 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.sub02All",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.sub02All",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
@@ -32263,6 +32939,7 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.phrase2RoleSec",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.sec12",
@@ -32272,6 +32949,7 @@
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.phrase2RoleSec",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.sec12",
@@ -32298,6 +32976,7 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.sub01All",
         "GRF.PairwiseBorromeanAndSheafPresheaf.sub02All",
@@ -32306,6 +32985,7 @@
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.sub01All",
         "GRF.PairwiseBorromeanAndSheafPresheaf.sub02All",
@@ -32331,6 +33011,7 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.subOne1Of01",
         "GRF.PairwiseBorromeanAndSheafPresheaf.subOne1Of12",
@@ -32338,6 +33019,7 @@
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.subOne1Of01",
         "GRF.PairwiseBorromeanAndSheafPresheaf.subOne1Of12",
@@ -32387,11 +33069,13 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
@@ -32419,11 +33103,13 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.ctx01"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
@@ -32451,11 +33137,13 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.ctx12"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
@@ -32485,11 +33173,13 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.ctxAll"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
@@ -32519,11 +33209,13 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.ctxAll"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
@@ -32553,11 +33245,13 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.ctxAll"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
@@ -32582,11 +33276,13 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
@@ -32611,11 +33307,13 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
@@ -32646,11 +33344,13 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.ctxOne1"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
@@ -32681,11 +33381,13 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.ctxOne1"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
@@ -32747,10 +33449,12 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.subOne1Of12"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
         "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ]
@@ -32808,6 +33512,7 @@
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -33523,6 +34228,7 @@
       "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.unifiedCounterfactualStep",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.GenMode.ctorElim",
@@ -33543,6 +34249,7 @@
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.unifiedCounterfactualStep",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.GenMode.ctorElim",
@@ -33862,6 +34569,7 @@
         "GRF.PhaseZHardening.GenMode"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.unifiedCounterfactualStep",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.UnifiedState.hasForm",
@@ -33878,6 +34586,7 @@
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.unifiedCounterfactualStep",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.UnifiedState.hasForm",
@@ -33912,6 +34621,7 @@
         "GRF.PhaseZHardening.UnifiedState"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.unifiedCounterfactualStep",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.instReprUnifiedState.repr",
@@ -33919,6 +34629,7 @@
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.unifiedCounterfactualStep",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.instReprUnifiedState",
@@ -33996,6 +34707,7 @@
         "GRF.PhaseZHardening.UnifiedState"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.unifiedCounterfactualStep",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.instReprUnifiedState.repr",
@@ -34004,6 +34716,7 @@
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.unifiedCounterfactualStep",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.instReprUnifiedState",
@@ -34031,6 +34744,7 @@
         "GRF.PhaseZHardening.UnifiedState"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.instReprUnifiedState.repr",
         "GRF.PhaseZHardening.stripForm",
@@ -34038,6 +34752,7 @@
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.unifiedCounterfactualStep",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.instReprUnifiedState",
@@ -34214,10 +34929,12 @@
         "GRF.ToposOfTriadsAndTimbreDuality.triadC"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -34239,6 +34956,7 @@
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.hex6FullStep",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -34619,10 +35337,12 @@
         "GRF.PhaseZHardening.UnifiedState.phaseBit"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -34671,11 +35391,13 @@
         "GRF.PhaseZHardening.UnifiedState.phaseBit"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.unifiedCounterfactualStep",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.unifiedCounterfactualStep",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
@@ -35006,9 +35728,11 @@
         "GRF.ToposOfTriadsAndTimbreDuality.triadC"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual"
       ]
     },
@@ -35039,6 +35763,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
@@ -35080,6 +35805,7 @@
         "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.ZOmega.a",
@@ -35128,6 +35854,7 @@
         "GRF.PhaseZSourceFoundations.zMul"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.instReprZOmega",
@@ -35166,6 +35893,7 @@
         "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.instReprZOmega",
@@ -35257,6 +35985,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.hex6FullStep",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
@@ -35290,12 +36019,14 @@
         "GRF.ToposOfTriadsAndTimbreDuality.triadC"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.hex6FullStep",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.hex6FullStep",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
@@ -35326,11 +36057,13 @@
         "GRF.SimplicialHodgeAndContextualityResource.curlFlow"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics"
@@ -35392,6 +36125,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.IsToposLT",
@@ -35418,6 +36152,7 @@
         "GRF.PhaseZSourceFoundations.idealMeet"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.IsToposLT",
@@ -35451,6 +36186,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.IsToposLT",
@@ -35577,6 +36313,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
@@ -35610,6 +36347,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
@@ -35632,6 +36370,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.isToposLTBool",
@@ -35655,6 +36394,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
@@ -35677,6 +36417,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
@@ -35699,6 +36440,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
@@ -35717,12 +36459,14 @@
       "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.hex6FullStep",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.hex6FullStep",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
@@ -35746,6 +36490,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
@@ -35768,6 +36513,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
@@ -35801,6 +36547,7 @@
         "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.edgeFlowStep",
@@ -35833,6 +36580,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.hex6FullStep",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
@@ -35860,6 +36608,7 @@
         "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.IsToposLT",
@@ -35905,6 +36654,7 @@
         "GRF.PhaseZSourceFoundations.qutritExpect"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.qutritExpect",
@@ -35951,6 +36701,7 @@
         "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.wigner18",
@@ -35982,6 +36733,7 @@
         "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
@@ -36008,11 +36760,13 @@
         "GRF.PhaseZSourceFoundations.zZero"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
@@ -36039,6 +36793,7 @@
         "GRF.PhaseZSourceFoundations.weylEntry"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.phasePointEntry",
@@ -36073,6 +36828,7 @@
         "GRF.PhaseZSourceFoundations.phasePointEntry"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.phasePointEntry",
@@ -36113,11 +36869,13 @@
         "GRF.PhaseZSourceFoundations.zZero"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
@@ -36148,6 +36906,7 @@
         "GRF.PhaseZSourceFoundations.qutritExpect"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.phasePointEntry",
@@ -36181,6 +36940,7 @@
         "GRF.PhaseZSourceFoundations.qutritExpect"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.phasePointEntry",
@@ -36214,6 +36974,7 @@
         "GRF.PhaseZSourceFoundations.qutritExpect"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.phasePointEntry",
@@ -36246,6 +37007,7 @@
         "GRF.PhaseZSourceFoundations.weylEntry"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.phasePointEntry",
@@ -36298,6 +37060,7 @@
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -36374,6 +37137,7 @@
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
@@ -41138,6 +41902,7 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.edgeFlowStep",
@@ -41167,6 +41932,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.edgeFlowStep",
@@ -41280,6 +42046,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.edgeFlowStep",
@@ -41332,6 +42099,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.edgeFlowStep",
@@ -41384,6 +42152,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.edgeFlowStep",
@@ -41586,6 +42355,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.PhaseZSourceFoundations.edgeFlowStep",
@@ -45728,6 +46498,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
@@ -45825,6 +46596,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12.repr"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
@@ -45866,6 +46638,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12.repr"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
@@ -46192,6 +46965,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
@@ -46234,6 +47008,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
@@ -46300,6 +47075,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
@@ -46331,6 +47107,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
@@ -46359,6 +47136,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
@@ -46578,6 +47356,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
@@ -46733,6 +47512,7 @@
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",

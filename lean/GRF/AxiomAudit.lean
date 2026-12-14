@@ -443,3 +443,10 @@ import GRF
 -- Phase X Multiscale Downstream Y & Z Hardening (CE92)
 #print axioms GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge
 #print axioms GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual
+
+-- Final Corrective Audit — Phases X, Y, Z & Multiscale Fitting (CE93-CE96)
+#print axioms GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse
+#print axioms GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming
+#print axioms GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem
+#print axioms GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map
+#print axioms GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable

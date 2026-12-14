@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 81,
+  "files_checked": 82,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AncientHarmonicMatrices.lean",
@@ -53,6 +53,7 @@
     "GRF/InformationalOrganization.lean",
     "GRF/InvariantOntologySynthesis.lean",
     "GRF/KappraffHarmonicLaw.lean",
+    "GRF/MultiscaleCorrectiveAudit.lean",
     "GRF/MultiscaleDownstreamYZ.lean",
     "GRF/MultiscaleMusicAndComposition.lean",
     "GRF/MultiscaleOrganizationalFitting.lean",
@@ -92,10 +93,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 286,
+  "theorem_count": 291,
   "category_counts": {
-    "pure_constructive_0_axioms": 164,
-    "intuitionistic_quotient_no_choice": 119,
+    "pure_constructive_0_axioms": 165,
+    "intuitionistic_quotient_no_choice": 123,
     "classical_choice": 3
   },
   "theorems": [
@@ -1845,6 +1846,43 @@
     },
     {
       "theorem": "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce95_baez_pollard_unrestricted_blackbox_separation_and_independent_3cycle_map",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
       "axioms": [
         "propext",
         "Quot.sound"

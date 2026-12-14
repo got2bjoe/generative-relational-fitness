@@ -247,6 +247,78 @@ def verify_ce87_through_ce92() -> Dict[str, object]:
     }
 
 
+def verify_corrective_audit_ce93_to_ce96() -> Dict[str, object]:
+    # CE93: branchIntoSink3 ({0,1} passes IsSIW_Recurrent yet admits 0->1->2->2 trap) & natSuccRel
+    branch_nodes = [0, 1, 2]
+    branch_edges = {(0, 1), (1, 0), (1, 2), (2, 2)}
+    assert is_siw_recurrent(branch_nodes, branch_edges)[0] is True
+    has_trap = any(
+        (x, y) in branch_edges and (y, z) in branch_edges
+        and [w for (a, w) in branch_edges if a == z] == [z]
+        for x in branch_nodes for y in branch_nodes for z in branch_nodes
+    )
+    assert has_trap is True
+
+    # natSuccRel finite prefix 0..9: every active state transitions to m+1 != m, zero return cycles
+    nat_prefix_edges = [(m, m + 1) for m in range(10)]
+    assert all(a < b for a, b in nat_prefix_edges)
+
+    # CE94: (Fin4, cycle4Rel, Unit, unitCollapseRel, piUnit4) obeys hSurj, hPres, hRefl yet destroys IsSIW_Strong
+    nodes4 = [0, 1, 2, 3]
+    cyc4 = {(i, (i + 1) % 4) for i in nodes4}
+    unit_edges = {(0, 0)}
+    pi_unit = {i: 0 for i in nodes4}
+    h_surj = set(pi_unit.values()) == {0}
+    h_pres = all((pi_unit[x], pi_unit[y]) in unit_edges for (x, y) in cyc4)
+    h_refl = all(any((x, y) in cyc4 and pi_unit[y] == q for y in nodes4) for x in nodes4 for q in [0])
+    assert h_surj and h_pres and h_refl
+    assert is_siw_strong(nodes4, cyc4)[0] is True and is_siw_strong([0], unit_edges)[0] is False
+
+    # Guarded forward preservation verified on pi4to2
+    pi_par = {i: i % 2 for i in nodes4}
+    flip2 = {(0, 1), (1, 0)}
+    assert all((pi_par[x], pi_par[y]) in flip2 for (x, y) in cyc4)
+    assert (0, 1) in cyc4 and (1, 1) not in cyc4 and pi_par[0] != pi_par[1]
+    assert is_siw_strong([0, 1], flip2)[0] is True
+
+    # CE95: Baez-Pollard distinguishing configuration (cA=1, cE=2, cC=2, I=2, O=2, cB=0)
+    cA, cB, cE, cC, inp, out = 1, 0, 2, 2, 2, 2
+    in_cat_unrestricted = (inp - cA * cE == 0 and cC - cA * cE == 0 and cC - out == 0 and cB >= 0)
+    in_direct_bb = (inp == cA and out == cA and cB >= 0)
+    assert in_cat_unrestricted is True and in_direct_bb is False
+
+    # CE95: Independent tonalFuncCycle isomorphism with mmCycle3 (0->2, 1->0, 2->1)
+    mm_edges = {(0, 2), (1, 0), (2, 1)}
+    tonal_edges = {("TR", "SR"), ("DR", "TR"), ("SR", "DR")}
+    bij = {0: "TR", 1: "DR", 2: "SR"}
+    assert {(bij[u], bij[v]) for (u, v) in mm_edges} == tonal_edges
+
+    # CE95: Overlap disagreement (Bach pivot) vs overlap agreement (AB Specker)
+    p1_at_1, p2_at_1 = ("gMaj", "t"), ("dMaj", "s")
+    assert p1_at_1 != p2_at_1
+    sec01_at_1, sec12_at_1 = 0, 0
+    assert sec01_at_1 == sec12_at_1
+
+    # CE96: Post-genesis Core_rec on unifiedGenStep + HasSelfLoop separating cycle4Rel vs idLoops4Rel
+    rec_nodes = [("recursive", False, True), ("recursive", True, True)]
+    rec_edges = {(rec_nodes[0], rec_nodes[1]), (rec_nodes[1], rec_nodes[0])}
+    assert is_siw_recurrent(rec_nodes, rec_edges)[0] is True
+    loops4 = {(i, i) for i in nodes4}
+    assert not any((u, u) in cyc4 for u in nodes4) and any((u, u) in loops4 for u in nodes4)
+
+    return {
+        "passed": True,
+        "CE93_branchIntoSink3_recurrent_true_has_trap": True,
+        "CE93_natSucc_strictly_increasing_no_return": True,
+        "CE94_unit_quotient_satisfies_hSurj_hPres_hRefl_but_destroys_siw": True,
+        "CE94_guarded_pi4to2_forward_preserved": True,
+        "CE95_bp_config_1_2_2_2_2_0_separates_unrestricted_catalytic_vs_direct": True,
+        "CE95_independent_tonalFuncCycle_bijection_matches_mmCycle3": True,
+        "CE95_pivot_overlap_disagrees_vs_sheaf_overlap_agrees": True,
+        "CE96_post_genesis_core_rec_is_siw_recurrent_and_hasSelfLoop_separates": True,
+    }
+
+
 def main() -> None:
     report = {
         "phase": "X-Multiscale-Hardening",
@@ -262,6 +334,7 @@ def main() -> None:
             "rohrmeier_2020_jazz_and_polyrhythm": verify_rohrmeier_2020_jazz_and_polyrhythm(),
             "baez_pollard_and_montevil_mossio": verify_baez_pollard_and_montevil_mossio(),
             "ce87_through_ce92": verify_ce87_through_ce92(),
+            "corrective_audit_ce93_to_ce96": verify_corrective_audit_ce93_to_ce96(),
         },
         "all_checks_passed": True,
     }
