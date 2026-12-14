@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 74,
+  "files_checked": 75,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AncientHarmonicMatrices.lean",
@@ -52,6 +52,7 @@
     "GRF/HigherOrderAndSheafContextuality.lean",
     "GRF/InformationalOrganization.lean",
     "GRF/InvariantOntologySynthesis.lean",
+    "GRF/KappraffHarmonicLaw.lean",
     "GRF/MusicTransformationalTheory.lean",
     "GRF/MusicalCompoundingAndIsomorphism.lean",
     "GRF/MusicalInformationAndNoise.lean",
@@ -85,10 +86,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 261,
+  "theorem_count": 266,
   "category_counts": {
-    "pure_constructive_0_axioms": 159,
-    "intuitionistic_quotient_no_choice": 99,
+    "pure_constructive_0_axioms": 162,
+    "intuitionistic_quotient_no_choice": 101,
     "classical_choice": 3
   },
   "theorems": [
@@ -1661,6 +1662,37 @@
         "propext"
       ],
       "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_csw_pentagon_fractional_upper_bound",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.KappraffHarmonicLaw.x9_kappraff_nicomachus_triple_mean_table",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.KappraffHarmonicLaw.x9_kappraff_tritone_bracket_49_50_and_pythagorean_enclosure",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
     }
   ]
 }

@@ -385,4 +385,19 @@ theorem yplus_csw_pentagon_exclusivity_gap :
     · exact ⟨0, 1, h0, h1, Or.inl rfl⟩
     · exact ⟨0, 1, h0, h1, Or.inl rfl⟩
 
+/-- CSW (`Y-F12`) Pentagon `C_5` Exact Fractional Upper Bound (`α*(C_5) ≤ 5/2`):
+    For EVERY non-negative vertex weighting `w : Fin 5 → Nat` satisfying all five edge packing
+    inequalities `w i + w (i+1) ≤ D`, summing around the 5-cycle gives `2 * ∑ w_i ≤ 5 * D`.
+    Combined with the `1/2` packing witness above, this locks down exact `α*(C_5) = 5/2`. -/
+theorem yplus_csw_pentagon_fractional_upper_bound
+    (w : Fin 5 → Nat) (D : Nat)
+    (h01 : w ⟨0, by decide⟩ + w ⟨1, by decide⟩ ≤ D)
+    (h12 : w ⟨1, by decide⟩ + w ⟨2, by decide⟩ ≤ D)
+    (h23 : w ⟨2, by decide⟩ + w ⟨3, by decide⟩ ≤ D)
+    (h34 : w ⟨3, by decide⟩ + w ⟨4, by decide⟩ ≤ D)
+    (h40 : w ⟨4, by decide⟩ + w ⟨0, by decide⟩ ≤ D) :
+    2 * (w ⟨0, by decide⟩ + w ⟨1, by decide⟩ + w ⟨2, by decide⟩ +
+         w ⟨3, by decide⟩ + w ⟨4, by decide⟩) ≤ 5 * D := by
+  omega
+
 end GRF.PairwiseBorromeanAndSheafPresheaf

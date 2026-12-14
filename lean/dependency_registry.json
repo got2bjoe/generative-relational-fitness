@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 1378,
-  "total_kernel_theorems": 453,
+  "total_kernel_declarations": 1387,
+  "total_kernel_theorems": 458,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -653,11 +653,11 @@
     },
     {
       "id": "CE73",
-      "phase_ref": "X3 / X++2 (Sethares timbre x interval role reversal vs intrinsic interval consonance)",
-      "original_statement": "Consonance and harmonic stability are intrinsic properties of an isolated frequency ratio or tuning interval (e.g., fifth 3:2 always more consonant than tritone) independent of the spectral timbre carrying it.",
+      "phase_ref": "X3 / X++2 (Sethares timbre x interval role reversal vs intrinsic interval/timbre consonance)",
+      "original_statement": "Consonance and harmonic stability are intrinsic properties of an isolated frequency ratio or isolated timbre alone, independent of spectrum-interval co-constitution.",
       "counterexample_theorem": "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
       "corrected_theorem": "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal",
-      "missing_assumption": "Co-constituted partial alignment between spectral partials (TimbreKind) and interval structure (IntervalKind); identical intervals reverse stability across harmonic vs tritonic spectra.",
+      "missing_assumption": "Co-constituted partial alignment between spectral partials (TimbreKind) and interval structure (IntervalKind): neither interval-only nor timbre-only classifiers match setharesStable.",
       "philosophical_consequence": "Demonstrates mathematically via Sethares sensory dissonance that relational fitness resides in spectrum-scale fitting rather than isolated object essences."
     },
     {
@@ -681,11 +681,11 @@
     {
       "id": "CE76",
       "phase_ref": "Y3 (Suvakov-Dmitrasinovic free-group braid topology vs metrical dynamical period)",
-      "original_statement": "Identifying a collision-free three-body orbit's free-group topological word uniquely determines its physical period and dynamical trajectory scale.",
+      "original_statement": "Identifying a collisionless three-body orbit's free-group topological word uniquely determines its physical period and dynamical trajectory scale.",
       "counterexample_theorem": "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
       "corrected_theorem": "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes",
-      "missing_assumption": "Separating collisionless topological conjugacy class (shared by Butterfly I and II: (ab)^2(AB)^2) from quantitative initial velocities and period (T = 6.2356 vs 7.0039).",
-      "philosophical_consequence": "Distinguishes invariant topological organization of collision avoidance from continuous metrical/temporal realization."
+      "missing_assumption": "Separating reduced F_2 word combinatorics (non-backtracking transitions noBacktrackStep, assuming collisionless orbits on the 3-punctured shape sphere per Y-F3) and conjugacy class ((ab)^2(AB)^2 shared by Butterfly I/II) from quantitative periods (T = 6.2356 vs 7.0039).",
+      "philosophical_consequence": "Distinguishes invariant symbolic word organization from continuous metrical/temporal realization and physical collision dynamics."
     },
     {
       "id": "CE77",
@@ -18018,7 +18018,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidHardening",
-      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "module_sha256": "6b13cdba1d3e436a8a01137af5fa7199330eda3a0e734db8f275cd5c7756592a",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision"
@@ -18037,7 +18037,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidHardening",
-      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "module_sha256": "6b13cdba1d3e436a8a01137af5fa7199330eda3a0e734db8f275cd5c7756592a",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision"
@@ -18060,7 +18060,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidHardening",
-      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "module_sha256": "6b13cdba1d3e436a8a01137af5fa7199330eda3a0e734db8f275cd5c7756592a",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad",
         "GRF.HexatonicAndBraidOrbits.stepL",
@@ -18086,7 +18086,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidHardening",
-      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "module_sha256": "6b13cdba1d3e436a8a01137af5fa7199330eda3a0e734db8f275cd5c7756592a",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen",
         "GRF.HexatonicAndBraidOrbits.invGen"
@@ -18128,7 +18128,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidHardening",
-      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "module_sha256": "6b13cdba1d3e436a8a01137af5fa7199330eda3a0e734db8f275cd5c7756592a",
       "transitive_grf_deps": [
         "GRF.FormalHardening.IsSIW_Strong",
         "GRF.HexatonicAndBraidHardening.hexSmoothStep",
@@ -18177,7 +18177,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidHardening",
-      "module_sha256": "b492204c8ab3f2891f0b9d8553bdf4a5255bfe19fe6e170b0dd4f037e19be12f",
+      "module_sha256": "6b13cdba1d3e436a8a01137af5fa7199330eda3a0e734db8f275cd5c7756592a",
       "transitive_grf_deps": [
         "GRF.FormalHardening.IsSIW_Strong",
         "GRF.HexatonicAndBraidHardening.butterflyII_period_1e4",
@@ -18210,7 +18210,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.noBacktrackStep",
@@ -18274,7 +18274,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen",
         "GRF.HexatonicAndBraidOrbits.F2Gen.ctorElimType"
@@ -18294,7 +18294,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen"
       ],
@@ -18317,7 +18317,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen"
       ],
@@ -18349,7 +18349,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen",
         "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat"
@@ -18377,7 +18377,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.hexSmoothStep",
@@ -18395,6 +18395,7 @@
         "GRF.HexatonicAndBraidOrbits.stepP",
         "GRF.HexatonicAndBraidOrbits.tiAct",
         "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ],
       "transitive_reverse_dependents": [
@@ -18413,6 +18414,7 @@
         "GRF.HexatonicAndBraidOrbits.stepP",
         "GRF.HexatonicAndBraidOrbits.tiAct",
         "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ]
     },
@@ -18429,7 +18431,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad",
         "GRF.HexatonicAndBraidOrbits.HexTriad.ctorElimType"
@@ -18449,7 +18451,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad"
       ],
@@ -18472,7 +18474,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad"
       ],
@@ -18498,7 +18500,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad",
         "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat"
@@ -18520,7 +18522,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
@@ -18532,6 +18534,8 @@
         "GRF.HexatonicAndBraidOrbits.instReprPLOp",
         "GRF.HexatonicAndBraidOrbits.instReprPLOp.repr",
         "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.plComp",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ],
       "transitive_reverse_dependents": [
@@ -18544,6 +18548,8 @@
         "GRF.HexatonicAndBraidOrbits.instReprPLOp",
         "GRF.HexatonicAndBraidOrbits.instReprPLOp.repr",
         "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.plComp",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ]
     },
@@ -18560,7 +18566,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.PLOp",
         "GRF.HexatonicAndBraidOrbits.PLOp.ctorElimType"
@@ -18580,7 +18586,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.PLOp"
       ],
@@ -18603,7 +18609,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.PLOp"
       ],
@@ -18629,7 +18635,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.PLOp",
         "GRF.HexatonicAndBraidOrbits.PLOp.ofNat"
@@ -18651,7 +18657,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
@@ -18663,7 +18669,9 @@
         "GRF.HexatonicAndBraidOrbits.instReprTIStab",
         "GRF.HexatonicAndBraidOrbits.instReprTIStab.repr",
         "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiComp",
         "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ],
       "transitive_reverse_dependents": [
@@ -18676,7 +18684,9 @@
         "GRF.HexatonicAndBraidOrbits.instReprTIStab",
         "GRF.HexatonicAndBraidOrbits.instReprTIStab.repr",
         "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiComp",
         "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ]
     },
@@ -18693,7 +18703,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.TIStab",
         "GRF.HexatonicAndBraidOrbits.TIStab.ctorElimType"
@@ -18713,7 +18723,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.TIStab"
       ],
@@ -18736,7 +18746,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.TIStab"
       ],
@@ -18762,7 +18772,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.TIStab",
         "GRF.HexatonicAndBraidOrbits.TIStab.ofNat"
@@ -18784,7 +18794,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidOrbits.minTripleL1"
@@ -18810,7 +18820,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen",
         "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
@@ -18841,7 +18851,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen",
         "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
@@ -18871,7 +18881,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad"
       ],
@@ -18900,7 +18910,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen",
         "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
@@ -18934,7 +18944,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad",
         "GRF.HexatonicAndBraidOrbits.HexTriad.ofNat",
@@ -18957,7 +18967,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.PLOp",
         "GRF.HexatonicAndBraidOrbits.PLOp.ofNat",
@@ -18980,7 +18990,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.TIStab",
         "GRF.HexatonicAndBraidOrbits.TIStab.ofNat",
@@ -19002,7 +19012,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen",
         "GRF.HexatonicAndBraidOrbits.instReprF2Gen.repr"
@@ -19022,7 +19032,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen"
       ],
@@ -19046,7 +19056,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad",
         "GRF.HexatonicAndBraidOrbits.instReprHexTriad.repr"
@@ -19066,7 +19076,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad"
       ],
@@ -19090,7 +19100,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.PLOp",
         "GRF.HexatonicAndBraidOrbits.instReprPLOp.repr"
@@ -19110,7 +19120,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.PLOp"
       ],
@@ -19134,7 +19144,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.TIStab",
         "GRF.HexatonicAndBraidOrbits.instReprTIStab.repr"
@@ -19154,7 +19164,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.TIStab"
       ],
@@ -19177,7 +19187,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen"
       ],
@@ -19210,7 +19220,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen",
         "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
@@ -19242,7 +19252,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen",
         "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
@@ -19273,7 +19283,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.circDist12"
       ],
@@ -19301,7 +19311,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad",
         "GRF.HexatonicAndBraidOrbits.PLOp",
@@ -19310,11 +19320,36 @@
       ],
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.plComp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.PLOp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer"
       ]
     },
     {
@@ -19329,7 +19364,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen"
       ],
@@ -19354,7 +19389,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad"
       ],
@@ -19362,12 +19397,14 @@
         "GRF.HexatonicAndBraidHardening.hexSmoothStep",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.hexSmoothStep",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ]
     },
@@ -19383,7 +19420,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad"
       ],
@@ -19391,12 +19428,14 @@
         "GRF.HexatonicAndBraidHardening.hexSmoothStep",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.hexSmoothStep",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ]
     },
@@ -19412,7 +19451,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen"
       ],
@@ -19437,7 +19476,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen"
       ],
@@ -19463,18 +19502,43 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad",
         "GRF.HexatonicAndBraidOrbits.TIStab"
       ],
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+      ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.tiComp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.TIStab"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer"
       ]
     },
     {
@@ -19489,7 +19553,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.TIStab"
       ],
@@ -19512,7 +19576,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
@@ -19537,7 +19601,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad",
         "GRF.HexatonicAndBraidOrbits.circDist12",
@@ -19565,7 +19629,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen"
       ],
@@ -19590,7 +19654,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen"
       ],
@@ -19613,7 +19677,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen"
       ],
@@ -19636,7 +19700,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen"
       ],
@@ -19646,6 +19710,41 @@
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes"
       ]
+    },
+    {
+      "name": "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.plComp",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiComp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HexatonicAndBraidOrbits",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
+      "transitive_grf_deps": [
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.plComp",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiComp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
     },
     {
       "name": "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
@@ -19669,7 +19768,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.HexTriad",
         "GRF.HexatonicAndBraidOrbits.PLOp",
@@ -19712,7 +19811,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.HexatonicAndBraidOrbits",
-      "module_sha256": "4d3589606f8bd2d7c7151451d73ec71049838dce8faec3e899ed536d55a82bbf",
+      "module_sha256": "652742d75e501d48d9caebb8331ea54d639649c381d189ae6a92577eb64a2c43",
       "transitive_grf_deps": [
         "GRF.HexatonicAndBraidOrbits.F2Gen",
         "GRF.HexatonicAndBraidOrbits.F2Gen.ofNat",
@@ -22633,6 +22732,100 @@
         "GRF.SimplicialHodgeAndContextualityResource.triadC12",
         "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation"
       ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.KappraffHarmonicLaw.kappraffTable2Entries",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.KappraffHarmonicLaw",
+      "module_sha256": "4ff1a8a7440ac924affc2dc59c3e49642c277f296ed4567a59681db2ba87c9b8",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads"
+      ]
+    },
+    {
+      "name": "GRF.KappraffHarmonicLaw.nicoVal",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.KappraffHarmonicLaw",
+      "module_sha256": "4ff1a8a7440ac924affc2dc59c3e49642c277f296ed4567a59681db2ba87c9b8",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.KappraffHarmonicLaw.x9_kappraff_nicomachus_triple_mean_table"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.KappraffHarmonicLaw.x9_kappraff_nicomachus_triple_mean_table"
+      ]
+    },
+    {
+      "name": "GRF.KappraffHarmonicLaw.x9_kappraff_nicomachus_triple_mean_table",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.KappraffHarmonicLaw.nicoVal"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.KappraffHarmonicLaw",
+      "module_sha256": "4ff1a8a7440ac924affc2dc59c3e49642c277f296ed4567a59681db2ba87c9b8",
+      "transitive_grf_deps": [
+        "GRF.KappraffHarmonicLaw.nicoVal"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.KappraffHarmonicLaw.kappraffTable2Entries"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.KappraffHarmonicLaw",
+      "module_sha256": "4ff1a8a7440ac924affc2dc59c3e49642c277f296ed4567a59681db2ba87c9b8",
+      "transitive_grf_deps": [
+        "GRF.KappraffHarmonicLaw.kappraffTable2Entries"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.KappraffHarmonicLaw.x9_kappraff_tritone_bracket_49_50_and_pythagorean_enclosure",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.KappraffHarmonicLaw",
+      "module_sha256": "4ff1a8a7440ac924affc2dc59c3e49642c277f296ed4567a59681db2ba87c9b8",
+      "transitive_grf_deps": [],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
     },
@@ -26494,7 +26687,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.EventSec",
@@ -26546,7 +26739,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
@@ -26579,7 +26772,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.c5Edge"
       ],
@@ -26605,7 +26798,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.EventSec"
@@ -26631,7 +26824,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
@@ -26670,7 +26863,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.IsC5Indep",
@@ -26693,7 +26886,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_csw_pentagon_exclusivity_gap",
@@ -26714,7 +26907,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_csw_pentagon_exclusivity_gap",
@@ -26737,7 +26930,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_csw_pentagon_exclusivity_gap",
@@ -26762,7 +26955,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
@@ -26795,7 +26988,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
@@ -26824,7 +27017,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
@@ -26855,7 +27048,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
@@ -26886,7 +27079,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3"
       ],
@@ -26913,7 +27106,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_pairwise_only_borromean_bounded_ground_state",
@@ -26938,7 +27131,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.EventSec",
@@ -26968,7 +27161,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.EventSec",
@@ -26998,7 +27191,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.EventSec",
@@ -27029,7 +27222,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx",
@@ -27061,7 +27254,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx",
@@ -27093,7 +27286,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx",
@@ -27122,7 +27315,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx"
@@ -27149,7 +27342,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx"
@@ -27180,7 +27373,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx",
@@ -27213,7 +27406,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.SubCtx",
@@ -27262,7 +27455,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.Ctx3",
         "GRF.PairwiseBorromeanAndSheafPresheaf.EventSec",
@@ -27310,7 +27503,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.IsC5Indep",
         "GRF.PairwiseBorromeanAndSheafPresheaf.c5Edge",
@@ -27324,6 +27517,24 @@
       "transitive_reverse_dependents": [
         "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge"
       ]
+    },
+    {
+      "name": "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_csw_pentagon_fractional_upper_bound",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
     },
     {
       "name": "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_pairwise_only_borromean_bounded_ground_state",
@@ -27340,7 +27551,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
-      "module_sha256": "9f817992dc983a1e721d0c6868f014b19bd7bdb370dbc864bdc9b4239876acd4",
+      "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [
         "GRF.PairwiseBorromeanAndSheafPresheaf.pairwiseBorroQ"
       ],
@@ -27519,7 +27730,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PhaseXSourceHardening",
-      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "module_sha256": "c5ec302a7ba29d5fcfddf890a16af8746d386afa0ea1cb553e156b8569022c3e",
       "transitive_grf_deps": [
         "GRF.GRFWorldCore.GRFSpace",
         "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
@@ -27550,7 +27761,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PhaseXSourceHardening",
-      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "module_sha256": "c5ec302a7ba29d5fcfddf890a16af8746d386afa0ea1cb553e156b8569022c3e",
       "transitive_grf_deps": [
         "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
         "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
@@ -27581,7 +27792,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PhaseXSourceHardening",
-      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "module_sha256": "c5ec302a7ba29d5fcfddf890a16af8746d386afa0ea1cb553e156b8569022c3e",
       "transitive_grf_deps": [
         "GRF.GRFWorldCore.GRFSpace",
         "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
@@ -27609,7 +27820,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PhaseXSourceHardening",
-      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "module_sha256": "c5ec302a7ba29d5fcfddf890a16af8746d386afa0ea1cb553e156b8569022c3e",
       "transitive_grf_deps": [
         "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
         "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
@@ -27644,7 +27855,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.PhaseXSourceHardening",
-      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "module_sha256": "c5ec302a7ba29d5fcfddf890a16af8746d386afa0ea1cb553e156b8569022c3e",
       "transitive_grf_deps": [
         "GRF.FormalHardening.IsSIW_Strong",
         "GRF.GRFWorldCore.Differentiates",
@@ -27694,7 +27905,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.PhaseXSourceHardening",
-      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "module_sha256": "c5ec302a7ba29d5fcfddf890a16af8746d386afa0ea1cb553e156b8569022c3e",
       "transitive_grf_deps": [
         "GRF.FormalHardening.IsSIW_Strong",
         "GRF.GRFWorldCore.Differentiates",

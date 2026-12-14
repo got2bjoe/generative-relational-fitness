@@ -175,6 +175,85 @@ theorem x_berry_fiore_hexatonic_smoothness_and_duality :
     · exact ⟨.t4, rfl⟩
     · exact ⟨.i5, rfl⟩
 
+/-- Explicit closed composition in the 6-element `PL`-group (`D_3 ≅ S_3`). -/
+def plComp : PLOp → PLOp → PLOp
+  | .id,  h   => h
+  | h,    .id => h
+  | .p,   .p  => .id  | .p,   .l   => .pl | .p,   .pl => .l   | .p,   .lp => .plp | .p,   .plp => .lp
+  | .l,   .p  => .lp  | .l,   .l   => .id | .l,   .pl => .plp | .l,   .lp => .p   | .l,   .plp => .pl
+  | .pl,  .p  => .plp | .pl,  .l   => .p  | .pl,  .pl => .lp  | .pl,  .lp => .id  | .pl,  .plp => .l
+  | .lp,  .p  => .l   | .lp,  .l   => .plp| .lp,  .pl => .id  | .lp,  .lp => .pl  | .lp,  .plp => .p
+  | .plp, .p  => .pl  | .plp, .l   => .lp | .plp, .pl => .p   | .plp, .lp => .l   | .plp, .plp => .id
+
+/-- Explicit closed composition in the 6-element `T/I`-stabilizer `{T_0, T_4, T_8, I_1, I_5, I_9}` (`S_3`). -/
+def tiComp : TIStab → TIStab → TIStab
+  | .t0, g   => g
+  | g,   .t0 => g
+  | .t4, .t4 => .t8 | .t4, .t8 => .t0 | .t4, .i1 => .i5 | .t4, .i5 => .i9 | .t4, .i9 => .i1
+  | .t8, .t4 => .t0 | .t8, .t8 => .t4 | .t8, .i1 => .i9 | .t8, .i5 => .i1 | .t8, .i9 => .i5
+  | .i1, .t4 => .i9 | .i1, .t8 => .i5 | .i1, .i1 => .t0 | .i1, .i5 => .t8 | .i1, .i9 => .t4
+  | .i5, .t4 => .i1 | .i5, .t8 => .i9 | .i5, .i1 => .t4 | .i5, .i5 => .t0 | .i5, .i9 => .t8
+  | .i9, .t4 => .i5 | .i9, .t8 => .i1 | .i9, .i1 => .t8 | .i9, .i5 => .t4 | .i9, .i9 => .t0
+
+private theorem tiAct_unique_of_comm (f : HexTriad → HexTriad)
+    (hf : ∀ c, f (stepP c) = stepP (f c) ∧ f (stepL c) = stepL (f c)) :
+    ∃ g : TIStab, (∀ c, f c = tiAct g c) ∧ ∀ g' : TIStab, (∀ c, f c = tiAct g' c) → g' = g := by
+  have hP : ∀ c, f (stepP c) = stepP (f c) := fun c => (hf c).1
+  have hL : ∀ c, f (stepL c) = stepL (f c) := fun c => (hf c).2
+  have hBase : ∀ g : TIStab, f .ebMaj = tiAct g .ebMaj → ∀ c, f c = tiAct g c := by
+    intro g hg c
+    have hebMin : f .ebMin = tiAct g .ebMin := by
+      calc f .ebMin = f (stepP .ebMaj) := rfl
+        _ = stepP (f .ebMaj) := hP .ebMaj
+        _ = stepP (tiAct g .ebMaj) := by rw [hg]
+        _ = tiAct g .ebMin := by cases g <;> rfl
+    have hgMin : f .gMin = tiAct g .gMin := by
+      calc f .gMin = f (stepL .ebMaj) := rfl
+        _ = stepL (f .ebMaj) := hL .ebMaj
+        _ = stepL (tiAct g .ebMaj) := by rw [hg]
+        _ = tiAct g .gMin := by cases g <;> rfl
+    have hbMaj : f .bMaj = tiAct g .bMaj := by
+      calc f .bMaj = f (stepL .ebMin) := rfl
+        _ = stepL (f .ebMin) := hL .ebMin
+        _ = stepL (tiAct g .ebMin) := by rw [hebMin]
+        _ = tiAct g .bMaj := by cases g <;> rfl
+    have hgMaj : f .gMaj = tiAct g .gMaj := by
+      calc f .gMaj = f (stepP .gMin) := rfl
+        _ = stepP (f .gMin) := hP .gMin
+        _ = stepP (tiAct g .gMin) := by rw [hgMin]
+        _ = tiAct g .gMaj := by cases g <;> rfl
+    have hbMin : f .bMin = tiAct g .bMin := by
+      calc f .bMin = f (stepP .bMaj) := rfl
+        _ = stepP (f .bMaj) := hP .bMaj
+        _ = stepP (tiAct g .bMaj) := by rw [hbMaj]
+        _ = tiAct g .bMin := by cases g <;> rfl
+    cases c <;> first | exact hg | exact hebMin | exact hbMaj | exact hbMin | exact hgMaj | exact hgMin
+  have hUniq : ∀ g g' : TIStab, tiAct g .ebMaj = tiAct g' .ebMaj → g' = g := by
+    intro g g' heq
+    cases g <;> cases g' <;> first | rfl | exact absurd heq (by decide)
+  cases h0 : f .ebMaj
+  · exact ⟨.t0, hBase .t0 h0, fun g' hg' => hUniq .t0 g' (h0.symm.trans (hg' .ebMaj))⟩
+  · exact ⟨.i1, hBase .i1 h0, fun g' hg' => hUniq .i1 g' (h0.symm.trans (hg' .ebMaj))⟩
+  · exact ⟨.t8, hBase .t8 h0, fun g' hg' => hUniq .t8 g' (h0.symm.trans (hg' .ebMaj))⟩
+  · exact ⟨.i9, hBase .i9 h0, fun g' hg' => hUniq .i9 g' (h0.symm.trans (hg' .ebMaj))⟩
+  · exact ⟨.t4, hBase .t4 h0, fun g' hg' => hUniq .t4 g' (h0.symm.trans (hg' .ebMaj))⟩
+  · exact ⟨.i5, hBase .i5 h0, fun g' hg' => hUniq .i5 g' (h0.symm.trans (hg' .ebMaj))⟩
+
+/-- Berry–Fiore (`X-F13` Thm 3.9) Group Closure & Exact Centralizer Equality (`0` axioms `[]`):
+    1. `PLOp` and `TIStab` are closed 6-element groups under `plComp` and `tiComp` acting faithfully on `HexTriad`;
+    2. Any endomorphism `f : HexTriad → HexTriad` commuting with both `stepP` and `stepL`
+       equals `tiAct g` for a UNIQUE `g : TIStab` (`C_{End(Hex)}(PL) = TIStab`), and symmetrically
+       any `tiAct g` commutes with all of `PLOp`. -/
+theorem x_berry_fiore_group_closure_and_exact_centralizer :
+    (∀ h1 h2 c, plAct (plComp h1 h2) c = plAct h1 (plAct h2 c)) ∧
+    (∀ g1 g2 c, tiAct (tiComp g1 g2) c = tiAct g1 (tiAct g2 c)) ∧
+    (∀ (f : HexTriad → HexTriad),
+      (∀ c, f (stepP c) = stepP (f c) ∧ f (stepL c) = stepL (f c)) →
+      ∃ g : TIStab, (∀ c, f c = tiAct g c) ∧ ∀ g' : TIStab, (∀ c, f c = tiAct g' c) → g' = g) := by
+  refine ⟨?_, ?_, tiAct_unique_of_comm⟩
+  · intro h1 h2 c; cases h1 <;> cases h2 <;> cases c <;> rfl
+  · intro g1 g2 c; cases g1 <;> cases g2 <;> cases c <;> rfl
+
 /-! ### 2. Šuvakov–Dmitrašinović (2013) Braid Words on the 3-Punctured Shape Sphere (`Y-F3`) -/
 
 /-- Free group `F_2` alphabet `{a, b, A = a⁻¹, B = b⁻¹}` for the 3-punctured shape sphere (`Y-F3` p. 2). -/

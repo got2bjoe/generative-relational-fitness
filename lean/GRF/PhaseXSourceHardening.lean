@@ -49,24 +49,35 @@ def timbreGRF : GRFSpace (TimbreKind × IntervalKind) Bool where
     ((b = true ∧ partialRoughness s2.1 s2.2 ≤ 2) ∨
      (b = false ∧ partialRoughness s2.1 s2.2 > 2))
 
-/-- Counterexample CE73 (`X-F4` Role Reversal Refutes Interval-Only Consonance):
+/-- Counterexample CE73 (`X-F4` Role Reversal Refutes Interval-Only AND Timbre-Only Intrinsic Consonance):
     1. No interval-only predicate `clf : IntervalKind → Bool` matches `(clf iv = true ↔ setharesStable tim iv)`
        simultaneously under `harmonic` and `tritonic` spectra;
-    2. In `timbreGRF`, participating mode `true` vs `false` induces `Differentiates timbreGRF s true false`
+    2. No timbre-only predicate `clfT : TimbreKind → Bool` matches `(clfT tim = true ↔ setharesStable tim iv)`
+       simultaneously across `.fifth` and `.tritone`;
+    3. In `timbreGRF`, participating mode `true` vs `false` induces `Differentiates timbreGRF s true false`
        for every context `s`, while `timbreResolveStep` satisfies `IsSIW_Strong` (co-constituted fitness). -/
 theorem xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone :
     (¬ ∃ clf : IntervalKind → Bool,
       ∀ (tim : TimbreKind) (iv : IntervalKind),
         (clf iv = true ↔ setharesStable tim iv)) ∧
+    (¬ ∃ clfT : TimbreKind → Bool,
+      ∀ (tim : TimbreKind) (iv : IntervalKind),
+        (clfT tim = true ↔ setharesStable tim iv)) ∧
     (∀ s : TimbreKind × IntervalKind, Differentiates timbreGRF s true false) ∧
     IsSIW_Strong timbreResolveStep := by
-  refine ⟨?_, ?_, ?_⟩
+  refine ⟨?_, ?_, ?_, ?_⟩
   · rintro ⟨clf, hclf⟩
     have hHarmFifth : clf .fifth = true :=
       (hclf .harmonic .fifth).mpr xpp_sethares_timbre_scale_role_reversal.1.2.1
     have hTritFifth : ¬ (clf .fifth = true) :=
       fun h => xpp_sethares_timbre_scale_role_reversal.2.2.2 ((hclf .tritonic .fifth).mp h)
     exact hTritFifth hHarmFifth
+  · rintro ⟨clfT, hclfT⟩
+    have hHarmFifth : clfT .harmonic = true :=
+      (hclfT .harmonic .fifth).mpr xpp_sethares_timbre_scale_role_reversal.1.2.1
+    have hHarmTrit : ¬ (clfT .harmonic = true) :=
+      fun h => xpp_sethares_timbre_scale_role_reversal.1.2.2 ((hclfT .harmonic .tritone).mp h)
+    exact hHarmTrit hHarmFifth
   · intro s
     rcases s with ⟨tim, _iv⟩
     cases tim with

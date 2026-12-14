@@ -11,11 +11,15 @@
        (`xpp_sethares_timbre_scale_role_reversal`): voice-leading smoothness organizes musical fitness
        independently of acoustic fifth/tritone consonance, refuting acoustic-only reductions.
   2. Counterexample `CE76` (`y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision`):
-     - Models collisionless reduced braid generation via `noBacktrackStep g1 g2 := g2 ≠ invGen g1` on `F2Gen`,
+     - Models **combinatorial non-backtracking** in reduced `F_2` free-group words via
+       `noBacktrackStep g1 g2 := g2 ≠ invGen g1` (`aA, Aa, bB, Bb` adjacent inverse cancellations forbidden),
        proving it satisfies hardened `IsSIW_Strong noBacktrackStep`, while pairing directly with the
-       explicit dynamical multiplicity witness from `Y-F3` Table I: `I.A.1` Butterfly I (`T = 6.2356`,
+       explicit topological-word multiplicity witness from `Y-F3` Table I: `I.A.1` Butterfly I (`T = 6.2356`,
        scaled `62356`) and `I.A.2` Butterfly II (`T = 7.0039`, scaled `70039`) share the exact same
-       Class A topology `wordButterfly = (ab)²(AB)²` yet realize distinct physical periods.
+       Class A word `wordButterfly = (ab)²(AB)²` yet realize distinct physical periods.
+     - Note: Šuvakov & Dmitrašinović assume collisionless trajectories on the punctured shape sphere
+       to associate homotopy words to orbits; `noBacktrackStep` captures combinatorial non-backtracking,
+       not an independent Newtonian collision-avoidance proof.
 
   Copyright (c) 2026 Joseph Michael Garrity
   Licensed under the MIT License (see lean/LICENSE).
@@ -62,9 +66,10 @@ theorem x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance :
       · exact HexTriad.noConfusion h2
     · refine ⟨.ebMaj, .ebMin, trivial, trivial, HexTriad.noConfusion, Or.inl rfl⟩
 
-/-! ### CE76: Braid Word Topology Sustains Collision-Free Viability Yet Underdetermines Dynamics (`Y-F3`) -/
+/-! ### CE76: Combinatorial Non-Backtracking Word Class vs. Metrical Period Multiplicity (`Y-F3`) -/
 
-/-- Collisionless loop progression rule on `F_2`: consecutive generators never cancel trivially (`g2 ≠ invGen g1`). -/
+/-- Combinatorial non-backtracking progression rule on `F_2`: adjacent generators cannot cancel immediately
+    (`g2 ≠ invGen g1`). Physical collisionlessness is assumed per `Y-F3`, not derived from word rules alone. -/
 def noBacktrackStep (g1 g2 : F2Gen) : Prop :=
   g2 ≠ invGen g1
 
@@ -72,11 +77,11 @@ def noBacktrackStep (g1 g2 : F2Gen) : Prop :=
 def butterflyI_period_1e4 : Nat := 62356  -- I.A.1: ẋ₁ = 0.30689, ẏ₁ = 0.12551, T = 6.2356
 def butterflyII_period_1e4 : Nat := 70039 -- I.A.2: ẋ₁ = 0.39295, ẏ₁ = 0.09758, T = 7.0039
 
-/-- Counterexample CE76 (`Y-F3` Table I — Braid Class Organizes Collision Avoidance Yet Underdetermines Period):
-    1. Collisionless generator progression `noBacktrackStep` satisfies full hardened `IsSIW_Strong`;
-    2. Both `butterflyI` and `butterflyII` have identical Class A reduced braid word `wordButterfly`
-       (`symA`-symmetric, not `symB`), yet distinct periods `62356 ≠ 70039`—proving topological
-       braid class captures collision-avoidance invariants without fixing metrical dynamics. -/
+/-- Counterexample CE76 (`Y-F3` Table I — Topological Word Multiplicity Without Fixing Metrical Period):
+    1. Combinatorial non-backtracking progression `noBacktrackStep` satisfies full hardened `IsSIW_Strong`;
+    2. Both `butterflyI` and `butterflyII` carry identical Class A reduced braid word `wordButterfly`
+       (`symA`-symmetric, not `symB`), yet distinct periods `62356 ≠ 70039`—proving reduced `F_2`
+       homotopy word class does not uniquely determine physical orbital period. -/
 theorem y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision :
     IsSIW_Strong noBacktrackStep ∧
     (isCyclicallyReduced wordButterfly = true ∧

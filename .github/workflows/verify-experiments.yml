@@ -67,6 +67,7 @@ jobs:
           python experiments/phase_x_musical_constitution.py
           python experiments/phase_x_plus_hardening.py
           python experiments/phase_x_pp_source_hardening.py
+          python experiments/phase_x_kappraff_and_audit_fixes.py
           python experiments/phase_y_collective_constitution.py
           python experiments/phase_y_plus_hardening.py
           python experiments/phase_xy_hexatonic_and_braids.py
@@ -152,6 +153,7 @@ jobs:
           python experiments/phase_x_musical_constitution.py
           python experiments/phase_x_plus_hardening.py
           python experiments/phase_x_pp_source_hardening.py
+          python experiments/phase_x_kappraff_and_audit_fixes.py
           python experiments/phase_y_collective_constitution.py
           python experiments/phase_y_plus_hardening.py
           python experiments/phase_xy_hexatonic_and_braids.py

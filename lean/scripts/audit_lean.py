@@ -688,11 +688,11 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
     },
     {
         "id": "CE73",
-        "phase_ref": "X3 / X++2 (Sethares timbre x interval role reversal vs intrinsic interval consonance)",
-        "original_statement": "Consonance and harmonic stability are intrinsic properties of an isolated frequency ratio or tuning interval (e.g., fifth 3:2 always more consonant than tritone) independent of the spectral timbre carrying it.",
+        "phase_ref": "X3 / X++2 (Sethares timbre x interval role reversal vs intrinsic interval/timbre consonance)",
+        "original_statement": "Consonance and harmonic stability are intrinsic properties of an isolated frequency ratio or isolated timbre alone, independent of spectrum-interval co-constitution.",
         "counterexample_theorem": "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
         "corrected_theorem": "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal",
-        "missing_assumption": "Co-constituted partial alignment between spectral partials (TimbreKind) and interval structure (IntervalKind); identical intervals reverse stability across harmonic vs tritonic spectra.",
+        "missing_assumption": "Co-constituted partial alignment between spectral partials (TimbreKind) and interval structure (IntervalKind): neither interval-only nor timbre-only classifiers match setharesStable.",
         "philosophical_consequence": "Demonstrates mathematically via Sethares sensory dissonance that relational fitness resides in spectrum-scale fitting rather than isolated object essences.",
     },
     {
@@ -716,11 +716,11 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
     {
         "id": "CE76",
         "phase_ref": "Y3 (Suvakov-Dmitrasinovic free-group braid topology vs metrical dynamical period)",
-        "original_statement": "Identifying a collision-free three-body orbit's free-group topological word uniquely determines its physical period and dynamical trajectory scale.",
+        "original_statement": "Identifying a collisionless three-body orbit's free-group topological word uniquely determines its physical period and dynamical trajectory scale.",
         "counterexample_theorem": "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
         "corrected_theorem": "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes",
-        "missing_assumption": "Separating collisionless topological conjugacy class (shared by Butterfly I and II: (ab)^2(AB)^2) from quantitative initial velocities and period (T = 6.2356 vs 7.0039).",
-        "philosophical_consequence": "Distinguishes invariant topological organization of collision avoidance from continuous metrical/temporal realization.",
+        "missing_assumption": "Separating reduced F_2 word combinatorics (non-backtracking transitions noBacktrackStep, assuming collisionless orbits on the 3-punctured shape sphere per Y-F3) and conjugacy class ((ab)^2(AB)^2 shared by Butterfly I/II) from quantitative periods (T = 6.2356 vs 7.0039).",
+        "philosophical_consequence": "Distinguishes invariant symbolic word organization from continuous metrical/temporal realization and physical collision dynamics.",
     },
     {
         "id": "CE77",

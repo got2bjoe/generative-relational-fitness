@@ -12,7 +12,7 @@
 Following Google DeepMind's *Formal Papers* counterexample-driven methodology (and the author-in-the-loop discipline of *PaperFormalizer*), Lean 4 is not used here as a rubber stamp to restate what we already hoped was true. Instead, we actively tried to **break** our own earlier theorems, qualifiers, and informal statements:
 
 - Whenever an unqualified proposition failed, we **preserved the original over-broad/under-specified statement verbatim**, constructed and **machine-proved its formal negation** in Lean (`CE1`–`CE82`), stated the exact **corrected theorem** with its missing assumption restored, and traced its **philosophical consequences**.
-- We also extracted a **kernel-verified machine-readable dependency registry** ([`lean/dependency_registry.json`](../lean/dependency_registry.json)) directly from Lean 4's compiled environment (`1,378` exported `GRF.*` declarations, `453` kernel theorems), recording forward dependencies, reverse reverification triggers (`--impact`), exact axiom footprints (`261` explicit `#print axioms` checks: `159` pure constructive `0`-axiom, `99` choice-free quotient/arithmetic, `3` using `Classical.choice`), and a hard boundary separating kernel-verified theorems from Stage-2 Mathlib targets and open conjectures.
+- We also extracted a **kernel-verified machine-readable dependency registry** ([`lean/dependency_registry.json`](../lean/dependency_registry.json)) directly from Lean 4's compiled environment (`1,387` exported `GRF.*` declarations, `458` kernel theorems), recording forward dependencies, reverse reverification triggers (`--impact`), exact axiom footprints (`266` explicit `#print axioms` checks: `162` pure constructive `0`-axiom, `101` choice-free quotient/arithmetic, `3` using `Classical.choice`), and a hard boundary separating kernel-verified theorems from Stage-2 Mathlib targets and open conjectures.
 
 ---
 
@@ -333,16 +333,16 @@ Following Google DeepMind's *Formal Papers* counterexample-driven methodology (a
 - **Lean Counterexample (`xplus_ce70_crowded_pitch_space_retains_selective_wisdom`, `['propext', 'Quot.sound']`):** On the exact crowded carrier `Nat` proven universally to satisfy `< 1/M` collisions, selective step relation `fifthStepRel` retains full `IsSIW_Strong`.
 
 ### CE71 — Pairwise-Only Bounded Borromean Ground State vs. Unbounded Cubic Artifact (`Y4 / Y+`)
-- **Original Limitation:** `toy_borromean_cubic_coercivity(x,y,z) = 3(x^2+y^2+z^2) - 4xyz` introduced a three-body cubic interaction that blows up to `-∞` along `x=y=z=t` (`-3100` at `(10,10,10)`), misrepresenting physical Borromean/Efimov binding (`Y-F4`/`Y-F6`) where strictly pairwise potentials yield a bounded-below 3-body ground state.
-- **Lean Counterexample (`yplus_ce71_pairwise_borromean_refutes_cubic_necessity_and_unbounded_artifact`, `['propext', 'Quot.sound']`):** Constructs purely pairwise `pairwiseBorroQ(a,b,c) = 8(a^2+b^2+c^2) - 10(ab+bc+ca)` whose 2-body restrictions are `≥ 3(u^2+v^2) ≥ 0` while `(1,1,1) = -6 < 0` and `∀ a b c, -2(a^2+b^2+c^2) ≤ pairwiseBorroQ a b c`.
+- **Original Limitation:** `borromeanEnergy x y z = x^2 + y^2 + z^2 - 4xyz` introduced a three-body cubic interaction that blows up to `-∞` along `x=y=z=t` (`-3700` at `(10,10,10)`), misrepresenting physical Borromean/Efimov binding (`Y-F4`/`Y-F6`) where strictly pairwise potentials yield a bounded-below 3-body ground state.
+- **Lean Counterexample (`yplus_ce71_pairwise_borromean_refutes_cubic_necessity_and_unbounded_artifact`, `['propext', 'Quot.sound']`):** Constructs purely pairwise `pairwiseBorroQ(a,b,c) = 8(a^2+b^2+c^2) - 10(ab+bc+ca)` whose 2-body restrictions are `≥ 3(u^2+v^2) ≥ 0` while `(1,1,1) = -6 < 0` and `∀ a b c, -2(a^2+b^2+c^2) ≤ pairwiseBorroQ a b c` (exact norm-relative Rayleigh bound `Q(v)/‖v‖² ≥ -2`).
 
 ### CE72 — Functorial Event Presheaf Restriction & CSW `C_5` Exclusivity Bridge (`Y7 / Y+`)
 - **Original Gap:** Modeling Specker contextuality via bare 3-pair Boolean conjunctions without functorial `E(V) → E(U)` restriction maps (`Y-F10`) and without the CSW pentagon `α < ϑ < α*` exclusivity hierarchy (`Y-F12`).
-- **Lean Counterexample (`yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge`, `['propext', 'Quot.sound']`):** Proves `resSec` functoriality (`resUV ∘ resVW = resUW`), `0` compatible global sections in `EventSec ctxAll`, classical `C_5` pigeonhole `α = 2 < 2.5 = α*`, and preservation of `CE66` sheaf-vs-Borromean non-equivalence.
+- **Lean Counterexample (`yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge`, `['propext', 'Quot.sound']`):** Proves `resSec` functoriality (`resUV ∘ resVW = resUW`), `0` compatible global sections in `EventSec ctxAll`, classical `C_5` pigeonhole `α = 2` paired with `yplus_csw_pentagon_fractional_upper_bound` (`2 * ∑ w_i ≤ 5D`, locking `α* = 5/2`), and preservation of `CE66` sheaf-vs-Borromean non-equivalence.
 
-### CE73 — Sethares Timbre × Interval Co-Constitution vs. Intrinsic Interval Consonance (`X3 / X++2`)
-- **Original Intrinsicism:** Assuming consonance/roughness stability belongs intrinsically to isolated frequency ratios (`3/2` vs `√2`) independently of spectral timbre.
-- **Lean Counterexample (`xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone`, `0` axioms `[]`):** Proves `0` interval-only classifiers match `setharesStable` across both `harmonic` and `tritonic` spectra, while coupled modulating `timbreResolveStep` satisfies hardened `IsSIW_Strong`.
+### CE73 — Sethares Timbre × Interval Co-Constitution vs. Intrinsic Interval or Timbre Consonance (`X3 / X++2`)
+- **Original Intrinsicism:** Assuming consonance/roughness stability belongs intrinsically to isolated frequency ratios (`3/2` vs `√2`) or isolated timbres alone, independent of spectrum-interval co-constitution.
+- **Lean Counterexample (`xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone`, `0` axioms `[]`):** Proves BOTH `0` interval-only classifiers AND `0` timbre-only classifiers match `setharesStable` across `{harmonic, tritonic} × {fifth, tritone}`, while coupled modulating `timbreResolveStep` satisfies hardened `IsSIW_Strong`.
 
 ### CE74 — Noll Non-Invertible Affine Stabilizer Monoid vs. Invertible `GIS` Saturation (`X6 / X++2`)
 - **Original Dichotomy:** Requiring total group invertibility (`GIS`) for musical transformations or claiming transformational closure flattens selectivity across `Z_12`.
@@ -350,11 +350,11 @@ Following Google DeepMind's *Formal Papers* counterexample-driven methodology (a
 
 ### CE75 — Hexatonic Voice-Leading Smoothness Independent of Acoustic Consonance (`X2 / X3 / X-F13`)
 - **Original Mono-Criterion Assumption:** Reducing musical relational fitness to a single acoustic consonance rule rather than independent smooth transition structure.
-- **Lean Counterexample (`x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance`, `0` axioms `[]`):** Proves Cohn's 1-semitone `hexSmoothStep` loop realizes `IsSIW_Strong` independently of whether Sethares acoustic spectra stabilize or destabilize the fifth.
+- **Lean Counterexample (`x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance`, `0` axioms `[]`):** Proves Cohn's 1-semitone `hexSmoothStep` loop realizes `IsSIW_Strong` independently of whether Sethares acoustic spectra stabilize or destabilize the fifth (alongside `x_berry_fiore_group_closure_and_exact_centralizer` proving `PL × T/I` closed `6 × 6` composition and exact `6`-element centralizer `C_{End(Hex)}(PL) = TIStab`).
 
 ### CE76 — Braid-Word Orbit Topology vs. Metrical Dynamical Period (`Y3 / Y-F3`)
 - **Original Identification:** Assuming a collision-free three-body orbit's free-group topological word uniquely determines its physical period and scale.
-- **Lean Counterexample (`y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision`, `0` axioms `[]`):** Proves `noBacktrackStep` satisfies `IsSIW_Strong` while Butterfly I (`T = 6.2356`) and Butterfly II (`T = 7.0039`) share identical Class A topology `(ab)^2(AB)^2`.
+- **Lean Counterexample (`y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision`, `0` axioms `[]`):** Proves combinatorial non-backtracking in reduced `F_2` words (`noBacktrackStep`: adjacent inverse letters forbidden, assuming collisionless orbits on the 3-punctured shape sphere per `Y-F3`) satisfies `IsSIW_Strong` while Butterfly I (`T = 6.2356`) and Butterfly II (`T = 7.0039`) share identical Class A topology `(ab)^2(AB)^2`.
 
 ### CE77 — Strict `ConstPrior` Fails Between Inseparable Complementary Roles (`Z3 / Clarification`)
 - **Original Dominance Assumption:** Presuming strict one-way existential priority (`ConstPrior Rel Proc`) between Relation and Process despite their mutual constitution.
@@ -385,16 +385,16 @@ Following Google DeepMind's *Formal Papers* counterexample-driven methodology (a
 ## 2. Targeted Proof Tightenings
 
 1. **Exact Minimal Overflow Stage (`open_doubling_tight_log2_bound`):** Tightened `K3.1` (`open_doubling_beats_all_finite_r3`, which used `n = M`) by proving `nat_log2_bounds : ∀ M ≥ 1, 2 ^ M.log2 ≤ M ∧ M < 2 ^ (M.log2 + 1)` and deriving collision at the **exact minimal overflow stage `n* = Nat.log2 M`** constructively (`[propext, Quot.sound]`, zero `Classical.choice`).
-2. **Exact Axiom Footprint Audit (`261` explicit `#print axioms` checks, `0` unverified):**
-   - `159` **Pure Constructive (`0` axioms: `[]`)** (`12` M, `10` N, `6` O, `3` P, `9` Q, `8` R, `9` S, `9` T, `7` U, `13` V, `13` W, `5` W+, `8` X, `4` Y, `0` X+, `0` Y+, `3` X++, `4` X/Y upgrade, `3` Z)
-   - `99` **Intuitionistic Quotient / Arithmetic (`propext`, `Quot.sound` only; zero `Classical.choice`)** (`7` M, `4` N, `5` O, `9` P, `1` Q, `3` R, `4` S, `6` T, `3` U, `2` V, `0` W, `0` W+, `7` X, `11` Y, `6` X+, `5` Y+, `2` X++, `0` X/Y upgrade, `6` Z)
-   - `3` **`Classical.choice`** (`fiber_factorization_surjective` where choice is mathematically essential; plus internal `decide`/`omega` kernel steps in `exact_minimal_supports_k1_k2` and `ce1_infinite_enabling_no_minimal_support`; **0 in Phases L–Z / X+ / Y+ / X++ / X–Y upgrade**)
+2. **Exact Axiom Footprint Audit (`266` explicit `#print axioms` checks, `0` unverified):**
+   - `162` **Pure Constructive (`0` axioms: `[]`)** (`12` M, `10` N, `6` O, `3` P, `9` Q, `8` R, `9` S, `9` T, `7` U, `13` V, `13` W, `5` W+, `8` X, `4` Y, `0` X+, `0` Y+, `3` X++, `5` X/Y upgrade, `2` X9 Kappraff, `3` Z)
+   - `101` **Intuitionistic Quotient / Arithmetic (`propext`, `Quot.sound` only; zero `Classical.choice`)** (`7` M, `4` N, `5` O, `9` P, `1` Q, `3` R, `4` S, `6` T, `3` U, `2` V, `0` W, `0` W+, `7` X, `11` Y, `6` X+, `6` Y+, `2` X++, `0` X/Y upgrade, `1` X9 Kappraff, `6` Z)
+   - `3` **`Classical.choice`** (`fiber_factorization_surjective` where choice is mathematically essential; plus internal `decide`/`omega` kernel steps in `exact_minimal_supports_k1_k2` and `ce1_infinite_enabling_no_minimal_support`; **0 in Phases L–Z / X+ / X9 Kappraff / Y+ / X++ / X–Y upgrade**)
 
 ---
 
 ## 3. Machine-Readable Theorem Dependency Registry & Reverification Triggers
 
-[`lean/dependency_registry.json`](../lean/dependency_registry.json) records every exported `GRF.*` declaration (`1,378` total declarations, `453` theorems) extracted directly from Lean 4's compiled kernel via `ConstantInfo.getUsedConstantsAsSet` and `Lean.collectAxioms`:
+[`lean/dependency_registry.json`](../lean/dependency_registry.json) records every exported `GRF.*` declaration (`1,387` total declarations, `458` theorems) extracted directly from Lean 4's compiled kernel via `ConstantInfo.getUsedConstantsAsSet` and `Lean.collectAxioms`:
 
 - **Reverification Trigger CLI:** Editing a foundational definition immediately lists every downstream theorem needing audit:
   ```bash

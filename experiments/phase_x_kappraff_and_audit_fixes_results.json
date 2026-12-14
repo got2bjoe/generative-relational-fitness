@@ -1,0 +1,85 @@
+{
+  "phase": "X9-Kappraff-and-XY-Remediation",
+  "kappraff_2007": {
+    "nicomachus_interior_triple_mean_cells": 36,
+    "pythagorean_comma_fraction": "531441/524288",
+    "pythagorean_comma_cents": 23.46001,
+    "comma_53_power": 2.050748,
+    "table2_entry_count": 14,
+    "table2_max_entry": 675,
+    "table2_cent_deviations": [
+      [
+        360,
+        0.0
+      ],
+      [
+        384,
+        -11.7313
+      ],
+      [
+        400,
+        17.5963
+      ],
+      [
+        405,
+        -3.91
+      ],
+      [
+        432,
+        -15.6413
+      ],
+      [
+        450,
+        13.6863
+      ],
+      [
+        480,
+        1.955
+      ],
+      [
+        512,
+        -9.7763
+      ],
+      [
+        540,
+        -1.955
+      ],
+      [
+        576,
+        -13.6863
+      ],
+      [
+        600,
+        15.6413
+      ],
+      [
+        640,
+        3.91
+      ],
+      [
+        648,
+        -17.5963
+      ],
+      [
+        675,
+        11.7313
+      ]
+    ]
+  },
+  "kappraff_2006": {
+    "bracket_low": "7/5",
+    "pythagorean_tritone": "729/512",
+    "bracket_high": "10/7",
+    "bracket_width_ratio": "50/49",
+    "bracket_width_cents": 34.975615
+  },
+  "audit_fixes": {
+    "sym6_total_permutations": 720,
+    "centralizer_of_PL_size": 6,
+    "c5_fractional_upper_bound_exact": "5/2",
+    "cubic_borromean_10_10_10": -3700,
+    "pairwiseBorroQ_10_10_10": -600,
+    "pairwiseBorroQ_rayleigh_min": -2
+  },
+  "all_checks_passed": true
+}
