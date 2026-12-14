@@ -309,3 +309,26 @@ import GRF
 #print axioms GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding
 #print axioms GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal
 #print axioms GRF.FormalHardening.wplus_hardened_synthesis_bridge
+
+-- Phase X1-X2: Independent Mathematical Music Theory (Zero GRF Imports)
+#print axioms GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse
+#print axioms GRF.MusicTransformationalTheory.x2_crans_fiore_dihedral_plr_commutativity
+#print axioms GRF.MusicTransformationalTheory.x2_euclidean_rhythm_complementarity_and_rotation
+#print axioms GRF.HarmonicProportionsAndClosure.x2_mcclain_reciprocal_means_and_invariance
+#print axioms GRF.HarmonicProportionsAndClosure.x2_pythagorean_and_syntonic_comma_obstructions
+#print axioms GRF.HarmonicProportionsAndClosure.x2_mcclain_five_limit_expansion_and_comma_crowding
+
+-- Phase X3-X4: Musical Information Constitution & Equal Entropy / Transposition (CE57-CE58)
+#print axioms GRF.MusicalInformationAndNoise.x3_contextual_pitch_role_constitution
+#print axioms GRF.MusicalInformationAndNoise.x4_ce57_equal_entropy_underdetermines_musical_organization
+#print axioms GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition
+
+-- Phase X5-X7: Musical Compounding, GIS Permissiveness & Expectation Quotients (CE59-CE60)
+#print axioms GRF.MusicalCompoundingAndIsomorphism.x5_ce59_musical_compounding_requires_boundary_compatibility
+#print axioms GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality
+#print axioms GRF.MusicalCompoundingAndIsomorphism.x7_musical_expectation_presupposes_relational_quotient_vs_modal_equiv
+
+-- Phase X8-X10: Comma Holonomy, Selectivity Collapse & Living Calculus Bridge (CE61-CE62)
+#print axioms GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance
+#print axioms GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification
+#print axioms GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge

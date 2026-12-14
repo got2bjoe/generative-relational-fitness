@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`886` declarations, `331` theorems, `CE1–CE56` refuted-claim records, and isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`1,001` declarations, `366` theorems, `CE1–CE62` refuted-claim records, and isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -79,8 +79,13 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/ExplanatoryAsymmetry.lean`](GRF/ExplanatoryAsymmetry.lean) | Phase W4 & W6: `CE51` restricted-`Adm` blindness vs lossless `CompleteModalInfo` & 6-foundation matrix (`0` axioms) |
 | [`GRF/SubstrateIndependentWisdom.lean`](GRF/SubstrateIndependentWisdom.lean) | Phase W8: Independent `IsSIW` realizations across non-isomorphic substrates (`0/81` `TreeNode[4]→Mode3`) & `CE52` contextuality (`0` axioms) |
 | [`GRF/FormalHardening.lean`](GRF/FormalHardening.lean) | Phase W+: `CE53–CE56` formal hardening (`IsSIW_Strong` vs `LoopDot`, `TrajectorySustainedInfo` vs `dyingGRF`, `IsCoupledInfoOrg` vs `stagnantIntel` + `(C1)`, `ruleEmergGRF` vs `TreeStep`) + `wplus_hardened_synthesis_bridge` (`0` axioms) |
+| [`GRF/MusicTransformationalTheory.lean`](GRF/MusicTransformationalTheory.lean) | Phase X1–X2 *(ZERO GRF Imports)*: Lewin (1987) `GMIT` Def 2.3.1 & Thm 2.3.2 (`0` axioms), Crans–Fiore–Satyendra `D_24 × PLR` commutativity over `24` triads (`0` axioms), & Toussaint Euclidean rhythms `E(3,8)`/`E(5,8)` + `Bar8` complementarity (`0` axioms) |
+| [`GRF/HarmonicProportionsAndClosure.lean`](GRF/HarmonicProportionsAndClosure.lean) | Phase X1–X2 *(ZERO GRF Imports)*: McClain reciprocal means `A * H = a * b` (`['propext']`), Pythagorean & syntonic comma obstructions (`['propext']`, `81 ≠ 80`), & `60`-frame 5-limit comma crowding (`0` axioms) |
+| [`GRF/MusicalInformationAndNoise.lean`](GRF/MusicalInformationAndNoise.lean) | Phase X3–X4: Contextual pitch-role constitution (`['propext']`), `CE57` equal marginal entropy underdetermination (`0` axioms), & `CE58` fixed reproduction vs `12`-shift `GIS` transposition (`0` axioms) |
+| [`GRF/MusicalCompoundingAndIsomorphism.lean`](GRF/MusicalCompoundingAndIsomorphism.lean) | Phase X5–X7: `CE59` musical compounding `(C1)` boundary failure (`['propext']`), `CE60` `gisToGRF` symmetry saturation vs `pitch12CadenceGRF` (`['propext']`), & `WeightedExp ↔ WeightedGRF` quotient dependence (`['propext']`) |
+| [`GRF/HarmonicSelectivityAndObstruction.lean`](GRF/HarmonicSelectivityAndObstruction.lean) | Phase X8–X9: `CE61` comma-loop holonomy & generative dissonance renewal (`['propext']`), `CE62` universal permissiveness-selectivity collapse (`0` axioms), & Living Calculus `GIS` vs `GenVoice` (`CE41`) bridge (`0` axioms) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `202` audited theorems (`137` `0`-axiom, `62` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `217` audited theorems (`145` `0`-axiom, `69` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

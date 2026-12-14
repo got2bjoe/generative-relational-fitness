@@ -1,0 +1,163 @@
+{
+  "phase": "X",
+  "title": "The Musical Constitution of Information, Intelligence, and Substrate-Independent Wisdom",
+  "X2_transformational_and_rhythm": {
+    "z12_triples_verified": 1728,
+    "lewin_thm_2_3_2_verified": true,
+    "d24_triad_count": 24,
+    "d24_plr_commutativity_checks": 1728,
+    "e38_tresillo": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "e58_cinquillo": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "e516_bossa_nova": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "bar8_exhaustive_256_rotation_and_complement_ok": true
+  },
+  "X2_harmonic_proportions_and_commas": {
+    "mcclain_octave_means_6_12": {
+      "A": 9,
+      "H": 8,
+      "A_mul_H": 72
+    },
+    "sexagesimal_canon": [
+      60,
+      720,
+      3600,
+      5040,
+      216000
+    ],
+    "pythagorean_comma": "531441/524288",
+    "pythagorean_comma_cents": 23.46,
+    "syntonic_comma": "81/80",
+    "syntonic_comma_cents": 21.5063,
+    "five_limit_comma_crowding": [
+      {
+        "exponent_bound_N": 1,
+        "distinct_pitch_classes": 9,
+        "min_step_ratio": "25/24",
+        "min_step_cents": 70.6724
+      },
+      {
+        "exponent_bound_N": 2,
+        "distinct_pitch_classes": 25,
+        "min_step_ratio": "2048/2025",
+        "min_step_cents": 19.5526
+      },
+      {
+        "exponent_bound_N": 3,
+        "distinct_pitch_classes": 49,
+        "min_step_ratio": "15625/15552",
+        "min_step_cents": 8.1073
+      },
+      {
+        "exponent_bound_N": 4,
+        "distinct_pitch_classes": 81,
+        "min_step_ratio": "32805/32768",
+        "min_step_cents": 1.9537
+      },
+      {
+        "exponent_bound_N": 5,
+        "distinct_pitch_classes": 121,
+        "min_step_ratio": "32805/32768",
+        "min_step_cents": 1.9537
+      },
+      {
+        "exponent_bound_N": 6,
+        "distinct_pitch_classes": 169,
+        "min_step_ratio": "32805/32768",
+        "min_step_cents": 1.9537
+      }
+    ]
+  },
+  "X3_X4_information_noise": {
+    "x3_p0_role_in_C": "tonic",
+    "x3_p0_role_in_F": "dominant",
+    "ce57_marginal_entropy_bits": 2.0,
+    "ce57_noise4_conditional_entropy_bits": 2.0,
+    "ce57_cadence4_conditional_entropy_bits": -0.0,
+    "ce57_noise4_diff_states": 0,
+    "ce57_cadence4_diff_states": 4,
+    "ce58_fixed_melody": [
+      0,
+      4,
+      7
+    ],
+    "ce58_transposed_p2": [
+      2,
+      6,
+      9
+    ],
+    "ce58_all_12_transpositions_preserve_intervals": true
+  },
+  "X5_X7_compounding_and_isomorphism": {
+    "ce59_voice_lead_c1_domain_mismatches": 16,
+    "ce59_voice_lead_c2_value_mismatches": 0,
+    "ce59_full_harm_mismatches": 0,
+    "ce60_gis_viable_fraction": "12/12",
+    "ce60_cadence_viable_fraction": "3/12",
+    "x7_surface_tag_contrast": 0,
+    "x7_contextual_quotient_contrast": 2
+  },
+  "X8_X9_holonomy_and_collapse": {
+    "ce61_fifth_pow_4": 81,
+    "ce61_octave_third_80": 80,
+    "ce61_diss_cycle": [
+      "dom7",
+      "resolved",
+      "tritone"
+    ],
+    "x9_caus_of_rec_empty": true,
+    "x9_rec_of_caus_edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  "all_checks_passed": true
+}

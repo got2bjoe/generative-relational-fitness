@@ -54,3 +54,8 @@ import GRF.WisdomAndIntelligence
 import GRF.ExplanatoryAsymmetry
 import GRF.SubstrateIndependentWisdom
 import GRF.FormalHardening
+import GRF.MusicTransformationalTheory
+import GRF.HarmonicProportionsAndClosure
+import GRF.MusicalInformationAndNoise
+import GRF.MusicalCompoundingAndIsomorphism
+import GRF.HarmonicSelectivityAndObstruction

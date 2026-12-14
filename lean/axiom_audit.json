@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 52,
+  "files_checked": 57,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AtemporalRenewal.lean",
@@ -40,7 +40,12 @@
     "GRF/GRFWorldCore.lean",
     "GRF/GRFWorldDynamics.lean",
     "GRF/GrammarAndReification.lean",
+    "GRF/HarmonicProportionsAndClosure.lean",
+    "GRF/HarmonicSelectivityAndObstruction.lean",
     "GRF/InformationalOrganization.lean",
+    "GRF/MusicTransformationalTheory.lean",
+    "GRF/MusicalCompoundingAndIsomorphism.lean",
+    "GRF/MusicalInformationAndNoise.lean",
     "GRF/OpenHierarchyAndLimits.lean",
     "GRF/OperationalQuotientSensitivity.lean",
     "GRF/OrganizationOfOrganization.lean",
@@ -63,10 +68,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 202,
+  "theorem_count": 217,
   "category_counts": {
-    "pure_constructive_0_axioms": 137,
-    "intuitionistic_quotient_no_choice": 62,
+    "pure_constructive_0_axioms": 145,
+    "intuitionistic_quotient_no_choice": 69,
     "classical_choice": 3
   },
   "theorems": [
@@ -1248,6 +1253,95 @@
     },
     {
       "theorem": "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MusicTransformationalTheory.x2_crans_fiore_dihedral_plr_commutativity",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MusicTransformationalTheory.x2_euclidean_rhythm_complementarity_and_rotation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.HarmonicProportionsAndClosure.x2_mcclain_reciprocal_means_and_invariance",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.HarmonicProportionsAndClosure.x2_pythagorean_and_syntonic_comma_obstructions",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.HarmonicProportionsAndClosure.x2_mcclain_five_limit_expansion_and_comma_crowding",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MusicalInformationAndNoise.x3_contextual_pitch_role_constitution",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MusicalInformationAndNoise.x4_ce57_equal_entropy_underdetermines_musical_organization",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MusicalCompoundingAndIsomorphism.x5_ce59_musical_compounding_requires_boundary_compatibility",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MusicalCompoundingAndIsomorphism.x7_musical_expectation_presupposes_relational_quotient_vs_modal_equiv",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }
