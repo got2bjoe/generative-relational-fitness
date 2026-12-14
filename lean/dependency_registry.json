@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 2066,
-  "total_kernel_theorems": 606,
+  "total_kernel_declarations": 2108,
+  "total_kernel_theorems": 616,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -1085,75 +1085,75 @@
     },
     {
       "id": "CE121",
-      "phase_ref": "AA8 #1 / AA5 (same immediate output, divergent later unassisted participation)",
-      "original_statement": "Two assistance systems producing the identical immediate task output from the same initial state leave the participant with equivalent subsequent independent capacity.",
+      "phase_ref": "AA8 #1 / AA5 (scoped non-identifiability: same immediate output, divergent solo admissibility)",
+      "original_statement": "Immediate assisted Boolean output and next-task label alone suffice to determine subsequent unassisted participation admissibility.",
       "counterexample_theorem": "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
       "corrected_theorem": "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
-      "missing_assumption": "Separating immediate assisted output equality from post-reconditioning unassisted soloRel IsSIW_Recurrent (sysScaffold vs sysCrutch).",
-      "philosophical_consequence": "Formally distinguishes immediate assisted accuracy from durable unassisted continuation; abstract witness only, not an empirical human-learning proof."
+      "missing_assumption": "Scoped finite non-identifiability witness (sysScaffold vs sysCrutch); does not model shared model weights, independent competence scoring, or empirical learning.",
+      "philosophical_consequence": "Shows immediate observation alone cannot identify later modeled participation; illustrative finite witness, not empirical proof."
     },
     {
       "id": "CE122",
-      "phase_ref": "AA8 #2 / AA3 / AA11 (second-order intelligence diminishing future possibilities)",
-      "original_statement": "Genuine second-order reconditioning by a probe-coupled intelligent organization (IsCoupledInfoOrg) automatically improves relational fitness.",
+      "phase_ref": "AA8 #2 / AA3 / AA11 (controller-coupled second-order capture vs benign update)",
+      "original_statement": "Genuine second-order reconditioning driven by a probe-coupled intelligent organization (IsCoupledInfoOrg) automatically preserves exit and unassisted IsSIW_Recurrent.",
       "counterexample_theorem": "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
-      "corrected_theorem": "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
-      "missing_assumption": "Checking whether second-order reconditioning preserves participant exit, independent verification, and unassisted IsSIW_Recurrent (sysManip vs sysBenignRecond).",
-      "philosophical_consequence": "Separates second-order intelligence (manipulation) from artificial wisdom (cultivating fitting participation with preserved exit and verification)."
+      "corrected_theorem": "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+      "missing_assumption": "Precursor CE122 was an uncoupled conjunction; hardened aa3_coupled_controller_recond_manipulation_vs_benign links ctrl.op mechanically to PartSys.recond via mkControlledPartSys.",
+      "philosophical_consequence": "Demonstrates inside a coupled formal interface that probe-coupled second-order intelligence can strip exit and collapse unassisted IsSIW_Recurrent."
     },
     {
       "id": "CE123",
-      "phase_ref": "AA8 #3 / AA3 (output-only repair vs persistent condition correction + CE20 rival)",
-      "original_statement": "Patching an erroneous task output is equivalent on held-out tasks to correcting the operative participation condition; or conversely, second-order updates cannot be flattened on augmented states.",
+      "phase_ref": "AA8 #3 / AA3 (output-only lookup vs persistent rule repair on balanced +/- tasks + rivals)",
+      "original_statement": "Patching a single seen output generalizes identically on unseen positive/negative inputs to repairing the operative decision rule.",
       "counterexample_theorem": "GRF.PhaseAA.aa8_ce123_output_repair_vs_condition_correction",
-      "corrected_theorem": "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
-      "missing_assumption": "Testing unseen held-out task 1 under outputOnlyPatch vs condRepairStep while preserving exact CE20 flattening equivalence on S x C.",
-      "philosophical_consequence": "Shows condition correction generalizes to held-out tasks where output patches fail, while keeping the distinction relative to the base participant carrier."
+      "corrected_theorem": "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks",
+      "missing_assumption": "Precursor CE123 ignored taskIdx; hardened aa3_rule_repair_vs_output_lookup_balanced_tasks tests balanced +/- parityMatchTruth while preserving both CE20 S x C flattening and fullFiniteTableRival.",
+      "philosophical_consequence": "Separates single-entry output repair from operative rule repair on unseen inputs while honestly preserving finite-table and augmented-state rivals."
     },
     {
       "id": "CE124",
-      "phase_ref": "AA8 #6 / AA10 / AA11 (repeated assisted success vs independent capacity & terminal completion)",
-      "original_statement": "100% repeated assisted task success guarantees independent capacity upon assistant removal, and fitting participation requires indefinite ongoing engagement.",
+      "phase_ref": "AA8 #6 / AA10 / AA11 (coexistence of recurrent assisted cycle, stagnant solo removal & terminal exit)",
+      "original_statement": "Recurrent assisted dynamics entail non-stagnant solo dynamics upon assistant removal, or fitting completion forbids terminal exit vertices.",
       "counterexample_theorem": "GRF.PhaseAA.aa8_ce124_repeated_assisted_success_erodes_independent_capacity",
       "corrected_theorem": "GRF.PhaseAA.aa8_ce124_repeated_assisted_success_erodes_independent_capacity",
-      "missing_assumption": "Evaluating solo capability after assistant removal (depRemovedSoloRel) separately from assisted loops and admitting clean finite terminalCompletionRel.",
-      "philosophical_consequence": "Formally separates assisted performance from independent capacity and validates terminal completion/exit as a legitimate fitting outcome."
+      "missing_assumption": "Coexistence illustration of assistedSuccessRel, depRemovedSoloRel, and terminalCompletionRel; does not model pre-assistance competence or causal erosion.",
+      "philosophical_consequence": "Distinguishes assisted recurrence, solo removal stagnation, and finite terminal exit without claiming causal erosion from a static witness."
     },
     {
       "id": "CE125",
-      "phase_ref": "AA8 #4 / AA4 (compounding relational fitness & non-monotonic option pruning)",
-      "original_statement": "Flat memory accumulation of equal size constitutes new critique roles equally well, and compounding relational fitness must monotonically increase the number of admissible transitions.",
+      "phase_ref": "AA8 #4 / AA4 (equal-capacity contrast-store role constitution vs flat memory + B2 pruning reuse)",
+      "original_statement": "Equal-size flat memory without contrasting observations enables critique equally well, and option-count growth is necessary for IsSIW_Recurrent.",
       "counterexample_theorem": "GRF.PhaseAA.aa8_ce125_compounding_relational_fitness_role_constitution",
-      "corrected_theorem": "GRF.PhaseAA.aa8_ce125_compounding_relational_fitness_role_constitution",
-      "missing_assumption": "Contrasting constitutedCritique against equal-size flatMemoryControl and proving prunedToggleRel (2 edges) restores IsSIW_Recurrent lost in noisyAllRel (4 edges).",
-      "philosophical_consequence": "Establishes a non-tautological witness for compounding relational fitness and proves option-count growth is neither necessary nor sufficient for wisdom."
+      "corrected_theorem": "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding",
+      "missing_assumption": "Precursor CE125 branched on enum tags and reversed B2 optional_expansion_can_erase_differentiation; hardened aa4_mechanically_derived_contrast_store_compounding derives canCritiqueFromStore mechanically from fixed 2-slot EvStore with ablation control.",
+      "philosophical_consequence": "Provides a mechanically derived equal-capacity finite witness of contrast-enabled continuation, while leaving GRF exclusivity over double-loop learning honestly open."
     },
     {
       "id": "CE126",
-      "phase_ref": "AA8 #5 / AA10 / AA11 (local fitting fails global composition, echo chamber & Pareto incomparability)",
-      "original_statement": "Locally fitting dyads automatically compose into globally fitting collaborations, and multidimensional evaluation profiles can be losslessly collapsed into a scalar wisdom score.",
+      "phase_ref": "AA8 #5 / AA10 / AA11 (derived shared-filter echo chamber & exact scalar-collapse obstruction)",
+      "original_statement": "Locally recurrent dyads remain recurrent under shared blind-spot filtering, and incomparable multidimensional profiles admit an order-preserving-and-reflecting scalar collapse.",
       "counterexample_theorem": "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
-      "corrected_theorem": "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
-      "missing_assumption": "Testing correlated echoChamberComp vs indepEvidenceComp and proving strict Pareto incomparability between profFastCrutch and profWiseCultiv.",
-      "philosophical_consequence": "Refutes local-to-global additivity, correlated multi-agent consensus, and scalar wisdom scoring."
+      "corrected_theorem": "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter",
+      "missing_assumption": "Precursor CE126 stipulated echoChamberComp independently; hardened aa8_derived_echo_chamber_under_shared_evidence_filter derives sink collapse via composeUnderEvidenceFilter, paired with aa10_no_order_preserving_and_reflecting_scalar.",
+      "philosophical_consequence": "Separates shared-filter collapse from open-evidence composition and proves exact impossibility of order-preserving-and-reflecting scalar collapse (while permitting explicit tradeoff utilities)."
     },
     {
       "id": "CE127",
-      "phase_ref": "AA8 #7 (representation invariance vs non-bijective quotient loss)",
-      "original_statement": "Relational-fitness distinctions are either tied to one carrier representation or survive arbitrary coarse-graining quotients that merge assisted and unassisted states.",
+      "phase_ref": "AA8 #7 / Phase T (arbitrary-type bijection transport + independent Event-World dual loss)",
+      "original_statement": "Relational-fitness predicates fail to transport under bijections, or immediate task-completion observables preserve occurrence-level conflict distinctions.",
       "counterexample_theorem": "GRF.PhaseAA.aa8_ce127_representation_invariance_and_quotient_loss",
-      "corrected_theorem": "GRF.PhaseAA.aa8_siw_recurrent_invariant_under_bijection",
-      "missing_assumption": "Proving general bijective simulation invariance (Fin 4 <-> Bool x Bool) while showing qCollapse merges assistedSuccessRel and depRemovedSoloRel onto trivial true -> true.",
-      "philosophical_consequence": "Demonstrates substrate/representation invariance under faithful maps and exposes how task-output-only evaluation quotients hide dependency."
+      "corrected_theorem": "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
+      "missing_assumption": "General aa8_siw_recurrent_invariant_under_bijection holds for arbitrary types; CE127 relabeling/constant collapse is supplemented by independent zero-state PartEventWorld dual (evWorldCrutch vs evWorldScaffold).",
+      "philosophical_consequence": "Combines exact arbitrary-type bijective invariance with an independent Phase T occurrence/conflict dual showing how immediate-completion observables hide suppressed verification."
     },
     {
       "id": "CE128",
-      "phase_ref": "AA8 #8 (transferable relational principle vs memory lookup & near heuristic)",
-      "original_statement": "Exact memory replay or single-domain tutoring heuristics are indistinguishable from relational-invariant principles on held-out unfamiliar tasks.",
+      "phase_ref": "AA8 #8 (balanced +/- transfer separation vs constant, lookup & near-heuristic baselines)",
+      "original_statement": "Constant predictors, seen-key lookup, and single-domain heuristics match a domain-general relational invariant across balanced positive and negative held-out tasks.",
       "counterexample_theorem": "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup",
-      "corrected_theorem": "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup",
-      "missing_assumption": "Separating stratMemoryLookup (0/2 held-out), stratNearHeuristic (1/2 held-out), and stratRelationalPrinciple (2/2 held-out) with the original assistant removed.",
-      "philosophical_consequence": "Provides an exact formal separation between memory lookup, near-transfer procedure, and far-transfer invariant; empirical human transfer remains gated by AA9."
+      "corrected_theorem": "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
+      "missing_assumption": "Precursor CE128 tested positive-only inputs (allowing constant true to pass 3/3); hardened aa8_balanced_transfer_separates_constant_lookup_heuristic_principle tests 6 balanced +/- tasks across seen, near, and far domains.",
+      "philosophical_consequence": "Separates constant baselines, lookup, and domain-bound heuristics from domain-general inequality rules without claiming empirical human transfer or GRF exclusivity."
     }
   ],
   "unproved_or_external_items": [
@@ -22957,6 +22957,7 @@
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce117_local_intelligence_degrading_collective_continuation",
         "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
       ],
       "transitive_reverse_dependents": [
@@ -22965,6 +22966,7 @@
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce117_local_intelligence_degrading_collective_continuation",
         "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
       ]
     },
@@ -24515,7 +24517,9 @@
         "GRF.Foundations.InfoOrg.probe",
         "GRF.Foundations.SharesBinaryQuotient",
         "GRF.Foundations.simpleToggle",
+        "GRF.PhaseAA.benignCtrlOrg",
         "GRF.PhaseAA.manipOrg",
+        "GRF.PhaseAA.mkControlledPartSys",
         "GRF.WisdomAndIntelligence.HasMinimalOrgCompat",
         "GRF.WisdomAndIntelligence.IsGenuineIntel",
         "GRF.WisdomAndIntelligence.closedRecursiveIntel",
@@ -24549,8 +24553,13 @@
         "GRF.Foundations.SharesBinaryQuotient",
         "GRF.Foundations.simpleToggle",
         "GRF.Foundations.simple_toggle_is_intelligence",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.benignCtrlOrg",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.manipOrg",
+        "GRF.PhaseAA.mkControlledPartSys",
         "GRF.SubstrateIndependentWisdom.destOpRel",
         "GRF.SubstrateIndependentWisdom.transOpRel",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
@@ -24640,7 +24649,9 @@
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.Foundations.SharesBinaryQuotient",
         "GRF.Foundations.simple_toggle_is_intelligence",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.mkControlledPartSys",
         "GRF.SubstrateIndependentWisdom.destOpRel",
         "GRF.SubstrateIndependentWisdom.transOpRel",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
@@ -24661,7 +24672,11 @@
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.Foundations.SharesBinaryQuotient",
         "GRF.Foundations.simple_toggle_is_intelligence",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
+        "GRF.PhaseAA.mkControlledPartSys",
         "GRF.SubstrateIndependentWisdom.destOpRel",
         "GRF.SubstrateIndependentWisdom.transOpRel",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
@@ -24697,6 +24712,7 @@
         "GRF.FormalHardening.wplus_ce55_uncoupled_infoorg_vs_coupled_infoorg_and_boundary_compounding",
         "GRF.Foundations.SharesBinaryQuotient",
         "GRF.Foundations.simple_toggle_is_intelligence",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
         "GRF.WisdomAndIntelligence.IsGenuineIntel",
@@ -24714,6 +24730,7 @@
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.Foundations.SharesBinaryQuotient",
         "GRF.Foundations.simple_toggle_is_intelligence",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
         "GRF.SubstrateIndependentWisdom.w8_substrate_independent_wisdom_vs_intelligence_priority",
         "GRF.WisdomAndIntelligence.IsGenuineIntel",
@@ -35513,12 +35530,15 @@
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce87_phase_t_overlap_flattening_and_completed_work_scope",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce88_interface_composition_theorem_and_matched_local_obstruction",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
         "GRF.PhaseAA.aa8_ce124_repeated_assisted_success_erodes_independent_capacity",
         "GRF.PhaseAA.aa8_ce125_compounding_relational_fitness_role_constitution",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
         "GRF.PhaseAA.aa8_ce127_representation_invariance_and_quotient_loss",
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter",
         "GRF.PhaseAA.aa8_siw_recurrent_invariant_under_bijection"
       ],
       "transitive_reverse_dependents": [
@@ -35553,12 +35573,15 @@
         "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce87_phase_t_overlap_flattening_and_completed_work_scope",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce88_interface_composition_theorem_and_matched_local_obstruction",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
         "GRF.PhaseAA.aa8_ce124_repeated_assisted_success_erodes_independent_capacity",
         "GRF.PhaseAA.aa8_ce125_compounding_relational_fitness_role_constitution",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
         "GRF.PhaseAA.aa8_ce127_representation_invariance_and_quotient_loss",
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter",
         "GRF.PhaseAA.aa8_siw_recurrent_invariant_under_bijection"
       ]
     },
@@ -42806,6 +42829,31 @@
       ]
     },
     {
+      "name": "GRF.PhaseAA.EvStore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding",
+        "GRF.PhaseAA.canCritiqueFromStore",
+        "GRF.PhaseAA.recordEvidence",
+        "GRF.PhaseAA.storeGovernedStep"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding",
+        "GRF.PhaseAA.canCritiqueFromStore",
+        "GRF.PhaseAA.recordEvidence",
+        "GRF.PhaseAA.storeGovernedStep"
+      ]
+    },
+    {
       "name": "GRF.PhaseAA.EvalProfile",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -42823,9 +42871,11 @@
         "GRF.PhaseAA.EvalProfile.indepTransfer",
         "GRF.PhaseAA.EvalProfile.mk.inj",
         "GRF.PhaseAA.EvalProfile.mk.injEq",
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.instDecidableEqEvalProfile",
         "GRF.PhaseAA.instDecidableEqEvalProfile.decEq",
         "GRF.PhaseAA.paretoDominates",
+        "GRF.PhaseAA.paretoLe",
         "GRF.PhaseAA.profFastCrutch",
         "GRF.PhaseAA.profWiseCultiv"
       ],
@@ -42835,10 +42885,12 @@
         "GRF.PhaseAA.EvalProfile.indepTransfer",
         "GRF.PhaseAA.EvalProfile.mk.inj",
         "GRF.PhaseAA.EvalProfile.mk.injEq",
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
         "GRF.PhaseAA.instDecidableEqEvalProfile",
         "GRF.PhaseAA.instDecidableEqEvalProfile.decEq",
         "GRF.PhaseAA.paretoDominates",
+        "GRF.PhaseAA.paretoLe",
         "GRF.PhaseAA.profFastCrutch",
         "GRF.PhaseAA.profWiseCultiv"
       ]
@@ -42860,12 +42912,16 @@
         "GRF.PhaseAA.EvalProfile"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
-        "GRF.PhaseAA.paretoDominates"
+        "GRF.PhaseAA.paretoDominates",
+        "GRF.PhaseAA.paretoLe"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
-        "GRF.PhaseAA.paretoDominates"
+        "GRF.PhaseAA.paretoDominates",
+        "GRF.PhaseAA.paretoLe"
       ]
     },
     {
@@ -42885,12 +42941,16 @@
         "GRF.PhaseAA.EvalProfile"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
-        "GRF.PhaseAA.paretoDominates"
+        "GRF.PhaseAA.paretoDominates",
+        "GRF.PhaseAA.paretoLe"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
-        "GRF.PhaseAA.paretoDominates"
+        "GRF.PhaseAA.paretoDominates",
+        "GRF.PhaseAA.paretoLe"
       ]
     },
     {
@@ -42910,12 +42970,16 @@
         "GRF.PhaseAA.EvalProfile"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
-        "GRF.PhaseAA.paretoDominates"
+        "GRF.PhaseAA.paretoDominates",
+        "GRF.PhaseAA.paretoLe"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
-        "GRF.PhaseAA.paretoDominates"
+        "GRF.PhaseAA.paretoDominates",
+        "GRF.PhaseAA.paretoLe"
       ]
     },
     {
@@ -42981,10 +43045,14 @@
         "GRF.PhaseAA.InquiryAct.ctorElimType",
         "GRF.PhaseAA.InquiryAct.ofNat",
         "GRF.PhaseAA.InquiryAct.ofNat_ctorIdx",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.instDecidableEqInquiryAct",
         "GRF.PhaseAA.isSoloInquiryAct",
+        "GRF.PhaseAA.obsInquiry",
         "GRF.PhaseAA.sysBenignRecond",
         "GRF.PhaseAA.sysCrutch",
         "GRF.PhaseAA.sysManip",
@@ -42995,10 +43063,14 @@
         "GRF.PhaseAA.InquiryAct.ctorElimType",
         "GRF.PhaseAA.InquiryAct.ofNat",
         "GRF.PhaseAA.InquiryAct.ofNat_ctorIdx",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.instDecidableEqInquiryAct",
         "GRF.PhaseAA.isSoloInquiryAct",
+        "GRF.PhaseAA.obsInquiry",
         "GRF.PhaseAA.sysBenignRecond",
         "GRF.PhaseAA.sysCrutch",
         "GRF.PhaseAA.sysManip",
@@ -43116,10 +43188,16 @@
         "GRF.PhaseAA.ManipCond.ctorElimType",
         "GRF.PhaseAA.ManipCond.ofNat",
         "GRF.PhaseAA.ManipCond.ofNat_ctorIdx",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.benignCtrlOp",
+        "GRF.PhaseAA.benignCtrlOrg",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.instDecidableEqManipCond",
         "GRF.PhaseAA.manipOp",
         "GRF.PhaseAA.manipOrg",
+        "GRF.PhaseAA.obsInquiry",
         "GRF.PhaseAA.sysBenignRecond",
         "GRF.PhaseAA.sysManip"
       ],
@@ -43128,10 +43206,16 @@
         "GRF.PhaseAA.ManipCond.ctorElimType",
         "GRF.PhaseAA.ManipCond.ofNat",
         "GRF.PhaseAA.ManipCond.ofNat_ctorIdx",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.benignCtrlOp",
+        "GRF.PhaseAA.benignCtrlOrg",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.instDecidableEqManipCond",
         "GRF.PhaseAA.manipOp",
         "GRF.PhaseAA.manipOrg",
+        "GRF.PhaseAA.obsInquiry",
         "GRF.PhaseAA.sysBenignRecond",
         "GRF.PhaseAA.sysManip"
       ]
@@ -43231,6 +43315,293 @@
       ]
     },
     {
+      "name": "GRF.PhaseAA.PartEvent",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.PartEvent.ctorElim",
+        "GRF.PhaseAA.PartEvent.ctorElimType",
+        "GRF.PhaseAA.PartEvent.ofNat",
+        "GRF.PhaseAA.PartEvent.ofNat_ctorIdx",
+        "GRF.PhaseAA.PartEventWorld",
+        "GRF.PhaseAA.PartEventWorld.conflicts",
+        "GRF.PhaseAA.PartEventWorld.enables",
+        "GRF.PhaseAA.PartEventWorld.mk.inj",
+        "GRF.PhaseAA.PartEventWorld.mk.injEq",
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
+        "GRF.PhaseAA.admissibleTwoEvent",
+        "GRF.PhaseAA.evWorldCrutch",
+        "GRF.PhaseAA.evWorldScaffold",
+        "GRF.PhaseAA.immediateAssistObservable",
+        "GRF.PhaseAA.instDecidableEqPartEvent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.PartEvent.ctorElim",
+        "GRF.PhaseAA.PartEvent.ctorElimType",
+        "GRF.PhaseAA.PartEvent.ofNat",
+        "GRF.PhaseAA.PartEvent.ofNat_ctorIdx",
+        "GRF.PhaseAA.PartEventWorld",
+        "GRF.PhaseAA.PartEventWorld.conflicts",
+        "GRF.PhaseAA.PartEventWorld.enables",
+        "GRF.PhaseAA.PartEventWorld.mk.inj",
+        "GRF.PhaseAA.PartEventWorld.mk.injEq",
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
+        "GRF.PhaseAA.admissibleTwoEvent",
+        "GRF.PhaseAA.evWorldCrutch",
+        "GRF.PhaseAA.evWorldScaffold",
+        "GRF.PhaseAA.immediateAssistObservable",
+        "GRF.PhaseAA.instDecidableEqPartEvent"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.PartEvent.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEvent.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEvent.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseAA.PartEvent.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.PartEvent.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.PartEvent.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.PartEvent.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.PartEvent.ofNat_ctorIdx",
+        "GRF.PhaseAA.instDecidableEqPartEvent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.PartEvent.ofNat_ctorIdx",
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
+        "GRF.PhaseAA.instDecidableEqPartEvent"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.PartEvent.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEvent.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEvent.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.instDecidableEqPartEvent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
+        "GRF.PhaseAA.instDecidableEqPartEvent"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.PartEventWorld",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.PartEventWorld.conflicts",
+        "GRF.PhaseAA.PartEventWorld.enables",
+        "GRF.PhaseAA.PartEventWorld.mk.inj",
+        "GRF.PhaseAA.PartEventWorld.mk.injEq",
+        "GRF.PhaseAA.admissibleTwoEvent",
+        "GRF.PhaseAA.evWorldCrutch",
+        "GRF.PhaseAA.evWorldScaffold",
+        "GRF.PhaseAA.immediateAssistObservable"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.PartEventWorld.conflicts",
+        "GRF.PhaseAA.PartEventWorld.enables",
+        "GRF.PhaseAA.PartEventWorld.mk.inj",
+        "GRF.PhaseAA.PartEventWorld.mk.injEq",
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
+        "GRF.PhaseAA.admissibleTwoEvent",
+        "GRF.PhaseAA.evWorldCrutch",
+        "GRF.PhaseAA.evWorldScaffold",
+        "GRF.PhaseAA.immediateAssistObservable"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.PartEventWorld.conflicts",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
+        "GRF.PhaseAA.admissibleTwoEvent",
+        "GRF.PhaseAA.immediateAssistObservable"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
+        "GRF.PhaseAA.admissibleTwoEvent",
+        "GRF.PhaseAA.immediateAssistObservable"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.PartEventWorld.enables",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
+        "GRF.PhaseAA.admissibleTwoEvent"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
+        "GRF.PhaseAA.admissibleTwoEvent"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.PartEventWorld.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.PartEventWorld.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.PartEventWorld.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.PartEventWorld.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld",
+        "GRF.PhaseAA.PartEventWorld.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld",
+        "GRF.PhaseAA.PartEventWorld.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
       "name": "GRF.PhaseAA.PartSys",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -43250,7 +43621,10 @@
         "GRF.PhaseAA.PartSys.recond",
         "GRF.PhaseAA.PartSys.step",
         "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.flattenPartStep",
+        "GRF.PhaseAA.mkControlledPartSys",
         "GRF.PhaseAA.soloRel",
         "GRF.PhaseAA.sysBenignRecond",
         "GRF.PhaseAA.sysCrutch",
@@ -43265,9 +43639,13 @@
         "GRF.PhaseAA.PartSys.recond",
         "GRF.PhaseAA.PartSys.step",
         "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.flattenPartStep",
+        "GRF.PhaseAA.mkControlledPartSys",
         "GRF.PhaseAA.soloRel",
         "GRF.PhaseAA.sysBenignRecond",
         "GRF.PhaseAA.sysCrutch",
@@ -43293,15 +43671,21 @@
       ],
       "direct_reverse_dependents": [
         "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.flattenPartStep",
         "GRF.PhaseAA.soloRel"
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.flattenPartStep",
         "GRF.PhaseAA.soloRel"
       ]
@@ -43369,10 +43753,15 @@
         "GRF.PhaseAA.PartSys"
       ],
       "direct_reverse_dependents": [
-        "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation"
+        "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys"
       ],
       "transitive_reverse_dependents": [
-        "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation"
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys"
       ]
     },
     {
@@ -43393,12 +43782,14 @@
       ],
       "direct_reverse_dependents": [
         "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
         "GRF.PhaseAA.flattenPartStep"
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
         "GRF.PhaseAA.flattenPartStep"
@@ -43422,15 +43813,21 @@
       ],
       "direct_reverse_dependents": [
         "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.flattenPartStep",
         "GRF.PhaseAA.soloRel"
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.flattenPartStep",
         "GRF.PhaseAA.soloRel"
       ]
@@ -43452,10 +43849,13 @@
         "GRF.PhaseAA.RepairCond.ctorElimType",
         "GRF.PhaseAA.RepairCond.ofNat",
         "GRF.PhaseAA.RepairCond.ofNat_ctorIdx",
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks",
         "GRF.PhaseAA.aa8_ce123_output_repair_vs_condition_correction",
         "GRF.PhaseAA.condRepairStep",
+        "GRF.PhaseAA.evalParityRule",
         "GRF.PhaseAA.evalUnderCond",
         "GRF.PhaseAA.instDecidableEqRepairCond",
+        "GRF.PhaseAA.lookupPatchSeen",
         "GRF.PhaseAA.outputOnlyPatch"
       ],
       "transitive_reverse_dependents": [
@@ -43463,10 +43863,13 @@
         "GRF.PhaseAA.RepairCond.ctorElimType",
         "GRF.PhaseAA.RepairCond.ofNat",
         "GRF.PhaseAA.RepairCond.ofNat_ctorIdx",
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks",
         "GRF.PhaseAA.aa8_ce123_output_repair_vs_condition_correction",
         "GRF.PhaseAA.condRepairStep",
+        "GRF.PhaseAA.evalParityRule",
         "GRF.PhaseAA.evalUnderCond",
         "GRF.PhaseAA.instDecidableEqRepairCond",
+        "GRF.PhaseAA.lookupPatchSeen",
         "GRF.PhaseAA.outputOnlyPatch"
       ]
     },
@@ -43706,9 +44109,13 @@
         "GRF.PhaseAA.TaskState.ctorElimType",
         "GRF.PhaseAA.TaskState.ofNat",
         "GRF.PhaseAA.TaskState.ofNat_ctorIdx",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.instDecidableEqTaskState",
+        "GRF.PhaseAA.obsInquiry",
         "GRF.PhaseAA.sysBenignRecond",
         "GRF.PhaseAA.sysCrutch",
         "GRF.PhaseAA.sysManip",
@@ -43719,9 +44126,13 @@
         "GRF.PhaseAA.TaskState.ctorElimType",
         "GRF.PhaseAA.TaskState.ofNat",
         "GRF.PhaseAA.TaskState.ofNat_ctorIdx",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.instDecidableEqTaskState",
+        "GRF.PhaseAA.obsInquiry",
         "GRF.PhaseAA.sysBenignRecond",
         "GRF.PhaseAA.sysCrutch",
         "GRF.PhaseAA.sysManip",
@@ -43794,6 +44205,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseAA.TaskState.ofNat_ctorIdx",
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
         "GRF.PhaseAA.instDecidableEqTaskState"
@@ -43821,6 +44233,7 @@
         "GRF.PhaseAA.instDecidableEqTaskState"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
         "GRF.PhaseAA.instDecidableEqTaskState"
@@ -43847,9 +44260,12 @@
         "GRF.PhaseAA.TransferTask.nearPair.injEq",
         "GRF.PhaseAA.TransferTask.seenPair.inj",
         "GRF.PhaseAA.TransferTask.seenPair.injEq",
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
         "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup",
         "GRF.PhaseAA.instDecidableEqTransferTask",
         "GRF.PhaseAA.instDecidableEqTransferTask.decEq",
+        "GRF.PhaseAA.stratConstFalse",
+        "GRF.PhaseAA.stratConstTrue",
         "GRF.PhaseAA.stratMemoryLookup",
         "GRF.PhaseAA.stratNearHeuristic",
         "GRF.PhaseAA.stratRelationalPrinciple",
@@ -43864,9 +44280,12 @@
         "GRF.PhaseAA.TransferTask.nearPair.injEq",
         "GRF.PhaseAA.TransferTask.seenPair.inj",
         "GRF.PhaseAA.TransferTask.seenPair.injEq",
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
         "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup",
         "GRF.PhaseAA.instDecidableEqTransferTask",
         "GRF.PhaseAA.instDecidableEqTransferTask.decEq",
+        "GRF.PhaseAA.stratConstFalse",
+        "GRF.PhaseAA.stratConstTrue",
         "GRF.PhaseAA.stratMemoryLookup",
         "GRF.PhaseAA.stratNearHeuristic",
         "GRF.PhaseAA.stratRelationalPrinciple",
@@ -44093,9 +44512,43 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.EvalProfile",
+        "GRF.PhaseAA.EvalProfile.epistemicAgency",
+        "GRF.PhaseAA.EvalProfile.immediateAcc",
+        "GRF.PhaseAA.EvalProfile.indepTransfer",
+        "GRF.PhaseAA.paretoLe",
+        "GRF.PhaseAA.profFastCrutch",
+        "GRF.PhaseAA.profWiseCultiv"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.EvalProfile",
+        "GRF.PhaseAA.EvalProfile.epistemicAgency",
+        "GRF.PhaseAA.EvalProfile.immediateAcc",
+        "GRF.PhaseAA.EvalProfile.indepTransfer",
+        "GRF.PhaseAA.paretoLe",
+        "GRF.PhaseAA.profFastCrutch",
+        "GRF.PhaseAA.profWiseCultiv"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
       "name": "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
       "decl_kind": "theorem",
-      "role": "corrected_theorem",
+      "role": "theorem",
       "status": "kernel_verified",
       "kernel_verified": true,
       "direct_grf_deps": [
@@ -44115,6 +44568,165 @@
         "GRF.PhaseAA.PartSys.recond",
         "GRF.PhaseAA.PartSys.step",
         "GRF.PhaseAA.flattenPartStep"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe",
+        "GRF.MultiscaleOrganizationalFitting.IsSIW_Recurrent",
+        "GRF.PhaseAA.InquiryAct",
+        "GRF.PhaseAA.ManipCond",
+        "GRF.PhaseAA.PartSys.adm",
+        "GRF.PhaseAA.PartSys.recond",
+        "GRF.PhaseAA.PartSys.step",
+        "GRF.PhaseAA.TaskState",
+        "GRF.PhaseAA.benignCtrlOrg",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
+        "GRF.PhaseAA.instDecidableEqTaskState",
+        "GRF.PhaseAA.isSoloInquiryAct",
+        "GRF.PhaseAA.manipOrg",
+        "GRF.PhaseAA.obsInquiry",
+        "GRF.PhaseAA.soloRel"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsCoupledInfoOrg",
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.Foundations.InfoOrg.probe",
+        "GRF.MultiscaleOrganizationalFitting.IsSIW_Recurrent",
+        "GRF.PhaseAA.InquiryAct",
+        "GRF.PhaseAA.ManipCond",
+        "GRF.PhaseAA.PartSys",
+        "GRF.PhaseAA.PartSys.adm",
+        "GRF.PhaseAA.PartSys.out",
+        "GRF.PhaseAA.PartSys.recond",
+        "GRF.PhaseAA.PartSys.step",
+        "GRF.PhaseAA.TaskState",
+        "GRF.PhaseAA.TaskState.ofNat",
+        "GRF.PhaseAA.TaskState.ofNat_ctorIdx",
+        "GRF.PhaseAA.benignCtrlOp",
+        "GRF.PhaseAA.benignCtrlOrg",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys",
+        "GRF.PhaseAA.instDecidableEqTaskState",
+        "GRF.PhaseAA.isSoloInquiryAct",
+        "GRF.PhaseAA.manipOp",
+        "GRF.PhaseAA.manipOrg",
+        "GRF.PhaseAA.mkControlledPartSys",
+        "GRF.PhaseAA.obsInquiry",
+        "GRF.PhaseAA.soloRel",
+        "GRF.PhaseAA.sysBenignRecond",
+        "GRF.PhaseAA.sysManip"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.RepairCond",
+        "GRF.PhaseAA.condRepairStep",
+        "GRF.PhaseAA.evalParityRule",
+        "GRF.PhaseAA.fullFiniteTableRival",
+        "GRF.PhaseAA.lookupPatchSeen",
+        "GRF.PhaseAA.parityMatchTruth"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.RepairCond",
+        "GRF.PhaseAA.condRepairStep",
+        "GRF.PhaseAA.evalParityRule",
+        "GRF.PhaseAA.fullFiniteTableRival",
+        "GRF.PhaseAA.lookupPatchSeen",
+        "GRF.PhaseAA.parityMatchTruth"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiscaleOrganizationalFitting.IsSIW_Recurrent",
+        "GRF.PhaseAA.EvStore",
+        "GRF.PhaseAA.canCritiqueFromStore",
+        "GRF.PhaseAA.recordEvidence",
+        "GRF.PhaseAA.storeGovernedStep"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.MultiscaleOrganizationalFitting.IsSIW_Recurrent",
+        "GRF.PhaseAA.EvStore",
+        "GRF.PhaseAA.canCritiqueFromStore",
+        "GRF.PhaseAA.recordEvidence",
+        "GRF.PhaseAA.storeGovernedStep"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.TransferTask",
+        "GRF.PhaseAA.stratConstFalse",
+        "GRF.PhaseAA.stratConstTrue",
+        "GRF.PhaseAA.stratMemoryLookup",
+        "GRF.PhaseAA.stratNearHeuristic",
+        "GRF.PhaseAA.stratRelationalPrinciple",
+        "GRF.PhaseAA.targetContrast"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.TransferTask",
+        "GRF.PhaseAA.stratConstFalse",
+        "GRF.PhaseAA.stratConstTrue",
+        "GRF.PhaseAA.stratMemoryLookup",
+        "GRF.PhaseAA.stratNearHeuristic",
+        "GRF.PhaseAA.stratRelationalPrinciple",
+        "GRF.PhaseAA.targetContrast"
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
@@ -44424,9 +45036,77 @@
       "transitive_reverse_dependents": []
     },
     {
-      "name": "GRF.PhaseAA.aa8_siw_recurrent_invariant_under_bijection",
+      "name": "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter",
       "decl_kind": "theorem",
       "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiscaleOrganizationalFitting.IsSIW_Recurrent",
+        "GRF.PhaseAA.composeUnderEvidenceFilter",
+        "GRF.PhaseAA.localDyad1",
+        "GRF.PhaseAA.localDyad2",
+        "GRF.PhaseAA.openEvidenceFilter",
+        "GRF.PhaseAA.sharedBlindSpotFilter"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.MultiscaleOrganizationalFitting.IsSIW_Recurrent",
+        "GRF.PhaseAA.composeUnderEvidenceFilter",
+        "GRF.PhaseAA.localDyad1",
+        "GRF.PhaseAA.localDyad2",
+        "GRF.PhaseAA.openEvidenceFilter",
+        "GRF.PhaseAA.sharedBlindSpotFilter"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld.conflicts",
+        "GRF.PhaseAA.PartEventWorld.enables",
+        "GRF.PhaseAA.admissibleTwoEvent",
+        "GRF.PhaseAA.evWorldCrutch",
+        "GRF.PhaseAA.evWorldScaffold",
+        "GRF.PhaseAA.immediateAssistObservable",
+        "GRF.PhaseAA.instDecidableEqPartEvent"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEvent.ofNat",
+        "GRF.PhaseAA.PartEvent.ofNat_ctorIdx",
+        "GRF.PhaseAA.PartEventWorld",
+        "GRF.PhaseAA.PartEventWorld.conflicts",
+        "GRF.PhaseAA.PartEventWorld.enables",
+        "GRF.PhaseAA.admissibleTwoEvent",
+        "GRF.PhaseAA.evWorldCrutch",
+        "GRF.PhaseAA.evWorldScaffold",
+        "GRF.PhaseAA.immediateAssistObservable",
+        "GRF.PhaseAA.instDecidableEqPartEvent"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseAA.aa8_siw_recurrent_invariant_under_bijection",
+      "decl_kind": "theorem",
+      "role": "theorem",
       "status": "kernel_verified",
       "kernel_verified": true,
       "direct_grf_deps": [
@@ -44444,6 +45124,35 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseAA.aa8_ce127_representation_invariance_and_quotient_loss"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.admissibleTwoEvent",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld",
+        "GRF.PhaseAA.PartEventWorld.conflicts",
+        "GRF.PhaseAA.PartEventWorld.enables"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld",
+        "GRF.PhaseAA.PartEventWorld.conflicts",
+        "GRF.PhaseAA.PartEventWorld.enables"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss"
       ]
     },
     {
@@ -44472,6 +45181,108 @@
       ]
     },
     {
+      "name": "GRF.PhaseAA.benignCtrlOp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.ManipCond"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.ManipCond"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.benignCtrlOrg"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.benignCtrlOrg",
+        "GRF.PhaseAA.coupledBenignSys"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.benignCtrlOrg",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.PhaseAA.ManipCond",
+        "GRF.PhaseAA.benignCtrlOp"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.PhaseAA.ManipCond",
+        "GRF.PhaseAA.benignCtrlOp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.coupledBenignSys"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.coupledBenignSys"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.canCritiqueFromStore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.EvStore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.EvStore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding",
+        "GRF.PhaseAA.storeGovernedStep"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding",
+        "GRF.PhaseAA.storeGovernedStep"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.composeUnderEvidenceFilter",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter"
+      ]
+    },
+    {
       "name": "GRF.PhaseAA.condRepairStep",
       "decl_kind": "definition",
       "role": "definition",
@@ -44488,10 +45299,108 @@
         "GRF.PhaseAA.RepairCond"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks",
         "GRF.PhaseAA.aa8_ce123_output_repair_vs_condition_correction"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks",
         "GRF.PhaseAA.aa8_ce123_output_repair_vs_condition_correction"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.coupledBenignSys",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.InquiryAct",
+        "GRF.PhaseAA.ManipCond",
+        "GRF.PhaseAA.PartSys",
+        "GRF.PhaseAA.PartSys.adm",
+        "GRF.PhaseAA.PartSys.out",
+        "GRF.PhaseAA.PartSys.step",
+        "GRF.PhaseAA.TaskState",
+        "GRF.PhaseAA.benignCtrlOrg",
+        "GRF.PhaseAA.mkControlledPartSys",
+        "GRF.PhaseAA.obsInquiry",
+        "GRF.PhaseAA.sysBenignRecond"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.PhaseAA.InquiryAct",
+        "GRF.PhaseAA.ManipCond",
+        "GRF.PhaseAA.PartSys",
+        "GRF.PhaseAA.PartSys.adm",
+        "GRF.PhaseAA.PartSys.out",
+        "GRF.PhaseAA.PartSys.step",
+        "GRF.PhaseAA.TaskState",
+        "GRF.PhaseAA.benignCtrlOp",
+        "GRF.PhaseAA.benignCtrlOrg",
+        "GRF.PhaseAA.mkControlledPartSys",
+        "GRF.PhaseAA.obsInquiry",
+        "GRF.PhaseAA.sysBenignRecond"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.coupledManipSys",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.InquiryAct",
+        "GRF.PhaseAA.ManipCond",
+        "GRF.PhaseAA.PartSys",
+        "GRF.PhaseAA.PartSys.adm",
+        "GRF.PhaseAA.PartSys.out",
+        "GRF.PhaseAA.PartSys.step",
+        "GRF.PhaseAA.TaskState",
+        "GRF.PhaseAA.manipOrg",
+        "GRF.PhaseAA.mkControlledPartSys",
+        "GRF.PhaseAA.obsInquiry",
+        "GRF.PhaseAA.sysManip"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.PhaseAA.InquiryAct",
+        "GRF.PhaseAA.ManipCond",
+        "GRF.PhaseAA.PartSys",
+        "GRF.PhaseAA.PartSys.adm",
+        "GRF.PhaseAA.PartSys.out",
+        "GRF.PhaseAA.PartSys.step",
+        "GRF.PhaseAA.TaskState",
+        "GRF.PhaseAA.manipOp",
+        "GRF.PhaseAA.manipOrg",
+        "GRF.PhaseAA.mkControlledPartSys",
+        "GRF.PhaseAA.obsInquiry",
+        "GRF.PhaseAA.sysManip"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign"
       ]
     },
     {
@@ -44581,6 +45490,81 @@
       ]
     },
     {
+      "name": "GRF.PhaseAA.evWorldCrutch",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.evWorldScaffold",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.evalParityRule",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.RepairCond"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.RepairCond"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks",
+        "GRF.PhaseAA.lookupPatchSeen"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks",
+        "GRF.PhaseAA.lookupPatchSeen"
+      ]
+    },
+    {
       "name": "GRF.PhaseAA.evalUnderCond",
       "decl_kind": "definition",
       "role": "definition",
@@ -44632,6 +45616,52 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.fullFiniteTableRival",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.immediateAssistObservable",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld",
+        "GRF.PhaseAA.PartEventWorld.conflicts"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEventWorld",
+        "GRF.PhaseAA.PartEventWorld.conflicts"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss"
       ]
     },
     {
@@ -44800,6 +45830,33 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.PhaseAA.instDecidableEqPartEvent",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEvent.ofNat",
+        "GRF.PhaseAA.PartEvent.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.PartEvent",
+        "GRF.PhaseAA.PartEvent.ofNat",
+        "GRF.PhaseAA.PartEvent.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss"
+      ]
+    },
+    {
       "name": "GRF.PhaseAA.instDecidableEqRepairCond",
       "decl_kind": "definition",
       "role": "definition",
@@ -44866,10 +45923,12 @@
         "GRF.PhaseAA.TaskState.ofNat_ctorIdx"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
       ]
@@ -44942,10 +46001,12 @@
         "GRF.PhaseAA.InquiryAct"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
       ]
@@ -44964,10 +46025,12 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter",
         "GRF.PhaseAA.indepEvidenceComp"
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter",
         "GRF.PhaseAA.indepEvidenceComp"
       ]
     },
@@ -44985,11 +46048,40 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter",
         "GRF.PhaseAA.indepEvidenceComp"
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter",
         "GRF.PhaseAA.indepEvidenceComp"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.lookupPatchSeen",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.RepairCond",
+        "GRF.PhaseAA.evalParityRule"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.RepairCond",
+        "GRF.PhaseAA.evalParityRule"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks"
       ]
     },
     {
@@ -45014,7 +46106,9 @@
         "GRF.PhaseAA.manipOrg"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledManipSys",
         "GRF.PhaseAA.manipOrg"
       ]
     },
@@ -45041,10 +46135,44 @@
         "GRF.PhaseAA.manipOp"
       ],
       "direct_reverse_dependents": [
-        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledManipSys"
       ],
       "transitive_reverse_dependents": [
-        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledManipSys"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.mkControlledPartSys",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.PhaseAA.PartSys"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.Foundations.InfoOrg",
+        "GRF.Foundations.InfoOrg.op",
+        "GRF.PhaseAA.PartSys"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys"
       ]
     },
     {
@@ -45064,6 +46192,58 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseAA.aa8_ce125_compounding_relational_fitness_role_constitution"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.obsInquiry",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.InquiryAct",
+        "GRF.PhaseAA.ManipCond",
+        "GRF.PhaseAA.TaskState"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.InquiryAct",
+        "GRF.PhaseAA.ManipCond",
+        "GRF.PhaseAA.TaskState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.coupledBenignSys",
+        "GRF.PhaseAA.coupledManipSys"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.openEvidenceFilter",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter"
       ]
     },
     {
@@ -45121,6 +46301,54 @@
       ]
     },
     {
+      "name": "GRF.PhaseAA.paretoLe",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.EvalProfile",
+        "GRF.PhaseAA.EvalProfile.epistemicAgency",
+        "GRF.PhaseAA.EvalProfile.immediateAcc",
+        "GRF.PhaseAA.EvalProfile.indepTransfer"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.EvalProfile",
+        "GRF.PhaseAA.EvalProfile.epistemicAgency",
+        "GRF.PhaseAA.EvalProfile.immediateAcc",
+        "GRF.PhaseAA.EvalProfile.indepTransfer"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.parityMatchTruth",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks"
+      ]
+    },
+    {
       "name": "GRF.PhaseAA.profFastCrutch",
       "decl_kind": "definition",
       "role": "definition",
@@ -45137,9 +46365,11 @@
         "GRF.PhaseAA.EvalProfile"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber"
       ]
     },
@@ -45160,9 +46390,11 @@
         "GRF.PhaseAA.EvalProfile"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
         "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber"
       ]
     },
@@ -45225,6 +46457,29 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseAA.aa8_ce127_representation_invariance_and_quotient_loss"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.recordEvidence",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.EvStore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.EvStore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding"
       ]
     },
     {
@@ -45297,6 +46552,25 @@
       ]
     },
     {
+      "name": "GRF.PhaseAA.sharedBlindSpotFilter",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter"
+      ]
+    },
+    {
       "name": "GRF.PhaseAA.soloRel",
       "decl_kind": "definition",
       "role": "definition",
@@ -45317,12 +46591,85 @@
         "GRF.PhaseAA.PartSys.step"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
         "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
         "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.storeGovernedStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.EvStore",
+        "GRF.PhaseAA.canCritiqueFromStore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.EvStore",
+        "GRF.PhaseAA.canCritiqueFromStore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.stratConstFalse",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.TransferTask"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.TransferTask"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle"
+      ]
+    },
+    {
+      "name": "GRF.PhaseAA.stratConstTrue",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseAA.TransferTask"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseAA",
+      "module_sha256": "",
+      "transitive_grf_deps": [
+        "GRF.PhaseAA.TransferTask"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle"
       ]
     },
     {
@@ -45344,9 +46691,11 @@
         "GRF.PhaseAA.TransferTask"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
         "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
         "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup"
       ]
     },
@@ -45367,9 +46716,11 @@
         "GRF.PhaseAA.TransferTask"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
         "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
         "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup"
       ]
     },
@@ -45390,9 +46741,11 @@
         "GRF.PhaseAA.TransferTask"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
         "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
         "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup"
       ]
     },
@@ -45421,10 +46774,13 @@
         "GRF.PhaseAA.TaskState"
       ],
       "direct_reverse_dependents": [
-        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
+        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys"
       ],
       "transitive_reverse_dependents": [
-        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledBenignSys"
       ]
     },
     {
@@ -45483,10 +46839,13 @@
         "GRF.PhaseAA.TaskState"
       ],
       "direct_reverse_dependents": [
-        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
+        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledManipSys"
       ],
       "transitive_reverse_dependents": [
-        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities"
+        "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
+        "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+        "GRF.PhaseAA.coupledManipSys"
       ]
     },
     {
@@ -45537,9 +46896,11 @@
         "GRF.PhaseAA.TransferTask"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
         "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
         "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup"
       ]
     },

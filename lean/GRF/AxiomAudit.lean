@@ -500,3 +500,10 @@ import GRF
 #print axioms GRF.PhaseAA.aa8_siw_recurrent_invariant_under_bijection
 #print axioms GRF.PhaseAA.aa8_ce127_representation_invariance_and_quotient_loss
 #print axioms GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup
+#print axioms GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign
+#print axioms GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks
+#print axioms GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar
+#print axioms GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding
+#print axioms GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter
+#print axioms GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss
+#print axioms GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle

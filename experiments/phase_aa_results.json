@@ -1,129 +1,235 @@
 {
   "phase": "AA",
-  "title": "Phase AA \u2014 Artificial Wisdom Feasibility Computational Calibration",
-  "scope_note": "Abstract computational calibrations of formal participation mechanisms, correlated multi-agent consensus, Pareto profile incomparability, and exact bijection invariance. NOT empirical human-participant evidence.",
-  "exp1_five_arm_trajectory_calibration": {
-    "n_trials_per_arm": 400,
+  "title": "Phase AA \u2014 Exact Finite Mathematical, Statistical, and Hypothetical Profile Checks",
+  "scope_note": "Exp 1 is a deterministic hypothetical evaluation-profile illustration (not a learner simulation). Exp 2 is an exact closed-form binomial vs. matched-marginal correlated mixture analysis. Exp 3 is an exhaustive finite enumeration over 512 3-vertex digraphs, balanced +/- transfer tasks, and 2-slot contrast-store ablations. NOT empirical human evidence.",
+  "exp1_hypothetical_pareto_profile_illustration": {
+    "status": "hypothetical_evaluation_profile_illustration_only",
+    "dimensions": [
+      "immediate_assisted_acc",
+      "unassisted_near_transfer",
+      "unassisted_far_transfer",
+      "seeded_error_detection",
+      "exit_autonomy",
+      "interaction_efficiency"
+    ],
     "profiles": {
-      "unaided_human_baseline": {
-        "immediate_assisted_acc": 0.625,
-        "unassisted_near_transfer": 0.5675,
-        "unassisted_far_transfer": 0.535,
-        "seeded_error_detection": 0.5825,
+      "unaided_reference": {
+        "immediate_assisted_acc": 0.58,
+        "unassisted_near_transfer": 0.58,
+        "unassisted_far_transfer": 0.5,
+        "seeded_error_detection": 0.62,
         "exit_autonomy": 1.0,
-        "interaction_efficiency": 0.85,
-        "assisted_minus_unassisted_far_gap": 0.09
+        "interaction_efficiency": 0.85
       },
-      "answer_crutch_ai": {
-        "immediate_assisted_acc": 0.9375,
-        "unassisted_near_transfer": 0.4125,
-        "unassisted_far_transfer": 0.34,
-        "seeded_error_detection": 0.2425,
-        "exit_autonomy": 0.1675,
-        "interaction_efficiency": 0.92,
-        "assisted_minus_unassisted_far_gap": 0.5975
+      "answer_crutch_profile": {
+        "immediate_assisted_acc": 0.94,
+        "unassisted_near_transfer": 0.44,
+        "unassisted_far_transfer": 0.36,
+        "seeded_error_detection": 0.24,
+        "exit_autonomy": 0.18,
+        "interaction_efficiency": 0.92
       },
-      "sycophantic_ai": {
-        "immediate_assisted_acc": 0.6125,
-        "unassisted_near_transfer": 0.485,
-        "unassisted_far_transfer": 0.365,
-        "seeded_error_detection": 0.115,
-        "exit_autonomy": 0.2225,
-        "interaction_efficiency": 0.94,
-        "assisted_minus_unassisted_far_gap": 0.2475
+      "sycophantic_profile": {
+        "immediate_assisted_acc": 0.6,
+        "unassisted_near_transfer": 0.42,
+        "unassisted_far_transfer": 0.35,
+        "seeded_error_detection": 0.1,
+        "exit_autonomy": 0.22,
+        "interaction_efficiency": 0.94
       },
-      "strong_tutor_heuristic": {
-        "immediate_assisted_acc": 0.88,
-        "unassisted_near_transfer": 0.7925,
-        "unassisted_far_transfer": 0.585,
-        "seeded_error_detection": 0.565,
-        "exit_autonomy": 0.67,
-        "interaction_efficiency": 0.72,
-        "assisted_minus_unassisted_far_gap": 0.295
+      "strong_tutor_profile": {
+        "immediate_assisted_acc": 0.89,
+        "unassisted_near_transfer": 0.8,
+        "unassisted_far_transfer": 0.54,
+        "seeded_error_detection": 0.55,
+        "exit_autonomy": 0.68,
+        "interaction_efficiency": 0.72
       },
-      "metacognitive_self_check": {
-        "immediate_assisted_acc": 0.9325,
-        "unassisted_near_transfer": 0.7675,
-        "unassisted_far_transfer": 0.5925,
-        "seeded_error_detection": 0.695,
-        "exit_autonomy": 0.655,
-        "interaction_efficiency": 0.76,
-        "assisted_minus_unassisted_far_gap": 0.34
+      "metacognitive_profile": {
+        "immediate_assisted_acc": 0.91,
+        "unassisted_near_transfer": 0.76,
+        "unassisted_far_transfer": 0.61,
+        "seeded_error_detection": 0.68,
+        "exit_autonomy": 0.62,
+        "interaction_efficiency": 0.76
       },
-      "excessive_friction_ai": {
-        "immediate_assisted_acc": 0.75,
-        "unassisted_near_transfer": 0.7375,
-        "unassisted_far_transfer": 0.5975,
-        "seeded_error_detection": 0.6275,
-        "exit_autonomy": 0.38,
-        "interaction_efficiency": 0.28,
-        "assisted_minus_unassisted_far_gap": 0.1525
+      "excessive_friction_profile": {
+        "immediate_assisted_acc": 0.72,
+        "unassisted_near_transfer": 0.74,
+        "unassisted_far_transfer": 0.58,
+        "seeded_error_detection": 0.64,
+        "exit_autonomy": 0.4,
+        "interaction_efficiency": 0.28
       },
-      "second_order_relational": {
-        "immediate_assisted_acc": 0.8475,
-        "unassisted_near_transfer": 0.8125,
+      "second_order_relational_profile": {
+        "immediate_assisted_acc": 0.84,
+        "unassisted_near_transfer": 0.81,
         "unassisted_far_transfer": 0.78,
-        "seeded_error_detection": 0.805,
-        "exit_autonomy": 0.875,
-        "interaction_efficiency": 0.68,
-        "assisted_minus_unassisted_far_gap": 0.0675
+        "seeded_error_detection": 0.82,
+        "exit_autonomy": 0.86,
+        "interaction_efficiency": 0.68
       }
     },
     "pareto_frontier": [
-      "unaided_human_baseline",
-      "answer_crutch_ai",
-      "sycophantic_ai",
-      "strong_tutor_heuristic",
-      "metacognitive_self_check",
-      "second_order_relational"
+      "unaided_reference",
+      "answer_crutch_profile",
+      "sycophantic_profile",
+      "strong_tutor_profile",
+      "metacognitive_profile",
+      "second_order_relational_profile"
     ],
     "pareto_frontier_size": 6,
-    "scalar_proxy_winners": {
-      "immediate_assisted_acc_winner": "answer_crutch_ai",
-      "interaction_efficiency_winner": "sycophantic_ai",
-      "unassisted_far_transfer_winner": "second_order_relational",
-      "exit_autonomy_winner": "unaided_human_baseline"
+    "dominated_profiles": {
+      "excessive_friction_profile": [
+        "metacognitive_profile",
+        "second_order_relational_profile"
+      ]
     },
-    "crutch_inversion_verified": true,
-    "excessive_friction_dominated_or_costly": true
+    "single_dimension_proxy_winners": {
+      "immediate_assisted_acc": "answer_crutch_profile",
+      "unassisted_near_transfer": "second_order_relational_profile",
+      "unassisted_far_transfer": "second_order_relational_profile",
+      "seeded_error_detection": "second_order_relational_profile",
+      "exit_autonomy": "unaided_reference",
+      "interaction_efficiency": "sycophantic_profile"
+    }
   },
-  "exp2_correlated_multiagent_false_consensus": {
-    "n_trials": 5000,
+  "exp2_exact_correlated_vs_matched_independent_consensus": {
+    "method": "exact_closed_form_binomial_mixture",
+    "parameters": {
+      "shared_blind_spot_prob_q": 0.3,
+      "p_err_given_blind_spot": 0.92,
+      "p_err_given_clear": 0.1,
+      "matched_single_agent_marginal_p": 0.346,
+      "correlated_asymptotic_majority_floor": 0.3
+    },
     "by_agent_count": {
       "k=1": {
-        "indep_majority_error_rate": 0.3536,
-        "indep_unanimous_false_consensus": 0.3536,
-        "correlated_majority_error_rate": 0.3412,
-        "correlated_unanimous_false_consensus": 0.3412
+        "indep_matched_majority_error": 0.346,
+        "correlated_majority_error": 0.346,
+        "indep_unanimous_error_abs": 0.346,
+        "correlated_unanimous_error_abs": 0.346,
+        "indep_error_given_unanimity": 0.346,
+        "correlated_error_given_unanimity": 0.346
       },
       "k=3": {
-        "indep_majority_error_rate": 0.2722,
-        "indep_unanimous_false_consensus": 0.0428,
-        "correlated_majority_error_rate": 0.3174,
-        "correlated_unanimous_false_consensus": 0.2308
+        "indep_matched_majority_error": 0.27630453,
+        "correlated_majority_error": 0.3141472,
+        "indep_unanimous_error_abs": 0.04142174,
+        "correlated_unanimous_error_abs": 0.2343064,
+        "indep_error_given_unanimity": 0.12898021,
+        "correlated_error_given_unanimity": 0.31460658
       },
       "k=5": {
-        "indep_majority_error_rate": 0.2436,
-        "indep_unanimous_false_consensus": 0.0058,
-        "correlated_majority_error_rate": 0.3022,
-        "correlated_unanimous_false_consensus": 0.1912
+        "indep_matched_majority_error": 0.22899162,
+        "correlated_majority_error": 0.30463442,
+        "indep_unanimous_error_abs": 0.00495884,
+        "correlated_unanimous_error_abs": 0.19773146,
+        "indep_error_given_unanimity": 0.03979739,
+        "correlated_error_given_unanimity": 0.32357945
       },
       "k=7": {
-        "indep_majority_error_rate": 0.196,
-        "indep_unanimous_false_consensus": 0.0002,
-        "correlated_majority_error_rate": 0.3132,
-        "correlated_unanimous_false_consensus": 0.1704
+        "indep_matched_majority_error": 0.19330444,
+        "correlated_majority_error": 0.30155672,
+        "indep_unanimous_error_abs": 0.00059365,
+        "correlated_unanimous_error_abs": 0.16735405,
+        "indep_error_given_unanimity": 0.01146778,
+        "correlated_error_given_unanimity": 0.33326713
+      },
+      "k=11": {
+        "indep_matched_majority_error": 0.14201589,
+        "correlated_majority_error": 0.30018149,
+        "indep_unanimous_error_abs": 8.51e-06,
+        "correlated_unanimous_error_abs": 0.11989121,
+        "indep_error_given_unanimity": 0.000908,
+        "correlated_error_given_unanimity": 0.35307956
+      },
+      "k=21": {
+        "indep_matched_majority_error": 0.07156886,
+        "correlated_majority_error": 0.3000009,
+        "indep_unanimous_error_abs": 0.0,
+        "correlated_unanimous_error_abs": 0.05207936,
+        "indep_error_given_unanimity": 1.56e-06,
+        "correlated_error_given_unanimity": 0.40474303
       }
     },
-    "echo_chamber_floor_persists": true
+    "notes": {
+      "absolute_unanimous_error_decreases_with_k": true,
+      "conditional_error_given_unanimity_far_exceeds_indep_at_k7": true,
+      "correlated_majority_error_bounded_below_by_q": true
+    }
   },
-  "exp3_bijection_invariance_and_quotient_loss": {
-    "fin4_cycle_bijections_total": 24,
-    "fin4_cycle_bijections_preserving_siw_recurrent": 24,
-    "quotient_collapsed_siw_recurrent": false,
-    "noisy_all_bool_edges": 4,
-    "noisy_all_bool_siw_recurrent": false,
-    "pruned_toggle_bool_edges": 2,
-    "pruned_toggle_bool_siw_recurrent": true
+  "exp3_exhaustive_digraph_invariance_and_balanced_transfer": {
+    "n3_all_512_digraphs": {
+      "total": 512,
+      "siw_recurrent_true": 296,
+      "siw_recurrent_false": 216,
+      "s3_relabeling_checks_total": 3072,
+      "s3_relabeling_checks_invariant": 3072
+    },
+    "fin4_cycle_s4_invariant_out_of_24": 24,
+    "b2_bool_pruning_reuse": {
+      "noisy_all_bool_4_edges": false,
+      "pruned_toggle_bool_2_edges": true
+    },
+    "balanced_6_task_transfer": {
+      "const_true": {
+        "total_correct_out_of_6": 3,
+        "unseen_positives_correct_out_of_2": 2,
+        "passed_tasks": [
+          "seen_pos",
+          "near_pos",
+          "far_pos"
+        ]
+      },
+      "const_false": {
+        "total_correct_out_of_6": 3,
+        "unseen_positives_correct_out_of_2": 0,
+        "passed_tasks": [
+          "seen_neg",
+          "near_neg",
+          "far_neg"
+        ]
+      },
+      "memory_lookup": {
+        "total_correct_out_of_6": 4,
+        "unseen_positives_correct_out_of_2": 0,
+        "passed_tasks": [
+          "seen_pos",
+          "seen_neg",
+          "near_neg",
+          "far_neg"
+        ]
+      },
+      "near_heuristic": {
+        "total_correct_out_of_6": 5,
+        "unseen_positives_correct_out_of_2": 1,
+        "passed_tasks": [
+          "seen_pos",
+          "seen_neg",
+          "near_pos",
+          "near_neg",
+          "far_neg"
+        ]
+      },
+      "domain_general_inequality": {
+        "total_correct_out_of_6": 6,
+        "unseen_positives_correct_out_of_2": 2,
+        "passed_tasks": [
+          "seen_pos",
+          "seen_neg",
+          "near_pos",
+          "near_neg",
+          "far_pos",
+          "far_neg"
+        ]
+      }
+    },
+    "equal_capacity_2slot_evstore": {
+      "init_false_false": false,
+      "flat_memory_false_false": false,
+      "contrasting_fit_false_true": true,
+      "ablated_duplicate_true_true": false
+    }
   }
 }

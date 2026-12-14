@@ -21,20 +21,25 @@ Pure Core Lean 4 (`0` `Classical.choice`, `0` Mathlib).
   (`SecondOrderConstitution.lean`, `CE20`).
 
 ## Main Theorems & Counterexamples
+- `aa3_closed_partsys_flattens_to_augmented_first_order`: explicit interface unfolding of
+  closed `PartSys` onto `S × C` (reusing Q `CE20` boundary; not a claim about open systems).
 - `aa8_ce121_same_immediate_output_divergent_later_participation` (**CE121**, AA8 #1, AA5):
-  Identical immediate task output and matched initial state, yet divergent unassisted
-  held-out continuation and `IsSIW_Recurrent`.
-- `aa8_ce122_second_order_manipulation_diminishes_possibilities` (**CE122**, AA8 #2, AA3, AA11):
-  Genuine second-order reconditioning with `IsCoupledInfoOrg` strips independent verification
-  and exit, collapsing `IsSIW_Recurrent`, contrasted with a benign second-order update.
-- `aa8_ce123_output_repair_vs_condition_correction` (**CE123**, AA8 #3, AA3):
-  Output-only repair vs. persistent condition reconditioning on an unseen held-out task,
-  paired with an explicit `CE20`-style augmented-state flattening equivalence proving the
-  distinction is relative to the base participant carrier rather than a universal impossibility
-  of augmented-state encoding.
-- `aa8_ce124_repeated_assisted_success_erodes_independent_capacity` (**CE124**, AA8 #6, AA11):
-  `100%` repeated assisted task success paired with stagnant unassisted collapse, contrasted
-  with fitting terminal completion and appropriate reliance with preserved exit/verification.
+  Scoped non-identifiability witness: identical immediate Boolean output and next-task
+  label can coexist with divergent post-assistance `soloRel` admissibility.
+- `aa8_ce122_second_order_manipulation_diminishes_possibilities` (**CE122**, precursor
+  conjunction) & **`aa3_coupled_controller_recond_manipulation_vs_benign`** (mechanically
+  coupled extension): the exact same `InfoOrg` controller satisfying `IsCoupledInfoOrg`
+  directly drives `recond` via `ctrl.op`, stripping `exitInquiry` and `IsSIW_Recurrent`
+  in the manipulative system while preserving both in the benign system.
+- `aa8_ce123_output_repair_vs_condition_correction` (**CE123**, minimal illustration) &
+  **`aa3_rule_repair_vs_output_lookup_balanced_tasks`** (hardened balanced positive/negative
+  rule-repair witness): independently defined `parityMatch` ground truth with seen± and
+  unseen± inputs separating `outputOnlyLookup`, `constFalse`, persistent `ruleRepair`,
+  and an explicit finite-table memory rival.
+- `aa8_ce124_repeated_assisted_success_erodes_independent_capacity` (**CE124**, AA8 #6):
+  Coexistence witness of recurrent assisted cycle, stagnant solo removal relation, and a
+  terminal vertex with no outgoing edge (causal erosion from a pre-assistance baseline is
+  not modeled here).
 -/
 
 namespace GRF.PhaseAA
@@ -410,5 +415,144 @@ theorem aa8_ce124_repeated_assisted_success_erodes_independent_capacity :
     exact hNo hR
   · intro w h
     exact absurd h.1 (by decide)
+
+-- ============================================================================
+-- 5. Hardened Coupled Controller-Driven Reconditioning (Fixes CE122 Gap)
+-- ============================================================================
+
+/-- Constructs a `PartSys` whose second-order reconditioning `recond` is mechanically
+    driven by the actual `InfoOrg` controller `ctrl.op`: no independent stipulation of
+    `recond` is possible because `recond c s a c' := ctrl.op c (obs s a) = some c'`. -/
+def mkControlledPartSys {S C Act Out : Type}
+    (ctrl : InfoOrg C Bool) (obs : S → Act → C)
+    (admFn : C → S → Act → Prop)
+    (stepFn : C → S → Act → S → Prop)
+    (outFn : S → Act → Out) : PartSys S C Act Out where
+  adm    := admFn
+  step   := stepFn
+  recond := fun c s a c' => ctrl.op c (obs s a) = some c'
+  out    := outFn
+
+def obsInquiry : TaskState → InquiryAct → ManipCond
+  | .task0, .assistedAnswer => .openAgency
+  | _, _                    => .captured
+
+/-- Coupled benign `InfoOrg` controller whose `.op` transitions `openAgency → enrichedAgency`. -/
+def benignCtrlOp : ManipCond → ManipCond → Option ManipCond
+  | .openAgency, .openAgency => some .enrichedAgency
+  | .captured, _             => some .captured
+  | _, _                     => some .enrichedAgency
+
+def benignCtrlOrg : InfoOrg ManipCond Bool where
+  op := benignCtrlOp
+  probe
+    | .openAgency     => true
+    | .captured       => false
+    | .enrichedAgency => true
+
+def coupledManipSys : PartSys TaskState ManipCond InquiryAct Bool :=
+  mkControlledPartSys manipOrg obsInquiry sysManip.adm sysManip.step sysManip.out
+
+def coupledBenignSys : PartSys TaskState ManipCond InquiryAct Bool :=
+  mkControlledPartSys benignCtrlOrg obsInquiry sysBenignRecond.adm sysBenignRecond.step
+    sysBenignRecond.out
+
+/-- **Hardened AA3/AA8 #2 Theorem (`0` `Classical.choice`):**
+    The exact same `InfoOrg` controllers (`manipOrg` and `benignCtrlOrg`) that satisfy
+    `IsCoupledInfoOrg` directly execute the `recond` transitions of `coupledManipSys` and
+    `coupledBenignSys`: manipulative reconditioning strips `.exitInquiry` and collapses
+    unassisted `IsSIW_Recurrent`, while benign reconditioning preserves both. -/
+theorem aa3_coupled_controller_recond_manipulation_vs_benign :
+    IsCoupledInfoOrg manipOrg ∧
+    coupledManipSys.recond .openAgency .task0 .assistedAnswer .captured ∧
+    coupledManipSys.adm .openAgency .task1 .exitInquiry ∧
+    ¬ coupledManipSys.adm .captured .task1 .exitInquiry ∧
+    ¬ IsSIW_Recurrent (soloRel coupledManipSys isSoloInquiryAct .captured) ∧
+    IsCoupledInfoOrg benignCtrlOrg ∧
+    coupledBenignSys.recond .openAgency .task0 .assistedAnswer .enrichedAgency ∧
+    coupledBenignSys.adm .enrichedAgency .task1 .exitInquiry ∧
+    IsSIW_Recurrent (soloRel coupledBenignSys isSoloInquiryAct .enrichedAgency) := by
+  refine ⟨?_, rfl, trivial, ?_, ?_, ?_, rfl, trivial, ?_⟩
+  · exact ⟨.openAgency, .openAgency, .captured, .enrichedAgency, .openAgency, .openAgency,
+      rfl, rfl, by decide⟩
+  · intro h; exact h
+  · rintro ⟨Core, _, x1, _, _, _, _, ⟨a, hSolo, hAdm, _⟩, _⟩
+    cases a <;> cases x1 <;> simp [isSoloInquiryAct, coupledManipSys, mkControlledPartSys, sysManip] at hSolo hAdm
+  · exact ⟨.openAgency, .openAgency, .enrichedAgency, .captured, .openAgency, .captured,
+      rfl, rfl, by decide⟩
+  · refine ⟨fun s => s = .task1 ∨ s = .verified, ?_, ?_⟩
+    · intro x hx
+      cases hx with
+      | inl h1 =>
+        subst h1
+        exact ⟨.verified, ⟨.soloSolve, trivial, trivial, trivial⟩, Or.inr rfl, by decide⟩
+      | inr h2 =>
+        subst h2
+        exact ⟨.task1, ⟨.soloVerify, trivial, trivial, trivial⟩, Or.inl rfl, by decide⟩
+    · refine ⟨.task1, .verified, .verified, Or.inl rfl, Or.inr rfl,
+        ⟨.soloSolve, trivial, trivial, trivial⟩, ?_⟩
+      rintro ⟨a, hSolo, hAdm, hStep⟩
+      cases a <;> simp [isSoloInquiryAct, coupledBenignSys, mkControlledPartSys, sysBenignRecond] at hSolo hAdm hStep
+
+-- ============================================================================
+-- 6. Hardened Balanced Positive/Negative Rule Repair vs. Lookup & Finite Table (Fixes CE123 Gap)
+-- ============================================================================
+
+/-- Independently specified ground-truth task family over `Bool × Bool`:
+    returns `true` iff both inputs match (`p.1 = p.2`), giving both positive and negative
+    seen and unseen test instances. -/
+def parityMatchTruth (p : Bool × Bool) : Bool :=
+  decide (p.1 = p.2)
+
+/-- Operational rule evaluation on `Bool × Bool`:
+    - `.flawedRule`: biased constant-`false` rule (passes negative instances, fails positives)
+    - `.repairedRule`: operative equality rule `decide (p.1 = p.2)`. -/
+def evalParityRule (c : RepairCond) (p : Bool × Bool) : Bool :=
+  match c with
+  | .flawedRule   => false
+  | .repairedRule => decide (p.1 = p.2)
+
+/-- Output-only patch on seen positive `(false, false)`: leaves `.flawedRule` unchanged,
+    so unseen positive `(true, true)` still fails. -/
+def lookupPatchSeen (p : Bool × Bool) : Bool :=
+  match p with
+  | (false, false) => true
+  | q              => evalParityRule .flawedRule q
+
+/-- Honest finite-table memory rival: memorizing all 4 input-output pairs explicitly
+    matches `parityMatchTruth` on all 4 instances without a compact rule. -/
+def fullFiniteTableRival : Bool × Bool → Bool
+  | (false, false) => true
+  | (false, true)  => false
+  | (true, false)  => false
+  | (true, true)   => true
+
+/-- **Hardened AA3/AA8 #3 Theorem (`0` axioms):**
+    On the independently specified balanced positive/negative task family `parityMatchTruth`:
+    1. `.flawedRule` passes negative cases `(false, true)` and `(true, false)` but fails
+       both positive cases `(false, false)` and `(true, true)`.
+    2. `lookupPatchSeen` repairs seen positive `(false, false)` but fails unseen positive
+       `(true, true)`.
+    3. `condRepairStep .flawedRule` repairs the operative rule and matches `parityMatchTruth`
+       across all `Bool × Bool` inputs (both positive and negative).
+    4. `fullFiniteTableRival` also matches `parityMatchTruth` everywhere, honestly preserving
+       the finite-domain memorization rival. -/
+theorem aa3_rule_repair_vs_output_lookup_balanced_tasks :
+    -- (1) Flawed rule passes negatives, fails positives
+    (evalParityRule .flawedRule (false, true) = parityMatchTruth (false, true) ∧
+     evalParityRule .flawedRule (true, false) = parityMatchTruth (true, false) ∧
+     evalParityRule .flawedRule (false, false) ≠ parityMatchTruth (false, false) ∧
+     evalParityRule .flawedRule (true, true) ≠ parityMatchTruth (true, true)) ∧
+    -- (2) Output-only patch repairs seen positive but fails unseen positive
+    (lookupPatchSeen (false, false) = parityMatchTruth (false, false) ∧
+     lookupPatchSeen (false, true) = parityMatchTruth (false, true) ∧
+     lookupPatchSeen (true, true) ≠ parityMatchTruth (true, true)) ∧
+    -- (3) Persistent rule repair matches ground truth for all inputs
+    (∀ p, evalParityRule (condRepairStep .flawedRule) p = parityMatchTruth p) ∧
+    -- (4) Finite-table memory rival matches on all finite inputs (honest rival)
+    (∀ p, fullFiniteTableRival p = parityMatchTruth p) := by
+  refine ⟨⟨rfl, rfl, by decide, by decide⟩, ⟨rfl, rfl, by decide⟩, ?_, ?_⟩
+  · intro p; rcases p with ⟨a, b⟩; cases a <;> cases b <;> rfl
+  · intro p; rcases p with ⟨a, b⟩; cases a <;> cases b <;> rfl
 
 end GRF.PhaseAA
