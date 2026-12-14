@@ -393,3 +393,16 @@ import GRF
 -- Phase X/Y Source Upgrade (Stage 2 — Adversarial Hardening): Voice-Leading vs Acoustics (CE75) & Braid Topology vs Period (CE76)
 #print axioms GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance
 #print axioms GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision
+
+-- Phase Z (Stage 1 — Zero GRF Imports): Millan-Torres-Bianconi Edge Hodge (Y-F8), Howard Contextuality Magic (Y-F11) & Noll Lawvere-Tierney Upgrade (X-F8/X-F9)
+#print axioms GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics
+#print axioms GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation
+#print axioms GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade
+
+-- Phase Z (Stage 2 — Integrated Ontology): CE77-CE82
+#print axioms GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity
+#print axioms GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block
+#print axioms GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities
+#print axioms GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal
+#print axioms GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary
+#print axioms GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits

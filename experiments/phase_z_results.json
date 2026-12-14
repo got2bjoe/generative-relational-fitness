@@ -1,0 +1,52 @@
+{
+  "phase": "Z",
+  "simplicial_hodge": {
+    "k3_chain_complex_zero": true,
+    "k4_chain_complex_zero": true,
+    "k3_curl_L1_image": [
+      3,
+      3,
+      3
+    ],
+    "k3_grad_L1_image": [
+      -3,
+      0,
+      3
+    ],
+    "k3_solenoidal_final_sin_curl": 0.0
+  },
+  "howard_qutrit_wigner_magic": {
+    "stabilizer_state_count": 12,
+    "min_stabilizer_wigner_entry": 0.0,
+    "strange_magic_min_wigner_entry": -0.33333333,
+    "strange_magic_sum_negativity": 0.33333333,
+    "strange_magic_wigner_grid": [
+      [
+        -0.33333333,
+        0.16666667,
+        0.16666667
+      ],
+      [
+        0.16666667,
+        0.16666667,
+        0.16666667
+      ],
+      [
+        0.16666667,
+        0.16666667,
+        0.16666667
+      ]
+    ]
+  },
+  "noll_closure_and_z5_fibers": {
+    "noll_triad_size": 3,
+    "noll_hexatonic_upgrade_size": 6,
+    "noll_octatonic_upgrade_size": 8,
+    "z5_record_fiber_sizes": {
+      "0": 1,
+      "1": 2,
+      "2": 1
+    }
+  },
+  "all_checks_passed": true
+}

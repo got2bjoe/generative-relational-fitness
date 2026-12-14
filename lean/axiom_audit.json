@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 70,
+  "files_checked": 74,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AncientHarmonicMatrices.lean",
@@ -29,6 +29,7 @@
     "GRF/CrossCulturalEpistemologies.lean",
     "GRF/CrossDomainInvariance.lean",
     "GRF/DependencyExport.lean",
+    "GRF/DerivativeSubstanceAndPolarities.lean",
     "GRF/DissipativeCatalysis.lean",
     "GRF/DistillationAndSymmetry.lean",
     "GRF/EmergentCorrelationBounds.lean",
@@ -50,6 +51,7 @@
     "GRF/HexatonicAndBraidOrbits.lean",
     "GRF/HigherOrderAndSheafContextuality.lean",
     "GRF/InformationalOrganization.lean",
+    "GRF/InvariantOntologySynthesis.lean",
     "GRF/MusicTransformationalTheory.lean",
     "GRF/MusicalCompoundingAndIsomorphism.lean",
     "GRF/MusicalInformationAndNoise.lean",
@@ -70,10 +72,12 @@
     "GRF/RootModulationAlgebra.lean",
     "GRF/SecondOrderConstitution.lean",
     "GRF/SecondOrderSelfAudit.lean",
+    "GRF/SimplicialHodgeAndContextualityResource.lean",
     "GRF/StructuralSelectivity.lean",
     "GRF/StructuralViabilityTheory.lean",
     "GRF/SubstrateIndependentWisdom.lean",
     "GRF/ThreeBodyAndChoreography.lean",
+    "GRF/ThreeOntologiesAndAsymmetry.lean",
     "GRF/ToposOfTriadsAndTimbreDuality.lean",
     "GRF/TransformativeRenewal.lean",
     "GRF/WisdomAndInformation.lean",
@@ -81,10 +85,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 252,
+  "theorem_count": 261,
   "category_counts": {
-    "pure_constructive_0_axioms": 156,
-    "intuitionistic_quotient_no_choice": 93,
+    "pure_constructive_0_axioms": 159,
+    "intuitionistic_quotient_no_choice": 99,
     "classical_choice": 3
   },
   "theorems": [
@@ -1599,6 +1603,64 @@
       "theorem": "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
     }
   ]
 }

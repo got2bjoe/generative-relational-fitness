@@ -97,8 +97,12 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/PhaseXSourceHardening.lean`](GRF/PhaseXSourceHardening.lean) | Phase X++2: `CE73` Sethares timbre × interval co-constitution vs interval intrinsicism (`0` axioms) & `CE74` Noll non-invertible monoid `IsSIW_Strong` selectivity vs `GIS` saturation (`['propext', 'Quot.sound']`) |
 | [`GRF/HexatonicAndBraidOrbits.lean`](GRF/HexatonicAndBraidOrbits.lean) | Phase X/Y Source Upgrade *(ZERO GRF Imports)*: Berry–Fiore (`X-F13`) `PL × T/I` `216`-triple commutativity & L1 `= 1` smoothness (`0` axioms `[]`), plus Šuvakov–Dmitrašinović (`Y-F3`) `F_2` Class A/B/C orbit conjugacy (`0` axioms `[]`) |
 | [`GRF/HexatonicAndBraidHardening.lean`](GRF/HexatonicAndBraidHardening.lean) | Phase X/Y Hardening: `CE75` hexatonic smoothness `IsSIW_Strong` independent of Sethares acoustics (`0` axioms `[]`) & `CE76` collisionless braid topology vs Butterfly I/II period multiplicity (`0` axioms `[]`) |
+| [`GRF/SimplicialHodgeAndContextualityResource.lean`](GRF/SimplicialHodgeAndContextualityResource.lean) | Phase Z Stage 1 *(ZERO GRF Imports)*: Millán–Torres–Bianconi (`Y-F8`) edge Hodge `∂₁∘∂₂ = 0` (`['propext']`), Howard (`Y-F11`) 16/16 CHSH vs qutrit negative Wigner (`0` axioms `[]`), & Noll (`X-F8/F9`) Lawvere–Tierney `3 → 6 < 12` (`['propext', 'Quot.sound']`) |
+| [`GRF/ThreeOntologiesAndAsymmetry.lean`](GRF/ThreeOntologiesAndAsymmetry.lean) | Phase Z Stage 2: `CE77` `MutConst` vs `ConstPrior` + `InseparableAsymPair` (`['propext']`) & `CE78` Esfeld (`Z-F2`) + Rovelli (`Z-F3`) vs static block (`Z-F6`) (`['propext']`) |
+| [`GRF/DerivativeSubstanceAndPolarities.lean`](GRF/DerivativeSubstanceAndPolarities.lean) | Phase Z Stage 2: `CE79` reified trace loss & dual polarity non-isomorphism (`0` axioms `[]`) & `CE80` Stage-2 recursive indispensability without origin reversal (`0` axioms `[]`) |
+| [`GRF/InvariantOntologySynthesis.lean`](GRF/InvariantOntologySynthesis.lean) | Phase Z Stage 2: `CE81` edge Hodge + Wigner magic + hexatonic `IsSIW_Strong` with `CE51` modal equivalence (`['propext']`) & `CE82` joint consistency over `DescendingLayer` (`['propext']`) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `252` audited theorems (`156` `0`-axiom, `93` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `261` audited theorems (`159` `0`-axiom, `99` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

@@ -72,3 +72,7 @@ import GRF.ToposOfTriadsAndTimbreDuality
 import GRF.PhaseXSourceHardening
 import GRF.HexatonicAndBraidOrbits
 import GRF.HexatonicAndBraidHardening
+import GRF.SimplicialHodgeAndContextualityResource
+import GRF.ThreeOntologiesAndAsymmetry
+import GRF.DerivativeSubstanceAndPolarities
+import GRF.InvariantOntologySynthesis

@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 1274,
-  "total_kernel_theorems": 432,
+  "total_kernel_declarations": 1378,
+  "total_kernel_theorems": 453,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -686,6 +686,60 @@
       "corrected_theorem": "GRF.HexatonicAndBraidOrbits.y_suvakov_dmitrasinovic_braid_word_symmetry_classes",
       "missing_assumption": "Separating collisionless topological conjugacy class (shared by Butterfly I and II: (ab)^2(AB)^2) from quantitative initial velocities and period (T = 6.2356 vs 7.0039).",
       "philosophical_consequence": "Distinguishes invariant topological organization of collision avoidance from continuous metrical/temporal realization."
+    },
+    {
+      "id": "CE77",
+      "phase_ref": "Z3 / Final Ontological Clarification (strict ConstPrior vs mutually constitutive asymmetric roles)",
+      "original_statement": "Relational ontology holds strict constitutive priority (ConstPrior Rel Proc) over process ontology even when Relation and Process necessarily coexist and mutually constitute one another.",
+      "counterexample_theorem": "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity",
+      "corrected_theorem": "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity",
+      "missing_assumption": "Separating strict one-way existential precedence (ConstPrior) from InseparableAsymPair: MutConst coexistence of distinct explanatory roles paired with joint ConstPrior over derivative HasLiveForm.",
+      "philosophical_consequence": "Prevents overclaiming relation-over-process dominance while preserving non-interchangeable explanatory signatures and strict asymmetry toward stabilized form."
+    },
+    {
+      "id": "CE78",
+      "phase_ref": "Z2 / Z10 (strawman substance ontology vs strongest structural atomism and RQM rivals)",
+      "original_statement": "Every substance-anchored or relational physical framework either collapses into inert stasis or requires a single observer-independent absolute object background.",
+      "counterexample_theorem": "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+      "corrected_theorem": "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+      "missing_assumption": "Testing Esfeld-Deckert-Oldofredi (Z-F2) dynamical structural atomism and Rovelli (Z-F3) observer-relative QM at full strength (both realize IsSIW_Strong), separating them cleanly from pure static identity (Z-F6 timeless block failing IsSIW_Strong).",
+      "philosophical_consequence": "Ensures Phase Z confronts strongest physical rivals rather than attacking weak caricatures of substance ontology."
+    },
+    {
+      "id": "CE79",
+      "phase_ref": "Z5 / Z6 (lossy record reconstruction & external vs internal polarities)",
+      "original_statement": "Stabilized records uniquely determine their generative histories, and polarity across the primordial pair is structurally isomorphic to the internal polarity within derivative manifestation.",
+      "counterexample_theorem": "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+      "corrected_theorem": "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+      "missing_assumption": "Distinguishing non-injective trace projection (collapsing distinct histories to identical records) and separating symmetric PrimPolarity from asymmetric continuation/termination DerivPolarity (0 structure-preserving bijections).",
+      "philosophical_consequence": "Formalizes why stabilized traces cannot invert back to living generative history and why the two polarities are structurally distinct."
+    },
+    {
+      "id": "CE80",
+      "phase_ref": "Z7 (origin independence vs Stage-2 recursive indispensability of derivative form)",
+      "original_statement": "Because derivative form is unnecessary at origin, it cannot become constitutively indispensable for later embodied continuation (or conversely, Stage-2 indispensability reverses origin priority).",
+      "counterexample_theorem": "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+      "corrected_theorem": "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+      "missing_assumption": "Two-stage viability separation: originStep sustains IsSIW_Strong at hasForm = false, while embodiedStep sustains IsSIW_Strong only at hasForm = true (collapsing if form is withdrawn).",
+      "philosophical_consequence": "Reconciles relative fundamentality of origin with genuine recursive indispensability of derivative stabilized structures."
+    },
+    {
+      "id": "CE81",
+      "phase_ref": "Z8 / Z9 (source bridges + modal-information bi-interpretability boundary)",
+      "original_statement": "Formalizing edge dynamics, contextual magic resources, and closure upgrades resolves modal-information equivalence into a representation-free ontological proof of dominance.",
+      "counterexample_theorem": "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+      "corrected_theorem": "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+      "missing_assumption": "Combining Y-F8 edge-native curl IsSIW_Strong, Y-F11 Wigner negativity separation, and X-F8/F9 selective hexatonic expansion alongside exact CE51 CompleteModalInfo round-trip parity.",
+      "philosophical_consequence": "Establishes positive generative power across all three source bridges while maintaining strict epistemic honesty regarding CE51 equivalence."
+    },
+    {
+      "id": "CE82",
+      "phase_ref": "Z10 / Z11 (invariant architecture consistency without an ultimate absolute floor)",
+      "original_statement": "Unifying relational, processual, and derivative substantial roles requires positing a single absolute well-founded bottom stratum.",
+      "counterexample_theorem": "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+      "corrected_theorem": "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+      "missing_assumption": "Jointly instantiating MutConst asymmetric unity (CE77), lossy reification (CE79), recursive indispensability (CE80), and full-strength physical rivals (CE78) atop non-well-founded DescendingLayer (W5).",
+      "philosophical_consequence": "Demonstrates an invariant three-role ontology can operate coherently without an absolute foundational substance."
     }
   ],
   "unproved_or_external_items": [
@@ -9495,6 +9549,1124 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.DerivativeSubstanceAndPolarities.DerivPolarity",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ctorElim",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ctorElimType",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqDerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprDerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprDerivPole.repr",
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ctorElim",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ctorElimType",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqDerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprDerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprDerivPole.repr",
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.DerivPole.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.DerivPole.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqDerivPole"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqDerivPole"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqDerivPole"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqDerivPole"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ctorElim",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ctorElimType",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqGenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.instReprGenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.instReprGenHistory.repr",
+        "GRF.DerivativeSubstanceAndPolarities.recordProj",
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ctorElim",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ctorElimType",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqGenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.instReprGenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.instReprGenHistory.repr",
+        "GRF.DerivativeSubstanceAndPolarities.recordProj",
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.GenHistory.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.GenHistory.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqGenHistory"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqGenHistory"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqGenHistory"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqGenHistory"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.PrimPolarity",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ctorElim",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ctorElimType",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqPrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprPrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprPrimPole.repr",
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ctorElim",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ctorElimType",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqPrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprPrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprPrimPole.repr",
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.PrimPole.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.PrimPole.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqPrimPole"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat_ctorIdx",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqPrimPole"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqPrimPole"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqPrimPole"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.RecState",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.mk.inj",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.mk.injEq",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit",
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState.decEq",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState.repr",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.terminalStep",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.mk.inj",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.mk.injEq",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit",
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState.decEq",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState.repr",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.terminalStep",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState.repr",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState.repr",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState.repr",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState.repr",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.RecState.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.RecState.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState.repr",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState.repr",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instDecidableEqDerivPole",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instDecidableEqGenHistory",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instDecidableEqPrimPole",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState.decEq"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState.decEq"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState.decEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instReprDerivPole",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprDerivPole.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprDerivPole.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instReprDerivPole.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instReprDerivPole"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instReprDerivPole"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instReprGenHistory",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.instReprGenHistory.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.instReprGenHistory.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instReprGenHistory.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instReprGenHistory"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instReprGenHistory"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instReprPrimPole",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprPrimPole.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.instReprPrimPole.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instReprPrimPole.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instReprPrimPole"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instReprPrimPole"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instReprRecState",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit",
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.instReprRecState.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.instReprRecState"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.originStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.recordProj",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.terminalStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.recordProj"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.recordProj"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit",
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.terminalStep",
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DerivativeSubstanceAndPolarities",
+      "module_sha256": "8ef3ea24e64f9d1ae47f98e536093080285babf44ed660cf31e94d2360033abd",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit",
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState.decEq",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.terminalStep",
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
       "name": "GRF.DissipativeCatalysis.AsymEnabling",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -11589,7 +12761,8 @@
         "GRF.ExplanatoryAsymmetry.CompleteModalInfo.mk.injEq",
         "GRF.ExplanatoryAsymmetry.fromModal",
         "GRF.ExplanatoryAsymmetry.toModal",
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ],
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.CompleteModalInfo.ModalTrans",
@@ -11597,7 +12770,8 @@
         "GRF.ExplanatoryAsymmetry.CompleteModalInfo.mk.injEq",
         "GRF.ExplanatoryAsymmetry.fromModal",
         "GRF.ExplanatoryAsymmetry.toModal",
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ]
     },
     {
@@ -11621,7 +12795,8 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.fromModal",
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ]
     },
     {
@@ -11692,7 +12867,8 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.deadGRF",
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ]
     },
     {
@@ -11907,7 +13083,8 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.loopGRF",
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ]
     },
     {
@@ -11929,7 +13106,8 @@
         "GRF.ExplanatoryAsymmetry.ObsNode.ctorElimType",
         "GRF.ExplanatoryAsymmetry.deadGRF",
         "GRF.ExplanatoryAsymmetry.loopGRF",
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ],
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.DeadRel",
@@ -11938,7 +13116,8 @@
         "GRF.ExplanatoryAsymmetry.ObsNode.ctorElimType",
         "GRF.ExplanatoryAsymmetry.deadGRF",
         "GRF.ExplanatoryAsymmetry.loopGRF",
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ]
     },
     {
@@ -12006,10 +13185,12 @@
         "GRF.GRFWorldCore.GRFSpace"
       ],
       "direct_reverse_dependents": [
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ],
       "transitive_reverse_dependents": [
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ]
     },
     {
@@ -12033,10 +13214,12 @@
         "GRF.GRFWorldCore.GRFSpace"
       ],
       "direct_reverse_dependents": [
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ],
       "transitive_reverse_dependents": [
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ]
     },
     {
@@ -12060,10 +13243,12 @@
         "GRF.GRFWorldCore.GRFSpace"
       ],
       "direct_reverse_dependents": [
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ],
       "transitive_reverse_dependents": [
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ]
     },
     {
@@ -12087,10 +13272,12 @@
         "GRF.GRFWorldCore.GRFSpace.Fit"
       ],
       "direct_reverse_dependents": [
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ],
       "transitive_reverse_dependents": [
-        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails"
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
       ]
     },
     {
@@ -12132,8 +13319,12 @@
         "GRF.GRFWorldCore.GRFSpace.Fit",
         "GRF.GRFWorldCore.HasFuture"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+      ]
     },
     {
       "name": "GRF.ExplanatoryAsymmetry.w4_six_competing_foundations_matrix",
@@ -12896,31 +14087,39 @@
         "GRF.CollectiveWisdomAndIntegration.y8_ce67_periodicity_binding_and_sync_do_not_entail_full_wisdom",
         "GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer",
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
-        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
       ],
       "transitive_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y8_ce67_periodicity_binding_and_sync_do_not_entail_full_wisdom",
         "GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer",
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
-        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
       ]
     },
     {
@@ -14844,6 +16043,7 @@
         "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
@@ -14877,6 +16077,7 @@
         "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
@@ -15067,6 +16268,7 @@
         "GRF.HarmonicSelectivityAndObstruction.harmDissGRF",
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.MusicalCompoundingAndIsomorphism.gisToGRF",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalInformationAndNoise.cadence4GRF",
@@ -15186,6 +16388,7 @@
         "GRF.HarmonicSelectivityAndObstruction.harmDissGRF",
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.MusicalCompoundingAndIsomorphism.gisToGRF",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
@@ -15299,6 +16502,7 @@
         "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.MusicalInformationAndNoise.x3_contextual_pitch_role_constitution",
         "GRF.MusicalInformationAndNoise.x4_ce57_equal_entropy_underdetermines_musical_organization",
@@ -15377,6 +16581,7 @@
         "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.MusicalInformationAndNoise.x3_contextual_pitch_role_constitution",
         "GRF.MusicalInformationAndNoise.x4_ce57_equal_entropy_underdetermines_musical_organization",
@@ -15490,6 +16695,7 @@
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
         "GRF.TransformativeRenewal.u2_dissonant_dissolution_unlocks_wider_fitness",
         "GRF.WisdomAndInformation.w2_ce48_terminal_information_refutes_full_wisdom_constitutive_priority",
@@ -15507,6 +16713,7 @@
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
         "GRF.TransformativeRenewal.u2_dissonant_dissolution_unlocks_wider_fitness",
         "GRF.WisdomAndInformation.w2_ce48_terminal_information_refutes_full_wisdom_constitutive_priority",
@@ -21199,6 +22406,235 @@
         "GRF.InformationalOrganization.l2_case_a_xor_congruent",
         "GRF.InformationalOrganization.l2_case_d_partial_domain_break"
       ]
+    },
+    {
+      "name": "GRF.InvariantOntologySynthesis.edgeCurlStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InvariantOntologySynthesis",
+      "module_sha256": "3da3936b7a7fab2b4d60f025a39e84df1924812cdefd6475d65dacf08ae11f70",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+      ]
+    },
+    {
+      "name": "GRF.InvariantOntologySynthesis.hexUpgradeStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.hexUpgrade",
+        "GRF.SimplicialHodgeAndContextualityResource.triadC12"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.InvariantOntologySynthesis",
+      "module_sha256": "3da3936b7a7fab2b4d60f025a39e84df1924812cdefd6475d65dacf08ae11f70",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12",
+        "GRF.SimplicialHodgeAndContextualityResource.hexPartnerFifths",
+        "GRF.SimplicialHodgeAndContextualityResource.hexUpgrade",
+        "GRF.SimplicialHodgeAndContextualityResource.triadC12"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+      ]
+    },
+    {
+      "name": "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.recordProj",
+        "GRF.DerivativeSubstanceAndPolarities.terminalStep",
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RelativeFundamentality.AbsPrimary",
+        "GRF.RelativeFundamentality.BaseOnly",
+        "GRF.RelativeFundamentality.BranchL",
+        "GRF.RelativeFundamentality.BranchR",
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.DescendingLayer",
+        "GRF.RelativeFundamentality.LogDep",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.RelativeFundamentality.Node3",
+        "GRF.RelativeFundamentality.RelFundWithoutAbs",
+        "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism",
+        "GRF.ThreeOntologiesAndAsymmetry.DirectedProc",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelCompat",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole",
+        "GRF.ThreeOntologiesAndAsymmetry.esfeldStep",
+        "GRF.ThreeOntologiesAndAsymmetry.rovelliRelStep",
+        "GRF.ThreeOntologiesAndAsymmetry.tegmarkStaticStep",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InvariantOntologySynthesis",
+      "module_sha256": "3da3936b7a7fab2b4d60f025a39e84df1924812cdefd6475d65dacf08ae11f70",
+      "transitive_grf_deps": [
+        "GRF.DerivativeSubstanceAndPolarities.DerivPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.DerivPole",
+        "GRF.DerivativeSubstanceAndPolarities.GenHistory",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPolarity",
+        "GRF.DerivativeSubstanceAndPolarities.PrimPole",
+        "GRF.DerivativeSubstanceAndPolarities.RecState",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.embodiedPhase",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.hasForm",
+        "GRF.DerivativeSubstanceAndPolarities.RecState.toggleBit",
+        "GRF.DerivativeSubstanceAndPolarities.embodiedStep",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState",
+        "GRF.DerivativeSubstanceAndPolarities.instDecidableEqRecState.decEq",
+        "GRF.DerivativeSubstanceAndPolarities.originStep",
+        "GRF.DerivativeSubstanceAndPolarities.recordProj",
+        "GRF.DerivativeSubstanceAndPolarities.terminalStep",
+        "GRF.DerivativeSubstanceAndPolarities.z5_ce79_reified_record_loses_generative_history_and_dual_polarities",
+        "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RelativeFundamentality.AbsPrimary",
+        "GRF.RelativeFundamentality.BaseB",
+        "GRF.RelativeFundamentality.BaseOnly",
+        "GRF.RelativeFundamentality.BranchL",
+        "GRF.RelativeFundamentality.BranchR",
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.DescendingLayer",
+        "GRF.RelativeFundamentality.EvalA",
+        "GRF.RelativeFundamentality.EvalEqv",
+        "GRF.RelativeFundamentality.EvalNode",
+        "GRF.RelativeFundamentality.ExplPrior",
+        "GRF.RelativeFundamentality.LogDep",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.RelativeFundamentality.Node3",
+        "GRF.RelativeFundamentality.RelFundWithoutAbs",
+        "GRF.RelativeFundamentality.TempPrec",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism",
+        "GRF.ThreeOntologiesAndAsymmetry.DirectedProc",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelCompat",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole",
+        "GRF.ThreeOntologiesAndAsymmetry.esfeldStep",
+        "GRF.ThreeOntologiesAndAsymmetry.rovelliRelStep",
+        "GRF.ThreeOntologiesAndAsymmetry.tegmarkStaticStep",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ExplanatoryAsymmetry.CompleteModalInfo",
+        "GRF.ExplanatoryAsymmetry.ObsNode",
+        "GRF.ExplanatoryAsymmetry.deadGRF",
+        "GRF.ExplanatoryAsymmetry.fromModal",
+        "GRF.ExplanatoryAsymmetry.loopGRF",
+        "GRF.ExplanatoryAsymmetry.toModal",
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.InvariantOntologySynthesis.edgeCurlStep",
+        "GRF.InvariantOntologySynthesis.hexUpgradeStep",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.count12",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.detCHSH",
+        "GRF.SimplicialHodgeAndContextualityResource.hexUpgrade",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.magicWigner",
+        "GRF.SimplicialHodgeAndContextualityResource.triadC12",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.InvariantOntologySynthesis",
+      "module_sha256": "3da3936b7a7fab2b4d60f025a39e84df1924812cdefd6475d65dacf08ae11f70",
+      "transitive_grf_deps": [
+        "GRF.ExplanatoryAsymmetry.CompleteModalInfo",
+        "GRF.ExplanatoryAsymmetry.CompleteModalInfo.ModalTrans",
+        "GRF.ExplanatoryAsymmetry.DeadRel",
+        "GRF.ExplanatoryAsymmetry.LoopRel",
+        "GRF.ExplanatoryAsymmetry.ObsNode",
+        "GRF.ExplanatoryAsymmetry.deadGRF",
+        "GRF.ExplanatoryAsymmetry.fromModal",
+        "GRF.ExplanatoryAsymmetry.loopGRF",
+        "GRF.ExplanatoryAsymmetry.toModal",
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.InvariantOntologySynthesis.edgeCurlStep",
+        "GRF.InvariantOntologySynthesis.hexUpgradeStep",
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.count12",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.detCHSH",
+        "GRF.SimplicialHodgeAndContextualityResource.hexPartnerFifths",
+        "GRF.SimplicialHodgeAndContextualityResource.hexUpgrade",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.magicWigner",
+        "GRF.SimplicialHodgeAndContextualityResource.signOf",
+        "GRF.SimplicialHodgeAndContextualityResource.triadC12",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
     },
     {
       "name": "GRF.MusicTransformationalTheory.Bar8",
@@ -29594,9 +31030,11 @@
         "GRF.RelativeFundamentality.ConstPrior"
       ],
       "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ],
       "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ]
     },
@@ -29617,10 +31055,13 @@
         "GRF.RelativeFundamentality.EvalNode"
       ],
       "direct_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
     },
     {
@@ -29640,9 +31081,11 @@
         "GRF.RelativeFundamentality.Node3"
       ],
       "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ],
       "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ]
     },
@@ -29663,9 +31106,11 @@
         "GRF.RelativeFundamentality.Node3"
       ],
       "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ],
       "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ]
     },
@@ -29686,9 +31131,11 @@
         "GRF.RelativeFundamentality.Node3"
       ],
       "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ],
       "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ]
     },
@@ -29705,16 +31152,27 @@
       "module_sha256": "96be519a7ba8c47410d31733bb11395513e8db2d38cb5387fc5e0ff07d760310",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.AbsPrimary",
         "GRF.RelativeFundamentality.RelFundWithoutAbs",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
-        "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
+        "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.AbsPrimary",
         "GRF.RelativeFundamentality.RelFundWithoutAbs",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
-        "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
+        "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.procIsAsymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.relIsSymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
     },
     {
@@ -29730,9 +31188,11 @@
       "module_sha256": "96be519a7ba8c47410d31733bb11395513e8db2d38cb5387fc5e0ff07d760310",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ],
       "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ]
     },
@@ -29753,10 +31213,13 @@
         "GRF.RelativeFundamentality.EvalNode"
       ],
       "direct_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
     },
     {
@@ -29776,10 +31239,13 @@
         "GRF.RelativeFundamentality.EvalNode"
       ],
       "direct_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
     },
     {
@@ -29800,15 +31266,18 @@
         "GRF.RelativeFundamentality.EvalEqv",
         "GRF.RelativeFundamentality.EvalNode.ctorElim",
         "GRF.RelativeFundamentality.EvalNode.ctorElimType",
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.BaseB",
         "GRF.RelativeFundamentality.EvalA",
         "GRF.RelativeFundamentality.EvalEqv",
         "GRF.RelativeFundamentality.EvalNode.ctorElim",
         "GRF.RelativeFundamentality.EvalNode.ctorElimType",
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
     },
     {
@@ -29868,10 +31337,13 @@
       "module_sha256": "96be519a7ba8c47410d31733bb11395513e8db2d38cb5387fc5e0ff07d760310",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
     },
     {
@@ -29887,12 +31359,16 @@
       "module_sha256": "96be519a7ba8c47410d31733bb11395513e8db2d38cb5387fc5e0ff07d760310",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
-        "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
+        "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
-        "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
+        "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
     },
     {
@@ -29908,10 +31384,21 @@
       "module_sha256": "96be519a7ba8c47410d31733bb11395513e8db2d38cb5387fc5e0ff07d760310",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.procIsAsymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.relIsSymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
     },
     {
@@ -29927,6 +31414,7 @@
       "module_sha256": "96be519a7ba8c47410d31733bb11395513e8db2d38cb5387fc5e0ff07d760310",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.BaseOnly",
         "GRF.RelativeFundamentality.BranchL",
         "GRF.RelativeFundamentality.BranchR",
@@ -29935,6 +31423,7 @@
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ],
       "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.BaseOnly",
         "GRF.RelativeFundamentality.BranchL",
         "GRF.RelativeFundamentality.BranchR",
@@ -30004,9 +31493,11 @@
         "GRF.RelativeFundamentality.ConstPrior"
       ],
       "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ],
       "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism"
       ]
     },
@@ -30023,10 +31514,13 @@
       "module_sha256": "96be519a7ba8c47410d31733bb11395513e8db2d38cb5387fc5e0ff07d760310",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
-        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
     },
     {
@@ -30061,8 +31555,13 @@
         "GRF.RelativeFundamentality.MutConst",
         "GRF.RelativeFundamentality.TempPrec"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ]
     },
     {
       "name": "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism",
@@ -30096,8 +31595,12 @@
         "GRF.RelativeFundamentality.Node3",
         "GRF.RelativeFundamentality.RelFundWithoutAbs"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
     },
     {
       "name": "GRF.RootModulationAlgebra.GenVoice",
@@ -30973,6 +32476,1027 @@
       "transitive_reverse_dependents": [
         "GRF.SecondOrderSelfAudit.t5_verification_vs_comparative_epistemology_boundary"
       ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.Sub12",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.count12",
+        "GRF.SimplicialHodgeAndContextualityResource.hexUpgrade",
+        "GRF.SimplicialHodgeAndContextualityResource.sub12Incl",
+        "GRF.SimplicialHodgeAndContextualityResource.triadC12",
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.hexUpgradeStep",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.count12",
+        "GRF.SimplicialHodgeAndContextualityResource.hexUpgrade",
+        "GRF.SimplicialHodgeAndContextualityResource.sub12Incl",
+        "GRF.SimplicialHodgeAndContextualityResource.triadC12",
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.inj",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.injEq",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB2",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.dot3",
+        "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.instDecidableEqVec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.instDecidableEqVec3Int.decEq",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int.repr",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.magicWigner",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.inj",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.injEq",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB2",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.dot3",
+        "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.instDecidableEqVec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.instDecidableEqVec3Int.decEq",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int.repr",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.magicWigner",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.dot3",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int.repr",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.dot3",
+        "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int.repr",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.dot3",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int.repr",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.dot3",
+        "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int.repr",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.dot3",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int.repr",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.dot3",
+        "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int.repr",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.boundB2",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.count12",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.detCHSH",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.signOf"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.signOf"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.dot3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.hexPartner",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.hexPartnerFifths",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.hexUpgrade",
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.hexUpgradeStep",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.hexUpgrade",
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.hexUpgrade",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12",
+        "GRF.SimplicialHodgeAndContextualityResource.hexPartnerFifths"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12",
+        "GRF.SimplicialHodgeAndContextualityResource.hexPartnerFifths"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.hexUpgradeStep",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.hexUpgradeStep",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB2",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB2",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.instDecidableEqVec3Int",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.instDecidableEqVec3Int.decEq"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.instDecidableEqVec3Int.decEq"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.instDecidableEqVec3Int.decEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.instDecidableEqVec3Int"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.instDecidableEqVec3Int"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int.repr"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.instReprVec3Int"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.jLT",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.magicWigner",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.omegaMeet",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.omegaTop",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.signOf",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.detCHSH"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.detCHSH",
+        "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.sub12Incl",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.triadC12",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.hexUpgradeStep",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.hexUpgradeStep",
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.z_howard_contextuality_magic_facet_separation",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.detCHSH",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.magicWigner"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.detCHSH",
+        "GRF.SimplicialHodgeAndContextualityResource.isNonNegTriple",
+        "GRF.SimplicialHodgeAndContextualityResource.magicWigner",
+        "GRF.SimplicialHodgeAndContextualityResource.signOf"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+      ]
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB2",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.dot3",
+        "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB2",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.dot3",
+        "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SimplicialHodgeAndContextualityResource.z_noll_lawvere_tierney_closure_upgrade",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12",
+        "GRF.SimplicialHodgeAndContextualityResource.count12",
+        "GRF.SimplicialHodgeAndContextualityResource.hexPartnerFifths",
+        "GRF.SimplicialHodgeAndContextualityResource.hexUpgrade",
+        "GRF.SimplicialHodgeAndContextualityResource.jLT",
+        "GRF.SimplicialHodgeAndContextualityResource.omegaMeet",
+        "GRF.SimplicialHodgeAndContextualityResource.omegaTop",
+        "GRF.SimplicialHodgeAndContextualityResource.sub12Incl",
+        "GRF.SimplicialHodgeAndContextualityResource.triadC12"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SimplicialHodgeAndContextualityResource",
+      "module_sha256": "6f2cb4872f9dae78b9a10efdc9d3bdcbc5e03e6058f9f2cfe0ff4addc1a45105",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Sub12",
+        "GRF.SimplicialHodgeAndContextualityResource.count12",
+        "GRF.SimplicialHodgeAndContextualityResource.hexPartnerFifths",
+        "GRF.SimplicialHodgeAndContextualityResource.hexUpgrade",
+        "GRF.SimplicialHodgeAndContextualityResource.jLT",
+        "GRF.SimplicialHodgeAndContextualityResource.omegaMeet",
+        "GRF.SimplicialHodgeAndContextualityResource.omegaTop",
+        "GRF.SimplicialHodgeAndContextualityResource.sub12Incl",
+        "GRF.SimplicialHodgeAndContextualityResource.triadC12"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
     },
     {
       "name": "GRF.StructuralSelectivity.CoArticSys",
@@ -33811,6 +36335,669 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.CollectiveInformationAndObstruction.y7_local_to_global_obstruction_common_interface"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.DirectedProc",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.procIsAsymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.relIsSymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.procIsAsymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.relIsSymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.procIsAsymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.relIsSymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.procIsAsymmetric",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.relIsSymmetric",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ctorElim",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ctorElimType",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat_ctorIdx",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole",
+        "GRF.ThreeOntologiesAndAsymmetry.instDecidableEqOntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.instReprOntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.instReprOntoLocus.repr",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.procIsAsymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.relIsSymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ctorElim",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ctorElimType",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat_ctorIdx",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole",
+        "GRF.ThreeOntologiesAndAsymmetry.instDecidableEqOntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.instReprOntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.instReprOntoLocus.repr",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat_ctorIdx",
+        "GRF.ThreeOntologiesAndAsymmetry.instDecidableEqOntoLocus"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat_ctorIdx",
+        "GRF.ThreeOntologiesAndAsymmetry.instDecidableEqOntoLocus"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeOntologiesAndAsymmetry.instDecidableEqOntoLocus"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeOntologiesAndAsymmetry.instDecidableEqOntoLocus"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.procIsAsymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.relIsSymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.RelCompat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.RelRole",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.primordialOverForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.procIsAsymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.relIsSymmetric",
+        "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.esfeldStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.instDecidableEqOntoLocus",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.instReprOntoLocus",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.instReprOntoLocus.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.instReprOntoLocus.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.instReprOntoLocus.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeOntologiesAndAsymmetry.instReprOntoLocus"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeOntologiesAndAsymmetry.instReprOntoLocus"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.rovelliRelStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.tegmarkStaticStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ThreeOntologiesAndAsymmetry.esfeldStep",
+        "GRF.ThreeOntologiesAndAsymmetry.rovelliRelStep",
+        "GRF.ThreeOntologiesAndAsymmetry.tegmarkStaticStep"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ThreeOntologiesAndAsymmetry.esfeldStep",
+        "GRF.ThreeOntologiesAndAsymmetry.rovelliRelStep",
+        "GRF.ThreeOntologiesAndAsymmetry.tegmarkStaticStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ]
+    },
+    {
+      "name": "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RelativeFundamentality.BaseB",
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.EvalA",
+        "GRF.RelativeFundamentality.EvalEqv",
+        "GRF.RelativeFundamentality.EvalNode",
+        "GRF.RelativeFundamentality.ExplPrior",
+        "GRF.RelativeFundamentality.LogDep",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.RelativeFundamentality.TempPrec",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.DirectedProc",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelCompat",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeOntologiesAndAsymmetry",
+      "module_sha256": "4240338107b1999cffe36e9cfc18567f095fc943ab27694d04db2540da366c97",
+      "transitive_grf_deps": [
+        "GRF.RelativeFundamentality.BaseB",
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.EvalA",
+        "GRF.RelativeFundamentality.EvalEqv",
+        "GRF.RelativeFundamentality.EvalNode",
+        "GRF.RelativeFundamentality.ExplPrior",
+        "GRF.RelativeFundamentality.LogDep",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.RelativeFundamentality.TempPrec",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
+        "GRF.ThreeOntologiesAndAsymmetry.DirectedProc",
+        "GRF.ThreeOntologiesAndAsymmetry.HasLiveForm",
+        "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
+        "GRF.ThreeOntologiesAndAsymmetry.OntoLocus",
+        "GRF.ThreeOntologiesAndAsymmetry.ProcRole",
+        "GRF.ThreeOntologiesAndAsymmetry.RelCompat",
+        "GRF.ThreeOntologiesAndAsymmetry.RelRole"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
       ]
     },
     {
