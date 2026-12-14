@@ -42,3 +42,16 @@
 2. **Signature Specificity vs. Relocation (`Y1 / CE63`):** `CE37` holds specifically for `PairwiseAdmits R` on the base carrier alone. Bipartite incidence (`Inc`) encodes multi-way structures faithfully by introducing an explicit auxiliary edge witness whose incidence fiber still carries cardinality `3`.
 3. **Numerical Trajectories vs. Stage-2 Analytic Theorems (`Y3, Y4, Y5`):** Python's Velocity-Verlet figure-eight trajectory (`dE = 2.11e-7`, `T/3` error `1.13e-6`), Efimov transcendental root (`s0 = 1.00623783`), and triadic oscillator relaxation (`r = 0.0071` vs `1.0`) verify quantitative consistency numerically and are explicitly demarcated from Stage-2 continuous variational/PDE proofs (`Y_CM_KZ`, `Y_EF_CONT`).
 4. **Coherence / Synchrony / Binding vs. Full Wisdom (`Y8 / CE67–CE68`):** Periodicity, Borromean ground-state binding, and unanimous phase lock each satisfy static coherence yet fail `IsSIW_Strong`; conversely, `choreoGRF` realizes decentralized `IsSIW_Strong` without a central controller.
+
+
+---
+
+## Phase Y+ Source-Grounded Hardening Proofs (`PairwiseBorromeanAndSheafPresheaf.lean`, `PhaseYHardening.lean`)
+
+1. **Pairwise-Only Bounded Borromean Ground State (`CE71`, `Y-F4` / `Y-F6`):**
+   - `yplus_pairwise_only_borromean_bounded_ground_state`: Purely quadratic pairwise form $Q(a,b,c) = 8(a^2+b^2+c^2) - 10(ab+bc+ca)$ has strictly non-negative two-body reductions ($8(u^2+v^2)-10uv \ge 3(u^2+v^2)$), negative bound symmetric state $Q(1,1,1) = -6 < 0$, and exact global lower bound $Q(a,b,c) \ge -2(a^2+b^2+c^2)$ (`propext`, `Quot.sound`).
+   - `yplus_ce71_pairwise_borromean_refutes_cubic_necessity_and_unbounded_artifact`: Pairs the bounded pairwise theorem with explicit cubic blowup witness `toy_borromean_cubic_coercivity 10 10 10 = -3100 < 0`.
+2. **Functorial Event Presheaf & CSW Exclusivity Bridge (`CE72`, `Y-F10` / `Y-F12`):**
+   - `yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction`: Proves presheaf restriction functoriality $\mathrm{res}_{UV} \circ \mathrm{res}_{VW} = \mathrm{res}_{UW}$, agreement on $\mathrm{ctxOne1}$, and global non-existence of compatible section on the Specker triangle (`propext`, `Quot.sound`).
+   - `yplus_csw_pentagon_exclusivity_gap`: Proves $\alpha(C_5) = 2$ classically (`2 * maxIndep < 5` for every 3-element subset of $C_5$) while exhibiting the exact fractional witness `1/2` per vertex summing to $5/2$ (`propext`, `Quot.sound`).
+   - `yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge`: Combines the presheaf global section impossibility, $C_5$ pigeonhole exclusivity, and the Phase Y `SpeckerFamily` vs `BorromeanFamily` non-equivalence separation (`CE66`) (`propext`, `Quot.sound`).

@@ -668,6 +668,24 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "missing_assumption": "Separating geometric pitch-set density/crowding from total permissiveness (forgetting relational bounds); fifthStepRel sustains full IsSIW_Strong on the exact crowded fifth carrier.",
         "philosophical_consequence": "Prevents conflating dense harmonic availability with total relational permissiveness or acoustic noise.",
     },
+    {
+        "id": "CE71",
+        "phase_ref": "Y4 / Y+2 (cubic Borromean energy toy vs pairwise-only bounded ground state)",
+        "original_statement": "Modeling Borromean binding with an explicit 3-body cubic term (x^2 + y^2 + z^2 - 4xyz) accurately captures physical Borromean binding without pairwise interactions.",
+        "counterexample_theorem": "GRF.PhaseYHardening.yplus_ce71_pairwise_borromean_refutes_cubic_necessity_and_unbounded_artifact",
+        "corrected_theorem": "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_pairwise_only_borromean_bounded_ground_state",
+        "missing_assumption": "Requiring a genuine bounded-below ground state (Rayleigh bound -2*||v||^2 <= Q) with strictly pairwise interactions and zero unbound cubic runaway (3t^2 - 4t^3 -> -infinity).",
+        "philosophical_consequence": "Demonstrates collective Borromean binding arises coherently from strictly pairwise couplings without inserting a 3-body cubic force or sacrificing ground-state stability.",
+    },
+    {
+        "id": "CE72",
+        "phase_ref": "Y7 / Y+2 (bare logical conjunction vs functorial presheaf restriction and CSW exclusivity)",
+        "original_statement": "A bare logical conjunction (universal local realization paired with global failure) captures the mathematical content of Abramsky-Brandenburger sheaf contextuality and suffices to bridge contextuality with Borromean binding.",
+        "counterexample_theorem": "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge",
+        "corrected_theorem": "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
+        "missing_assumption": "Functorial restriction maps E(V) -> E(U), overlap compatibility, exclusivity packing invariants (alpha < alpha* on C_5), and preserving structural non-isomorphism across CE66 obstruction classes.",
+        "philosophical_consequence": "Establishes source-faithful presheaf and exclusivity-graph foundations without erasing class boundaries.",
+    },
 ]
 
 UNPROVED_OR_EXTERNAL_ITEMS: List[Dict[str, object]] = [

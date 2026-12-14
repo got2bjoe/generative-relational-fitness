@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 64,
+  "files_checked": 66,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AncientHarmonicMatrices.lean",
@@ -54,7 +54,9 @@
     "GRF/OpenHierarchyAndLimits.lean",
     "GRF/OperationalQuotientSensitivity.lean",
     "GRF/OrganizationOfOrganization.lean",
+    "GRF/PairwiseBorromeanAndSheafPresheaf.lean",
     "GRF/PhaseXHardening.lean",
+    "GRF/PhaseYHardening.lean",
     "GRF/PhysicalDiscrimination.lean",
     "GRF/PrincipleConstitution.lean",
     "GRF/QuantitativeConstitution.lean",
@@ -75,10 +77,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 238,
+  "theorem_count": 243,
   "category_counts": {
     "pure_constructive_0_axioms": 149,
-    "intuitionistic_quotient_no_choice": 86,
+    "intuitionistic_quotient_no_choice": 91,
     "classical_choice": 3
   },
   "theorems": [
@@ -1500,6 +1502,46 @@
       "theorem": "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
       "axioms": [
         "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_pairwise_only_borromean_bounded_ground_state",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_csw_pentagon_exclusivity_gap",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PhaseYHardening.yplus_ce71_pairwise_borromean_refutes_cubic_necessity_and_unbounded_artifact",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge",
+      "axioms": [
+        "propext",
+        "Quot.sound"
       ],
       "category": "intuitionistic_quotient_no_choice"
     }

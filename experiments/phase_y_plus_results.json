@@ -1,0 +1,78 @@
+{
+  "phase": "Y+",
+  "pairwise_borromean_spectral": {
+    "pairwise_matrix_eigenvalues_3body": [
+      -2,
+      13,
+      13
+    ],
+    "pairwise_matrix_eigenvalues_2body": [
+      3,
+      13
+    ],
+    "two_body_negative_grid_count": 0,
+    "three_body_min_rayleigh_ratio": "-2",
+    "cubic_toy_unbounded_sample_t10": -3700
+  },
+  "csw_pentagon_and_hardy": {
+    "c5_classical_alpha": 2,
+    "c5_quantum_lovasz_theta": 2.23606798,
+    "c5_max_adjacent_orthogonality_err": 1.6653345369377348e-16,
+    "c5_fractional_alpha_star": 2.5,
+    "hardy_support_11_00_global_sections": 0
+  },
+  "three_way_pid_comparison": {
+    "AND_I_single_exact": 0.311278,
+    "AND_BROJA_Bertschinger": {
+      "R": 0.311278,
+      "UI1": 0.0,
+      "UI2": 0.0,
+      "S": 0.5
+    },
+    "AND_Williams_Beer_Imin": {
+      "R": 0.311278,
+      "UI1": 0.0,
+      "UI2": 0.0,
+      "S": 0.5
+    },
+    "AND_Barrett_MMI": {
+      "R": 0.311278,
+      "UI1": 0.0,
+      "UI2": 0.0,
+      "S": 0.5
+    },
+    "COPY_BROJA_Bertschinger": {
+      "R": 0.0,
+      "UI1": 1.0,
+      "UI2": 1.0,
+      "S": 0.0
+    },
+    "COPY_Williams_Beer_Imin": {
+      "R": 1.0,
+      "UI1": 0.0,
+      "UI2": 0.0,
+      "S": 1.0
+    },
+    "COPY_Barrett_MMI": {
+      "R": 1.0,
+      "UI1": 0.0,
+      "UI2": 0.0,
+      "S": 1.0
+    },
+    "XOR_all_three_agree": {
+      "R": 0.0,
+      "UI1": 0.0,
+      "UI2": 0.0,
+      "S": 1.0
+    }
+  },
+  "skardal_arenas_ott_antonsen": {
+    "model": "Skardal-Arenas Lorentzian Ott-Antonsen (Delta=1.0, K1=0, K2=10.0)",
+    "triadic_low_branch_final_r": 6e-08,
+    "triadic_high_branch_final_r": 0.85065081,
+    "triadic_analytic_upper_root": 0.85065081,
+    "pairwise_K1_0_detuned_decays_to": 2.6e-07,
+    "identical_frequency_K1_0_is_neutral": true
+  },
+  "all_checks_passed": true
+}

@@ -367,3 +367,12 @@ import GRF
 #print axioms GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse
 #print axioms GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom
 #print axioms GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis
+
+-- Phase Y+1 (Stage 1 — Zero GRF Imports): Pairwise Borromean Ground State, Functorial Presheaf & CSW C5
+#print axioms GRF.PairwiseBorromeanAndSheafPresheaf.yplus_pairwise_only_borromean_bounded_ground_state
+#print axioms GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction
+#print axioms GRF.PairwiseBorromeanAndSheafPresheaf.yplus_csw_pentagon_exclusivity_gap
+
+-- Phase Y+2 (Stage 2 — Adversarial Hardening): Cubic Unboundedness vs Pairwise Binding (CE71) & Presheaf/CSW Bridge (CE72)
+#print axioms GRF.PhaseYHardening.yplus_ce71_pairwise_borromean_refutes_cubic_necessity_and_unbounded_artifact
+#print axioms GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge

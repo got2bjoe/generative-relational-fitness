@@ -91,8 +91,10 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/CollectiveWisdomAndIntegration.lean`](GRF/CollectiveWisdomAndIntegration.lean) | Phase Y3, Y8–Y10: `CE67` periodicity/binding/sync vs `IsSIW_Strong`, `CE68` decentralized `Z_3` `choreoGRF` (`IsSIW_Strong`, `TrajectorySustainedInfo`) without central organizer, & `choreoStepRel ↔ cadenceCoreRel` + `CE41` bridge (choice-free) |
 | [`GRF/AncientHarmonicMatrices.lean`](GRF/AncientHarmonicMatrices.lean) | Phase X+1 *(ZERO GRF Imports)*: McClain Chart 3 `30:60`, universal `3^p*5^q` reciprocity, Chart 25 (`144,000`), Atlantis `60^1..60^4` octave bounds, & universal choice-free `< 1/M` fifth-crowding pigeonhole (`3` choice-free theorems) |
 | [`GRF/PhaseXHardening.lean`](GRF/PhaseXHardening.lean) | Phase X+2: `CE69` labelled `gisToGRF` differentiation vs unlabelled `gisRel` collapse, `CE70` crowded fifth carrier retaining `IsSIW_Strong` under `fifthStepRel`, & all-step `.tritone` non-return (`3` choice-free theorems) |
+| [`GRF/PairwiseBorromeanAndSheafPresheaf.lean`](GRF/PairwiseBorromeanAndSheafPresheaf.lean) | Phase Y+1 *(ZERO GRF Imports)*: Purely pairwise quadratic Borromean ground state `pairwiseBorroQ` (`≥ -2(a^2+b^2+c^2)`), Abramsky–Brandenburger presheaf restriction `resSec`, & CSW `C_5` classical pigeonhole (`3` choice-free theorems) |
+| [`GRF/PhaseYHardening.lean`](GRF/PhaseYHardening.lean) | Phase Y+2: `CE71` pairwise Borromean ground state refuting cubic necessity & unbounded cubic blowup, & `CE72` functorial presheaf restriction + CSW `C_5` exclusivity + `CE66` preservation (`2` choice-free theorems) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `238` audited theorems (`149` `0`-axiom, `86` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `243` audited theorems (`149` `0`-axiom, `91` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 
