@@ -1,7 +1,7 @@
 # Phase Z Formal Proof Certificate Index — Integrated Ontology (`Z1–Z11`, `CE77–CE86`)
 
 **Copyright (c) 2026 Joseph Michael Garrity. All Rights Reserved.**  
-**Lean 4 Toolchain:** `leanprover/lean4:v4.36.0` (`-DwarningAsError=true`, `0` `Classical.choice` across all `16` Phase Z & Z+ theorems).
+**Lean 4 Toolchain:** `leanprover/lean4:v4.36.0` (`-DwarningAsError=true`, `0` `Classical.choice` across all `16` Phase Z theorems).
 
 ## 1. Stage-1 Zero-GRF-Import Reconstructions ([`SimplicialHodgeAndContextualityResource.lean`](../lean/GRF/SimplicialHodgeAndContextualityResource.lean))
 
@@ -18,7 +18,7 @@
 5. **`CE81` (`z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary`, `['propext']` — [`InvariantOntologySynthesis.lean`](../lean/GRF/InvariantOntologySynthesis.lean)):** Unifies edge-native `edgeCurlStep` (`IsSIW_Strong`), Wigner negativity (`Y-F11`), and hexatonic `hexUpgradeStep` (`IsSIW_Strong`) alongside lossless `CompleteModalInfo` round-trip (`CE51`).
 6. **`CE82` (`z10_ce82_invariant_ontology_adversarial_synthesis_and_limits`, `['propext']`):** Joint consistency of `CE77–CE80` atop non-well-founded `DescendingLayer` (`W5`, no absolute floor inside `DescendingLayer`).
 
-## 3. Phase Z+ Hardening Extensions ([`PhaseZSourceFoundations.lean`](../lean/GRF/PhaseZSourceFoundations.lean) & [`PhaseZHardening.lean`](../lean/GRF/PhaseZHardening.lean))
+## 3. Phase Z Source-Grounded Hardening Extensions ([`PhaseZSourceFoundations.lean`](../lean/GRF/PhaseZSourceFoundations.lean) & [`PhaseZHardening.lean`](../lean/GRF/PhaseZHardening.lean))
 
 1. **`zplus_fiore_noll_exact_topos_classifier_and_six_topologies` (`['propext', 'Quot.sound']`, `X-F8/F9` & `X9`):** Reconstructs exact 8-element `T = A({0,1,4})`, 6 left ideals `Ω_T`, `χ_C`, uniqueness of all 6 `T`-equivariant LT topologies (`{0,1,4}`, `{0,1,4,9}`, `{0,1,4,5,8,9}`, exact octatonic `{0,1,3,4,6,7,9,10}`, `12/12`), and Kappraff `3^12 > 2^19`.
 2. **`zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic` (`['propext', 'Quot.sound']`, `Y-F11/F12`):** Exact Eisenstein-integer `ℤ[ω]` derivation across all 12 stabilizer vectors (`18*W ≥ 0`, sum `18`) vs Strange `|1⟩ - |2⟩` (`18*W(0,0) = -6 < 0`, zero non-negative stabilizer mixtures), paired with `C_5` (`2 < 5`).

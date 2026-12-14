@@ -64,9 +64,9 @@ Following **`15` machine-checked Lean 4 theorems (`4` with `0` axioms `[]`, `11`
 
 ---
 
-## Phase Y+ Source-Grounded Hardening & Erratum Addendum (2026-12-14)
+## Phase Y Source-Grounded Hardening & Erratum Addendum (2026-12-14)
 
-Following verification against the primary Phase Y source PDFs on the DGX Spark (`Y-F1`, `Y-F4`, `Y-F6`, `Y-F7`, `Y-F10`, `Y-F12`, `Y-F13`, `Y-F14`, `Y-F15`), an independent **Phase Y+ hardening pass** (`PairwiseBorromeanAndSheafPresheaf.lean` + `PhaseYHardening.lean` + `experiments/phase_y_plus_hardening.py`) closes five source-fidelity and scope gaps in the initial Phase Y pass without modifying any earlier theorem:
+Following verification against the primary Phase Y source PDFs on the DGX Spark (`Y-F1`, `Y-F4`, `Y-F6`, `Y-F7`, `Y-F10`, `Y-F12`, `Y-F13`, `Y-F14`, `Y-F15`), an independent **Phase Y source-grounded hardening pass** (`PairwiseBorromeanAndSheafPresheaf.lean` + `PhaseYHardening.lean` + `experiments/phase_y_plus_hardening.py`) closes five source-fidelity and scope gaps in the initial Phase Y pass without modifying any earlier theorem:
 
 1. **Y4 Pairwise-Only Bounded Borromean Ground State (`CE71`, Erratum on `borromeanEnergy`):**
    The initial `ThreeBodyAndChoreography.lean` toy potential $E_3(x,y,z) = x^2+y^2+z^2 - 4xyz$ used a cubic interaction term that is unbounded below along $x=y=z=t \to +\infty$ ($-4t^3 + 3t^2 \to -\infty$, e.g. $E_3(10,10,10) = -3700$, diverging even after normalizing by $\|v\|^2$), whereas real physical Borromean/Efimov binding (`Y-F4` Braaten & Hammer §2.1–2.2, `Y-F6` Greene et al.) arises from **strictly pairwise** two-body potentials with positive two-body spectrum and a bounded below three-body ground state (short-range Efimov Thomas collapse is cutoff-regularized, not an unbounded cubic artifact). `yplus_pairwise_only_borromean_bounded_ground_state` replaces that artifact with the purely quadratic pairwise Hamiltonian

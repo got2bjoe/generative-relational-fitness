@@ -59,7 +59,7 @@
 
 ---
 
-## 4. Phase X+ Addendum (`X9.1–X9.4`, `CE69–CE70`)
+## 4. Phase X Hardening Addendum (`X9.1–X9.4`, `CE69–CE70`)
 
 - **Stage 1 (`ZERO GRF.*` Imports) — [`lean/GRF/AncientHarmonicMatrices.lean`](../lean/GRF/AncientHarmonicMatrices.lean):**
   - `xplus_mcclain_reciprocal_yantra_and_atlantis_octaves`: McClain (1976) Chart 3 `30:60` ratios, universal `3^p * 5^q` reciprocal corner law, Chart 25 `144,000 = 2^7 * 3^2 * 5^3`, & Chart 44–45 Atlantis sexagesimal octave doubles (`30:60` through `6480000:12960000`).
@@ -74,7 +74,7 @@
 
 ---
 
-## Phase X++ Source-Grounded Hardening Proofs (`ToposOfTriadsAndTimbreDuality.lean`, `PhaseXSourceHardening.lean`)
+## 5. Phase X Source-Grounded Hardening Proofs (`ToposOfTriadsAndTimbreDuality.lean`, `PhaseXSourceHardening.lean`, `KappraffHarmonicLaw.lean`)
 
 1. **`xpp_noll_triadic_stabilizer_monoid_and_discordance` (`X-F9`):** Exhaustive $144$-map classification over `Fin 12 × Fin 12` establishing the $8$-element closed non-commutative, non-invertible stabilizer monoid `A({0,1,4})`, overtone orbit `0 ↦ 1 ↦ 4 ↦ 1`, and unique fifth-pair violator `(1,11)` mapping `4 ↦ 9`.
 2. **`xpp_sethares_timbre_scale_role_reversal` (`X-F4` §6.3):** Formal stability role reversal between `.fifth` and `.tritone` across `.harmonic` and `.tritonic` spectral contexts.

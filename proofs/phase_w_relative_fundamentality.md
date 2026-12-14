@@ -61,11 +61,11 @@
 
 ---
 
-## Phase W+ Formal Hardening Addendum (`CE53–CE56`)
+## Phase W Formal Hardening Addendum (`CE53–CE56`)
 
 **Lean 4 Kernel Module (All `5/5` theorems `0` axioms `[]`, `0` `Classical.choice`):** [`lean/GRF/FormalHardening.lean`](../lean/GRF/FormalHardening.lean)
 
-Phase W+ closes four formal definitional loosenesses identified during post-W cybernetic audit:
+This Phase W hardening pass closes four formal definitional loosenesses identified during post-W cybernetic audit:
 
 1. **Counterexample `CE53` (`wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw`, `0` axioms):**
    Weak `IsSIW` allows a degenerate isolated self-loop (`LoopDot`: `false → false`, `true` isolated) by differentiating `false` against `true` outside the continuing subset. Tightened `IsSIW_Strong` requires an invariant continuing `Core` containing internal differentiation (`x1, x2 ∈ Core` with `R x1 y ∧ ¬ R x2 y`) and a non-trivial transition (`x, y ∈ Core` with `x ≠ y ∧ R x y`). `LoopDot` satisfies weak `IsSIW` and fails `IsSIW_Strong`, whereas `Cycle3Rel`, `ChemExch`, and `TreeStep` all satisfy `IsSIW_Strong`, which preserves universally across relation-preserving bijections.

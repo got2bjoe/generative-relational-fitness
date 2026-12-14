@@ -1,7 +1,7 @@
-# Phase A2 — Mathematical Proof Companion (A2+ Corrected): The Generative Participation of Derivative Ontology (`A2.1–A2.14`, `CE97–CE110`)
+# Phase A2 — Mathematical Proof Companion: The Generative Participation of Derivative Ontology (`A2.1–A2.14`, `CE97–CE110`)
 
 **Copyright (c) 2026 Joseph Michael Garrity. All Rights Reserved.**  
-**Formal Verification:** Core Lean 4 (`leanprover/lean4:v4.36.0`, `-DwarningAsError=true`, `0` `Classical.choice` across all `18` Phase A2 & A2+ theorems/counterexamples) + Pure-Stdlib Python (`experiments/phase_a2_derivative_participation.py`).  
+**Formal Verification:** Core Lean 4 (`leanprover/lean4:v4.36.0`, `-DwarningAsError=true`, `0` `Classical.choice` across all `18` Phase A2 theorems/counterexamples) + Pure-Stdlib Python (`experiments/phase_a2_derivative_participation.py`).  
 
 ---
 
@@ -44,7 +44,7 @@
 - **`CE104` (`['propext', 'Quot.sound']`):** Cross-scale `MicroDerivRel` (`cycle4Rel`) / `MacroDerivQuot` (`pi4to2`) instantiation of `CE89` / `CE94` vs `πUnit4` collapse.
 - **`CE105` (`['propext', 'Quot.sound']`):** Phase T inverse blind spots (`substantivalSnapReduce`, `pureFluxForgetDeriv`) vs `coConstitutedDerivRel`, plus finite separation of `silentUniformLoop`, `conseqOnlyOneShot`, and `branchIntoSink3`.
 - **`CE106` (`0` axioms `[]`):** Exact `rfl` state-augmentation bijection `DerivAugmentedRel W D ↔ PlainStateAugRel W D`, enduring-object `substFirstTransition` (`IsSIW_Strong` + `IsSIW_Recurrent`), and preserved `CE51`.
-- **`CE107` (`['propext', 'Quot.sound']` — A2+):** Proves `projPol : Nat × Bool → Bool` (`Prod.snd`) projects `noPolarityStep` surjectively onto `flip2Rel` (transition-preserving & preimage-lifting; target passes `IsSIW_Strong` + `IsSIW_Recurrent`), contrasts with `natSuccRel`, separates `Fin 3 vs Fin 2` cardinality from polarity, and restores all **6 original A2.5 modes** (`OrigDerivMode`: fixation, termination, persistence, availability, reactivation, generativeTransformation) separated by derived `evalOrigModeOps`.
-- **`CE108` (`['propext', 'Quot.sound']` — A2+):** Restores all **8 original A2.2 categories** (`OrigSubstCat` + explicit non-equivalent mapping `origToSuppSubstCat`) paired with the single source-derived `hsdFullCrs` bootstrap/strict-flux/intervention chain.
-- **`CE109` (`0` axioms `[]` — A2+):** Proves valid non-identity witness `roleComp ⟨1,_⟩ ⟨2,_⟩ = ⟨1,_⟩ ∧ roleComp ⟨1,_⟩ ⟨2,_⟩ ≠ ⟨2,_⟩` and constructs explicit Karoubi split `(karoubiRetr, karoubiSect)` satisfying `r (s y) = y` and `s (r x) = roleComp ⟨1,_⟩ x`.
-- **`CE110` (`0` axioms `[]` — A2+):** Evaluates A2.6's actual operational capacities `HasInfoContrast3` and `HasContCore3` across all 4 asymmetric regimes (`regBothActive3`, `regNeitherActive3`, `regInfoWithoutCont3`, and gated `regFitGatedStep false/true`) without forcing symmetry.
+- **`CE107` (`['propext', 'Quot.sound']` — Corrective Audit):** Proves `projPol : Nat × Bool → Bool` (`Prod.snd`) projects `noPolarityStep` surjectively onto `flip2Rel` (transition-preserving & preimage-lifting; target passes `IsSIW_Strong` + `IsSIW_Recurrent`), contrasts with `natSuccRel`, separates `Fin 3 vs Fin 2` cardinality from polarity, and restores all **6 original A2.5 modes** (`OrigDerivMode`: fixation, termination, persistence, availability, reactivation, generativeTransformation) separated by derived `evalOrigModeOps`.
+- **`CE108` (`['propext', 'Quot.sound']` — Corrective Audit):** Restores all **8 original A2.2 categories** (`OrigSubstCat` + explicit non-equivalent mapping `origToSuppSubstCat`) paired with the single source-derived `hsdFullCrs` bootstrap/strict-flux/intervention chain.
+- **`CE109` (`0` axioms `[]` — Corrective Audit):** Proves valid non-identity witness `roleComp ⟨1,_⟩ ⟨2,_⟩ = ⟨1,_⟩ ∧ roleComp ⟨1,_⟩ ⟨2,_⟩ ≠ ⟨2,_⟩` and constructs explicit Karoubi split `(karoubiRetr, karoubiSect)` satisfying `r (s y) = y` and `s (r x) = roleComp ⟨1,_⟩ x`.
+- **`CE110` (`0` axioms `[]` — Corrective Audit):** Evaluates A2.6's actual operational capacities `HasInfoContrast3` and `HasContCore3` across all 4 asymmetric regimes (`regBothActive3`, `regNeitherActive3`, `regInfoWithoutCont3`, and gated `regFitGatedStep false/true`) without forcing symmetry.

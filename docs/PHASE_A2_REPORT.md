@@ -1,7 +1,7 @@
-# Phase A2 — Technical Report (A2+ Corrected): The Generative Participation of Derivative Ontology (`A2.1–A2.14`, `CE97–CE110`)
+# Phase A2 — Technical Report: The Generative Participation of Derivative Ontology (`A2.1–A2.14`, `CE97–CE110`)
 
 **Copyright (c) 2026 Joseph Michael Garrity. All Rights Reserved.**  
-**Status:** Machine-Checked in Core Lean 4 (`v4.36.0`, `-DwarningAsError=true`, `0` `Classical.choice` across all `18` Phase A2 & A2+ theorems/counterexamples) + Pure-Stdlib Python Verification Suite ([phase_a2_derivative_participation.py](../experiments/phase_a2_derivative_participation.py)).  
+**Status:** Machine-Checked in Core Lean 4 (`v4.36.0`, `-DwarningAsError=true`, `0` `Classical.choice` across all `18` Phase A2 theorems/counterexamples) + Pure-Stdlib Python Verification Suite ([phase_a2_derivative_participation.py](../experiments/phase_a2_derivative_participation.py)).  
 **Scope Note:** Strictly secular mathematical, scientific, and philosophical investigation adhering to established public/private separation boundaries.
 
 ---
@@ -15,7 +15,7 @@ We preserve the three charter propositions verbatim:
 - **Intelligence** is the organization of information.
 - **Wisdom** is the relational fitness through which possibilities can become coherent, consequential, and capable of further becoming.
 
-Following ChatGPT's independent review (`36eb6c5`) of candidate `57632f5`, **Phase A2+ (`CE107–CE110` + `a2_hsd_full_food_strict_flux_and_bootstrap_interventions`)** corrects mathematical witnesses, restores the exact original A2.2 (8 categories) and A2.5 (6 modes) taxonomies, fixes literature DOI attributions against `SOURCE_MANIFEST.md`, and strictly marks partially met objectives honestly rather than overclaiming:
+Following ChatGPT's independent review (`36eb6c5`) of candidate `57632f5`, the **Phase A2 corrective pass (`CE107–CE110` + `a2_hsd_full_food_strict_flux_and_bootstrap_interventions`)** corrects mathematical witnesses, restores the exact original A2.2 (8 categories) and A2.5 (6 modes) taxonomies, fixes literature DOI attributions against `SOURCE_MANIFEST.md`, and strictly marks partially met objectives honestly rather than overclaiming:
 
 1. **Full Fig. 3 Autocatalytic & Strict COT Reconstruction (`A2.10`, `A2SourceFoundations.lean`):** Alongside the 8-species `hsdCrs`, `hsdFullCrs` reconstructs all 6 Fig. 3 food molecules (`0, 1, 00, 01, 10, 11`), proves for *every* iteration bound `n` that `F` alone has **zero CAF** bootstrap (`1100, 110 ∉ cafClosure`), derives availability `1100 → 110 → 110110` when `1100` is present, and verifies expanded steady-state balance under **strict `v = (0, 0, 5, 4, 3)`** (`2v₅ > v₃ > v₄ > v₅`, positive `outflow = (1,1,1)` on `{110, 11011, 110110}`, zero on absent `1100`, zero on disabled `r1, r2`), with matched seed-removal failure.
 2. **Watchmaker Scaling & Physical Reconstructions:** Simon's theorem proves `q^(mk) < q^k D^((m-1)k)` for all `0 < q < D`, while Python separates single-attempt survival ratio (`(99/100)^10 / (99/100)^1000 ≈ 20,948.71`) from Simon p. 470's expected total assembly-time estimate (`(1/111) · (100/5) · (p10/p1000) ≈ 3,774.54`, `~4,000×`). Turing's 2×2 linearization and Gross–Blasius finite `adaptiveCoevStep` are verified in scope, while continuous PDEs/mean-field bifurcations remain isolated in `UNPROVED_OR_EXTERNAL_ITEMS` (`A2_TURING_PDE`, `A2_GB_BIFURC`).

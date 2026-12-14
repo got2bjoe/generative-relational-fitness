@@ -1,7 +1,7 @@
 # Phase B2 — Working Technical Report: Constitution Without Possession (`B2.1–B2.11`, `CE111–CE120`)
 
 **Copyright (c) 2026 Joseph Michael Garrity. All Rights Reserved.**  
-**Status:** **Working Research Checkpoint (Phase B2+ Bounded Cleanup Completed; Pending Final Independent Review).** Machine-checked in Core Lean 4 (`v4.36.0`, `-DwarningAsError=true`, `0` `sorry`, `0` new `Classical.choice` across all `16` Phase B2/B2+ audited theorems) + Pure-Stdlib Python Verification Suite ([phase_b2_participatory_capacity.py](../experiments/phase_b2_participatory_capacity.py), [phase_b2_results.json](../experiments/phase_b2_results.json)).  
+**Status:** **Working Research Checkpoint (Bounded Corrective Pass Completed & Independently Reviewed at Source-Review Scope).** Machine-checked in Core Lean 4 (`v4.36.0`, `-DwarningAsError=true`, `0` `sorry`, `0` new `Classical.choice` across all `16` Phase B2 audited theorems) + Pure-Stdlib Python Verification Suite ([phase_b2_participatory_capacity.py](../experiments/phase_b2_participatory_capacity.py), [phase_b2_results.json](../experiments/phase_b2_results.json)).  
 **Scope Note:** Strictly secular mathematical, scientific, and philosophical investigation adhering to established public/private separation boundaries.
 
 ---
@@ -32,8 +32,8 @@ Key findings established across our `4` new Lean 4 modules (`0` `Classical.choic
 | **Phases I, L, M (`CE3`, `CE6`)** | Boundary compatibility `(C1)` for compounding; idempotent roles in semigroups (`M1`) | Matched-interface coalition participation without assuming prior individual exercise (`CE111`, `CE112`) |
 | **Phases R, S (`CE28–CE30`, `enablingLadder`)** | Individually non-viable halves (`IsoA`/`IsoB`) gluing into `MutualAB`; cross-scale constitution vs. aggregation | Six-way distinction among participation, enabling, necessity, sufficiency, exercise, and consequentiality (`CE111`) |
 | **Phase T (`CE35–CE41`)** | Pairwise signature impossibility (`CE37`) and binary relational limits | Scoped alongside `CE63` without attributing universal impossibility (`CE112`) |
-| **Phases V, W, W+ (`CE44–CE56`)** | `CE44` contextual ambivalence; `CE50`/`CE55` intelligence (`InfoOrg`, `IsCoupledInfoOrg`) vs. fitting (`IsSIW_Strong`) | Holding ONE fixed participant across all `6` `B2.5` contexts (`CE113`) and testing richer local `InfoOrg` degrading collective cores (`CE117`) |
-| **Phases X, Y, Z, A2+ (`CE63–CE110`)** | `CE88` `CompatibleGluing`; `CE89`/`CE94` quotient lifting vs. collapse; `A2-S4` `hsdFullCrs` derivative `110` formation; `CE106` rivals | Bridging `hsdFullCrs` derivative `110` indispensability post-formation (`CE119`), cross-scale `IsSIW_Recurrent` compounding (`CE118`), and monotonicity controls (`CE115`) |
+| **Phases V & W (`CE44–CE56`)** | `CE44` contextual ambivalence; `CE50`/`CE55` intelligence (`InfoOrg`, `IsCoupledInfoOrg`) vs. fitting (`IsSIW_Strong`) | Holding ONE fixed participant across all `6` `B2.5` contexts (`CE113`) and testing richer local `InfoOrg` degrading collective cores (`CE117`) |
+| **Phases X, Y, Z, A2 (`CE63–CE110`)** | `CE88` `CompatibleGluing`; `CE89`/`CE94` quotient lifting vs. collapse; `A2-S4` `hsdFullCrs` derivative `110` formation; `CE106` rivals | Bridging `hsdFullCrs` derivative `110` indispensability post-formation (`CE119`), cross-scale `IsSIW_Recurrent` compounding (`CE118`), and monotonicity controls (`CE115`) |
 
 ---
 
@@ -41,7 +41,7 @@ Key findings established across our `4` new Lean 4 modules (`0` `Classical.choic
 
 | Section | Objective | Status | Verified Basis & Exact Scope / Gaps |
 |---|---|---|---|
-| **B2.1** | Archaeology of original GRF corpus | **Satisfied (Ledger Above)** | Anchored explicitly across Phases I–A2+ in table above and proof companion |
+| **B2.1** | Archaeology of original GRF corpus | **Satisfied (Ledger Above)** | Anchored explicitly across Phases I–A2 in table above and proof companion |
 | **B2.2** | Six-way separation: possession vs. participation | **Scoped (`CE111`)** | Matched `MatchedRole (Fin 4)` + zero-step `actorStepCat` toggle + `mismatchRoles`; separates membership from active contribution & capacity from exercise |
 | **B2.3** | Six constitution mechanisms | **Scoped (`CE112`)** | All `6` mechanisms separated via finite examples (`CE63` scope preserved); not claimed as an exhaustive irreducibility taxonomy |
 | **B2.4** | Generative innocence + monotonicity & controls | **Verified (`optional_expansion_*`, `CE115`)** | Unconditional `HasRecurrentCore` inclusion, sufficient non-erasure `IsSIW_Recurrent`, `Bool` contrast erasure (`CE60`), preemption (`CE115`) & `3` controls |
@@ -94,6 +94,6 @@ Key findings established across our `4` new Lean 4 modules (`0` `Classical.choic
 
 ## Independent Verification Ledger & Repository Integrity
 
-- **Lean 4 Full Audit (`audit_lean.py`):** `91` files clean (`0` `sorry`/`admit`/`axiom`/`opaque`/`constant`); **`325` audited theorems** (`178` `0`-axiom `[]`, `144` intuitionistic choice-free, **`3` legacy `Classical.choice`** — `0` added in Phase B2/B2+); `1,953` declarations (`579` theorems); `CE1–CE120` registered; `12` isolated non-kernel items (`B2_COOK_UNIVERSALITY`, `B2_VICSEK_THERMO` added).
+- **Lean 4 Full Audit (`audit_lean.py`):** `91` files clean (`0` `sorry`/`admit`/`axiom`/`opaque`/`constant`); **`325` audited theorems** (`178` `0`-axiom `[]`, `144` intuitionistic choice-free, **`3` legacy `Classical.choice`** — `0` added in Phase B2); `1,953` declarations (`579` theorems); `CE1–CE120` registered; `12` isolated non-kernel items (`B2_COOK_UNIVERSALITY`, `B2_VICSEK_THERMO` added).
 - **Pure-Stdlib Python (`phase_b2_participatory_capacity.py`):** All primary-source and `CE111–CE120` checks passed, output saved to [`experiments/phase_b2_results.json`](../experiments/phase_b2_results.json), wired into [`.github/workflows/verify-experiments.yml`](../.github/workflows/verify-experiments.yml).
 - **Honest Rival Boundary (`CE51`, `CE106`, `CE120`):** Relational-fitness participatory structure remains bi-interpretable at transition-graph level with `W × D` state augmentation and enduring-object models (`substFirstTransition`), and does not establish exclusive ontological necessity beyond asymmetric constitution and intervention contrasts.

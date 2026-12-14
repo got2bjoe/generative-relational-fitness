@@ -46,7 +46,7 @@
 
 ---
 
-## Phase Y+ Source-Grounded Hardening Proofs (`PairwiseBorromeanAndSheafPresheaf.lean`, `PhaseYHardening.lean`)
+## Phase Y Source-Grounded Hardening Proofs (`PairwiseBorromeanAndSheafPresheaf.lean`, `PhaseYHardening.lean`, `HexatonicAndBraidOrbits.lean`, `HexatonicAndBraidHardening.lean`)
 
 1. **Pairwise-Only Bounded Borromean Ground State (`CE71`, `Y-F4` / `Y-F6`):**
    - `yplus_pairwise_only_borromean_bounded_ground_state`: Purely quadratic pairwise form $Q(a,b,c) = 8(a^2+b^2+c^2) - 10(ab+bc+ca)$ has strictly non-negative two-body reductions ($8(u^2+v^2)-10uv \ge 3(u^2+v^2)$), negative bound symmetric state $Q(1,1,1) = -6 < 0$, and exact norm-relative Rayleigh lower bound $Q(a,b,c) \ge -2(a^2+b^2+c^2)$ ($Q(v)/\|v\|^2 \ge -2$, `propext`, `Quot.sound`).

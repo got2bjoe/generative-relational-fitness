@@ -295,19 +295,10 @@ theorem b2_ce115_optional_monotonicity_and_capable_interference_controls :
 
 /-! ### 2. B2.7: Distributed Informational Organization Without Central Controller (`CE116`) -/
 
-/-- Three-node periodic ring `(Fin 3 → Bool)` representing three local cells, each running
-    the SAME local neighbor rule `maj3` or XOR-parity neighbor toggle without any central
-    controller. Here we take `ringToggle (s : Fin 3 → Bool) (i : Fin 3) : Bool := !s i` vs
-    local neighbor rule `ringPhaseShift`:
-    Let states be 3-bit rings `Fin 3 → Bool`. Each cell `i` updates ONLY from its own local
-    neighborhood `(s (i-1), s i, s (i+1))`: `localShiftRule l _ r := xor l r`.
-    Watch `(T, F, F) ↦ (F, T, T) ↦ (F, T, T)?` Let's compute exact local rule `xor !c r`:
-    Wait: simple cyclic neighbor shift `next i = s ((i + 1) % 3)`:
-    At `(T, F, F)` (not constant), `ringRot (T, F, F) = (F, F, T) ↦ (F, T, F) ↦ (T, F, F)`!
-    Wait: every cell `i` ONLY reads its immediate right neighbor `(i+1)%3` (local rule!),
-    NONE of the 3 nodes controls the ring or sees all 3 bits at once, yet the distributed ring
-    cycles across 3 distinct states `(T,F,F) → (F,F,T) → (F,T,F) → (T,F,F)` (`IsSIW_Recurrent`)
-    and computes non-constant probe outputs (`IsCoupledInfoOrg`)! -/
+/-- Synchronous 3-node periodic ring `(Fin 3 → Bool)` running a uniform local right-neighbor
+    shift `next i = s ((i + 1) % 3)`: each cell reads only its immediate neighbor `(i + 1) % 3`
+    without any central coordinator or global bit view, cycling `(T, F, F) → (F, F, T) → (F, T, F) → (T, F, F)`
+    (`IsSIW_Recurrent`) while computing non-constant probe outputs (`IsCoupledInfoOrg`). -/
 def ringRot (s : Fin 3 → Bool) (i : Fin 3) : Bool :=
   s ⟨(i.val + 1) % 3, Nat.mod_lt _ (by decide)⟩
 

@@ -8209,7 +8209,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce115_optional_monotonicity_and_capable_interference_controls",
@@ -8249,7 +8249,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.B2GenerativeInnocenceAndIntelligence.HasRecurrentCore",
         "GRF.B2GenerativeInnocenceAndIntelligence.dispatchWithPolicy",
@@ -8291,7 +8291,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.B2GenerativeInnocenceAndIntelligence.distRingOrg",
         "GRF.B2GenerativeInnocenceAndIntelligence.distRingStep",
@@ -8331,7 +8331,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.B2GenerativeInnocenceAndIntelligence.induceRelFromOrg",
         "GRF.B2GenerativeInnocenceAndIntelligence.richDestructiveOrg",
@@ -8356,7 +8356,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.optional_expansion_can_erase_differentiation"
@@ -8375,7 +8375,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.optional_expansion_can_erase_differentiation"
@@ -8396,7 +8396,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.B2GenerativeInnocenceAndIntelligence.execAction"
       ],
@@ -8420,7 +8420,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.B2GenerativeInnocenceAndIntelligence.ringRot",
         "GRF.Foundations.InfoOrg"
@@ -8444,7 +8444,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.B2GenerativeInnocenceAndIntelligence.ringRot"
       ],
@@ -8465,7 +8465,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce115_optional_monotonicity_and_capable_interference_controls",
@@ -8490,7 +8490,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.Foundations.InfoOrg",
         "GRF.Foundations.InfoOrg.op",
@@ -8513,7 +8513,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce115_optional_monotonicity_and_capable_interference_controls"
@@ -8534,7 +8534,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.B2GenerativeInnocenceAndIntelligence.opsOnly0"
       ],
@@ -8560,7 +8560,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.B2GenerativeInnocenceAndIntelligence.opsEvenOnly",
         "GRF.B2GenerativeInnocenceAndIntelligence.opsOddOnly",
@@ -8583,7 +8583,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce115_optional_monotonicity_and_capable_interference_controls",
@@ -8604,7 +8604,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce115_optional_monotonicity_and_capable_interference_controls",
@@ -8626,7 +8626,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce115_optional_monotonicity_and_capable_interference_controls"
@@ -8650,7 +8650,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.B2GenerativeInnocenceAndIntelligence.HasRecurrentCore",
         "GRF.B2GenerativeInnocenceAndIntelligence.boolAllRel",
@@ -8672,7 +8672,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.B2GenerativeInnocenceAndIntelligence.HasRecurrentCore"
       ],
@@ -8698,7 +8698,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.B2GenerativeInnocenceAndIntelligence.HasRecurrentCore",
         "GRF.B2GenerativeInnocenceAndIntelligence.optional_expansion_continuation_monotone",
@@ -8726,7 +8726,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.Foundations.InfoOrg",
         "GRF.WisdomAndIntelligence.DestNode"
@@ -8748,7 +8748,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce116_distributed_infoorg_without_central_controller",
@@ -8771,7 +8771,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce116_distributed_infoorg_without_central_controller"
@@ -8790,7 +8790,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce116_distributed_infoorg_without_central_controller"
@@ -8809,7 +8809,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce116_distributed_infoorg_without_central_controller"
@@ -8831,7 +8831,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.B2GenerativeInnocenceAndIntelligence",
-      "module_sha256": "8517bed9282d799754b5a0c27990cdf5f86563ef20834b3db6e7f323f19f92dc",
+      "module_sha256": "753d819f6067638310545b698f13505cb7be1a3cabb610a08cfca9639afee743",
       "transitive_grf_deps": [
         "GRF.Foundations.InfoOrg",
         "GRF.WisdomAndIntelligence.DestNode"

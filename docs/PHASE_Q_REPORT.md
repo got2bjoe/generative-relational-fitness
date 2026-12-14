@@ -14,7 +14,7 @@ Rather than testing relational fitness inside quantum theory or existing graph m
 Here are the clear, machine-checked results across Q1–Q6:
 
 1. **You get a genuine self-organizing relational universe (`Q1`, `GRF-Core`):**
-   - Starting from a single ternary incidence relation `Fit : W → P → W → Prop` ([GRFWorldCore.lean](file:///Users/joseph/.gemini/antigravity/brain/41f55ee0-52af-44a6-bd68-ef78ec5d0e07/scratch/generative-relational-fitness/lean/GRF/GRFWorldCore.lean)), you constructively derive **operational identities** (`RoleQuot G`), **context-dependent admissibility**, **consequential differentiation**, **enlargement and restriction of future options**, and **union-closed viability kernels** (regions where further becoming stays coherent forever).
+   - Starting from a single ternary incidence relation `Fit : W → P → W → Prop` ([GRFWorldCore.lean](../lean/GRF/GRFWorldCore.lean)), you constructively derive **operational identities** (`RoleQuot G`), **context-dependent admissibility**, **consequential differentiation**, **enlargement and restriction of future options**, and **union-closed viability kernels** (regions where further becoming stays coherent forever).
    - Running our unlabeled graph realization (`GRF-Core`, paths to size `5` without node IDs) produces `41` distinct reachable configurations: `12` collapse into dead disconnected sinks, `29` stay indefinitely viable (the exact Aubin viability kernel), **`24`** sustain `>= 2` distinct operational roles, **`23`** remain permanently differentiated inside a viable loop, and all **`3` complete cliques (`K_3, K_4, K_5`) collapse back down to `1` single indistinguishable role**.
 
 2. **Second-order constitution has an exact mathematical boundary (`Q2`, `CE20–CE21`):**

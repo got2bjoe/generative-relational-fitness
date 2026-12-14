@@ -1,7 +1,7 @@
 # Exploratory Mathematical and Structural Assessment: *Before Information* and the Priority of Generative Relational Fitness
 
 **Date:** 2026-12-06 (Post-Phase H Foundational Reorientation)  
-**Basis:** [*Before Information*](../papers/philosophy/before-information-wisdom-grf-and-limits-of-math.md), [*Wisdom as Relational Fitness*](../papers/philosophy/wisdom-as-relational-fitness.md), [*Primal Metaphysics*](../papers/philosophy/primal-metaphysics.md), [*Wisdom and Logos*](../papers/philosophy/wisdom-and-logos-unity-of-generative-differentiation.md), [`FOUNDATIONAL_RESEARCH_CHARTER.md`](FOUNDATIONAL_RESEARCH_CHARTER.md), Phase A–H reports, and [`foundational_grf_separations.py`](../experiments/foundational_grf_separations.py).  
+**Basis:** [*Before Information*](../papers/philosophy/before-information-wisdom-grf-and-limits-of-math.md), [*Wisdom as Relational Fitness*](../papers/philosophy/wisdom-as-relational-fitness.md), [*Primal Metaphysics*](../papers/philosophy/primal-metaphysics.md), *Wisdom and Logos* (relocated prior to `v0.3.0` to companion repo [`spirituality-and-process-ontology`](https://github.com/got2bjoe/spirituality-and-process-ontology); preserved in pre-`v0.3.0` history and `v0.1.1-audited`/`v0.2.0-workbench` Zenodo archives), [`FOUNDATIONAL_RESEARCH_CHARTER.md`](FOUNDATIONAL_RESEARCH_CHARTER.md), Phase A–H reports, and [`foundational_grf_separations.py`](../experiments/foundational_grf_separations.py).  
 **Status:** Exploratory assessment **before** initiating any Phase I; **All Rights Reserved**.
 
 ---

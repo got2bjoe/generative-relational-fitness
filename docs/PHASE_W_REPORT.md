@@ -53,14 +53,14 @@ Using **`13` new machine-checked Lean 4 theorems (all `13/13` proved constructiv
 ## Primary-Source Literature Alignment & Aggregate Formal Totals (`Phases A–W`)
 
 - **Primary Sources Examined:** Fine (2001, 2012) on explanatory vs. logical grounding; Schaffer (2009, 2010) on relative vs. absolute fundamentality; Bliss (2013) & Tahko (2018) on non-well-founded metaphysical infinitism; Floridi (2011) & Bateson (1972) on difference-making information; Putnam (1967) & Fodor (1974) on multiple realizability; Ladyman & Ross (2007) on structural realism.
-- **Core Lean 4 (`52` clean `.lean` files, `-DwarningAsError=true`, `0` `sorry`):** **`202` `#print axioms`-audited theorems** (**`137`** pure constructive `0`-axiom, **`62`** intuitionistic choice-free, **`3`** legacy `Classical.choice`; **`0` `Classical.choice` across Phases L–W+**).
+- **Core Lean 4 (`52` clean `.lean` files at Phase W completion, `-DwarningAsError=true`, `0` `sorry`):** **`202` `#print axioms`-audited theorems** (**`137`** pure constructive `0`-axiom, **`62`** intuitionistic choice-free, **`3`** legacy `Classical.choice`; **`0` `Classical.choice` across Phases L–W**).
 - **Dependency Registry ([`lean/dependency_registry.json`](../lean/dependency_registry.json)):** **`886`** kernel declarations (**`331`** theorems), **`56`** formal counterexample refutations (**`CE1–CE56`**), and **`3`** cleanly isolated non-kernel Stage-2 / open entries (`E2.1–E2.2`, `C1`, `H3_open`).
 
 ---
 
-## Phase W+ Formal Hardening Addendum (`CE53–CE56`)
+## Phase W Formal Hardening Addendum (`CE53–CE56`)
 
-Following critical review of the Phase V–W formal definitions, **Phase W+** (`5` additional Lean 4 theorems in [`lean/GRF/FormalHardening.lean`](../lean/GRF/FormalHardening.lean), all `5/5` constructively verified with **`0` axioms `[]`**, plus pure-stdlib certificate [`experiments/phase_w_plus_hardening.py`](../experiments/phase_w_plus_hardening.py) / [`phase_w_plus_results.json`](../experiments/phase_w_plus_results.json)) closes four genuine definitional loopholes:
+Following critical review of the Phase V–W formal definitions, **Phase W formal hardening** (`5` additional Lean 4 theorems in [`lean/GRF/FormalHardening.lean`](../lean/GRF/FormalHardening.lean), all `5/5` constructively verified with **`0` axioms `[]`**, plus pure-stdlib certificate [`experiments/phase_w_plus_hardening.py`](../experiments/phase_w_plus_hardening.py) / [`phase_w_plus_results.json`](../experiments/phase_w_plus_results.json)) closes four genuine definitional loopholes:
 
 | Refutation / Theorem | Gap Closed (Plain English) | Hardened Definition & Verified Witness |
 |---|---|---|
