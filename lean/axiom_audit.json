@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 87,
+  "files_checked": 91,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -19,6 +19,10 @@
     "GRF/AncientHarmonicMatrices.lean",
     "GRF/AtemporalRenewal.lean",
     "GRF/AxiomAudit.lean",
+    "GRF/B2CrossScaleAndSynthesis.lean",
+    "GRF/B2GenerativeInnocenceAndIntelligence.lean",
+    "GRF/B2PossessionAndConstitution.lean",
+    "GRF/B2SourceFoundations.lean",
     "GRF/BellAndGhostworldAudit.lean",
     "GRF/CollectiveInformationAndObstruction.lean",
     "GRF/CollectiveRepresentabilityAudit.lean",
@@ -98,10 +102,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 309,
+  "theorem_count": 324,
   "category_counts": {
-    "pure_constructive_0_axioms": 173,
-    "intuitionistic_quotient_no_choice": 133,
+    "pure_constructive_0_axioms": 177,
+    "intuitionistic_quotient_no_choice": 144,
     "classical_choice": 3
   },
   "theorems": [
@@ -2010,6 +2014,111 @@
       "theorem": "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.B2SourceFoundations.b2_eca_rule110_and_majority_distributed_computation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.B2SourceFoundations.b2_broja_vs_williams_beer_pid_and_seeley_quorum",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.B2SourceFoundations.b2_ashby_requisite_variety_and_hoel_coarse_grain_ei",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.B2PossessionAndConstitution.b2_ce111_six_way_possession_participation_separation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.B2PossessionAndConstitution.b2_ce112_six_constitution_mechanisms_and_ce63_scope",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.B2PossessionAndConstitution.b2_ce113_fixed_participant_six_context_outcomes",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.B2PossessionAndConstitution.b2_ce114_independent_viability_conflict_vs_compatible_coupling",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.B2GenerativeInnocenceAndIntelligence.optional_expansion_continuation_monotone",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.B2GenerativeInnocenceAndIntelligence.optional_expansion_siw_recurrent_with_non_erasure",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce115_optional_monotonicity_and_capable_interference_controls",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce116_distributed_infoorg_without_central_controller",
+      "axioms": [
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.B2GenerativeInnocenceAndIntelligence.b2_ce117_local_intelligence_degrading_collective_continuation",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.B2CrossScaleAndSynthesis.b2_ce118_cross_scale_participatory_compounding_and_collapse_split",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.B2CrossScaleAndSynthesis.b2_ce119_a2_derivative_110_indispensable_to_scale2_flux_without_primordial_need",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.B2CrossScaleAndSynthesis.b2_ce120_cross_domain_quorum_catalytic_correspondence_and_honest_bounds",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
     }
   ]
 }

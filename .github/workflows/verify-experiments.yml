@@ -74,6 +74,7 @@ jobs:
           python experiments/phase_xy_hexatonic_and_braids.py
           python experiments/phase_z_integrated_ontology.py
           python experiments/phase_a2_derivative_participation.py
+          python experiments/phase_b2_participatory_capacity.py
 
   verify-lean4-proofs:
     runs-on: ubuntu-latest
@@ -162,6 +163,7 @@ jobs:
           python experiments/phase_xy_hexatonic_and_braids.py
           python experiments/phase_z_integrated_ontology.py
           python experiments/phase_a2_derivative_participation.py
+          python experiments/phase_b2_participatory_capacity.py
 
   verify-legacy-phases-a-to-d:
     runs-on: macos-latest

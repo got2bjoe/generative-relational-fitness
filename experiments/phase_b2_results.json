@@ -1,0 +1,70 @@
+{
+  "phase": "B2",
+  "status": "working_research_pending_independent_review",
+  "title": "Constitution Without Possession: The Invariant Mathematics of Participatory Capacity",
+  "sources": {
+    "cook_2004_and_mch_1994": {
+      "rule110_active_transitions": 5,
+      "mch_5ring_exhaustive_32_states_exact_density_classification": 22,
+      "mch_5ring_frozen_block_wall_fixed_points": 10,
+      "single_cell_impossible": true
+    },
+    "williams_beer_2010_broja_2014_seeley_2006": {
+      "xor_bits": {
+        "joint_MI": 1.0,
+        "WB_I_min": 0.0,
+        "BROJA_CI": 1.0
+      },
+      "and_bits": {
+        "joint_MI": 0.811278,
+        "WB_I_min": 0.311278,
+        "BROJA_SI": 0.311278,
+        "BROJA_CI": 0.5
+      },
+      "copy_bits": {
+        "joint_MI": 1.0,
+        "BROJA_SI": 1.0,
+        "BROJA_CI": 0.0
+      },
+      "seeley_2006_quorum_threshold": 15
+    },
+    "ashby_1956_hoel_2013_vicsek_1995": {
+      "ashby_2state_all_maps_collide": 8,
+      "hoel_sym_micro_vs_macro_ei_bits": [
+        1.0,
+        1.0
+      ],
+      "hoel_causal_emergence_4to3_ei_bits": [
+        1.5,
+        1.584963,
+        0.084963
+      ],
+      "vicsek_finite_alignment_phi_by_eta": {
+        "0.1": 0.9772,
+        "1.0": 0.9516,
+        "3.0": 0.524,
+        "5.0": 0.1249
+      },
+      "vicsek_scope": "finite N=40 sweep only; not thermodynamic-limit phase-transition proof"
+    }
+  },
+  "constructive_tests_CE111_to_CE120_and_B210": {
+    "CE111_six_way_separation": true,
+    "CE112_six_constitution_mechanisms": true,
+    "CE113_fixed_participant_six_contexts": true,
+    "CE114_conflict_vs_compatible_coupling": true,
+    "CE115_optional_monotonicity_and_3_controls": true,
+    "CE116_distributed_ring_without_controller": true,
+    "CE117_local_3output_intel_degrading_collective": true,
+    "CE118_cross_scale_pi4to2_vs_collapse": true,
+    "CE119_hsd_derivative_110_active_rx_with_vs_without": [
+      [
+        2,
+        3,
+        4
+      ],
+      []
+    ],
+    "CE120_cross_domain_participatory_signature": true
+  }
+}

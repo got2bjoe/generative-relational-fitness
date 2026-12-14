@@ -89,3 +89,7 @@ import GRF.A2DerivativeConstitution
 import GRF.A2MediationAndOperationalRecords
 import GRF.A2CrossScaleAndRivals
 import GRF.A2CorrectiveAudit
+import GRF.B2SourceFoundations
+import GRF.B2PossessionAndConstitution
+import GRF.B2GenerativeInnocenceAndIntelligence
+import GRF.B2CrossScaleAndSynthesis
