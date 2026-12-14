@@ -93,3 +93,5 @@ import GRF.B2SourceFoundations
 import GRF.B2PossessionAndConstitution
 import GRF.B2GenerativeInnocenceAndIntelligence
 import GRF.B2CrossScaleAndSynthesis
+import GRF.AASecondOrderParticipation
+import GRF.AACompoundingAndTransfer

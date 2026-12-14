@@ -8,13 +8,15 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 91,
+  "files_checked": 93,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
     "GRF/A2DerivativeConstitution.lean",
     "GRF/A2MediationAndOperationalRecords.lean",
     "GRF/A2SourceFoundations.lean",
+    "GRF/AACompoundingAndTransfer.lean",
+    "GRF/AASecondOrderParticipation.lean",
     "GRF/AdversarialReconstruction.lean",
     "GRF/AncientHarmonicMatrices.lean",
     "GRF/AtemporalRenewal.lean",
@@ -102,10 +104,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 325,
+  "theorem_count": 335,
   "category_counts": {
-    "pure_constructive_0_axioms": 178,
-    "intuitionistic_quotient_no_choice": 144,
+    "pure_constructive_0_axioms": 182,
+    "intuitionistic_quotient_no_choice": 150,
     "classical_choice": 3
   },
   "theorems": [
@@ -2122,6 +2124,71 @@
       "axioms": [
         "propext",
         "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PhaseAA.aa8_ce123_output_repair_vs_condition_correction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.PhaseAA.aa8_ce124_repeated_assisted_success_erodes_independent_capacity",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.PhaseAA.aa8_ce125_compounding_relational_fitness_role_constitution",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PhaseAA.aa8_siw_recurrent_invariant_under_bijection",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.PhaseAA.aa8_ce127_representation_invariance_and_quotient_loss",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup",
+      "axioms": [
+        "propext"
       ],
       "category": "intuitionistic_quotient_no_choice"
     }

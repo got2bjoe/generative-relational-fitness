@@ -12,7 +12,7 @@
 Following Google DeepMind's *Formal Papers* counterexample-driven methodology (and the author-in-the-loop discipline of *PaperFormalizer*), Lean 4 is not used here as a rubber stamp to restate what we already hoped was true. Instead, we actively tried to **break** our own earlier theorems, qualifiers, and informal statements:
 
 - Whenever an unqualified proposition failed, we **preserved the original over-broad/under-specified statement verbatim**, constructed and **machine-proved its formal negation** in Lean (`CE1`–`CE120`), stated the exact **corrected theorem** with its missing assumption restored, and traced its **philosophical consequences**.
-- We also extracted a **kernel-verified machine-readable dependency registry** ([`lean/dependency_registry.json`](../lean/dependency_registry.json)) directly from Lean 4's compiled environment (`1,953` exported `GRF.*` declarations, `579` kernel theorems), recording forward dependencies, reverse reverification triggers (`--impact`), exact axiom footprints (`325` explicit `#print axioms` checks: `178` pure constructive `0`-axiom, `144` choice-free quotient/arithmetic, `3` using `Classical.choice`), and a hard boundary separating kernel-verified theorems from Stage-2 Mathlib targets and open conjectures.
+- We also extracted a **kernel-verified machine-readable dependency registry** ([`lean/dependency_registry.json`](../lean/dependency_registry.json)) directly from Lean 4's compiled environment (`2,066` exported `GRF.*` declarations, `606` kernel theorems), recording forward dependencies, reverse reverification triggers (`--impact`), exact axiom footprints (`335` explicit `#print axioms` checks: `182` pure constructive `0`-axiom, `150` choice-free quotient/arithmetic, `3` using `Classical.choice`), and a hard boundary separating kernel-verified theorems from Stage-2 Mathlib targets and open conjectures.
 
 ---
 
@@ -410,7 +410,7 @@ Following Google DeepMind's *Formal Papers* counterexample-driven methodology (a
 ## 2. Targeted Proof Tightenings
 
 1. **Exact Minimal Overflow Stage (`open_doubling_tight_log2_bound`):** Tightened `K3.1` (`open_doubling_beats_all_finite_r3`, which used `n = M`) by proving `nat_log2_bounds : ∀ M ≥ 1, 2 ^ M.log2 ≤ M ∧ M < 2 ^ (M.log2 + 1)` and deriving collision at the **exact minimal overflow stage `n* = Nat.log2 M`** constructively (`[propext, Quot.sound]`, zero `Classical.choice`).
-2. **Exact Axiom Footprint Audit (`325` explicit `#print axioms` checks, `0` unverified):**
+2. **Exact Axiom Footprint Audit (`335` explicit `#print axioms` checks, `0` unverified):**
    - `178` **Pure Constructive (`0` axioms: `[]`)** (`12` M, `10` N, `6` O, `3` P, `9` Q, `8` R, `9` S, `9` T, `7` U, `13` V, `18` W, `16` X, `5` X/Y upgrade, `4` Y, `3` Z, `8` A2, `5` B2, plus earlier A–L constructive proofs)
    - `144` **Intuitionistic Quotient / Arithmetic (`propext`, `Quot.sound` only; zero `Classical.choice`)** (`7` M, `4` N, `5` O, `9` P, `1` Q, `3` R, `4` S, `6` T, `3` U, `2` V, `0` W, `31` X, `0` X/Y upgrade, `17` Y, `13` Z, `10` A2, `11` B2, plus earlier A–L quotient/arithmetic proofs)
    - `3` **`Classical.choice`** (`fiber_factorization_surjective` where choice is mathematically essential; plus internal `decide`/`omega` kernel steps in `exact_minimal_supports_k1_k2` and `ce1_infinite_enabling_no_minimal_support`; **0 in Phases L–Z, A2, and B2**)

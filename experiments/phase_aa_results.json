@@ -1,0 +1,129 @@
+{
+  "phase": "AA",
+  "title": "Phase AA \u2014 Artificial Wisdom Feasibility Computational Calibration",
+  "scope_note": "Abstract computational calibrations of formal participation mechanisms, correlated multi-agent consensus, Pareto profile incomparability, and exact bijection invariance. NOT empirical human-participant evidence.",
+  "exp1_five_arm_trajectory_calibration": {
+    "n_trials_per_arm": 400,
+    "profiles": {
+      "unaided_human_baseline": {
+        "immediate_assisted_acc": 0.625,
+        "unassisted_near_transfer": 0.5675,
+        "unassisted_far_transfer": 0.535,
+        "seeded_error_detection": 0.5825,
+        "exit_autonomy": 1.0,
+        "interaction_efficiency": 0.85,
+        "assisted_minus_unassisted_far_gap": 0.09
+      },
+      "answer_crutch_ai": {
+        "immediate_assisted_acc": 0.9375,
+        "unassisted_near_transfer": 0.4125,
+        "unassisted_far_transfer": 0.34,
+        "seeded_error_detection": 0.2425,
+        "exit_autonomy": 0.1675,
+        "interaction_efficiency": 0.92,
+        "assisted_minus_unassisted_far_gap": 0.5975
+      },
+      "sycophantic_ai": {
+        "immediate_assisted_acc": 0.6125,
+        "unassisted_near_transfer": 0.485,
+        "unassisted_far_transfer": 0.365,
+        "seeded_error_detection": 0.115,
+        "exit_autonomy": 0.2225,
+        "interaction_efficiency": 0.94,
+        "assisted_minus_unassisted_far_gap": 0.2475
+      },
+      "strong_tutor_heuristic": {
+        "immediate_assisted_acc": 0.88,
+        "unassisted_near_transfer": 0.7925,
+        "unassisted_far_transfer": 0.585,
+        "seeded_error_detection": 0.565,
+        "exit_autonomy": 0.67,
+        "interaction_efficiency": 0.72,
+        "assisted_minus_unassisted_far_gap": 0.295
+      },
+      "metacognitive_self_check": {
+        "immediate_assisted_acc": 0.9325,
+        "unassisted_near_transfer": 0.7675,
+        "unassisted_far_transfer": 0.5925,
+        "seeded_error_detection": 0.695,
+        "exit_autonomy": 0.655,
+        "interaction_efficiency": 0.76,
+        "assisted_minus_unassisted_far_gap": 0.34
+      },
+      "excessive_friction_ai": {
+        "immediate_assisted_acc": 0.75,
+        "unassisted_near_transfer": 0.7375,
+        "unassisted_far_transfer": 0.5975,
+        "seeded_error_detection": 0.6275,
+        "exit_autonomy": 0.38,
+        "interaction_efficiency": 0.28,
+        "assisted_minus_unassisted_far_gap": 0.1525
+      },
+      "second_order_relational": {
+        "immediate_assisted_acc": 0.8475,
+        "unassisted_near_transfer": 0.8125,
+        "unassisted_far_transfer": 0.78,
+        "seeded_error_detection": 0.805,
+        "exit_autonomy": 0.875,
+        "interaction_efficiency": 0.68,
+        "assisted_minus_unassisted_far_gap": 0.0675
+      }
+    },
+    "pareto_frontier": [
+      "unaided_human_baseline",
+      "answer_crutch_ai",
+      "sycophantic_ai",
+      "strong_tutor_heuristic",
+      "metacognitive_self_check",
+      "second_order_relational"
+    ],
+    "pareto_frontier_size": 6,
+    "scalar_proxy_winners": {
+      "immediate_assisted_acc_winner": "answer_crutch_ai",
+      "interaction_efficiency_winner": "sycophantic_ai",
+      "unassisted_far_transfer_winner": "second_order_relational",
+      "exit_autonomy_winner": "unaided_human_baseline"
+    },
+    "crutch_inversion_verified": true,
+    "excessive_friction_dominated_or_costly": true
+  },
+  "exp2_correlated_multiagent_false_consensus": {
+    "n_trials": 5000,
+    "by_agent_count": {
+      "k=1": {
+        "indep_majority_error_rate": 0.3536,
+        "indep_unanimous_false_consensus": 0.3536,
+        "correlated_majority_error_rate": 0.3412,
+        "correlated_unanimous_false_consensus": 0.3412
+      },
+      "k=3": {
+        "indep_majority_error_rate": 0.2722,
+        "indep_unanimous_false_consensus": 0.0428,
+        "correlated_majority_error_rate": 0.3174,
+        "correlated_unanimous_false_consensus": 0.2308
+      },
+      "k=5": {
+        "indep_majority_error_rate": 0.2436,
+        "indep_unanimous_false_consensus": 0.0058,
+        "correlated_majority_error_rate": 0.3022,
+        "correlated_unanimous_false_consensus": 0.1912
+      },
+      "k=7": {
+        "indep_majority_error_rate": 0.196,
+        "indep_unanimous_false_consensus": 0.0002,
+        "correlated_majority_error_rate": 0.3132,
+        "correlated_unanimous_false_consensus": 0.1704
+      }
+    },
+    "echo_chamber_floor_persists": true
+  },
+  "exp3_bijection_invariance_and_quotient_loss": {
+    "fin4_cycle_bijections_total": 24,
+    "fin4_cycle_bijections_preserving_siw_recurrent": 24,
+    "quotient_collapsed_siw_recurrent": false,
+    "noisy_all_bool_edges": 4,
+    "noisy_all_bool_siw_recurrent": false,
+    "pruned_toggle_bool_edges": 2,
+    "pruned_toggle_bool_siw_recurrent": true
+  }
+}

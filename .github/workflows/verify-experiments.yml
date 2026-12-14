@@ -75,6 +75,7 @@ jobs:
           python experiments/phase_z_integrated_ontology.py
           python experiments/phase_a2_derivative_participation.py
           python experiments/phase_b2_participatory_capacity.py
+          python experiments/phase_aa_artificial_wisdom.py
 
   verify-lean4-proofs:
     runs-on: ubuntu-latest
@@ -164,6 +165,7 @@ jobs:
           python experiments/phase_z_integrated_ontology.py
           python experiments/phase_a2_derivative_participation.py
           python experiments/phase_b2_participatory_capacity.py
+          python experiments/phase_aa_artificial_wisdom.py
 
   verify-legacy-phases-a-to-d:
     runs-on: macos-latest
