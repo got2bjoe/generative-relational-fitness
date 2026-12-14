@@ -59,3 +59,8 @@ import GRF.HarmonicProportionsAndClosure
 import GRF.MusicalInformationAndNoise
 import GRF.MusicalCompoundingAndIsomorphism
 import GRF.HarmonicSelectivityAndObstruction
+import GRF.ThreeBodyAndChoreography
+import GRF.HigherOrderAndSheafContextuality
+import GRF.CollectiveRepresentabilityAudit
+import GRF.CollectiveInformationAndObstruction
+import GRF.CollectiveWisdomAndIntegration

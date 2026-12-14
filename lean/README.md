@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`1,001` declarations, `366` theorems, `CE1–CE62` refuted-claim records, and isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`1,128` declarations, `395` theorems, `CE1–CE68` refuted-claim records, and `5` isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -84,8 +84,13 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/MusicalInformationAndNoise.lean`](GRF/MusicalInformationAndNoise.lean) | Phase X3–X4: Contextual pitch-role constitution (`['propext']`), `CE57` equal marginal entropy underdetermination (`0` axioms), & `CE58` fixed reproduction vs `12`-shift `GIS` transposition (`0` axioms) |
 | [`GRF/MusicalCompoundingAndIsomorphism.lean`](GRF/MusicalCompoundingAndIsomorphism.lean) | Phase X5–X7: `CE59` musical compounding `(C1)` boundary failure (`['propext']`), `CE60` `gisToGRF` symmetry saturation vs `pitch12CadenceGRF` (`['propext']`), & `WeightedExp ↔ WeightedGRF` quotient dependence (`['propext']`) |
 | [`GRF/HarmonicSelectivityAndObstruction.lean`](GRF/HarmonicSelectivityAndObstruction.lean) | Phase X8–X9: `CE61` comma-loop holonomy & generative dissonance renewal (`['propext']`), `CE62` universal permissiveness-selectivity collapse (`0` axioms), & Living Calculus `GIS` vs `GenVoice` (`CE41`) bridge (`0` axioms) |
+| [`GRF/ThreeBodyAndChoreography.lean`](GRF/ThreeBodyAndChoreography.lean) | Phase Y2–Y4 *(ZERO GRF Imports)*: Newtonian 3-body conservation & determinism, `Z_3` figure-eight cyclic/zero-COM invariance, & universal Borromean 2-body non-binding vs `(1,1,1)` binding + Efimov scaling (choice-free) |
+| [`GRF/HigherOrderAndSheafContextuality.lean`](GRF/HigherOrderAndSheafContextuality.lean) | Phase Y5–Y7 *(ZERO GRF Imports)*: Hypergraph 2-section degeneracy, Skardal–Arenas `K_1=0` triadic bistability, Williams–Beer `XOR` pure synergy (`0` axioms), & Specker `0/8` sheaf contextuality (`0` axioms) |
+| [`GRF/CollectiveRepresentabilityAudit.lean`](GRF/CollectiveRepresentabilityAudit.lean) | Phase Y1–Y2: `CE63` signature-specific `CE37` vs bipartite `Inc` relocation (fiber `= 3`) & `CE64` pairwise determinism vs non-factorizable `coupledStep3` (choice-free) |
+| [`GRF/CollectiveInformationAndObstruction.lean`](GRF/CollectiveInformationAndObstruction.lean) | Phase Y6–Y7: `CE65` marginal projection loss vs constitutive `Differentiates` (`0` axioms), `HasLocalGlobalGap`, & `CE66` non-isomorphic downward sheaf (`7/8`) vs upward Borromean (`1/8`) obstructions (`0` axioms) |
+| [`GRF/CollectiveWisdomAndIntegration.lean`](GRF/CollectiveWisdomAndIntegration.lean) | Phase Y3, Y8–Y10: `CE67` periodicity/binding/sync vs `IsSIW_Strong`, `CE68` decentralized `Z_3` `choreoGRF` (`IsSIW_Strong`, `TrajectorySustainedInfo`) without central organizer, & `choreoStepRel ↔ cadenceCoreRel` + `CE41` bridge (choice-free) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `217` audited theorems (`145` `0`-axiom, `69` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `232` audited theorems (`149` `0`-axiom, `80` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

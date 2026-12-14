@@ -332,3 +332,28 @@ import GRF
 #print axioms GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance
 #print axioms GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification
 #print axioms GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge
+
+-- Phase Y2-Y4: Independent Three-Body, Choreography & Borromean/Efimov Math (Zero GRF Imports)
+#print axioms GRF.ThreeBodyAndChoreography.y2_newtonian_three_body_conservation_and_determinism
+#print axioms GRF.ThreeBodyAndChoreography.y3_choreography_cyclic_symmetry_and_zero_com
+#print axioms GRF.ThreeBodyAndChoreography.y4_borromean_binding_and_discrete_scaling
+
+-- Phase Y5-Y7: Independent Hypergraph, Oscillator Bistability, XOR Synergy & Sheaf Contextuality (Zero GRF Imports)
+#print axioms GRF.HigherOrderAndSheafContextuality.y5_hypergraph_two_section_non_injectivity
+#print axioms GRF.HigherOrderAndSheafContextuality.y5_triadic_oscillator_bistability_without_pairwise_coupling
+#print axioms GRF.HigherOrderAndSheafContextuality.y6_xor_pure_informational_synergy
+#print axioms GRF.HigherOrderAndSheafContextuality.y7_abramsky_brandenburger_specker_sheaf_obstruction
+
+-- Phase Y1-Y2: Epistemological Signature & Determinism Audit (CE63-CE64)
+#print axioms GRF.CollectiveRepresentabilityAudit.y1_ce63_ce37_is_signature_specific_not_universal_binary_impossibility
+#print axioms GRF.CollectiveRepresentabilityAudit.y2_ce64_pairwise_determinism_vs_non_factorizable_collective
+
+-- Phase Y6-Y7: Projection Loss vs Constitutive Context & Obstruction Taxonomy (CE65-CE66)
+#print axioms GRF.CollectiveInformationAndObstruction.y6_ce65_projection_loss_vs_constitutive_differentiation
+#print axioms GRF.CollectiveInformationAndObstruction.y7_local_to_global_obstruction_common_interface
+#print axioms GRF.CollectiveInformationAndObstruction.y7_ce66_obstruction_classes_are_structurally_distinct
+
+-- Phase Y3, Y8-Y10: Periodicity/Sync Limits, Decentralized Choreography & Living Calculus Bridge (CE67-CE68)
+#print axioms GRF.CollectiveWisdomAndIntegration.y8_ce67_periodicity_binding_and_sync_do_not_entail_full_wisdom
+#print axioms GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer
+#print axioms GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge

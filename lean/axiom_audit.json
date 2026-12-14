@@ -8,12 +8,15 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 57,
+  "files_checked": 62,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AtemporalRenewal.lean",
     "GRF/AxiomAudit.lean",
     "GRF/BellAndGhostworldAudit.lean",
+    "GRF/CollectiveInformationAndObstruction.lean",
+    "GRF/CollectiveRepresentabilityAudit.lean",
+    "GRF/CollectiveWisdomAndIntegration.lean",
     "GRF/CompetingEpistemologies.lean",
     "GRF/CompositionalCatalysisTheory.lean",
     "GRF/CompositionalExtension.lean",
@@ -42,6 +45,7 @@
     "GRF/GrammarAndReification.lean",
     "GRF/HarmonicProportionsAndClosure.lean",
     "GRF/HarmonicSelectivityAndObstruction.lean",
+    "GRF/HigherOrderAndSheafContextuality.lean",
     "GRF/InformationalOrganization.lean",
     "GRF/MusicTransformationalTheory.lean",
     "GRF/MusicalCompoundingAndIsomorphism.lean",
@@ -62,16 +66,17 @@
     "GRF/StructuralSelectivity.lean",
     "GRF/StructuralViabilityTheory.lean",
     "GRF/SubstrateIndependentWisdom.lean",
+    "GRF/ThreeBodyAndChoreography.lean",
     "GRF/TransformativeRenewal.lean",
     "GRF/WisdomAndInformation.lean",
     "GRF/WisdomAndIntelligence.lean",
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 217,
+  "theorem_count": 232,
   "category_counts": {
-    "pure_constructive_0_axioms": 145,
-    "intuitionistic_quotient_no_choice": 69,
+    "pure_constructive_0_axioms": 149,
+    "intuitionistic_quotient_no_choice": 80,
     "classical_choice": 3
   },
   "theorems": [
@@ -1344,6 +1349,113 @@
       "theorem": "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ThreeBodyAndChoreography.y2_newtonian_three_body_conservation_and_determinism",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ThreeBodyAndChoreography.y3_choreography_cyclic_symmetry_and_zero_com",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ThreeBodyAndChoreography.y4_borromean_binding_and_discrete_scaling",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.HigherOrderAndSheafContextuality.y5_hypergraph_two_section_non_injectivity",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.HigherOrderAndSheafContextuality.y5_triadic_oscillator_bistability_without_pairwise_coupling",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.HigherOrderAndSheafContextuality.y6_xor_pure_informational_synergy",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.HigherOrderAndSheafContextuality.y7_abramsky_brandenburger_specker_sheaf_obstruction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CollectiveRepresentabilityAudit.y1_ce63_ce37_is_signature_specific_not_universal_binary_impossibility",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CollectiveRepresentabilityAudit.y2_ce64_pairwise_determinism_vs_non_factorizable_collective",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CollectiveInformationAndObstruction.y6_ce65_projection_loss_vs_constitutive_differentiation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CollectiveInformationAndObstruction.y7_local_to_global_obstruction_common_interface",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CollectiveInformationAndObstruction.y7_ce66_obstruction_classes_are_structurally_distinct",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CollectiveWisdomAndIntegration.y8_ce67_periodicity_binding_and_sync_do_not_entail_full_wisdom",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
     }
   ]
 }

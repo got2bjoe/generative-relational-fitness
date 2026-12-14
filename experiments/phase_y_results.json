@@ -1,0 +1,90 @@
+{
+  "phase": "Y",
+  "y1_ce37_vs_ce63": {
+    "total_binary_relations_checked": 512,
+    "ce37_pairwise_matches_borromean": 0,
+    "ce37_pairwise_matches_synergy": 0,
+    "ce63_bipartite_synergy_faithful": true,
+    "ce63_bipartite_borromean_faithful": true,
+    "ce63_relocated_edge_fiber_cardinality": 3
+  },
+  "y2_determinism_and_conservation": {
+    "exact_net_internal_force": [
+      "0",
+      "0"
+    ],
+    "linear_momentum_conserved": true,
+    "exact_net_torque": "0",
+    "ce64_determinism_vs_non_factorizable": true
+  },
+  "y3_figure_eight_trajectory": {
+    "evidence_tier": "reproduced_numerical_trajectory_not_existence_proof",
+    "period_T": 6.32591398,
+    "steps": 12000,
+    "initial_energy": -1.2871419918,
+    "max_energy_drift": 2.1074241840501884e-07,
+    "max_com_norm": 3.058469230868447e-14,
+    "max_momentum_norm": 1.1030004287711845e-14,
+    "max_angular_momentum_abs": 8.722189637211386e-15,
+    "min_pairwise_distance": 0.690526,
+    "t_over_3_cyclic_shift_error": 1.1319483384073573e-06,
+    "full_period_return_error": 6.061549373288481e-07
+  },
+  "y4_borromean_and_efimov": {
+    "two_body_negative_energies_in_grid": 0,
+    "borromean_111_energy": -1,
+    "efimov_s0": 1.00623783,
+    "efimov_residual": 4.440892098500626e-16,
+    "efimov_length_scaling_exp_pi_over_s0": 22.694383,
+    "efimov_energy_ratio_squared": 515.035
+  },
+  "y5_hypergraphs_and_oscillators": {
+    "evidence_tier_oscillator": "numerical_ode_relaxation_check",
+    "multi_edge_hypergraph_count": 16,
+    "complete_2section_hypergraph_preimage_count": 9,
+    "complete_2section_simplicial_complex_preimage_count": 2,
+    "triadic_K1_0_K2_3_incoherent_branch_r": 0.00710817,
+    "triadic_K1_0_K2_3_synchronized_branch_r": 1.0,
+    "bistability_confirmed": true
+  },
+  "y6_williams_beer_pid": {
+    "XOR": {
+      "I_joint": 1.0,
+      "redundancy": 0.0,
+      "unique_1": 0.0,
+      "unique_2": 0.0,
+      "synergy": 1.0
+    },
+    "AND": {
+      "I_joint": 0.811278,
+      "redundancy": 0.311278,
+      "unique_1": 0.0,
+      "unique_2": 0.0,
+      "synergy": 0.5
+    },
+    "COPY": {
+      "I_joint": 1.0,
+      "redundancy": 1.0,
+      "unique_1": 0.0,
+      "unique_2": 0.0,
+      "synergy": 0.0
+    }
+  },
+  "y7_sheaf_contextuality": {
+    "specker_local_sections_per_context": {
+      "01": 2,
+      "12": 2,
+      "02": 2
+    },
+    "specker_global_sections": 0,
+    "ce66_specker_admissible_subsets": 7,
+    "ce66_borromean_bound_subsets": 1
+  },
+  "y8_y9_wisdom_and_integration": {
+    "choreo_z3_equivariant": true,
+    "choreo_satisfies_strong_core": true,
+    "sync_lock_lacks_distinct_transition": true,
+    "phase_x_cadence_isomorphic_edges": 3
+  },
+  "all_checks_passed": true
+}
