@@ -1,0 +1,79 @@
+{
+  "phase": "X++",
+  "noll_topos_monoid": {
+    "total_affine_maps": 144,
+    "stabilizer_count": 8,
+    "stabilizers": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ]
+    ],
+    "invertible_elements_in_stabilizer": [
+      [
+        0,
+        1
+      ]
+    ],
+    "non_commuting_pair_images": {
+      "(1,3)o(4,8)": [
+        1,
+        0
+      ],
+      "(4,8)o(1,3)": [
+        0,
+        0
+      ]
+    },
+    "fifth_pair_total": 9,
+    "fifth_pair_violators": [
+      [
+        1,
+        11
+      ]
+    ],
+    "violator_1_11_image_of_4": 9
+  },
+  "sethares_role_reversal": {
+    "harmonic_6partial_fifth": 0.601563,
+    "harmonic_6partial_tritone": 1.945829,
+    "tritonic_4partial_fifth": 2.44141,
+    "tritonic_4partial_tritone": 0.372801,
+    "role_reversal_verified": true
+  },
+  "plato_intervals": {
+    "timaeus_leimma_fraction": "256/243",
+    "timaeus_leimma_cents": 90.224996,
+    "atlantis_diaschisma_fraction": "2048/2025",
+    "atlantis_diaschisma_cents": 19.552569
+  },
+  "all_checks_passed": true
+}

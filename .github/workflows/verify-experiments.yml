@@ -66,6 +66,7 @@ jobs:
           python experiments/phase_w_plus_hardening.py
           python experiments/phase_x_musical_constitution.py
           python experiments/phase_x_plus_hardening.py
+          python experiments/phase_x_pp_source_hardening.py
           python experiments/phase_y_collective_constitution.py
           python experiments/phase_y_plus_hardening.py
 
@@ -148,6 +149,7 @@ jobs:
           python experiments/phase_w_plus_hardening.py
           python experiments/phase_x_musical_constitution.py
           python experiments/phase_x_plus_hardening.py
+          python experiments/phase_x_pp_source_hardening.py
           python experiments/phase_y_collective_constitution.py
           python experiments/phase_y_plus_hardening.py
 

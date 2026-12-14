@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 1168,
-  "total_kernel_theorems": 413,
+  "total_kernel_declarations": 1212,
+  "total_kernel_theorems": 424,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -650,6 +650,24 @@
       "corrected_theorem": "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
       "missing_assumption": "Functorial restriction maps E(V) -> E(U), overlap compatibility, exclusivity packing invariants (alpha < alpha* on C_5), and preserving structural non-isomorphism across CE66 obstruction classes.",
       "philosophical_consequence": "Establishes source-faithful presheaf and exclusivity-graph foundations without erasing class boundaries."
+    },
+    {
+      "id": "CE73",
+      "phase_ref": "X3 / X++2 (Sethares timbre x interval role reversal vs intrinsic interval consonance)",
+      "original_statement": "Consonance and harmonic stability are intrinsic properties of an isolated frequency ratio or tuning interval (e.g., fifth 3:2 always more consonant than tritone) independent of the spectral timbre carrying it.",
+      "counterexample_theorem": "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+      "corrected_theorem": "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal",
+      "missing_assumption": "Co-constituted partial alignment between spectral partials (TimbreKind) and interval structure (IntervalKind); identical intervals reverse stability across harmonic vs tritonic spectra.",
+      "philosophical_consequence": "Demonstrates mathematically via Sethares sensory dissonance that relational fitness resides in spectrum-scale fitting rather than isolated object essences."
+    },
+    {
+      "id": "CE74",
+      "phase_ref": "X6 / X++2 (Noll non-invertible triadic monoid A({0,1,4}) vs invertible GIS group saturation)",
+      "original_statement": "Musical transformational closure requires an invertible group action (GIS), or conversely transformational closure necessarily flattens triad selectivity across Z_12.",
+      "counterexample_theorem": "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+      "corrected_theorem": "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance",
+      "missing_assumption": "Replacing total group invertibility with Noll's 8-element non-invertible affine stabilizer monoid A({0,1,4}), preserving 3/12 triad selectivity while achieving IsSIW_Strong.",
+      "philosophical_consequence": "Bridges transformational music theory to asymmetric GenVoice operators (CE41) via Noll's monoidal self-perspectives."
     }
   ],
   "unproved_or_external_items": [
@@ -12865,7 +12883,9 @@
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
-        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
       ],
       "transitive_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y8_ce67_periodicity_binding_and_sync_do_not_entail_full_wisdom",
@@ -12876,7 +12896,9 @@
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
-        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
       ]
     },
     {
@@ -14905,6 +14927,8 @@
         "GRF.MusicalInformationAndNoise.x3_contextual_pitch_role_constitution",
         "GRF.MusicalInformationAndNoise.x4_ce57_equal_entropy_underdetermines_musical_organization",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
         "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation",
         "GRF.TransformativeRenewal.u2_ce32_static_viability_misses_turnover_renewal",
@@ -14934,6 +14958,8 @@
         "GRF.MusicalInformationAndNoise.x4_ce57_equal_entropy_underdetermines_musical_organization",
         "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
         "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation",
         "GRF.TransformativeRenewal.u2_ce32_static_viability_misses_turnover_renewal",
@@ -15027,6 +15053,8 @@
         "GRF.OperationalQuotientSensitivity.IsBisimulation",
         "GRF.OperationalQuotientSensitivity.coarse3",
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.timbreGRF",
         "GRF.SecondOrderConstitution.flattenSecondOrder",
         "GRF.SecondOrderConstitution.openSpawnGRF",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
@@ -15150,6 +15178,10 @@
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.timbreGRF",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.SecondOrderConstitution.flattenSecondOrder",
         "GRF.SecondOrderConstitution.openSpawnGRF",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
@@ -15252,6 +15284,8 @@
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
@@ -15329,6 +15363,8 @@
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
         "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
@@ -24285,6 +24321,227 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.PhaseXSourceHardening.nollMonoidGRF",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseXSourceHardening",
+      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
+      ]
+    },
+    {
+      "name": "GRF.PhaseXSourceHardening.nollMonoidStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseXSourceHardening",
+      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
+      ]
+    },
+    {
+      "name": "GRF.PhaseXSourceHardening.timbreGRF",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseXSourceHardening",
+      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone"
+      ]
+    },
+    {
+      "name": "GRF.PhaseXSourceHardening.timbreResolveStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseXSourceHardening",
+      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone"
+      ]
+    },
+    {
+      "name": "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.PhaseXSourceHardening.timbreGRF",
+        "GRF.PhaseXSourceHardening.timbreResolveStep",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseXSourceHardening",
+      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.PhaseXSourceHardening.timbreGRF",
+        "GRF.PhaseXSourceHardening.timbreResolveStep",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.nollMonoidStep",
+        "GRF.RootModulationAlgebra.GenVoice",
+        "GRF.RootModulationAlgebra.ModVoiceProp",
+        "GRF.RootModulationAlgebra.Node4",
+        "GRF.RootModulationAlgebra.seedCycle4Prop",
+        "GRF.RootModulationAlgebra.seedToggleProp",
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseXSourceHardening",
+      "module_sha256": "bf95d9f01e4ec17db5079fe0bce6caeae4edb7c487605fff9f1af664a71b6f9b",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.nollMonoidStep",
+        "GRF.RootModulationAlgebra.GenVoice",
+        "GRF.RootModulationAlgebra.ModVoiceProp",
+        "GRF.RootModulationAlgebra.Node4",
+        "GRF.RootModulationAlgebra.seedCycle4Prop",
+        "GRF.RootModulationAlgebra.seedCycle4_no_reciprocal",
+        "GRF.RootModulationAlgebra.seedToggleProp",
+        "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
       "name": "GRF.PhaseYHardening.yplus_ce71_pairwise_borromean_refutes_cubic_necessity_and_unbounded_artifact",
       "decl_kind": "theorem",
       "role": "counterexample",
@@ -28109,6 +28366,7 @@
       "direct_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.RootModulationAlgebra.GenVoice.ctorElim",
         "GRF.RootModulationAlgebra.GenVoice.ctorElimType",
         "GRF.RootModulationAlgebra.ModVoiceProp",
@@ -28118,6 +28376,7 @@
       "transitive_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.RootModulationAlgebra.GenVoice.ctorElim",
         "GRF.RootModulationAlgebra.GenVoice.ctorElimType",
         "GRF.RootModulationAlgebra.ModVoiceProp",
@@ -28188,12 +28447,14 @@
       "direct_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
         "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
       ],
       "transitive_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
         "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
       ]
@@ -28213,6 +28474,7 @@
       "direct_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.RootModulationAlgebra.Node4.ctorElim",
         "GRF.RootModulationAlgebra.Node4.ctorElimType",
         "GRF.RootModulationAlgebra.seedCycle4Prop",
@@ -28223,6 +28485,7 @@
       "transitive_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.RootModulationAlgebra.Node4.ctorElim",
         "GRF.RootModulationAlgebra.Node4.ctorElimType",
         "GRF.RootModulationAlgebra.seedCycle4Prop",
@@ -28294,6 +28557,7 @@
       "direct_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.RootModulationAlgebra.seedCycle4_no_reciprocal",
         "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
         "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
@@ -28301,6 +28565,7 @@
       "transitive_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.RootModulationAlgebra.seedCycle4_no_reciprocal",
         "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative",
         "GRF.RootModulationAlgebra.t8_voice_modulation_bijection_invariance_and_idempotence"
@@ -28330,6 +28595,7 @@
       "transitive_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative"
       ]
     },
@@ -28348,11 +28614,13 @@
       "direct_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative"
       ],
       "transitive_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
         "GRF.RootModulationAlgebra.t8_ce41_voice_modulation_non_factorizable_and_non_commutative"
       ]
     },
@@ -28384,11 +28652,13 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
-        "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge"
+        "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
       ],
       "transitive_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
-        "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge"
+        "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
       ]
     },
     {
@@ -31793,6 +32063,1077 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.CollectiveInformationAndObstruction.y7_local_to_global_obstruction_common_interface"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.inj",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.injEq",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12.repr",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff.congr_simp",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.nollMonoidStep",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.inj",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.injEq",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12.repr",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff.congr_simp",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12.repr"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.nollMonoidStep",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12.repr",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12.repr"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.nollMonoidStep",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12.repr",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.timbreGRF",
+        "GRF.PhaseXSourceHardening.timbreResolveStep",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ctorElim",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ctorElimType",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat_ctorIdx",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqIntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprIntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprIntervalKind.repr",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.timbreGRF",
+        "GRF.PhaseXSourceHardening.timbreResolveStep",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ctorElim",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ctorElimType",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat_ctorIdx",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqIntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprIntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprIntervalKind.repr",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat_ctorIdx",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqIntervalKind"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat_ctorIdx",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqIntervalKind"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqIntervalKind"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqIntervalKind"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.timbreGRF",
+        "GRF.PhaseXSourceHardening.timbreResolveStep",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ctorElim",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ctorElimType",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat_ctorIdx",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqTimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprTimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprTimbreKind.repr",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.timbreGRF",
+        "GRF.PhaseXSourceHardening.timbreResolveStep",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ctorElim",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ctorElimType",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat_ctorIdx",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqTimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprTimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprTimbreKind.repr",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat_ctorIdx",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqTimbreKind"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat_ctorIdx",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqTimbreKind"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqTimbreKind"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqTimbreKind"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.nollMonoidStep",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.nollMonoidStep",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqIntervalKind",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat",
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqTimbreKind",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprAff12"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.instReprIntervalKind",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprIntervalKind.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprIntervalKind.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.instReprIntervalKind.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprIntervalKind"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprIntervalKind"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.instReprTimbreKind",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprTimbreKind.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprTimbreKind.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.instReprTimbreKind.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprTimbreKind"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ToposOfTriadsAndTimbreDuality.instReprTimbreKind"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.nollMonoidStep",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff.congr_simp",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.nollMonoidStep",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff.congr_simp",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.mkAff.congr_simp",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.timbreGRF",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.timbreGRF",
+        "GRF.PhaseXSourceHardening.timbreResolveStep",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.setharesStable",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.timbreResolveStep",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.timbreResolveStep",
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.triadC",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.nollMonoidStep",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.nollMonoidGRF",
+        "GRF.PhaseXSourceHardening.nollMonoidStep",
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity"
+      ]
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.xpp_plato_timaeus_leimma_and_atlantis_diaschisma",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ToposOfTriadsAndTimbreDuality",
+      "module_sha256": "c8100eb53da87705e5c9ba8be77003c038232ea16703d1113043f3f237387a4f",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.IntervalKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.TimbreKind",
+        "GRF.ToposOfTriadsAndTimbreDuality.partialRoughness",
+        "GRF.ToposOfTriadsAndTimbreDuality.setharesStable"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone"
       ]
     },
     {

@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 66,
+  "files_checked": 68,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AncientHarmonicMatrices.lean",
@@ -56,6 +56,7 @@
     "GRF/OrganizationOfOrganization.lean",
     "GRF/PairwiseBorromeanAndSheafPresheaf.lean",
     "GRF/PhaseXHardening.lean",
+    "GRF/PhaseXSourceHardening.lean",
     "GRF/PhaseYHardening.lean",
     "GRF/PhysicalDiscrimination.lean",
     "GRF/PrincipleConstitution.lean",
@@ -71,16 +72,17 @@
     "GRF/StructuralViabilityTheory.lean",
     "GRF/SubstrateIndependentWisdom.lean",
     "GRF/ThreeBodyAndChoreography.lean",
+    "GRF/ToposOfTriadsAndTimbreDuality.lean",
     "GRF/TransformativeRenewal.lean",
     "GRF/WisdomAndInformation.lean",
     "GRF/WisdomAndIntelligence.lean",
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 243,
+  "theorem_count": 248,
   "category_counts": {
-    "pure_constructive_0_axioms": 149,
-    "intuitionistic_quotient_no_choice": 91,
+    "pure_constructive_0_axioms": 152,
+    "intuitionistic_quotient_no_choice": 93,
     "classical_choice": 3
   },
   "theorems": [
@@ -1539,6 +1541,37 @@
     },
     {
       "theorem": "GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ToposOfTriadsAndTimbreDuality.xpp_plato_timaeus_leimma_and_atlantis_diaschisma",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
       "axioms": [
         "propext",
         "Quot.sound"

@@ -65,3 +65,20 @@ Following independent adversarial review of commit `3169e1e`, Phase X+ closes th
    - Formalizes Chart 3 (`30:60` diatonic `15:16`, `8:9`, `9:10` steps, `11` octave-reduced reciprocal cuts cleared cleanly in `360:720`), universal `3^p · 5^q` yantra multiplicity reciprocity (`yantraVal p q * yantraVal (P - p) (Q - q) = yantraVal P Q`), Chart 25 (`144000 = 2^7 * 3^2 * 5^3` containing `49` entries `3^p * 5^q ≤ 144,000`), and Chart 44–45 Atlantis sexagesimal octave rings (`60^1..60^4` with `8 < 26 < 52 < 89` forward entries). Historical textual interpretations remain separated from integer identities.
 4. **All-Step `CE61` Non-Return & Order-2 Markov Transposition Test:**
    - `xplus_ce61_all_step_nonreturn_and_harmonic_synthesis` upgrades `.tritone` non-return to **all** step lengths `∀ n : Nat`, while order-2 surface Markov trigrams (`phase_x_plus_hardening.py`) hit `0` context matches on an unseen transposed cadence vs. `100%` on interval-difference transitions. (Stage-1 reconstruction of Jay Kappraff's 2006/2007 PDFs on the currently offline DGX Spark and continuous orbifold geometry remain queued as explicit open items.)
+
+
+---
+
+## Phase X++ Source-Grounded Addendum (2026-12-14)
+
+Following live verification against the Phase X primary source PDFs on the DGX Spark (`got2bjoe@192.168.4.21:/home/got2bjoe/research-sources/xyz/X/` — specifically **`X-F9`** Noll 2005 *The Topos of Triads*, **`X-F8`** Fiore–Noll 2011, **`X-F4`** Sethares 2004 *Tuning, Timbre, Spectrum, Scale*, and **`X-F2`** McClain 1978 *The Pythagorean Plato*), an additional **Phase X++ source-grounded pass** (`ToposOfTriadsAndTimbreDuality.lean` + `PhaseXSourceHardening.lean` + `experiments/phase_x_pp_source_hardening.py`) formalizes three previously omitted foundational constructions without altering any prior Phase X/X+ theorem:
+
+1. **Noll (2005) Topos of Triads — Non-Invertible Affine Stabilizer Monoid (`X-F9` pp. 2, 4):**
+   - Over circle-of-fifths indexing `Fin 12` (`C=0, G=1, E=4`), `xpp_noll_triadic_stabilizer_monoid_and_discordance` exhaustively classifies all $144$ affine tone perspectives $(t, s)(z) = s z + t \pmod{12}$ and proves that **exactly $8$** stabilize `{0, 1, 4}`:
+     $$A(\{0,1,4\}) = \{ (0,0), (1,0), (4,0), (0,1), (1,3), (4,9), (4,8), (0,4) \}.$$
+   - Proves monoid closure (`8 × 8`), non-commutativity (`(1,3) ∘ (4,8) ≠ (4,8) ∘ (1,3)`), strict non-invertibility (only `(0,1)` admits an inverse in `Aff12`; `mkAff 1 3` drives the overtone cycle `0 ↦ 1 ↦ 4 ↦ 1`), and proves that of all $9$ fifth-pair maps `{0, 1} → {0, 1, 4}`, **only `mkAff 1 11`** violates triad closure by mapping `E = 4 ↦ 9 = Eb`.
+   - **Counterexample `CE74` (`xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity`):** Uses Noll's non-invertible stabilizer `mkAff 1 3` / `mkAff 4 8` to induce a `3/12` triad-selective `nollMonoidStep` satisfying hardened `IsSIW_Strong`, contrasting sharply against total invertible `GIS` group saturation (`CE60`/`CE69`) and linking transformational music theory to `GenVoice` (`CE41`) non-commutativity.
+2. **Sethares (2004) Timbre × Scale Co-Constitution & Consonance Role Reversal (`X-F4` §6.3, p. 99):**
+   - `xpp_sethares_timbre_scale_role_reversal` and **`CE73` (`xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone`)** prove that under a **harmonic** spectrum (`{1,2,3,...}`), the fifth (`3/2`) minimizes sensory roughness against the tritone, whereas under a **tritonic** spectrum (`{1, √2, 2, 2√2}`), **the fifth and tritone reverse roles cleanly** (`0` interval-only intrinsic classifiers can agree with `setharesStable` across both spectra). Confirmed numerically in Python with the full Plomp–Levelt–Sethares curve (`harm: 0.601563 < 1.945829` vs `tritonic: 0.372801 < 2.44141`).
+3. **McClain (1978) *The Pythagorean Plato* (`X-F2` pp. 59–62, 85–86):**
+   - `xpp_plato_timaeus_leimma_and_atlantis_diaschisma` reconstructs both the *Timaeus* World-Soul Pythagorean leimma `(4/3) / (9/8)^2 = 256/243` (`3^5 = 243 < 256 = 2^8`, `90.224996` cents) and the *Critias* Atlantis harbor channel **diaschisma** `2048 : 2025` (`45^2 = 2025 < 2048 = 2^11 = 2 \cdot 32^2`, `19.552569` cents).

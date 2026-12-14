@@ -376,3 +376,12 @@ import GRF
 -- Phase Y+2 (Stage 2 — Adversarial Hardening): Cubic Unboundedness vs Pairwise Binding (CE71) & Presheaf/CSW Bridge (CE72)
 #print axioms GRF.PhaseYHardening.yplus_ce71_pairwise_borromean_refutes_cubic_necessity_and_unbounded_artifact
 #print axioms GRF.PhaseYHardening.yplus_ce72_presheaf_restriction_vs_bare_conjunction_and_csw_bridge
+
+-- Phase X++1 (Stage 1 — Zero GRF Imports): Noll Topos of Triads (X-F9), Sethares Timbre Role Reversal (X-F4) & Plato Leimma/Diaschisma (X-F2)
+#print axioms GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance
+#print axioms GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal
+#print axioms GRF.ToposOfTriadsAndTimbreDuality.xpp_plato_timaeus_leimma_and_atlantis_diaschisma
+
+-- Phase X++2 (Stage 2 — Source-Grounded Hardening): Consonance Co-Constitution (CE73) & Noll Non-Invertible Selectivity (CE74)
+#print axioms GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone
+#print axioms GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity

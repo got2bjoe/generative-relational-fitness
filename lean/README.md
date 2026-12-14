@@ -93,8 +93,10 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/PhaseXHardening.lean`](GRF/PhaseXHardening.lean) | Phase X+2: `CE69` labelled `gisToGRF` differentiation vs unlabelled `gisRel` collapse, `CE70` crowded fifth carrier retaining `IsSIW_Strong` under `fifthStepRel`, & all-step `.tritone` non-return (`3` choice-free theorems) |
 | [`GRF/PairwiseBorromeanAndSheafPresheaf.lean`](GRF/PairwiseBorromeanAndSheafPresheaf.lean) | Phase Y+1 *(ZERO GRF Imports)*: Purely pairwise quadratic Borromean ground state `pairwiseBorroQ` (`≥ -2(a^2+b^2+c^2)`), Abramsky–Brandenburger presheaf restriction `resSec`, & CSW `C_5` classical pigeonhole (`3` choice-free theorems) |
 | [`GRF/PhaseYHardening.lean`](GRF/PhaseYHardening.lean) | Phase Y+2: `CE71` pairwise Borromean ground state refuting cubic necessity & unbounded cubic blowup, & `CE72` functorial presheaf restriction + CSW `C_5` exclusivity + `CE66` preservation (`2` choice-free theorems) |
+| [`GRF/ToposOfTriadsAndTimbreDuality.lean`](GRF/ToposOfTriadsAndTimbreDuality.lean) | Phase X++1 *(ZERO GRF Imports)*: Noll (2005) `8`-element affine monoid `A({0,1,4})` across `144` maps + unique `(1,11)` violator (`4 ↦ 9`), Sethares fifth/tritone role reversal (`0` axioms), & McClain *Pythagorean Plato* `256/243` + `2025:2048` (`0` axioms) |
+| [`GRF/PhaseXSourceHardening.lean`](GRF/PhaseXSourceHardening.lean) | Phase X++2: `CE73` Sethares timbre × interval co-constitution vs interval intrinsicism (`0` axioms) & `CE74` Noll non-invertible monoid `IsSIW_Strong` selectivity vs `GIS` saturation (`['propext', 'Quot.sound']`) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `243` audited theorems (`149` `0`-axiom, `91` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `248` audited theorems (`152` `0`-axiom, `93` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

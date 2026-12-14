@@ -70,3 +70,15 @@
   - **`CE70` (`xplus_ce70_crowded_pitch_space_retains_selective_wisdom`):** Proves arbitrary `< 1/M` fifth crowding coexists with full `IsSIW_Strong` under selective `fifthStepRel` (density ≠ automatic loss of selectivity).
   - **`xplus_ce61_all_step_nonreturn_and_harmonic_synthesis`:** Upgrades `.tritone` non-return to `.consLoop` from `1` step to ALL step counts `∀ n : Nat`.
 - **Pure-Stdlib Companion Suite:** [`experiments/phase_x_plus_hardening.py`](../experiments/phase_x_plus_hardening.py) → [`experiments/phase_x_plus_results.json`](../experiments/phase_x_plus_results.json).
+
+
+---
+
+## Phase X++ Source-Grounded Hardening Proofs (`ToposOfTriadsAndTimbreDuality.lean`, `PhaseXSourceHardening.lean`)
+
+1. **`xpp_noll_triadic_stabilizer_monoid_and_discordance` (`X-F9`):** Exhaustive $144$-map classification over `Fin 12 × Fin 12` establishing the $8$-element closed non-commutative, non-invertible stabilizer monoid `A({0,1,4})`, overtone orbit `0 ↦ 1 ↦ 4 ↦ 1`, and unique fifth-pair violator `(1,11)` mapping `4 ↦ 9`.
+2. **`xpp_sethares_timbre_scale_role_reversal` (`X-F4` §6.3):** Formal stability role reversal between `.fifth` and `.tritone` across `.harmonic` and `.tritonic` spectral contexts.
+3. **`xpp_plato_timaeus_leimma_and_atlantis_diaschisma` (`X-F2`):** Exact integer identities clearing *Timaeus* `(4/3)/(9/8)^2 = 256/243` (`3^5 < 2^8`) and Atlantis *diaschisma* `2025 : 2048` (`45^2 < 2^11`).
+4. **`CE73` (`xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone`):** Proves `0` interval-only classifiers match `setharesStable` across both spectra, while coupled `timbreResolveStep` realizes `IsSIW_Strong`.
+5. **`CE74` (`xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity`):** Realizes triad-selective `IsSIW_Strong` via Noll's non-invertible monoid `mkAff 1 3`, refuting group-invertibility necessity alongside `GenVoice` (`CE41`).
+- **Pure-Stdlib Companion Suite:** [`experiments/phase_x_pp_source_hardening.py`](../experiments/phase_x_pp_source_hardening.py) → [`experiments/phase_x_pp_results.json`](../experiments/phase_x_pp_results.json).

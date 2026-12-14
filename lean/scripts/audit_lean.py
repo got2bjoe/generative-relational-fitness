@@ -686,6 +686,24 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "missing_assumption": "Functorial restriction maps E(V) -> E(U), overlap compatibility, exclusivity packing invariants (alpha < alpha* on C_5), and preserving structural non-isomorphism across CE66 obstruction classes.",
         "philosophical_consequence": "Establishes source-faithful presheaf and exclusivity-graph foundations without erasing class boundaries.",
     },
+    {
+        "id": "CE73",
+        "phase_ref": "X3 / X++2 (Sethares timbre x interval role reversal vs intrinsic interval consonance)",
+        "original_statement": "Consonance and harmonic stability are intrinsic properties of an isolated frequency ratio or tuning interval (e.g., fifth 3:2 always more consonant than tritone) independent of the spectral timbre carrying it.",
+        "counterexample_theorem": "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
+        "corrected_theorem": "GRF.ToposOfTriadsAndTimbreDuality.xpp_sethares_timbre_scale_role_reversal",
+        "missing_assumption": "Co-constituted partial alignment between spectral partials (TimbreKind) and interval structure (IntervalKind); identical intervals reverse stability across harmonic vs tritonic spectra.",
+        "philosophical_consequence": "Demonstrates mathematically via Sethares sensory dissonance that relational fitness resides in spectrum-scale fitting rather than isolated object essences.",
+    },
+    {
+        "id": "CE74",
+        "phase_ref": "X6 / X++2 (Noll non-invertible triadic monoid A({0,1,4}) vs invertible GIS group saturation)",
+        "original_statement": "Musical transformational closure requires an invertible group action (GIS), or conversely transformational closure necessarily flattens triad selectivity across Z_12.",
+        "counterexample_theorem": "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "corrected_theorem": "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance",
+        "missing_assumption": "Replacing total group invertibility with Noll's 8-element non-invertible affine stabilizer monoid A({0,1,4}), preserving 3/12 triad selectivity while achieving IsSIW_Strong.",
+        "philosophical_consequence": "Bridges transformational music theory to asymmetric GenVoice operators (CE41) via Noll's monoidal self-perspectives.",
+    },
 ]
 
 UNPROVED_OR_EXTERNAL_ITEMS: List[Dict[str, object]] = [
