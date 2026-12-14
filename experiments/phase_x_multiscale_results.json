@@ -1,0 +1,144 @@
+{
+  "phase": "X-Multiscale-Hardening",
+  "sources": [
+    "Rohrmeier (2011) J. Math. Music 5(1) Sections 3.1-3.2.3, Rule 15, Fig. 3, Sec. 6",
+    "Rohrmeier (2020) Music Theory & Analysis 7(1) Sec. 3.2.2 Eq. 18, Sec. 4.1 Fig. 7",
+    "Rohrmeier, Zuidema, Wiggins, Scharff (2015) Phil. Trans. R. Soc. B 370",
+    "Montevil & Mossio (2015) J. Theor. Biol. 372 Defs 1-4, Sec. 5-6",
+    "Baez & Pollard (2017) arXiv:1704.02051 Sec. 2-3, 5, 8 Thm. 23"
+  ],
+  "checks": {
+    "rohrmeier_2011_bach_pivot": {
+      "passed": true,
+      "psi_d_gMaj": "dMaj",
+      "phrase1": [
+        [
+          "gMaj",
+          "d",
+          2
+        ],
+        [
+          "gMaj",
+          "t",
+          7
+        ]
+      ],
+      "phrase2": [
+        [
+          "dMaj",
+          "s",
+          7
+        ],
+        [
+          "dMaj",
+          "d",
+          9
+        ],
+        [
+          "dMaj",
+          "t",
+          2
+        ]
+      ],
+      "disjoint_tree_leaf_count": 5,
+      "fused_surface_event_count": 4,
+      "pivot_pc_agreement": true,
+      "single_disjoint_label_possible": false
+    },
+    "rohrmeier_2020_jazz_and_polyrhythm": {
+      "passed": true,
+      "naive_tritone": {
+        "deg": "flatII",
+        "root_pc": 1,
+        "key_pc": 0,
+        "admits_diatonic_prep": false
+      },
+      "rohrmeier_eq18_keyframe_exchange": {
+        "deg": "V",
+        "root_pc": 1,
+        "key_pc": 6,
+        "admits_diatonic_prep": true
+      },
+      "satin_doll_subtree_boundary_keys": [
+        [
+          "D7",
+          2,
+          7
+        ],
+        [
+          "Abm7",
+          8,
+          6
+        ]
+      ],
+      "pulse3_onsets": [
+        0,
+        4,
+        8
+      ],
+      "pulse4_onsets": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "e3_8_onsets": [
+        0,
+        3,
+        6
+      ],
+      "e5_8_onsets": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "mutual_non_subsumption": true
+    },
+    "baez_pollard_and_montevil_mossio": {
+      "passed": true,
+      "direct_equals_catalytic_cE1_blackbox": true,
+      "catalytic_depleted_cE0_zero_flux": true,
+      "mmCycle3_deltas": [
+        -11,
+        4,
+        7
+      ],
+      "mmCycle3_sum_zero": true,
+      "universal_cycle_lengths_checked": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "ce87_through_ce92": {
+      "passed": true,
+      "CE87_completed_token_siw": false,
+      "CE87_reuse_siw_recurrent": true,
+      "CE87_tailIntoStagnant3_strong_true_recurrent_false": true,
+      "CE88_modules_alone_false_glued_true": true,
+      "CE88_matched_deg1_cycle4_vs_idLoops4": [
+        true,
+        false
+      ],
+      "CE89_parity_quotient_vs_unit_collapse": [
+        true,
+        false
+      ],
+      "CE90_fourfold_counterfactual_siw": {
+        "inert": false,
+        "harmful": false,
+        "preserving": false,
+        "enabling": true
+      },
+      "CE91_total_uniform_closure_siw": false,
+      "CE92_reflDynamic4_recurrent_siw": true,
+      "CE92_selfZeroOnly4_siw": false
+    }
+  },
+  "all_checks_passed": true
+}

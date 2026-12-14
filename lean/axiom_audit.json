@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 77,
+  "files_checked": 81,
   "files": [
     "GRF/AdversarialReconstruction.lean",
     "GRF/AncientHarmonicMatrices.lean",
@@ -53,10 +53,14 @@
     "GRF/InformationalOrganization.lean",
     "GRF/InvariantOntologySynthesis.lean",
     "GRF/KappraffHarmonicLaw.lean",
+    "GRF/MultiscaleDownstreamYZ.lean",
+    "GRF/MultiscaleMusicAndComposition.lean",
+    "GRF/MultiscaleOrganizationalFitting.lean",
     "GRF/MusicTransformationalTheory.lean",
     "GRF/MusicalCompoundingAndIsomorphism.lean",
     "GRF/MusicalInformationAndNoise.lean",
     "GRF/OpenHierarchyAndLimits.lean",
+    "GRF/OpenNetworksAndConstraintClosure.lean",
     "GRF/OperationalQuotientSensitivity.lean",
     "GRF/OrganizationOfOrganization.lean",
     "GRF/PairwiseBorromeanAndSheafPresheaf.lean",
@@ -88,10 +92,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 273,
+  "theorem_count": 286,
   "category_counts": {
-    "pure_constructive_0_axioms": 162,
-    "intuitionistic_quotient_no_choice": 108,
+    "pure_constructive_0_axioms": 164,
+    "intuitionistic_quotient_no_choice": 119,
     "classical_choice": 3
   },
   "theorems": [
@@ -1745,6 +1749,102 @@
     },
     {
       "theorem": "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleMusicAndComposition.x_ms_rohrmeier_pivot_overlap_breaks_single_tree",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleMusicAndComposition.x_ms_jazz_nested_prep_and_nonhierarchical_polyrhythm",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.OpenNetworksAndConstraintClosure.x_ms_baez_pollard_gluing_and_blackbox_loss",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.OpenNetworksAndConstraintClosure.x_ms_montevil_mossio_multiscale_forcing",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleOrganizationalFitting.x_ms_ce87_phase_t_overlap_flattening_and_completed_work_scope",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleOrganizationalFitting.interface_compatible_gluing_preserves_siw_strong",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MultiscaleOrganizationalFitting.x_ms_ce88_interface_composition_theorem_and_matched_local_obstruction",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleOrganizationalFitting.cross_scale_quotient_preserves_and_reflects_siw_strong",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleOrganizationalFitting.x_ms_ce90_four_level_constraint_transformation_hierarchy",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleDownstreamYZ.y_ms_pivot_cover_sheaf_gluing_bridge",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiscaleDownstreamYZ.z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual",
       "axioms": [
         "propext",
         "Quot.sound"

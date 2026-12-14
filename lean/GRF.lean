@@ -79,3 +79,7 @@ import GRF.InvariantOntologySynthesis
 import GRF.KappraffHarmonicLaw
 import GRF.PhaseZSourceFoundations
 import GRF.PhaseZHardening
+import GRF.MultiscaleMusicAndComposition
+import GRF.OpenNetworksAndConstraintClosure
+import GRF.MultiscaleOrganizationalFitting
+import GRF.MultiscaleDownstreamYZ

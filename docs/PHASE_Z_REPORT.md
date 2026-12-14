@@ -48,4 +48,12 @@ Four concrete mathematical findings emerge cleanly from Core Lean 4 and pure-std
 - **`Z-F5` Floridi (2005) *Informational Structural Realism*:** Reconciliation of epistemic & ontic structural realism via structural/informational objects (`Z1`/`Z10`).
 - **`Z-F6` Tegmark (2007) *The Mathematical Universe*:** Separated from inert timeless identity (`u = v`, which fails `IsSIW_Strong` in `CE78`) vs computable dynamical structures.
 
-**Cumulative Repository Verification (`audit_lean.py`):** `77` Lean 4 files clean (`0` `sorry`/`admit`/`axiom`/`opaque`/`constant`, `-DwarningAsError=true`), `273` audited theorems (`162` pure zero-axiom `[]`, `108` intuitionistic choice-free, `3` `Classical.choice` unchanged), `1,486` exported declarations (`475` kernel theorems), `CE1–CE86`, `7` non-kernel Stage-2/open items isolated.
+---
+
+## Downstream Reflexive Hardening & Counterfactual Bridge (`CE92`, 2026-12-14)
+
+- [`lean/GRF/MultiscaleDownstreamYZ.lean`](../lean/GRF/MultiscaleDownstreamYZ.lean) proves `z_ms_ce92_reflexive_admitting_mutconst_and_fourfold_counterfactual` (`['propext', 'Quot.sound']`):
+  1. Directly resolves the Phase T irreflexive-carrier critique of `CE83` (`IrreflSys3`): constructs reflexive-admitting `DynamicCoreSys4` / `reflDynamic4` containing explicit self-loop `0 → 0` alongside dynamic cycle `1 → 2 → 3 → 1`, preserving `IsSIW_Recurrent`, `IsSIW_Strong`, and `MutConst` while separating `HasSelectiveCompat4` from `HasNontrivialBecoming4` (`selfZeroOnly4`).
+  2. Connects all four `CE90` Level 2 constituent counterfactuals (`.inert`, `.harmful`, `.preserving`, `.enabling`) cleanly onto `PhaseZHardening.unifiedGenStep`.
+
+**Cumulative Repository Verification (`audit_lean.py`):** `81` Lean 4 files clean (`0` `sorry`/`admit`/`axiom`/`opaque`/`constant`, `-DwarningAsError=true`), `286` audited theorems (`164` pure zero-axiom `[]`, `119` intuitionistic choice-free, `3` `Classical.choice` unchanged), `1,648` exported declarations (`519` kernel theorems), `CE1–CE92`, `8` non-kernel Stage-2/open items isolated (`X_BP_SEMI_ALG` added).
