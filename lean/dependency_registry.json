@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 1784,
-  "total_kernel_theorems": 548,
+  "total_kernel_declarations": 1829,
+  "total_kernel_theorems": 555,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -956,6 +956,42 @@
       "corrected_theorem": "GRF.A2CrossScaleAndRivals.a2_ce106_honest_state_augmentation_equivalence_and_substance_rival",
       "missing_assumption": "Exact rfl isomorphism DerivAugmentedRel W D <-> PlainStateAugRel W D paired with strong enduring-object substFirstTransition and preserved CE51 modal bi-interpretability.",
       "philosophical_consequence": "Maintains strict ontological honesty: any explanatory advantage of GRF over state augmentation or substance-first accounts rests on constitutive origin/intervention asymmetry rather than bare transition-graph impossibility."
+    },
+    {
+      "id": "CE107",
+      "phase_ref": "A2+ Corrective Audit (quotient polarity factor on noPolarityStep & original 6 A2.5 modes)",
+      "original_statement": "noPolarityStep lacks binary alternating polarity structure, cardinality separation Fin 3 vs Fin 2 refutes binary polarity, or custom labels substitute for the original A2.5 modes.",
+      "counterexample_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
+      "corrected_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
+      "missing_assumption": "Formalizing projPol (n,b)=b as a surjective transition-preserving/lifting quotient from noPolarityStep onto flip2Rel, separating cardinality obstruction from structural polarity, and restoring the original 6 A2.5 modes via evalOrigModeOps.",
+      "philosophical_consequence": "Leaves universal binary internal polarity open rather than falsely refuted while grounding mode classification directly in graph-operational behavior."
+    },
+    {
+      "id": "CE108",
+      "phase_ref": "A2+ Corrective Audit (original 8 A2.2 categories & full HSD formation-availability-participation)",
+      "original_statement": "Supplemental taxonomy labels suffice for A2.2, pre-outflow (4,3,2) satisfies strict 2v5 > v3 > v4 > v5, or RAF entails catalyst-free bootstrap (CAF) from food alone.",
+      "counterexample_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+      "corrected_theorem": "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+      "missing_assumption": "Full Fig. 3 food {0,1,00,01,10,11}, zero CAF from F alone (all n), derived 1100->110->o2 chain, strict flux (0,0,5,4,3) with outflows (1,1,1), seed-removal failure, and restored original 8 A2.2 categories.",
+      "philosophical_consequence": "Connects the original 8 substantival distinctions to a complete primary-source bootstrap and intervention test while flagging stipulated vs derived priority."
+    },
+    {
+      "id": "CE109",
+      "phase_ref": "A2+ Corrective Audit (valid roleComp non-identity witness & explicit Karoubi split)",
+      "original_statement": "roleComp 1 0 != 1 proves 1 is not an identity element, or claiming an idempotent semigroup without retraction/section suffices for Karoubi role emergence.",
+      "counterexample_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope",
+      "corrected_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope",
+      "missing_assumption": "Using valid witness roleComp 1 2 = 1 != 2 alongside explicit Karoubi split-idempotent retraction/section (karoubiRetr, karoubiSect) satisfying r(s y) = y and s(r x) = roleComp 1 x.",
+      "philosophical_consequence": "Replaces an invalid identity refutation and constructs the exact Karoubi split subobject explicitly without claiming CE88 modules yield independent emergence."
+    },
+    {
+      "id": "CE110",
+      "phase_ref": "A2+ Corrective Audit (A2.6 foundational directional activation & asymmetric failure)",
+      "original_statement": "Flipping two Boolean coordinates tests A2.6's directional complementarity between informational organization and relational fitting, or activation must hold symmetrically.",
+      "counterexample_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure",
+      "corrected_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure",
+      "missing_assumption": "Independent 4-regime evaluation of HasInfoContrast3 and HasContCore3 across regBothActive3, regNeitherActive3, regInfoWithoutCont3, and boundary-gated regFitGatedStep.",
+      "philosophical_consequence": "Tests informational discrimination vs continuing relational fitting asymmetrically without forcing reciprocity or confusing coordinate bits with foundational capacities."
     }
   ],
   "unproved_or_external_items": [
@@ -1041,6 +1077,830 @@
     }
   ],
   "nodes": [
+    {
+      "name": "GRF.A2CorrectiveAudit.HasContCore3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.HasInfoContrast3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.OrigDerivMode",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ctorElim",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ctorElimType",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat_ctorIdx",
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
+        "GRF.A2CorrectiveAudit.evalOrigModeOps",
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigDerivMode",
+        "GRF.A2CorrectiveAudit.instReprOrigDerivMode",
+        "GRF.A2CorrectiveAudit.instReprOrigDerivMode.repr",
+        "GRF.A2CorrectiveAudit.origModeRel"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ctorElim",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ctorElimType",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat_ctorIdx",
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
+        "GRF.A2CorrectiveAudit.evalOrigModeOps",
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigDerivMode",
+        "GRF.A2CorrectiveAudit.instReprOrigDerivMode",
+        "GRF.A2CorrectiveAudit.instReprOrigDerivMode.repr",
+        "GRF.A2CorrectiveAudit.origModeRel"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.OrigDerivMode.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.OrigDerivMode.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat_ctorIdx",
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigDerivMode"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat_ctorIdx",
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigDerivMode"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigDerivMode"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigDerivMode"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.OrigSubstCat",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ctorElim",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ctorElimType",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat_ctorIdx",
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigSubstCat",
+        "GRF.A2CorrectiveAudit.instReprOrigSubstCat",
+        "GRF.A2CorrectiveAudit.instReprOrigSubstCat.repr",
+        "GRF.A2CorrectiveAudit.origSubstProfile",
+        "GRF.A2CorrectiveAudit.origToSuppSubstCat"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ctorElim",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ctorElimType",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat_ctorIdx",
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigSubstCat",
+        "GRF.A2CorrectiveAudit.instReprOrigSubstCat",
+        "GRF.A2CorrectiveAudit.instReprOrigSubstCat.repr",
+        "GRF.A2CorrectiveAudit.origSubstProfile",
+        "GRF.A2CorrectiveAudit.origToSuppSubstCat"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.OrigSubstCat.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.OrigSubstCat.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat_ctorIdx",
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigSubstCat"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat_ctorIdx",
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigSubstCat"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigSubstCat"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.instDecidableEqOrigSubstCat"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode",
+        "GRF.A2CorrectiveAudit.evalOrigModeOps",
+        "GRF.A2CorrectiveAudit.projPol",
+        "GRF.A2DerivativeConstitution.noPolarityStep",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiscaleCorrectiveAudit.HasStagnantTrapBranch",
+        "GRF.MultiscaleCorrectiveAudit.Steps",
+        "GRF.MultiscaleCorrectiveAudit.branchIntoSink3",
+        "GRF.MultiscaleCorrectiveAudit.natSuccRel",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming",
+        "GRF.MultiscaleOrganizationalFitting.IsSIW_Recurrent",
+        "GRF.MultiscaleOrganizationalFitting.flip2Rel"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode",
+        "GRF.A2CorrectiveAudit.evalOrigModeOps",
+        "GRF.A2CorrectiveAudit.projPol",
+        "GRF.A2DerivativeConstitution.noPolarityStep",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiscaleCorrectiveAudit.HasStagnantTrapBranch",
+        "GRF.MultiscaleCorrectiveAudit.Steps",
+        "GRF.MultiscaleCorrectiveAudit.branchIntoSink3",
+        "GRF.MultiscaleCorrectiveAudit.natSuccRel",
+        "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming",
+        "GRF.MultiscaleOrganizationalFitting.IsSIW_Recurrent",
+        "GRF.MultiscaleOrganizationalFitting.flip2Rel"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2CorrectiveAudit.origSubstProfile",
+        "GRF.A2CorrectiveAudit.origToSuppSubstCat",
+        "GRF.A2DerivativeConstitution.SubstCat",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+        "GRF.A2SourceFoundations.IsCOTClosed",
+        "GRF.A2SourceFoundations.IsFGenerated",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+        "GRF.A2SourceFoundations.cafClosure",
+        "GRF.A2SourceFoundations.hsdAllRx",
+        "GRF.A2SourceFoundations.hsdFullCrs",
+        "GRF.A2SourceFoundations.hsdFullFoodOnly",
+        "GRF.A2SourceFoundations.hsdFullInflow",
+        "GRF.A2SourceFoundations.hsdFullOrg2",
+        "GRF.A2SourceFoundations.hsdFullOutflow",
+        "GRF.A2SourceFoundations.hsdFullSeed1100",
+        "GRF.A2SourceFoundations.hsdFullStrictFlux",
+        "GRF.A2SourceFoundations.hsdSubRx",
+        "GRF.A2SourceFoundations.molClosure"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2CorrectiveAudit.origSubstProfile",
+        "GRF.A2CorrectiveAudit.origToSuppSubstCat",
+        "GRF.A2DerivativeConstitution.SubstCat",
+        "GRF.A2SourceFoundations.CRS",
+        "GRF.A2SourceFoundations.CRS.cat",
+        "GRF.A2SourceFoundations.CRS.food",
+        "GRF.A2SourceFoundations.CRS.prod",
+        "GRF.A2SourceFoundations.CRS.reac",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet",
+        "GRF.A2SourceFoundations.IsCOTClosed",
+        "GRF.A2SourceFoundations.IsFGenerated",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+        "GRF.A2SourceFoundations.cafClosure",
+        "GRF.A2SourceFoundations.cafStep",
+        "GRF.A2SourceFoundations.hsdAllRx",
+        "GRF.A2SourceFoundations.hsdFullCrs",
+        "GRF.A2SourceFoundations.hsdFullFoodOnly",
+        "GRF.A2SourceFoundations.hsdFullInflow",
+        "GRF.A2SourceFoundations.hsdFullOrg2",
+        "GRF.A2SourceFoundations.hsdFullOutflow",
+        "GRF.A2SourceFoundations.hsdFullSeed1100",
+        "GRF.A2SourceFoundations.hsdFullStrictFlux",
+        "GRF.A2SourceFoundations.hsdSubRx",
+        "GRF.A2SourceFoundations.molClosure"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.karoubiRetr",
+        "GRF.A2CorrectiveAudit.karoubiSect",
+        "GRF.A2MediationAndOperationalRecords.roleComp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.karoubiRetr",
+        "GRF.A2CorrectiveAudit.karoubiSect",
+        "GRF.A2MediationAndOperationalRecords.roleComp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.HasContCore3",
+        "GRF.A2CorrectiveAudit.HasInfoContrast3",
+        "GRF.A2CorrectiveAudit.regBothActive3",
+        "GRF.A2CorrectiveAudit.regFitGatedStep",
+        "GRF.A2CorrectiveAudit.regInfoWithoutCont3",
+        "GRF.A2CorrectiveAudit.regNeitherActive3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.HasContCore3",
+        "GRF.A2CorrectiveAudit.HasInfoContrast3",
+        "GRF.A2CorrectiveAudit.regBothActive3",
+        "GRF.A2CorrectiveAudit.regFitGatedStep",
+        "GRF.A2CorrectiveAudit.regInfoWithoutCont3",
+        "GRF.A2CorrectiveAudit.regNeitherActive3"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.evalOrigModeOps",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.instDecidableEqOrigDerivMode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat",
+        "GRF.A2CorrectiveAudit.OrigDerivMode.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.instDecidableEqOrigSubstCat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat",
+        "GRF.A2CorrectiveAudit.OrigSubstCat.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.instReprOrigDerivMode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode",
+        "GRF.A2CorrectiveAudit.instReprOrigDerivMode.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode",
+        "GRF.A2CorrectiveAudit.instReprOrigDerivMode.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.instReprOrigDerivMode.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.instReprOrigDerivMode"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.instReprOrigDerivMode"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.instReprOrigSubstCat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2CorrectiveAudit.instReprOrigSubstCat.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2CorrectiveAudit.instReprOrigSubstCat.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.instReprOrigSubstCat.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.instReprOrigSubstCat"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.instReprOrigSubstCat"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.karoubiRetr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.karoubiSect",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.origModeRel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigDerivMode"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.origSubstProfile",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.origToSuppSubstCat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2DerivativeConstitution.SubstCat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.OrigSubstCat",
+        "GRF.A2DerivativeConstitution.SubstCat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.projPol",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.regBothActive3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure",
+        "GRF.A2CorrectiveAudit.regFitGatedStep"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure",
+        "GRF.A2CorrectiveAudit.regFitGatedStep"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.regFitGatedStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2CorrectiveAudit.regBothActive3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [
+        "GRF.A2CorrectiveAudit.regBothActive3"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.regInfoWithoutCont3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure"
+      ]
+    },
+    {
+      "name": "GRF.A2CorrectiveAudit.regNeitherActive3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2CorrectiveAudit",
+      "module_sha256": "1ea25f84dbdef84d429befba3e057f6229a3dc591b1d33818eaed9dd004d8ef3",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure"
+      ]
+    },
     {
       "name": "GRF.A2CrossScaleAndRivals.DerivAugmentedRel",
       "decl_kind": "structure_or_inductive",
@@ -1826,7 +2686,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2DerivativeConstitution.DerivMode.ctorElim",
@@ -1864,7 +2724,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DerivMode",
         "GRF.A2DerivativeConstitution.DerivMode.ctorElimType"
@@ -1884,7 +2744,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DerivMode"
       ],
@@ -1907,7 +2767,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DerivMode"
       ],
@@ -1933,7 +2793,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DerivMode",
         "GRF.A2DerivativeConstitution.DerivMode.ofNat"
@@ -1955,7 +2815,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2DerivativeConstitution.DivState.ctorElim",
@@ -1997,7 +2857,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DivState",
         "GRF.A2DerivativeConstitution.DivState.ctorElimType"
@@ -2017,7 +2877,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DivState"
       ],
@@ -2040,7 +2900,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DivState"
       ],
@@ -2066,7 +2926,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DivState",
         "GRF.A2DerivativeConstitution.DivState.ofNat"
@@ -2088,9 +2948,11 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2CorrectiveAudit.origToSuppSubstCat",
         "GRF.A2DerivativeConstitution.SubstCat.ctorElim",
         "GRF.A2DerivativeConstitution.SubstCat.ctorElimType",
         "GRF.A2DerivativeConstitution.SubstCat.ofNat",
@@ -2103,6 +2965,8 @@
         "GRF.A2DerivativeConstitution.substCatStep"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2CorrectiveAudit.origToSuppSubstCat",
         "GRF.A2DerivativeConstitution.SubstCat.ctorElim",
         "GRF.A2DerivativeConstitution.SubstCat.ctorElimType",
         "GRF.A2DerivativeConstitution.SubstCat.ofNat",
@@ -2128,7 +2992,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.SubstCat",
         "GRF.A2DerivativeConstitution.SubstCat.ctorElimType"
@@ -2148,7 +3012,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.SubstCat"
       ],
@@ -2171,7 +3035,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.SubstCat"
       ],
@@ -2197,7 +3061,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.SubstCat",
         "GRF.A2DerivativeConstitution.SubstCat.ofNat"
@@ -2224,7 +3088,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.cleanHostSys",
         "GRF.A2DerivativeConstitution.poisonSys",
@@ -2254,7 +3118,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DivState",
         "GRF.A2DerivativeConstitution.SubstCat",
@@ -2300,7 +3164,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.derivFundFam",
         "GRF.A2DerivativeConstitution.emergWithDeriv",
@@ -2356,7 +3220,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DerivMode",
         "GRF.A2DerivativeConstitution.modeSignature",
@@ -2380,7 +3244,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2DerivativeConstitution.a2_ce100_high_consequence_poisoning_and_pathology"
@@ -2401,7 +3265,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DivState"
       ],
@@ -2424,7 +3288,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DivState"
       ],
@@ -2445,7 +3309,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
@@ -2468,7 +3332,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DivState"
       ],
@@ -2489,7 +3353,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
@@ -2510,7 +3374,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
@@ -2535,7 +3399,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DerivMode",
         "GRF.A2DerivativeConstitution.DerivMode.ofNat",
@@ -2558,7 +3422,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DivState",
         "GRF.A2DerivativeConstitution.DivState.ofNat",
@@ -2581,7 +3445,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.SubstCat",
         "GRF.A2DerivativeConstitution.SubstCat.ofNat",
@@ -2603,7 +3467,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DerivMode",
         "GRF.A2DerivativeConstitution.instReprDerivMode.repr"
@@ -2623,7 +3487,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DerivMode"
       ],
@@ -2647,7 +3511,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DivState",
         "GRF.A2DerivativeConstitution.instReprDivState.repr"
@@ -2667,7 +3531,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DivState"
       ],
@@ -2691,7 +3555,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.SubstCat",
         "GRF.A2DerivativeConstitution.instReprSubstCat.repr"
@@ -2711,7 +3575,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.SubstCat"
       ],
@@ -2734,7 +3598,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.DerivMode"
       ],
@@ -2755,12 +3619,14 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2DerivativeConstitution.a2_ce99_two_polarities_six_modes_and_plurality_test"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2DerivativeConstitution.a2_ce99_two_polarities_six_modes_and_plurality_test"
       ]
     },
@@ -2774,7 +3640,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
@@ -2795,7 +3661,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2DerivativeConstitution.a2_ce100_high_consequence_poisoning_and_pathology"
@@ -2816,7 +3682,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.SubstCat"
       ],
@@ -2842,7 +3708,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [
         "GRF.A2DerivativeConstitution.SubstCat",
         "GRF.A2DerivativeConstitution.substCatNext"
@@ -2864,7 +3730,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2DerivativeConstitution",
-      "module_sha256": "8718c4e29de0ec59a1d156162df97dc4d4f6803ac5fc02fe58e9f8f9a83529a9",
+      "module_sha256": "7e6c858ddbd4cca9dad7a695bd43f0691120585606237342cc63801324ed4a3d",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2DerivativeConstitution.a2_ce99_two_polarities_six_modes_and_plurality_test"
@@ -2883,7 +3749,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2MediationAndOperationalRecords.RecSysState",
@@ -2910,7 +3776,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [
         "GRF.A2MediationAndOperationalRecords.RecDatum"
       ],
@@ -2954,7 +3820,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [
         "GRF.A2MediationAndOperationalRecords.RecDatum",
         "GRF.A2MediationAndOperationalRecords.RecSysState",
@@ -3011,7 +3877,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [
         "GRF.A2MediationAndOperationalRecords.activeMod",
         "GRF.A2MediationAndOperationalRecords.derivMod",
@@ -3057,7 +3923,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [
         "GRF.A2MediationAndOperationalRecords.closedDecaySys",
         "GRF.A2MediationAndOperationalRecords.dirActiveToDeriv",
@@ -3084,7 +3950,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [
         "GRF.MultiscaleOrganizationalFitting.OpenRelModule",
         "GRF.MultiscaleOrganizationalFitting.modHalf1"
@@ -3106,7 +3972,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2MediationAndOperationalRecords.a2_ce103_endogenous_vs_external_reset_and_four_reciprocal_directions",
@@ -3130,7 +3996,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [
         "GRF.MultiscaleOrganizationalFitting.OpenRelModule",
         "GRF.MultiscaleOrganizationalFitting.modHalf2"
@@ -3154,7 +4020,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [
         "GRF.A2MediationAndOperationalRecords.RecDatum",
         "GRF.A2MediationAndOperationalRecords.RecSysState"
@@ -3176,7 +4042,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2MediationAndOperationalRecords.a2_ce103_endogenous_vs_external_reset_and_four_reciprocal_directions"
@@ -3195,7 +4061,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2MediationAndOperationalRecords.a2_ce103_endogenous_vs_external_reset_and_four_reciprocal_directions"
@@ -3214,7 +4080,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2MediationAndOperationalRecords.a2_ce103_endogenous_vs_external_reset_and_four_reciprocal_directions"
@@ -3233,7 +4099,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2MediationAndOperationalRecords.a2_ce103_endogenous_vs_external_reset_and_four_reciprocal_directions"
@@ -3252,7 +4118,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2MediationAndOperationalRecords.a2_ce103_endogenous_vs_external_reset_and_four_reciprocal_directions"
@@ -3273,7 +4139,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [
         "GRF.A2MediationAndOperationalRecords.closedDecaySys"
       ],
@@ -3296,7 +4162,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [
         "GRF.A2MediationAndOperationalRecords.RecDatum",
         "GRF.A2MediationAndOperationalRecords.RecSysState"
@@ -3318,12 +4184,14 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope",
         "GRF.A2MediationAndOperationalRecords.a2_ce102_composite_role_emergence_karoubi_and_boundary_composition"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope",
         "GRF.A2MediationAndOperationalRecords.a2_ce102_composite_role_emergence_karoubi_and_boundary_composition"
       ]
     },
@@ -3339,7 +4207,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2MediationAndOperationalRecords",
-      "module_sha256": "b87a99b08ff193945caf7c96749027a93c23093415225155fa74bc58f8bb78bd",
+      "module_sha256": "d212db69d949df3a3b03a2d0954f2d8d58c0b3032d95911c622c6a780d6ca779",
       "transitive_grf_deps": [
         "GRF.A2MediationAndOperationalRecords.RecDatum"
       ],
@@ -3360,7 +4228,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2SourceFoundations.AdaptiveNetState.act",
@@ -3401,7 +4269,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.AdaptiveNetState"
       ],
@@ -3425,7 +4293,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.AdaptiveNetState"
       ],
@@ -3451,7 +4319,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.AdaptiveNetState",
         "GRF.A2SourceFoundations.AdaptiveNetState.mk.inj"
@@ -3471,7 +4339,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.AdaptiveNetState"
       ],
@@ -3495,7 +4363,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.AdaptiveNetState"
       ],
@@ -3517,7 +4385,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2SourceFoundations.CRS.cat",
@@ -3526,16 +4394,22 @@
         "GRF.A2SourceFoundations.CRS.mk.injEq",
         "GRF.A2SourceFoundations.CRS.prod",
         "GRF.A2SourceFoundations.CRS.reac",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet",
         "GRF.A2SourceFoundations.IsCOTClosed",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining.sumNet",
         "GRF.A2SourceFoundations.IsFGenerated",
         "GRF.A2SourceFoundations.IsRAF",
         "GRF.A2SourceFoundations.IsRAOnClosure",
+        "GRF.A2SourceFoundations.cafClosure",
+        "GRF.A2SourceFoundations.cafStep",
         "GRF.A2SourceFoundations.hsdCrs",
+        "GRF.A2SourceFoundations.hsdFullCrs",
         "GRF.A2SourceFoundations.molClosure"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
         "GRF.A2SourceFoundations.CRS.cat",
@@ -3544,6 +4418,8 @@
         "GRF.A2SourceFoundations.CRS.mk.injEq",
         "GRF.A2SourceFoundations.CRS.prod",
         "GRF.A2SourceFoundations.CRS.reac",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet",
         "GRF.A2SourceFoundations.IsCOTClosed",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining.sumNet",
@@ -3551,7 +4427,11 @@
         "GRF.A2SourceFoundations.IsRAF",
         "GRF.A2SourceFoundations.IsRAOnClosure",
         "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+        "GRF.A2SourceFoundations.cafClosure",
+        "GRF.A2SourceFoundations.cafStep",
         "GRF.A2SourceFoundations.hsdCrs",
+        "GRF.A2SourceFoundations.hsdFullCrs",
         "GRF.A2SourceFoundations.molClosure"
       ]
     },
@@ -3567,24 +4447,32 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS"
       ],
       "direct_reverse_dependents": [
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
         "GRF.A2SourceFoundations.IsCOTClosed",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining",
         "GRF.A2SourceFoundations.IsRAOnClosure",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+        "GRF.A2SourceFoundations.cafStep"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
         "GRF.A2SourceFoundations.IsCOTClosed",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining",
         "GRF.A2SourceFoundations.IsRAF",
         "GRF.A2SourceFoundations.IsRAOnClosure",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+        "GRF.A2SourceFoundations.cafClosure",
+        "GRF.A2SourceFoundations.cafStep"
       ]
     },
     {
@@ -3599,24 +4487,29 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS"
       ],
       "direct_reverse_dependents": [
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining",
         "GRF.A2SourceFoundations.IsFGenerated",
         "GRF.A2SourceFoundations.IsRAOnClosure",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining",
         "GRF.A2SourceFoundations.IsFGenerated",
         "GRF.A2SourceFoundations.IsRAF",
         "GRF.A2SourceFoundations.IsRAOnClosure",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ]
     },
     {
@@ -3631,7 +4524,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS"
       ],
@@ -3657,7 +4550,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS",
         "GRF.A2SourceFoundations.CRS.mk.inj"
@@ -3677,20 +4570,26 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS"
       ],
       "direct_reverse_dependents": [
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet",
         "GRF.A2SourceFoundations.IsCOTClosed",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining.sumNet",
         "GRF.A2SourceFoundations.IsRAOnClosure",
         "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+        "GRF.A2SourceFoundations.cafStep",
         "GRF.A2SourceFoundations.molClosure"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet",
         "GRF.A2SourceFoundations.IsCOTClosed",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining.sumNet",
@@ -3698,6 +4597,9 @@
         "GRF.A2SourceFoundations.IsRAF",
         "GRF.A2SourceFoundations.IsRAOnClosure",
         "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+        "GRF.A2SourceFoundations.cafClosure",
+        "GRF.A2SourceFoundations.cafStep",
         "GRF.A2SourceFoundations.molClosure"
       ]
     },
@@ -3713,28 +4615,102 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS"
       ],
       "direct_reverse_dependents": [
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet",
         "GRF.A2SourceFoundations.IsCOTClosed",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining.sumNet",
         "GRF.A2SourceFoundations.IsFGenerated",
         "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+        "GRF.A2SourceFoundations.cafStep",
         "GRF.A2SourceFoundations.molClosure"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet",
         "GRF.A2SourceFoundations.IsCOTClosed",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining",
         "GRF.A2SourceFoundations.IsCOTSelfMaintaining.sumNet",
         "GRF.A2SourceFoundations.IsFGenerated",
         "GRF.A2SourceFoundations.IsRAF",
         "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+        "GRF.A2SourceFoundations.cafClosure",
+        "GRF.A2SourceFoundations.cafStep",
         "GRF.A2SourceFoundations.molClosure"
+      ]
+    },
+    {
+      "name": "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2SourceFoundations.CRS",
+        "GRF.A2SourceFoundations.CRS.cat",
+        "GRF.A2SourceFoundations.CRS.food",
+        "GRF.A2SourceFoundations.CRS.reac",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [
+        "GRF.A2SourceFoundations.CRS",
+        "GRF.A2SourceFoundations.CRS.cat",
+        "GRF.A2SourceFoundations.CRS.food",
+        "GRF.A2SourceFoundations.CRS.prod",
+        "GRF.A2SourceFoundations.CRS.reac",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ]
+    },
+    {
+      "name": "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2SourceFoundations.CRS",
+        "GRF.A2SourceFoundations.CRS.prod",
+        "GRF.A2SourceFoundations.CRS.reac"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [
+        "GRF.A2SourceFoundations.CRS",
+        "GRF.A2SourceFoundations.CRS.prod",
+        "GRF.A2SourceFoundations.CRS.reac"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ]
     },
     {
@@ -3752,7 +4728,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS",
         "GRF.A2SourceFoundations.CRS.cat",
@@ -3760,13 +4736,17 @@
         "GRF.A2SourceFoundations.CRS.reac"
       ],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ]
     },
     {
@@ -3785,7 +4765,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS",
         "GRF.A2SourceFoundations.CRS.cat",
@@ -3819,7 +4799,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS",
         "GRF.A2SourceFoundations.CRS.prod",
@@ -3854,7 +4834,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS",
         "GRF.A2SourceFoundations.CRS.food",
@@ -3863,16 +4843,20 @@
         "GRF.A2SourceFoundations.molClosure"
       ],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
         "GRF.A2SourceFoundations.IsRAF",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
         "GRF.A2SourceFoundations.IsRAF",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ]
     },
     {
@@ -3892,7 +4876,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS",
         "GRF.A2SourceFoundations.CRS.cat",
@@ -3928,7 +4912,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS",
         "GRF.A2SourceFoundations.CRS.cat",
@@ -3976,7 +4960,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS",
         "GRF.A2SourceFoundations.CRS.cat",
@@ -4005,6 +4989,70 @@
       ]
     },
     {
+      "name": "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2SourceFoundations.CRS.cat",
+        "GRF.A2SourceFoundations.CRS.food",
+        "GRF.A2SourceFoundations.CRS.prod",
+        "GRF.A2SourceFoundations.CRS.reac",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet",
+        "GRF.A2SourceFoundations.IsCOTClosed",
+        "GRF.A2SourceFoundations.IsFGenerated",
+        "GRF.A2SourceFoundations.cafClosure",
+        "GRF.A2SourceFoundations.hsdAllRx",
+        "GRF.A2SourceFoundations.hsdFullCrs",
+        "GRF.A2SourceFoundations.hsdFullFoodOnly",
+        "GRF.A2SourceFoundations.hsdFullInflow",
+        "GRF.A2SourceFoundations.hsdFullOrg2",
+        "GRF.A2SourceFoundations.hsdFullOutflow",
+        "GRF.A2SourceFoundations.hsdFullSeed1100",
+        "GRF.A2SourceFoundations.hsdFullStrictFlux",
+        "GRF.A2SourceFoundations.hsdSubRx",
+        "GRF.A2SourceFoundations.molClosure"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [
+        "GRF.A2SourceFoundations.CRS",
+        "GRF.A2SourceFoundations.CRS.cat",
+        "GRF.A2SourceFoundations.CRS.food",
+        "GRF.A2SourceFoundations.CRS.prod",
+        "GRF.A2SourceFoundations.CRS.reac",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance",
+        "GRF.A2SourceFoundations.HasExpandedFluxBalance.sumNet",
+        "GRF.A2SourceFoundations.IsCOTClosed",
+        "GRF.A2SourceFoundations.IsFGenerated",
+        "GRF.A2SourceFoundations.cafClosure",
+        "GRF.A2SourceFoundations.cafStep",
+        "GRF.A2SourceFoundations.hsdAllRx",
+        "GRF.A2SourceFoundations.hsdFullCrs",
+        "GRF.A2SourceFoundations.hsdFullFoodOnly",
+        "GRF.A2SourceFoundations.hsdFullInflow",
+        "GRF.A2SourceFoundations.hsdFullOrg2",
+        "GRF.A2SourceFoundations.hsdFullOutflow",
+        "GRF.A2SourceFoundations.hsdFullSeed1100",
+        "GRF.A2SourceFoundations.hsdFullStrictFlux",
+        "GRF.A2SourceFoundations.hsdSubRx",
+        "GRF.A2SourceFoundations.molClosure"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention"
+      ]
+    },
+    {
       "name": "GRF.A2SourceFoundations.a2_simon_stable_intermediate_forms_advantage",
       "decl_kind": "theorem",
       "role": "corrected_theorem",
@@ -4016,7 +5064,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2MediationAndOperationalRecords.a2_ce102_composite_role_emergence_karoubi_and_boundary_composition"
@@ -4040,7 +5088,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.AdaptiveNetState",
         "GRF.A2SourceFoundations.adaptiveCoevStep",
@@ -4062,7 +5110,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.AdaptiveNetState"
       ],
@@ -4071,6 +5119,67 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.A2SourceFoundations.a2_turing_diffusion_instability_and_gross_blasius_adaptive_rewiring"
+      ]
+    },
+    {
+      "name": "GRF.A2SourceFoundations.cafClosure",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2SourceFoundations.CRS",
+        "GRF.A2SourceFoundations.cafStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [
+        "GRF.A2SourceFoundations.CRS",
+        "GRF.A2SourceFoundations.CRS.cat",
+        "GRF.A2SourceFoundations.CRS.prod",
+        "GRF.A2SourceFoundations.CRS.reac",
+        "GRF.A2SourceFoundations.cafStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ]
+    },
+    {
+      "name": "GRF.A2SourceFoundations.cafStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2SourceFoundations.CRS",
+        "GRF.A2SourceFoundations.CRS.cat",
+        "GRF.A2SourceFoundations.CRS.prod",
+        "GRF.A2SourceFoundations.CRS.reac"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [
+        "GRF.A2SourceFoundations.CRS",
+        "GRF.A2SourceFoundations.CRS.cat",
+        "GRF.A2SourceFoundations.CRS.prod",
+        "GRF.A2SourceFoundations.CRS.reac"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2SourceFoundations.cafClosure"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+        "GRF.A2SourceFoundations.cafClosure"
       ]
     },
     {
@@ -4083,16 +5192,20 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ]
     },
     {
@@ -4107,7 +5220,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS"
       ],
@@ -4132,7 +5245,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
@@ -4146,6 +5259,157 @@
       ]
     },
     {
+      "name": "GRF.A2SourceFoundations.hsdFullCrs",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.A2SourceFoundations.CRS"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [
+        "GRF.A2SourceFoundations.CRS"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ]
+    },
+    {
+      "name": "GRF.A2SourceFoundations.hsdFullFoodOnly",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ]
+    },
+    {
+      "name": "GRF.A2SourceFoundations.hsdFullInflow",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ]
+    },
+    {
+      "name": "GRF.A2SourceFoundations.hsdFullOrg2",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ]
+    },
+    {
+      "name": "GRF.A2SourceFoundations.hsdFullOutflow",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ]
+    },
+    {
+      "name": "GRF.A2SourceFoundations.hsdFullSeed1100",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ]
+    },
+    {
+      "name": "GRF.A2SourceFoundations.hsdFullStrictFlux",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.A2SourceFoundations",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
+      ]
+    },
+    {
       "name": "GRF.A2SourceFoundations.hsdOrg2",
       "decl_kind": "definition",
       "role": "definition",
@@ -4155,7 +5419,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
@@ -4178,17 +5442,21 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ]
     },
     {
@@ -4204,7 +5472,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.AdaptiveNetState",
         "GRF.A2SourceFoundations.instDecidableEqAdaptiveNetState.decEq"
@@ -4224,7 +5492,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.AdaptiveNetState"
       ],
@@ -4248,7 +5516,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.AdaptiveNetState",
         "GRF.A2SourceFoundations.AdaptiveNetState.act",
@@ -4274,7 +5542,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.AdaptiveNetState",
         "GRF.A2SourceFoundations.AdaptiveNetState.act",
@@ -4298,7 +5566,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2SourceFoundations.a2_turing_diffusion_instability_and_gross_blasius_adaptive_rewiring"
@@ -4317,7 +5585,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.A2SourceFoundations.a2_turing_diffusion_instability_and_gross_blasius_adaptive_rewiring"
@@ -4343,22 +5611,26 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.A2SourceFoundations",
-      "module_sha256": "04e8f0fc5ad4fa63700ed03dd485378d670d921cee9924b1845ef1950182ed60",
+      "module_sha256": "c3fb42d5d1f6378729870adba233def2e042e8b9da6c3eeb9dee3ecf61e18e37",
       "transitive_grf_deps": [
         "GRF.A2SourceFoundations.CRS",
         "GRF.A2SourceFoundations.CRS.prod",
         "GRF.A2SourceFoundations.CRS.reac"
       ],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2SourceFoundations.IsFGenerated",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
         "GRF.A2SourceFoundations.IsFGenerated",
         "GRF.A2SourceFoundations.IsRAF",
-        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion"
+        "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+        "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions"
       ]
     },
     {
@@ -17756,6 +19028,7 @@
       "module_sha256": "b58c730b869d395983d272cb391bf6f79dc3c05e7de26f5637f71c8d5c4ba59c",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce104_cross_scale_quotient_derivative_lifting_vs_erasure",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2CrossScaleAndRivals.a2_ce106_honest_state_augmentation_equivalence_and_substance_rival",
@@ -17799,6 +19072,7 @@
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce104_cross_scale_quotient_derivative_lifting_vs_erasure",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2CrossScaleAndRivals.a2_ce106_honest_state_augmentation_equivalence_and_substance_rival",
@@ -26700,10 +27974,12 @@
       "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
       ]
@@ -26721,10 +27997,12 @@
       "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
       ]
@@ -26742,10 +28020,12 @@
       "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
       ]
@@ -26809,10 +28089,12 @@
       "module_sha256": "ff88fe34e5ea119997704fd99ed45b8b5825a61c18e3b252b468150e5785bea3",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce93_nonstagnant_core_vs_branch_stagnation_and_acyclic_becoming"
       ]
@@ -26892,9 +28174,11 @@
         "GRF.MultiscaleOrganizationalFitting.IsSIW_Recurrent"
       ],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split"
       ]
     },
@@ -30178,6 +31462,7 @@
       "module_sha256": "61776aa85f0b649a6c24f7f252bfffa838e3ee68d8a23c0d6f9b186fba10b06c",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2CrossScaleAndRivals.a2_ce106_honest_state_augmentation_equivalence_and_substance_rival",
         "GRF.A2DerivativeConstitution.a2_ce100_high_consequence_poisoning_and_pathology",
@@ -30193,6 +31478,7 @@
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce88_interface_composition_theorem_and_matched_local_obstruction"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
         "GRF.A2CrossScaleAndRivals.a2_ce106_honest_state_augmentation_equivalence_and_substance_rival",
         "GRF.A2DerivativeConstitution.a2_ce100_high_consequence_poisoning_and_pathology",
@@ -30615,11 +31901,13 @@
       "module_sha256": "61776aa85f0b649a6c24f7f252bfffa838e3ee68d8a23c0d6f9b186fba10b06c",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce104_cross_scale_quotient_derivative_lifting_vs_erasure",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"
       ],
       "transitive_reverse_dependents": [
+        "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
         "GRF.A2CrossScaleAndRivals.a2_ce104_cross_scale_quotient_derivative_lifting_vs_erasure",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce89_cross_scale_quotient_preservation_reflection_split"

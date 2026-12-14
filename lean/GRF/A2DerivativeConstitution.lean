@@ -206,7 +206,7 @@ private theorem emergWithoutDeriv_no_siw : ¬ IsSIW_Strong emergWithoutDeriv := 
   have h0 : y1.val = 0 := h12.1
   exact Nat.noConfusion (h1.symm.trans h0)
 
-/-- Counterexample & Theorem CE98 (`0` axioms — Derivative Necessity Without Fundamentality Reversal):
+/-- Counterexample & Theorem CE98 (`['propext', 'Quot.sound']` — Derivative Necessity Without Fundamentality Reversal):
     1. Without derivative participation, `emergWithoutDeriv` CANNOT sustain viability
        (`¬ IsSIW_Strong emergWithoutDeriv` and `y.val ≠ 3` universally);
     2. With derivative catalyst `2`, `emergWithDeriv` unlocks genuine continuing differentiation
@@ -324,13 +324,13 @@ private theorem fin3_not_iso_fin2 :
   | _, n + 2, _ => exact absurd hv1 (Nat.not_lt_of_ge (Nat.le_add_left 2 n))
   | _, _, n + 2 => exact absurd hv2 (Nat.not_lt_of_ge (Nat.le_add_left 2 n))
 
-/-- Theorem & Counterexample CE99 (`0` axioms `[]` — Two Distinct Polarities & Non-Universality Test):
-    1. All 6 `A2.5` modes (`DerivMode`) are mutually distinguishable by behavioral `modeSignature`;
+/-- Theorem & Counterexample CE99 (`['propext']` — Two Distinct Polarities & Non-Universality Test):
+    1. All 6 `A2.5` modes (`DerivMode`) are mutually distinguishable by behavioral `modeSignature`
+       (supplemental taxonomy; original 6 A2.5 operational modes formalized in `A2CorrectiveAudit`);
     2. Foundational `ReciprocalPol` and internal `AbsorbingPol` are non-isomorphic on arbitrary types;
-    3. Yet binary internal polarity is NOT a universal necessity for relational fitness:
-       - `triModeStep` (`Fin 3`) is irreducibly 3-ary (zero injection into binary `Fin 2`) yet satisfies `IsSIW_Strong`;
-       - `noPolarityStep` (`Nat × Bool`) is strictly sink-free (`¬ AbsorbingPol noPolarityStep`) and
-         non-reciprocal (`¬ ReciprocalPol noPolarityStep`), yet satisfies BOTH `IsSIW_Strong` and `IsSIW_Recurrent`! -/
+    3. Scoped negative results against `ReciprocalPol` and `AbsorbingPol` (note: `noPolarityStep` is
+       later shown in `CE107` to carry a binary `flip2Rel` quotient factor, and `fin3_not_iso_fin2`
+       is a carrier-cardinality obstruction rather than refuting general internal polarity). -/
 theorem a2_ce99_two_polarities_six_modes_and_plurality_test :
     (∀ m1 m2 : DerivMode, modeSignature m1 = modeSignature m2 → m1 = m2) ∧
     (¬ ∃ (f : Fin 3 → Fin 2) (g : Fin 2 → Fin 3), ∀ x : Fin 3, g (f x) = x) ∧

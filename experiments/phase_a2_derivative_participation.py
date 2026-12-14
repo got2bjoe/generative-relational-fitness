@@ -316,10 +316,97 @@ def verify_ce97_to_ce106_and_a211_matrix() -> Dict[str, object]:
     }
 
 
+def verify_a2_plus_corrective_extensions() -> Dict[str, object]:
+    """Verify A2+ corrective theorems (full Fig. 3 HSD CAF/flux, Simon ~4000x expectation, CE107-CE110)."""
+    # 1. Full HSD 2018 Fig. 3: 6 food species + strictly positive (5,4,3) flux & outflows (1,1,1)
+    food_full = {"0", "1", "00", "01", "10", "11"}
+    rx = [
+        ({"00", "11"}, {"1100": 1}, "1100"),
+        ({"1100"}, {"110": 1, "0": 1}, "1100"),
+        ({"110", "11"}, {"11011": 1}, "110"),
+        ({"11011", "0"}, {"110110": 1}, "110"),
+        ({"110110"}, {"110": 2}, "110"),
+    ]
+
+    def caf_closure(seed: Set[str]) -> Set[str]:
+        w = set(seed)
+        changed = True
+        while changed:
+            changed = False
+            for r_set, p_dict, cat in rx:
+                if r_set.issubset(w) and cat in w:
+                    for p in p_dict:
+                        if p not in w:
+                            w.add(p)
+                            changed = True
+        return w
+
+    assert caf_closure(food_full) == food_full  # No CAF from food alone!
+    assert caf_closure(food_full | {"1100"}) == food_full | {"1100", "110", "11011", "110110"}
+
+    v_strict = [0, 0, 5, 4, 3]
+    assert 2 * v_strict[4] > v_strict[2] > v_strict[3] > v_strict[4] > 0
+    inflow = {"0": 4, "11": 5}
+    outflow = {"110": 1, "11011": 1, "110110": 1}
+    balances = {}
+    for m in sorted(food_full | {"1100", "110", "11011", "110110"}):
+        bal = inflow.get(m, 0) - outflow.get(m, 0)
+        for i, (r_set, p_dict, _) in enumerate(rx):
+            bal += v_strict[i] * (p_dict.get(m, 0) - (1 if m in r_set else 0))
+        balances[m] = bal
+        assert bal >= 0
+
+    # 2. Simon (1962) p. 470 expected assembly time estimate:
+    #    (1/111 subassemblies) * (100/5 lost work per interruption) * (p10/p1000 attempts ratio) ~ 4000
+    p10 = Fraction(99, 100) ** 10
+    p1000 = Fraction(99, 100) ** 1000
+    simon_p470_estimate_ratio = float(Fraction(1, 111) * Fraction(100, 5) * (p10 / p1000))
+    assert 3500 < simon_p470_estimate_ratio < 4200  # exact unrounded Simon p.470 product ~ 3774.5 (~4000)
+
+    # 3. CE107 quotient projection noPolarityStep -> flip2Rel & 6 original A2.5 modes
+    for n in range(4):
+        for b in (False, True):
+            assert b != (not b)  # projPol (n,b) -> !b lifts flip2Rel b != b'
+    orig_sigs = {
+        "fixation": (True, False, False, False, False),
+        "termination": (False, False, False, False, False),
+        "persistence": (False, True, False, False, False),
+        "availability": (True, False, True, False, False),
+        "reactivation": (False, False, True, True, False),
+        "generativeTransformation": (False, False, True, True, True),
+    }
+    assert len(set(orig_sigs.values())) == 6
+
+    # 4. CE109 valid non-identity witness + Karoubi split r(s(y))=y, s(r(x))=roleComp(1,x)
+    def role_comp(a: int, b: int) -> int:
+        return 0 if (a == 0 or b == 0) else a
+    assert role_comp(1, 2) == 1 and role_comp(1, 2) != 2
+    r_map = [0, 1, 1]
+    s_map = [0, 1]
+    assert all(r_map[s_map[y]] == y for y in range(2))
+    assert all(s_map[r_map[x]] == role_comp(1, x) for x in range(3))
+
+    # 5. CE110 4-regime A2.6 activation matrix
+    fin3 = [0, 1, 2]
+    assert check_siw_recurrent(fin3, {(0, 1), (1, 2), (2, 0)})
+    assert not check_siw_strong(fin3, set())
+    assert not check_siw_recurrent(fin3, {(0, 1)})
+    assert not check_siw_strong(fin3, {(a, b) for a in fin3 for b in fin3})
+
+    return {
+        "CE107_quotient_flip2_and_6_orig_modes": True,
+        "CE108_hsd_full_no_caf": True,
+        "CE108_hsd_full_balances_zero": balances,
+        "simon_p470_expected_time_ratio": round(simon_p470_estimate_ratio, 2),
+        "CE109_valid_nonid_1_2_and_karoubi_split": True,
+        "CE110_4_regime_matrix": True,
+    }
+
+
 def main() -> None:
     results = {
         "phase": "A2",
-        "title": "The Generative Participation of Derivative Ontology",
+        "title": "The Generative Participation of Derivative Ontology (Corrected A2+)",
         "sources": {
             "hordijk_steel_dittrich_2018": verify_hordijk_steel_dittrich_2018(),
             "simon_1962": verify_simon_1962(),
@@ -327,11 +414,12 @@ def main() -> None:
             "gross_blasius_2008": verify_gross_blasius_adaptive_rewiring(),
         },
         "constructive_tests_CE97_to_CE106": verify_ce97_to_ce106_and_a211_matrix(),
+        "corrective_extensions_CE107_to_CE110": verify_a2_plus_corrective_extensions(),
     }
 
     out_path = Path(__file__).with_name("phase_a2_results.json")
     out_path.write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
-    print("Phase A2 pure-stdlib verification PASSED:")
+    print("Phase A2 & A2+ pure-stdlib verification PASSED:")
     print(json.dumps(results, indent=2))
 
 

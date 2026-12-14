@@ -992,6 +992,42 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "missing_assumption": "Exact rfl isomorphism DerivAugmentedRel W D <-> PlainStateAugRel W D paired with strong enduring-object substFirstTransition and preserved CE51 modal bi-interpretability.",
         "philosophical_consequence": "Maintains strict ontological honesty: any explanatory advantage of GRF over state augmentation or substance-first accounts rests on constitutive origin/intervention asymmetry rather than bare transition-graph impossibility.",
     },
+    {
+        "id": "CE107",
+        "phase_ref": "A2+ Corrective Audit (quotient polarity factor on noPolarityStep & original 6 A2.5 modes)",
+        "original_statement": "noPolarityStep lacks binary alternating polarity structure, cardinality separation Fin 3 vs Fin 2 refutes binary polarity, or custom labels substitute for the original A2.5 modes.",
+        "counterexample_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
+        "corrected_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
+        "missing_assumption": "Formalizing projPol (n,b)=b as a surjective transition-preserving/lifting quotient from noPolarityStep onto flip2Rel, separating cardinality obstruction from structural polarity, and restoring the original 6 A2.5 modes via evalOrigModeOps.",
+        "philosophical_consequence": "Leaves universal binary internal polarity open rather than falsely refuted while grounding mode classification directly in graph-operational behavior.",
+    },
+    {
+        "id": "CE108",
+        "phase_ref": "A2+ Corrective Audit (original 8 A2.2 categories & full HSD formation-availability-participation)",
+        "original_statement": "Supplemental taxonomy labels suffice for A2.2, pre-outflow (4,3,2) satisfies strict 2v5 > v3 > v4 > v5, or RAF entails catalyst-free bootstrap (CAF) from food alone.",
+        "counterexample_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+        "corrected_theorem": "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+        "missing_assumption": "Full Fig. 3 food {0,1,00,01,10,11}, zero CAF from F alone (all n), derived 1100->110->o2 chain, strict flux (0,0,5,4,3) with outflows (1,1,1), seed-removal failure, and restored original 8 A2.2 categories.",
+        "philosophical_consequence": "Connects the original 8 substantival distinctions to a complete primary-source bootstrap and intervention test while flagging stipulated vs derived priority.",
+    },
+    {
+        "id": "CE109",
+        "phase_ref": "A2+ Corrective Audit (valid roleComp non-identity witness & explicit Karoubi split)",
+        "original_statement": "roleComp 1 0 != 1 proves 1 is not an identity element, or claiming an idempotent semigroup without retraction/section suffices for Karoubi role emergence.",
+        "counterexample_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope",
+        "corrected_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope",
+        "missing_assumption": "Using valid witness roleComp 1 2 = 1 != 2 alongside explicit Karoubi split-idempotent retraction/section (karoubiRetr, karoubiSect) satisfying r(s y) = y and s(r x) = roleComp 1 x.",
+        "philosophical_consequence": "Replaces an invalid identity refutation and constructs the exact Karoubi split subobject explicitly without claiming CE88 modules yield independent emergence.",
+    },
+    {
+        "id": "CE110",
+        "phase_ref": "A2+ Corrective Audit (A2.6 foundational directional activation & asymmetric failure)",
+        "original_statement": "Flipping two Boolean coordinates tests A2.6's directional complementarity between informational organization and relational fitting, or activation must hold symmetrically.",
+        "counterexample_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure",
+        "corrected_theorem": "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure",
+        "missing_assumption": "Independent 4-regime evaluation of HasInfoContrast3 and HasContCore3 across regBothActive3, regNeitherActive3, regInfoWithoutCont3, and boundary-gated regFitGatedStep.",
+        "philosophical_consequence": "Tests informational discrimination vs continuing relational fitting asymmetrically without forcing reciprocity or confusing coordinate bits with foundational capacities.",
+    },
 ]
 
 UNPROVED_OR_EXTERNAL_ITEMS: List[Dict[str, object]] = [

@@ -151,9 +151,10 @@ private theorem halfMod_fails_siw_strong (M : OpenRelModule Bool)
   have hzf : z = false ∧ w = true := (hstep z w).mp hzw
   exact Bool.noConfusion (hxt.2.symm.trans hzf.1)
 
-/-- Theorem & Counterexample CE102 (`0` axioms — Composite Role Emergence & Simon Link):
-    1. Associative Karoubi idempotent `e = 1` satisfies `e ∘ e = e` without acting as global
-       identity (`roleComp 1 0 ≠ 0`? Wait: `roleComp 1 0 = 0 ≠ 1`), witnessing emergent subsystem identity;
+/-- Theorem & Counterexample CE102 (`['propext']` — Composite Role Emergence & Simon Link;
+    note valid non-identity witness `roleComp 1 2 = 1 ≠ 2` & explicit Karoubi split added in `CE109`):
+    1. Associative idempotent `e = 1` satisfies `e ∘ e = e` (original conjunct `roleComp 1 0 ≠ 1` does
+       not refute identity alone, corrected constructively in `CE109`);
     2. Neither `activeMod` alone nor `derivMod` alone satisfies `IsSIW_Strong`, YET their
        boundary-compatible gluing `GluedModuleRel activeMod derivMod bridge12 bridge21` satisfies
        BOTH `IsSIW_Strong` and `IsSIW_Recurrent`, unlocking cross-boundary transition `(.inl true, .inr false)`;

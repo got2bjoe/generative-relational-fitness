@@ -191,7 +191,7 @@ private theorem allFin8_spec {p : Fin 8 → Bool} (h : allFin8 p = true) : ∀ m
   | 4 => exact h4.2 | 5 => exact h5.2 | 6 => exact h6.2 | 7 => exact h7.2
   | n + 8 => exact absurd hmv (Nat.not_lt_of_ge (Nat.le_add_left 8 n))
 
-/-- Theorem A2-S1 (`0` axioms — Hordijk, Steel & Dittrich 2018 Theorem 2(iii)):
+/-- Theorem A2-S1 (`['propext', 'Quot.sound']` — Hordijk, Steel & Dittrich 2018 Theorem 2(iii)):
     1. `hsdAllRx` (`{r0..r4}`) is a genuine RAF set (`IsRAF hsdCrs hsdAllRx`);
     2. `hsdOrg2` (`F ∪ {110, 11011, 110110}`) is BOTH COT-closed (`IsCOTClosed`) AND
        COT-self-maintaining under `hsdFluxOrg2 = (0, 0, 4, 3, 2)`;
@@ -344,7 +344,7 @@ private theorem simon_scaled_bound {a b : Nat} (ha : 0 < a) (hb : 0 < b)
       _ < 100 ^ 10 * (b ^ 10) ^ 100 := Nat.lt_trans h_a2 h_b2
   exact nat_lt_of_mul_lt_mul_left h_c2
 
-/-- Theorem A2-S2 (`0` axioms — Simon 1962 Watchmaker Stable Subassembly Advantage):
+/-- Theorem A2-S2 (`['propext']` — Simon 1962 Watchmaker Stable Subassembly Advantage):
     1. For ALL survival numerators `0 < q < D`, subassembly size `k ≥ 1`, and multiplicity
        `m ≥ 2`: `(q^k) * D^((m-1)*k) > q^(m*k)` (`(q/D)^k > (q/D)^(m*k)`);
     2. Concrete Simon (1962) p. 470 Hora vs Tempus check (`q=99, D=100, k=10`): `(99/100)^10 > 0.9`
@@ -407,5 +407,333 @@ theorem a2_turing_diffusion_instability_and_gross_blasius_adaptive_rewiring :
            Or.inr (Or.inr (Or.inl ⟨rfl, rfl⟩)), Or.inr (Or.inr (Or.inr ⟨rfl, rfl⟩))⟩⟩
   intro s2 hstep
   rcases hstep with ⟨h, _⟩ | ⟨h, _⟩ | ⟨h, _⟩ | ⟨h, _⟩ <;> cases h
+
+/-! ### 4. Full-Food Hordijk–Steel–Dittrich (2018) Expanded RN, CAF Absence & Strict Flux `(5,4,3)` -/
+
+/-- Full 10-species reaction system matching Figure 3 of Hordijk, Steel & Dittrich (2018) p. 7–9:
+    Food `F = {0:"0", 1:"1", 2:"00", 3:"01", 4:"10", 5:"11"}` (`m.val < 6`),
+    Non-food `{"1100"(6), "110"(7), "11011"(8), "110110"(9)}`. -/
+def hsdFullCrs : CRS 10 5 where
+  food m := m.val < 6
+  reac r m :=
+    match r.val, m.val with
+    | 0, 2 => 1 | 0, 5 => 1   -- r1: 00 + 11 -> 1100
+    | 1, 6 => 1               -- r2: 1100 -> 110 + 0
+    | 2, 7 => 1 | 2, 5 => 1   -- r3: 110 + 11 -> 11011
+    | 3, 8 => 1 | 3, 0 => 1   -- r4: 11011 + 0 -> 110110
+    | 4, 9 => 1               -- r5: 110110 -> 2*110
+    | _, _ => 0
+  prod r m :=
+    match r.val, m.val with
+    | 0, 6 => 1
+    | 1, 7 => 1 | 1, 0 => 1
+    | 2, 8 => 1
+    | 3, 9 => 1
+    | 4, 7 => 2
+    | _, _ => 0
+  cat r c :=
+    match r.val, c.val with
+    | 0, 6 => true
+    | 1, 6 => true
+    | 2, 7 => true
+    | 3, 7 => true
+    | 4, 7 => true
+    | _, _ => false
+
+private def scanAllM {M : Nat} (p : Fin M → Bool) : Nat → Bool
+  | 0 => true
+  | k + 1 =>
+    let rest := scanAllM p k
+    if h : k < M then rest && p ⟨k, h⟩ else rest
+
+private def scanAnyM {M : Nat} (p : Fin M → Bool) : Nat → Bool
+  | 0 => false
+  | k + 1 =>
+    let rest := scanAnyM p k
+    if h : k < M then rest || p ⟨k, h⟩ else rest
+
+/-- One-step catalyst-aware expansion (`CAF`-style): reaction `r` fires iff ALL reactants AND
+    at least one catalyst ALREADY belong to the current molecular set `w`. -/
+def cafStep {M R : Nat} (sys : CRS M R) (Rx : Fin R → Bool) (w : Fin M → Bool) (m : Fin M) : Bool :=
+  w m || scanAnyM (M := R) (fun r =>
+    Rx r &&
+    scanAllM (fun a => !(decide (sys.reac r a > 0)) || w a) M &&
+    scanAnyM (fun c => sys.cat r c && w c) M &&
+    decide (sys.prod r m > 0)) R
+
+def cafClosure {M R : Nat} (sys : CRS M R) (Rx : Fin R → Bool) (seed : Fin M → Bool) :
+    Nat → Fin M → Bool
+  | 0, m => seed m
+  | n + 1, m => cafStep sys Rx (cafClosure sys Rx seed n) m
+
+def hsdFullFoodOnly (m : Fin 10) : Bool := m.val < 6
+def hsdFullSeed1100 (m : Fin 10) : Bool := m.val < 6 || m.val = 6
+
+/-- Non-RAF COT organization `o2 = F ∪ {110(7), 11011(8), 110110(9)}` (no `1100(6)`). -/
+def hsdFullOrg2 (m : Fin 10) : Bool := m.val ≠ 6
+
+private def allFin10 (p : Fin 10 → Bool) : Bool :=
+  p ⟨0, by decide⟩ && p ⟨1, by decide⟩ && p ⟨2, by decide⟩ && p ⟨3, by decide⟩ && p ⟨4, by decide⟩ &&
+  p ⟨5, by decide⟩ && p ⟨6, by decide⟩ && p ⟨7, by decide⟩ && p ⟨8, by decide⟩ && p ⟨9, by decide⟩
+
+private theorem allFin10_spec {p : Fin 10 → Bool} (h : allFin10 p = true) : ∀ m : Fin 10, p m = true := by
+  intro m; rcases m with ⟨mv, hmv⟩; dsimp [allFin10] at h
+  have h9 := Bool.and_eq_true_iff.mp h
+  have h8 := Bool.and_eq_true_iff.mp h9.1
+  have h7 := Bool.and_eq_true_iff.mp h8.1
+  have h6 := Bool.and_eq_true_iff.mp h7.1
+  have h5 := Bool.and_eq_true_iff.mp h6.1
+  have h4 := Bool.and_eq_true_iff.mp h5.1
+  have h3 := Bool.and_eq_true_iff.mp h4.1
+  have h2 := Bool.and_eq_true_iff.mp h3.1
+  have h1 := Bool.and_eq_true_iff.mp h2.1
+  match mv with
+  | 0 => exact h1.1 | 1 => exact h1.2 | 2 => exact h2.2 | 3 => exact h3.2 | 4 => exact h4.2
+  | 5 => exact h5.2 | 6 => exact h6.2 | 7 => exact h7.2 | 8 => exact h8.2 | 9 => exact h9.2
+  | n + 10 => exact absurd hmv (Nat.not_lt_of_ge (Nat.le_add_left 10 n))
+
+private theorem cafStep_food_stable :
+    ∀ m : Fin 10, cafStep hsdFullCrs hsdAllRx hsdFullFoodOnly m = hsdFullFoodOnly m := by
+  intro m
+  have hc : allFin10 (fun m' => cafStep hsdFullCrs hsdAllRx hsdFullFoodOnly m' == hsdFullFoodOnly m') = true := by
+    decide
+  exact beq_iff_eq.mp (allFin10_spec hc m)
+
+private theorem cafClosure_food_stable (n : Nat) :
+    ∀ m : Fin 10, cafClosure hsdFullCrs hsdAllRx hsdFullFoodOnly n m = hsdFullFoodOnly m := by
+  induction n with
+  | zero => intro m; rfl
+  | succ k ih =>
+    intro m
+    have hfun : cafClosure hsdFullCrs hsdAllRx hsdFullFoodOnly k = hsdFullFoodOnly := funext ih
+    dsimp [cafClosure]
+    rw [hfun]
+    exact cafStep_food_stable m
+
+/-- Expanded COT reaction-network flux balance (enforcing: nonnegative flux `0 ≤ flux`, active
+    reactions strictly positive, disabled reactions `= 0`, positive food inflows matching
+    consumption, strictly positive non-food outflows inside `O` and zero outside `O`, and
+    exact steady-state nonnegative balance across EVERY molecule `m : Fin M`). -/
+def HasExpandedFluxBalance {M R : Nat} (sys : CRS M R) (O : Fin M → Bool)
+    (flux : Fin R → Int) (inflow outflow : Fin M → Int) : Prop :=
+  (∀ r : Fin R, 0 ≤ flux r) ∧
+  (∀ r : Fin R,
+    ((∀ m : Fin M, sys.reac r m > 0 → O m = true) ∧
+     (∃ c : Fin M, sys.cat r c = true ∧ O c = true)) ↔ 0 < flux r) ∧
+  (∀ m : Fin M, 0 ≤ inflow m ∧ 0 ≤ outflow m) ∧
+  (∀ m : Fin M, sys.food m = false → inflow m = 0) ∧
+  (∀ m : Fin M, sys.food m = false → O m = true → 0 < outflow m) ∧
+  (∀ m : Fin M, O m = false → outflow m = 0) ∧
+  (∀ m : Fin M,
+    let rec sumNet : Nat → Int
+      | 0 => 0
+      | k + 1 =>
+        let rest := sumNet k
+        if h : k < R then
+          let rk : Fin R := ⟨k, h⟩
+          rest + flux rk * ((sys.prod rk m : Int) - (sys.reac rk m : Int))
+        else rest
+    0 ≤ inflow m - outflow m + sumNet R)
+
+/-- Exact strict HSD (2018) p. 9 flux witness `(0, 0, 5, 4, 3)` (`2*3 = 6 > 5 > 4 > 3 > 0`),
+    with balanced food inflows `(4, 0, 0, 0, 0, 5, 0, 0, 0, 0)` and positive non-food outflows
+    `(0, 0, 0, 0, 0, 0, 0, 1, 1, 1)` on `{110, 11011, 110110}` (zero on absent `1100`). -/
+def hsdFullStrictFlux (r : Fin 5) : Int :=
+  match r.val with
+  | 2 => 5   -- r3
+  | 3 => 4   -- r4
+  | 4 => 3   -- r5
+  | _ => 0
+
+def hsdFullInflow (m : Fin 10) : Int :=
+  match m.val with
+  | 0 => 4   -- "0" consumed by r4 (flux 4)
+  | 5 => 5   -- "11" consumed by r3 (flux 5)
+  | _ => 0
+
+def hsdFullOutflow (m : Fin 10) : Int :=
+  match m.val with
+  | 7 | 8 | 9 => 1   -- positive +1 outflow on every active non-food species in o2
+  | _ => 0
+
+private theorem molClosure_hsdFull_sub_food (n : Nat) :
+    ∀ m : Fin 10, molClosure hsdFullCrs hsdSubRx hsdFullCrs.food n m = hsdFullFoodOnly m := by
+  induction n with
+  | zero => intro m; rfl
+  | succ k ih =>
+    intro m
+    have hfun : molClosure hsdFullCrs hsdSubRx hsdFullCrs.food k = hsdFullFoodOnly := funext ih
+    dsimp [molClosure]
+    rw [hfun]
+    have hno : decide (∃ r : Fin 5, hsdSubRx r = true ∧ hsdFullCrs.prod r m > 0 ∧
+        ∀ req : Fin 10, hsdFullCrs.reac r req > 0 → hsdFullFoodOnly req = true) = false := by
+      refine decide_eq_false ?_
+      rintro ⟨⟨rv, hrv⟩, hsub, _, hreq⟩
+      match rv with
+      | 0 => have h0 : (⟨0, hrv⟩ : Fin 5) = ⟨0, by decide⟩ := rfl; rw [h0] at hsub; exact absurd hsub (by decide)
+      | 1 => have h1 : (⟨1, hrv⟩ : Fin 5) = ⟨1, by decide⟩ := rfl; rw [h1] at hsub; exact absurd hsub (by decide)
+      | 2 =>
+        have h2 : (⟨2, hrv⟩ : Fin 5) = ⟨2, by decide⟩ := rfl
+        rw [h2] at hreq
+        exact absurd (hreq ⟨7, by decide⟩ (by decide)) (by decide)
+      | 3 =>
+        have h3 : (⟨3, hrv⟩ : Fin 5) = ⟨3, by decide⟩ := rfl
+        rw [h3] at hreq
+        exact absurd (hreq ⟨8, by decide⟩ (by decide)) (by decide)
+      | 4 =>
+        have h4 : (⟨4, hrv⟩ : Fin 5) = ⟨4, by decide⟩ := rfl
+        rw [h4] at hreq
+        exact absurd (hreq ⟨9, by decide⟩ (by decide)) (by decide)
+      | n + 5 => exact absurd hrv (Nat.not_lt_of_ge (Nat.le_add_left 5 n))
+    rw [hno, Bool.or_false]
+
+private def sumNetFullFin10 (m : Fin 10) : Int :=
+  let rec go : Nat → Int
+    | 0 => 0
+    | k + 1 =>
+      let rest := go k
+      if h : k < 5 then
+        let rk : Fin 5 := ⟨k, h⟩
+        rest + hsdFullStrictFlux rk * ((hsdFullCrs.prod rk m : Int) - (hsdFullCrs.reac rk m : Int))
+      else rest
+  go 5
+
+/-- Theorem A2-S4 (`['propext', 'Quot.sound']` — Full Fig. 3 Source-Grounded Bootstrap & Strict Flux):
+    1. `hsdFullCrs` is NOT a CAF from food `F` alone (`∀ n`, `cafClosure ... hsdFullFoodOnly n`
+       never produces `1100(6)` or `110(7)`), even though `maxRAF` is `F`-generated;
+    2. Starting from seed `1100(6)`, catalyst-aware reachability DERIVES availability of `110(7)`,
+       `11011(8)`, and `110110(9)` in sequence (`formation → availability`);
+    3. `hsdFullOrg2` satisfies `IsCOTClosed` and strict `HasExpandedFluxBalance` under
+       `(0, 0, 5, 4, 3)` (`2*v5 > v3 > v4 > v5`, pre-outflow `(+1, +1, +1)` & `outflow = 1 > 0`
+       for all present non-food species, zero on `1100` & disabled `r1, r2`);
+    4. Interventions: removing the catalyst seed (`hsdFullFoodOnly`) or restricting to `hsdSubRx`
+       without `110` blocks formation (`= false`). -/
+theorem a2_hsd_full_food_strict_flux_and_bootstrap_interventions :
+    (∀ n : Nat,
+      cafClosure hsdFullCrs hsdAllRx hsdFullFoodOnly n ⟨6, by decide⟩ = false ∧
+      cafClosure hsdFullCrs hsdAllRx hsdFullFoodOnly n ⟨7, by decide⟩ = false) ∧
+    (cafClosure hsdFullCrs hsdAllRx hsdFullSeed1100 1 ⟨7, by decide⟩ = true ∧
+     cafClosure hsdFullCrs hsdAllRx hsdFullSeed1100 3 ⟨9, by decide⟩ = true) ∧
+    (2 * hsdFullStrictFlux ⟨4, by decide⟩ > hsdFullStrictFlux ⟨2, by decide⟩ ∧
+     hsdFullStrictFlux ⟨2, by decide⟩ > hsdFullStrictFlux ⟨3, by decide⟩ ∧
+     hsdFullStrictFlux ⟨3, by decide⟩ > hsdFullStrictFlux ⟨4, by decide⟩ ∧
+     IsCOTClosed hsdFullCrs hsdFullOrg2 ∧
+     HasExpandedFluxBalance hsdFullCrs hsdFullOrg2 hsdFullStrictFlux hsdFullInflow hsdFullOutflow) ∧
+    (molClosure hsdFullCrs hsdSubRx hsdFullFoodOnly 6 ⟨7, by decide⟩ = false ∧
+     ¬ IsFGenerated hsdFullCrs hsdSubRx) := by
+  refine ⟨fun n => ⟨cafClosure_food_stable n ⟨6, by decide⟩,
+                    cafClosure_food_stable n ⟨7, by decide⟩⟩,
+          ⟨by decide, by decide⟩,
+          ⟨by decide, by decide, by decide, ?_, ?_⟩,
+          ⟨molClosure_hsdFull_sub_food 6 ⟨7, by decide⟩, ?_⟩⟩
+  · intro r hreac hcat p hp
+    have hp6 : p.val ≠ 6 := by
+      intro hp6eq
+      have hp6' : p = ⟨6, by decide⟩ := Fin.ext hp6eq
+      rw [hp6'] at hp
+      rcases r with ⟨rv, hrv⟩
+      match rv with
+      | 0 =>
+        have hr0 : (⟨0, hrv⟩ : Fin 5) = ⟨0, by decide⟩ := rfl
+        rw [hr0] at hcat
+        rcases hcat with ⟨c, hc, ho⟩
+        have hno : allFin10 (fun c' => !(hsdFullCrs.cat ⟨0, by decide⟩ c' && hsdFullOrg2 c')) = true := by decide
+        have hc' := allFin10_spec hno c
+        rw [hc, ho] at hc'
+        exact absurd hc' (by decide)
+      | 1 =>
+        have hr1 : (⟨1, hrv⟩ : Fin 5) = ⟨1, by decide⟩ := rfl
+        rw [hr1] at hreac
+        exact absurd (hreac ⟨6, by decide⟩ (by decide)) (by decide)
+      | 2 =>
+        have hr2 : (⟨2, hrv⟩ : Fin 5) = ⟨2, by decide⟩ := rfl
+        rw [hr2] at hp; exact absurd hp (by decide)
+      | 3 =>
+        have hr3 : (⟨3, hrv⟩ : Fin 5) = ⟨3, by decide⟩ := rfl
+        rw [hr3] at hp; exact absurd hp (by decide)
+      | 4 =>
+        have hr4 : (⟨4, hrv⟩ : Fin 5) = ⟨4, by decide⟩ := rfl
+        rw [hr4] at hp; exact absurd hp (by decide)
+      | n + 5 => exact absurd hrv (Nat.not_lt_of_ge (Nat.le_add_left 5 n))
+    exact decide_eq_true hp6
+  · refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
+    · intro r
+      have h : allFin5 (fun r' => decide (0 ≤ hsdFullStrictFlux r')) = true := by decide
+      exact of_decide_eq_true (allFin5_spec h r)
+    · intro r; constructor
+      · rintro ⟨hreac, hcat⟩
+        rcases r with ⟨rv, hrv⟩
+        match rv with
+        | 0 =>
+          have hr0 : (⟨0, hrv⟩ : Fin 5) = ⟨0, by decide⟩ := rfl
+          rw [hr0] at hcat
+          rcases hcat with ⟨c, hc, ho⟩
+          have hno : allFin10 (fun c' => !(hsdFullCrs.cat ⟨0, by decide⟩ c' && hsdFullOrg2 c')) = true := by decide
+          have hc' := allFin10_spec hno c
+          rw [hc, ho] at hc'
+          exact absurd hc' (by decide)
+        | 1 =>
+          have hr1 : (⟨1, hrv⟩ : Fin 5) = ⟨1, by decide⟩ := rfl
+          rw [hr1] at hreac
+          exact absurd (hreac ⟨6, by decide⟩ (by decide)) (by decide)
+        | 2 => have hr2 : (⟨2, hrv⟩ : Fin 5) = ⟨2, by decide⟩ := rfl; rw [hr2]; decide
+        | 3 => have hr3 : (⟨3, hrv⟩ : Fin 5) = ⟨3, by decide⟩ := rfl; rw [hr3]; decide
+        | 4 => have hr4 : (⟨4, hrv⟩ : Fin 5) = ⟨4, by decide⟩ := rfl; rw [hr4]; decide
+        | n + 5 => exact absurd hrv (Nat.not_lt_of_ge (Nat.le_add_left 5 n))
+      · intro hpos
+        rcases r with ⟨rv, hrv⟩
+        match rv with
+        | 0 => have hr0 : (⟨0, hrv⟩ : Fin 5) = ⟨0, by decide⟩ := rfl; rw [hr0] at hpos; exact absurd hpos (by decide)
+        | 1 => have hr1 : (⟨1, hrv⟩ : Fin 5) = ⟨1, by decide⟩ := rfl; rw [hr1] at hpos; exact absurd hpos (by decide)
+        | 2 =>
+          have hr2 : (⟨2, hrv⟩ : Fin 5) = ⟨2, by decide⟩ := rfl
+          rw [hr2]
+          refine ⟨fun m hm => ?_, ⟨⟨7, by decide⟩, by decide, by decide⟩⟩
+          have hcheck : allFin10 (fun m' => !(decide (hsdFullCrs.reac ⟨2, by decide⟩ m' > 0)) || hsdFullOrg2 m') = true := by decide
+          have hc := allFin10_spec hcheck m
+          rw [decide_eq_true hm] at hc; exact hc
+        | 3 =>
+          have hr3 : (⟨3, hrv⟩ : Fin 5) = ⟨3, by decide⟩ := rfl
+          rw [hr3]
+          refine ⟨fun m hm => ?_, ⟨⟨7, by decide⟩, by decide, by decide⟩⟩
+          have hcheck : allFin10 (fun m' => !(decide (hsdFullCrs.reac ⟨3, by decide⟩ m' > 0)) || hsdFullOrg2 m') = true := by decide
+          have hc := allFin10_spec hcheck m
+          rw [decide_eq_true hm] at hc; exact hc
+        | 4 =>
+          have hr4 : (⟨4, hrv⟩ : Fin 5) = ⟨4, by decide⟩ := rfl
+          rw [hr4]
+          refine ⟨fun m hm => ?_, ⟨⟨7, by decide⟩, by decide, by decide⟩⟩
+          have hcheck : allFin10 (fun m' => !(decide (hsdFullCrs.reac ⟨4, by decide⟩ m' > 0)) || hsdFullOrg2 m') = true := by decide
+          have hc := allFin10_spec hcheck m
+          rw [decide_eq_true hm] at hc; exact hc
+        | n + 5 => exact absurd hrv (Nat.not_lt_of_ge (Nat.le_add_left 5 n))
+    · intro m
+      have h : allFin10 (fun m' => decide (0 ≤ hsdFullInflow m' ∧ 0 ≤ hsdFullOutflow m')) = true := by decide
+      exact of_decide_eq_true (allFin10_spec h m)
+    · intro m hnf
+      have h : allFin10 (fun m' => hsdFullCrs.food m' || decide (hsdFullInflow m' = 0)) = true := by decide
+      have hm := allFin10_spec h m
+      rw [hnf] at hm
+      exact of_decide_eq_true hm
+    · intro m hnf ho
+      have h : allFin10 (fun m' => hsdFullCrs.food m' || !(hsdFullOrg2 m') || decide (0 < hsdFullOutflow m')) = true := by decide
+      have hm := allFin10_spec h m
+      rw [hnf, ho] at hm
+      exact of_decide_eq_true hm
+    · intro m ho
+      have h : allFin10 (fun m' => hsdFullOrg2 m' || decide (hsdFullOutflow m' = 0)) = true := by decide
+      have hm := allFin10_spec h m
+      rw [ho] at hm
+      exact of_decide_eq_true hm
+    · intro m
+      have h : allFin10 (fun m' => decide (0 ≤ hsdFullInflow m' - hsdFullOutflow m' + sumNetFullFin10 m')) = true := by
+        decide
+      exact of_decide_eq_true (allFin10_spec h m)
+  · intro hfg
+    have hc7 : molClosure hsdFullCrs hsdSubRx hsdFullCrs.food 5 ⟨7, by decide⟩ = true :=
+      hfg ⟨2, by decide⟩ rfl ⟨7, by decide⟩ (by decide)
+    have hf7 : molClosure hsdFullCrs hsdSubRx hsdFullCrs.food 5 ⟨7, by decide⟩ = false :=
+      molClosure_hsdFull_sub_food 5 ⟨7, by decide⟩
+    exact Bool.noConfusion (hc7.symm.trans hf7)
 
 end GRF.A2SourceFoundations

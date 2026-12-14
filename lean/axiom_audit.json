@@ -8,8 +8,9 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 86,
+  "files_checked": 87,
   "files": [
+    "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
     "GRF/A2DerivativeConstitution.lean",
     "GRF/A2MediationAndOperationalRecords.lean",
@@ -97,10 +98,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 304,
+  "theorem_count": 309,
   "category_counts": {
-    "pure_constructive_0_axioms": 171,
-    "intuitionistic_quotient_no_choice": 130,
+    "pure_constructive_0_axioms": 173,
+    "intuitionistic_quotient_no_choice": 133,
     "classical_choice": 3
   },
   "theorems": [
@@ -1914,6 +1915,14 @@
       "category": "pure_constructive_0_axioms"
     },
     {
+      "theorem": "GRF.A2SourceFoundations.a2_hsd_full_food_strict_flux_and_bootstrap_interventions",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
       "theorem": "GRF.A2DerivativeConstitution.a2_ce97_substantival_taxonomy_and_identical_origin_divergence",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
@@ -1973,6 +1982,32 @@
     },
     {
       "theorem": "GRF.A2CrossScaleAndRivals.a2_ce106_honest_state_augmentation_equivalence_and_substance_rival",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.A2CorrectiveAudit.a2_corr_ce108_original_eight_categories_and_hsd_formation_intervention",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.A2CorrectiveAudit.a2_corr_ce109_valid_nonidentity_witness_and_karoubi_scope",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.A2CorrectiveAudit.a2_corr_ce110_a26_foundational_directions_and_asymmetric_failure",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }

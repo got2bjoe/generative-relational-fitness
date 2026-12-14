@@ -1,6 +1,6 @@
 {
   "phase": "A2",
-  "title": "The Generative Participation of Derivative Ontology",
+  "title": "The Generative Participation of Derivative Ontology (Corrected A2+)",
   "sources": {
     "hordijk_steel_dittrich_2018": {
       "closure_all_rx": [
@@ -71,5 +71,24 @@
     "CE104_A211h_verified": true,
     "CE105_A29_A212_verified": true,
     "CE106_A213_A214_verified": true
+  },
+  "corrective_extensions_CE107_to_CE110": {
+    "CE107_quotient_flip2_and_6_orig_modes": true,
+    "CE108_hsd_full_no_caf": true,
+    "CE108_hsd_full_balances_zero": {
+      "0": 0,
+      "00": 0,
+      "01": 0,
+      "1": 0,
+      "10": 0,
+      "11": 0,
+      "110": 0,
+      "1100": 0,
+      "11011": 0,
+      "110110": 0
+    },
+    "simon_p470_expected_time_ratio": 3774.54,
+    "CE109_valid_nonid_1_2_and_karoubi_split": true,
+    "CE110_4_regime_matrix": true
   }
 }
