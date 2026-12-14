@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 1128,
-  "total_kernel_theorems": 395,
+  "total_kernel_declarations": 1138,
+  "total_kernel_theorems": 401,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -614,6 +614,24 @@
       "corrected_theorem": "GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer",
       "missing_assumption": "Distinguishing symmetric cyclic choreography (choreoGRF) from coherent yet self-terminating organization (destCollGRF).",
       "philosophical_consequence": "Proves decentralized collective wisdom is constructively possible without privileging a central controller."
+    },
+    {
+      "id": "CE69",
+      "phase_ref": "X6 / X+2 (CE60 GIS selectivity loss attributed to group symmetry rather than label erasure)",
+      "original_statement": "Embedding a Generalized Interval System (GIS) directly into GRF destroys all selective differentiation because musical symmetry itself eliminates contrast.",
+      "counterexample_theorem": "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+      "corrected_theorem": "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+      "missing_assumption": "Distinguishing unlabelled binary state-reachability projection gisRel (which erases interval labels i) from labelled ternary incidence gisToGRF (which preserves Differentiates for every i != j).",
+      "philosophical_consequence": "Clarifies CE60 as a projection/label-erasure and state-saturation sensitivity rather than an obstruction from musical group symmetry."
+    },
+    {
+      "id": "CE70",
+      "phase_ref": "X9 / X+2 (harmonic crowding/density automatically destroys operational selectivity)",
+      "original_statement": "Once octave-reduced harmonic fifth ratios become arbitrarily crowded (< 1/M gaps at all M >= 1), the pitch space necessarily collapses to permissive selectivity loss.",
+      "counterexample_theorem": "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
+      "corrected_theorem": "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
+      "missing_assumption": "Separating geometric pitch-set density/crowding from total permissiveness (forgetting relational bounds); fifthStepRel sustains full IsSIW_Strong on the exact crowded fifth carrier.",
+      "philosophical_consequence": "Prevents conflating dense harmonic availability with total relational permissiveness or acoustic noise."
     }
   ],
   "unproved_or_external_items": [
@@ -1135,6 +1153,145 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.AdversarialReconstruction.p3_ce19_restricted_effect_octahedron_breaks_nrh_and_ssd"
+      ]
+    },
+    {
+      "name": "GRF.AncientHarmonicMatrices.octBin",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AncientHarmonicMatrices.octExp3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AncientHarmonicMatrices",
+      "module_sha256": "af1a68ac8a0c8dd7f55735e752f84de4c34777cafd546dd20dd3de805e6f4430",
+      "transitive_grf_deps": [
+        "GRF.AncientHarmonicMatrices.octExp3"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.AncientHarmonicMatrices.xplus_universal_arbitrary_small_harmonic_gaps",
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AncientHarmonicMatrices.xplus_universal_arbitrary_small_harmonic_gaps",
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
+      ]
+    },
+    {
+      "name": "GRF.AncientHarmonicMatrices.octExp3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AncientHarmonicMatrices",
+      "module_sha256": "af1a68ac8a0c8dd7f55735e752f84de4c34777cafd546dd20dd3de805e6f4430",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.AncientHarmonicMatrices.octBin",
+        "GRF.AncientHarmonicMatrices.xplus_octave_reduced_fifth_powers_distinct",
+        "GRF.AncientHarmonicMatrices.xplus_universal_arbitrary_small_harmonic_gaps",
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AncientHarmonicMatrices.octBin",
+        "GRF.AncientHarmonicMatrices.xplus_octave_reduced_fifth_powers_distinct",
+        "GRF.AncientHarmonicMatrices.xplus_universal_arbitrary_small_harmonic_gaps",
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
+      ]
+    },
+    {
+      "name": "GRF.AncientHarmonicMatrices.xplus_mcclain_reciprocal_yantra_and_atlantis_octaves",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AncientHarmonicMatrices.yantraVal"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.AncientHarmonicMatrices",
+      "module_sha256": "af1a68ac8a0c8dd7f55735e752f84de4c34777cafd546dd20dd3de805e6f4430",
+      "transitive_grf_deps": [
+        "GRF.AncientHarmonicMatrices.yantraVal"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.AncientHarmonicMatrices.xplus_octave_reduced_fifth_powers_distinct",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AncientHarmonicMatrices.octExp3"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.AncientHarmonicMatrices",
+      "module_sha256": "af1a68ac8a0c8dd7f55735e752f84de4c34777cafd546dd20dd3de805e6f4430",
+      "transitive_grf_deps": [
+        "GRF.AncientHarmonicMatrices.octExp3"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.AncientHarmonicMatrices.xplus_universal_arbitrary_small_harmonic_gaps",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AncientHarmonicMatrices.octBin",
+        "GRF.AncientHarmonicMatrices.octExp3"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.AncientHarmonicMatrices",
+      "module_sha256": "af1a68ac8a0c8dd7f55735e752f84de4c34777cafd546dd20dd3de805e6f4430",
+      "transitive_grf_deps": [
+        "GRF.AncientHarmonicMatrices.octBin",
+        "GRF.AncientHarmonicMatrices.octExp3"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
+      ]
+    },
+    {
+      "name": "GRF.AncientHarmonicMatrices.yantraVal",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.AncientHarmonicMatrices",
+      "module_sha256": "af1a68ac8a0c8dd7f55735e752f84de4c34777cafd546dd20dd3de805e6f4430",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.AncientHarmonicMatrices.xplus_mcclain_reciprocal_yantra_and_atlantis_octaves"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.AncientHarmonicMatrices.xplus_mcclain_reciprocal_yantra_and_atlantis_octaves"
       ]
     },
     {
@@ -12680,7 +12837,9 @@
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
       ],
       "transitive_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y8_ce67_periodicity_binding_and_sync_do_not_entail_full_wisdom",
@@ -12689,7 +12848,9 @@
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
       ]
     },
     {
@@ -12737,7 +12898,9 @@
         "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ],
       "transitive_reverse_dependents": [
         "GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer",
@@ -12745,7 +12908,9 @@
         "GRF.FormalHardening.wplus_ce56_fixed_rule_tree_bounded_roles_vs_rule_emergent_renewal",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -14713,6 +14878,7 @@
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.MusicalInformationAndNoise.x3_contextual_pitch_role_constitution",
         "GRF.MusicalInformationAndNoise.x4_ce57_equal_entropy_underdetermines_musical_organization",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
         "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation",
         "GRF.TransformativeRenewal.u2_ce32_static_viability_misses_turnover_renewal",
@@ -14740,6 +14906,8 @@
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.MusicalInformationAndNoise.x3_contextual_pitch_role_constitution",
         "GRF.MusicalInformationAndNoise.x4_ce57_equal_entropy_underdetermines_musical_organization",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
         "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation",
         "GRF.TransformativeRenewal.u2_ce32_static_viability_misses_turnover_renewal",
@@ -14954,6 +15122,8 @@
         "GRF.OperationalQuotientSensitivity.coarse3",
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.SecondOrderConstitution.flattenSecondOrder",
         "GRF.SecondOrderConstitution.openSpawnGRF",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
@@ -15055,6 +15225,7 @@
         "GRF.OperationalQuotientSensitivity.IsBisimulation",
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
@@ -15130,6 +15301,8 @@
         "GRF.OperationalQuotientSensitivity.IsBisimulation",
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
@@ -15324,6 +15497,7 @@
         "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
         "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
         "GRF.StructuralSelectivity.v1_reversible_permissiveness_forces_universal_viability",
         "GRF.StructuralViabilityTheory.reachN_symm",
         "GRF.StructuralViabilityTheory.reachN_trans",
@@ -15343,6 +15517,7 @@
         "GRF.GRFWorldCore.q1_viable_kernel_implies_indefinite_continuation",
         "GRF.GrammarAndReification.t1_phase_u_assumption_archaeology_separations",
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
         "GRF.StructuralSelectivity.v1_reversible_permissiveness_forces_universal_viability",
         "GRF.StructuralViabilityTheory.reachN_symm",
         "GRF.StructuralViabilityTheory.reachN_trans",
@@ -15473,6 +15648,7 @@
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
@@ -15506,6 +15682,7 @@
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
@@ -16125,7 +16302,8 @@
         "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
       ],
       "transitive_reverse_dependents": [
-        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
       ]
     },
     {
@@ -16148,7 +16326,8 @@
         "GRF.HarmonicSelectivityAndObstruction.HarmDissFit",
         "GRF.HarmonicSelectivityAndObstruction.harmDissGRF",
         "GRF.HarmonicSelectivityAndObstruction.instDecidableEqDissState",
-        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
       ],
       "transitive_reverse_dependents": [
         "GRF.HarmonicSelectivityAndObstruction.DissState.ctorElim",
@@ -16158,7 +16337,8 @@
         "GRF.HarmonicSelectivityAndObstruction.HarmDissFit",
         "GRF.HarmonicSelectivityAndObstruction.harmDissGRF",
         "GRF.HarmonicSelectivityAndObstruction.instDecidableEqDissState",
-        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
       ]
     },
     {
@@ -16277,7 +16457,8 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.HarmonicSelectivityAndObstruction.harmDissGRF",
-        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
       ]
     },
     {
@@ -16293,10 +16474,12 @@
       "module_sha256": "0eb622a40ff890d4df8228d9596b86de7e5032ea6d6007e118aa24df562cb35c",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
-        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
       ],
       "transitive_reverse_dependents": [
-        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
       ]
     },
     {
@@ -16347,10 +16530,12 @@
         "GRF.HarmonicSelectivityAndObstruction.HarmDissFit"
       ],
       "direct_reverse_dependents": [
-        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
       ],
       "transitive_reverse_dependents": [
-        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
       ]
     },
     {
@@ -16389,10 +16574,12 @@
       "module_sha256": "0eb622a40ff890d4df8228d9596b86de7e5032ea6d6007e118aa24df562cb35c",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
-        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
       ],
       "transitive_reverse_dependents": [
-        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance",
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
       ]
     },
     {
@@ -16433,8 +16620,12 @@
         "GRF.HarmonicSelectivityAndObstruction.harmDissGRF",
         "GRF.HarmonicSelectivityAndObstruction.octaveThirdScale"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis"
+      ]
     },
     {
       "name": "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
@@ -19255,7 +19446,8 @@
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
         "GRF.MusicalCompoundingAndIsomorphism.gisRel",
         "GRF.MusicalCompoundingAndIsomorphism.gisToGRF",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ],
       "transitive_reverse_dependents": [
         "GRF.HarmonicSelectivityAndObstruction.gisStepRel",
@@ -19272,7 +19464,8 @@
         "GRF.MusicalCompoundingAndIsomorphism.gisToGRF",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19304,7 +19497,8 @@
       "transitive_reverse_dependents": [
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19328,10 +19522,12 @@
         "GRF.MusicTransformationalTheory.SimpleGroup.mul"
       ],
       "direct_reverse_dependents": [
-        "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge"
+        "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ],
       "transitive_reverse_dependents": [
-        "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge"
+        "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19363,7 +19559,8 @@
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
         "GRF.MusicTransformationalTheory.GIS.condA",
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19394,7 +19591,8 @@
         "GRF.MusicalCompoundingAndIsomorphism.gisToGRF",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ],
       "transitive_reverse_dependents": [
         "GRF.HarmonicSelectivityAndObstruction.gisStepRel",
@@ -19406,7 +19604,8 @@
         "GRF.MusicalCompoundingAndIsomorphism.gisToGRF",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19507,7 +19706,8 @@
         "GRF.MusicalInformationAndNoise.pitchRoleInKey",
         "GRF.MusicalInformationAndNoise.transposedMelody",
         "GRF.MusicalInformationAndNoise.x3_contextual_pitch_role_constitution",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ],
       "transitive_reverse_dependents": [
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
@@ -19541,7 +19741,8 @@
         "GRF.MusicalInformationAndNoise.pitchRoleInKey",
         "GRF.MusicalInformationAndNoise.transposedMelody",
         "GRF.MusicalInformationAndNoise.x3_contextual_pitch_role_constitution",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19588,7 +19789,8 @@
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.MusicalInformationAndNoise.transposedMelody",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19668,7 +19870,8 @@
         "GRF.MusicTransformationalTheory.z12Group",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19755,7 +19958,8 @@
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.MusicalInformationAndNoise.transposedMelody",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19796,7 +20000,8 @@
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19833,7 +20038,8 @@
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
         "GRF.MusicalInformationAndNoise.transposedMelody",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19893,7 +20099,8 @@
         "GRF.MusicalCompoundingAndIsomorphism.gisToGRF",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19924,7 +20131,8 @@
         "GRF.MusicTransformationalTheory.SimpleGroup.inv_mul",
         "GRF.MusicTransformationalTheory.SimpleGroup.mul_inv",
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -19955,7 +20163,8 @@
       "transitive_reverse_dependents": [
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -20054,7 +20263,8 @@
         "GRF.MusicalCompoundingAndIsomorphism.gisToGRF",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -20081,7 +20291,8 @@
       "transitive_reverse_dependents": [
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -20135,7 +20346,8 @@
       "transitive_reverse_dependents": [
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -20170,7 +20382,8 @@
         "GRF.MusicTransformationalTheory.SimpleGroup.mul_one",
         "GRF.MusicTransformationalTheory.SimpleGroup.one_mul",
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -20199,7 +20412,8 @@
       "transitive_reverse_dependents": [
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -20459,7 +20673,8 @@
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -20687,7 +20902,8 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.HarmonicSelectivityAndObstruction.x9_living_calculus_gis_vs_voice_modulation_bridge",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -20723,7 +20939,8 @@
         "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
-        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition"
+        "GRF.MusicalInformationAndNoise.x4_ce58_fixed_reproduction_fails_generative_transposition",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -20736,7 +20953,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.MusicalCompoundingAndIsomorphism.WeightedExp.mk.inj",
@@ -20767,7 +20984,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicalCompoundingAndIsomorphism.WeightedExp"
       ],
@@ -20793,7 +21010,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicalCompoundingAndIsomorphism.WeightedExp",
         "GRF.MusicalCompoundingAndIsomorphism.WeightedExp.mk.inj"
@@ -20813,7 +21030,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicalCompoundingAndIsomorphism.WeightedExp"
       ],
@@ -20835,7 +21052,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.MusicalCompoundingAndIsomorphism.WeightedGRF.mk.inj",
@@ -20866,7 +21083,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicalCompoundingAndIsomorphism.WeightedGRF"
       ],
@@ -20892,7 +21109,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicalCompoundingAndIsomorphism.WeightedGRF",
         "GRF.MusicalCompoundingAndIsomorphism.WeightedGRF.mk.inj"
@@ -20912,7 +21129,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicalCompoundingAndIsomorphism.WeightedGRF"
       ],
@@ -20940,7 +21157,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicTransformationalTheory.P12",
         "GRF.MusicalInformationAndNoise.HarmonicRole",
@@ -20967,7 +21184,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicalCompoundingAndIsomorphism.WeightedExp",
         "GRF.MusicalCompoundingAndIsomorphism.WeightedGRF",
@@ -20993,7 +21210,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicTransformationalTheory.GIS",
         "GRF.MusicTransformationalTheory.GIS.int",
@@ -21001,10 +21218,12 @@
         "GRF.MusicTransformationalTheory.SimpleGroup.mul"
       ],
       "direct_reverse_dependents": [
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ],
       "transitive_reverse_dependents": [
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -21021,7 +21240,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.GRFWorldCore.GRFSpace",
         "GRF.MusicTransformationalTheory.GIS",
@@ -21030,10 +21249,12 @@
         "GRF.MusicTransformationalTheory.SimpleGroup.mul"
       ],
       "direct_reverse_dependents": [
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ],
       "transitive_reverse_dependents": [
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -21046,7 +21267,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.MusicalCompoundingAndIsomorphism.x5_ce59_musical_compounding_requires_boundary_compatibility"
@@ -21073,7 +21294,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.GRFWorldCore.GRFSpace",
         "GRF.MusicTransformationalTheory.GIS",
@@ -21091,10 +21312,12 @@
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceRel"
       ],
       "direct_reverse_dependents": [
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ],
       "transitive_reverse_dependents": [
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -21111,17 +21334,19 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicTransformationalTheory.P12"
       ],
       "direct_reverse_dependents": [
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ],
       "transitive_reverse_dependents": [
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
-        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
       ]
     },
     {
@@ -21134,7 +21359,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.MusicalCompoundingAndIsomorphism.x5_ce59_musical_compounding_requires_boundary_compatibility"
@@ -21157,7 +21382,7 @@
       "axioms": [],
       "axiom_category": "pure_constructive_0_axioms",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicalCompoundingAndIsomorphism.WeightedExp",
         "GRF.MusicalCompoundingAndIsomorphism.WeightedExp.weight",
@@ -21182,7 +21407,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.MusicalCompoundingAndIsomorphism.x5_ce59_musical_compounding_requires_boundary_compatibility"
@@ -21208,7 +21433,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.InformationalOrganization.PartialOpCompat",
         "GRF.MusicalCompoundingAndIsomorphism.harmClass",
@@ -21248,7 +21473,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.FormalHardening.IsSIW_Strong",
         "GRF.FormalHardening.TrajectorySustainedInfo",
@@ -21282,8 +21507,12 @@
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
         "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceRel"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse"
+      ]
     },
     {
       "name": "GRF.MusicalCompoundingAndIsomorphism.x7_musical_expectation_presupposes_relational_quotient_vs_modal_equiv",
@@ -21307,7 +21536,7 @@
       ],
       "axiom_category": "intuitionistic_quotient_no_choice",
       "module": "GRF.MusicalCompoundingAndIsomorphism",
-      "module_sha256": "55df2e744d0cac6637031b97a8285ea302c80a79a24bbfc4dac70060b58cc0c6",
+      "module_sha256": "3e80542c96987b23f97a4c3335f3fbc4d71f80ed77b292b100d95e6c74d13191",
       "transitive_grf_deps": [
         "GRF.MusicTransformationalTheory.P12",
         "GRF.MusicalCompoundingAndIsomorphism.WeightedExp",
@@ -23004,6 +23233,159 @@
         "GRF.OrganizationOfOrganization.m2_endogenous_constraint_transformation",
         "GRF.OrganizationOfOrganization.m2_fixed_rule_bounded_two_classes"
       ]
+    },
+    {
+      "name": "GRF.PhaseXHardening.fifthStepRel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseXHardening",
+      "module_sha256": "d04263aeefe503b555c0b295af8ce8962e31dbdf95ee7d66f2a7d5a2406ded63",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom"
+      ]
+    },
+    {
+      "name": "GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.HarmonicSelectivityAndObstruction.DissState",
+        "GRF.HarmonicSelectivityAndObstruction.fifthCycleScale",
+        "GRF.HarmonicSelectivityAndObstruction.harmDissGRF",
+        "GRF.HarmonicSelectivityAndObstruction.octaveThirdScale",
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseXHardening",
+      "module_sha256": "d04263aeefe503b555c0b295af8ce8962e31dbdf95ee7d66f2a7d5a2406ded63",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ReachN",
+        "GRF.HarmonicProportionsAndClosure.x2_pythagorean_and_syntonic_comma_obstructions",
+        "GRF.HarmonicSelectivityAndObstruction.DissState",
+        "GRF.HarmonicSelectivityAndObstruction.HarmDissFit",
+        "GRF.HarmonicSelectivityAndObstruction.fifthCycleScale",
+        "GRF.HarmonicSelectivityAndObstruction.harmDissGRF",
+        "GRF.HarmonicSelectivityAndObstruction.octaveThirdScale",
+        "GRF.HarmonicSelectivityAndObstruction.x8_ce61_comma_loop_holonomy_and_generative_dissonance"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.MusicTransformationalTheory.GIS",
+        "GRF.MusicTransformationalTheory.GIS.condB",
+        "GRF.MusicTransformationalTheory.GIS.int",
+        "GRF.MusicTransformationalTheory.P12",
+        "GRF.MusicalCompoundingAndIsomorphism.gisRel",
+        "GRF.MusicalCompoundingAndIsomorphism.gisToGRF",
+        "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
+        "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceRel",
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseXHardening",
+      "module_sha256": "d04263aeefe503b555c0b295af8ce8962e31dbdf95ee7d66f2a7d5a2406ded63",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.FormalHardening.TrajectorySustainedInfo",
+        "GRF.GRFWorldCore.Differentiates",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ViableKernel",
+        "GRF.MusicTransformationalTheory.GIS",
+        "GRF.MusicTransformationalTheory.GIS.condA",
+        "GRF.MusicTransformationalTheory.GIS.condB",
+        "GRF.MusicTransformationalTheory.GIS.grp",
+        "GRF.MusicTransformationalTheory.GIS.int",
+        "GRF.MusicTransformationalTheory.P12",
+        "GRF.MusicTransformationalTheory.P12.add",
+        "GRF.MusicTransformationalTheory.P12.neg",
+        "GRF.MusicTransformationalTheory.P12.pred",
+        "GRF.MusicTransformationalTheory.P12.sub",
+        "GRF.MusicTransformationalTheory.P12.succ",
+        "GRF.MusicTransformationalTheory.SimpleGroup",
+        "GRF.MusicTransformationalTheory.SimpleGroup.inv",
+        "GRF.MusicTransformationalTheory.SimpleGroup.inv_mul",
+        "GRF.MusicTransformationalTheory.SimpleGroup.mul",
+        "GRF.MusicTransformationalTheory.SimpleGroup.mul_assoc",
+        "GRF.MusicTransformationalTheory.SimpleGroup.mul_one",
+        "GRF.MusicTransformationalTheory.SimpleGroup.one",
+        "GRF.MusicTransformationalTheory.SimpleGroup.one_mul",
+        "GRF.MusicTransformationalTheory.pitch12GIS",
+        "GRF.MusicTransformationalTheory.x2_lewin_theorem_2_3_2_identity_and_inverse",
+        "GRF.MusicTransformationalTheory.z12Group",
+        "GRF.MusicalCompoundingAndIsomorphism.gisRel",
+        "GRF.MusicalCompoundingAndIsomorphism.gisToGRF",
+        "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceGRF",
+        "GRF.MusicalCompoundingAndIsomorphism.pitch12CadenceRel",
+        "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.AncientHarmonicMatrices.octBin",
+        "GRF.AncientHarmonicMatrices.octExp3",
+        "GRF.AncientHarmonicMatrices.xplus_universal_arbitrary_small_harmonic_gaps",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.PhaseXHardening.fifthStepRel"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseXHardening",
+      "module_sha256": "d04263aeefe503b555c0b295af8ce8962e31dbdf95ee7d66f2a7d5a2406ded63",
+      "transitive_grf_deps": [
+        "GRF.AncientHarmonicMatrices.octBin",
+        "GRF.AncientHarmonicMatrices.octExp3",
+        "GRF.AncientHarmonicMatrices.xplus_universal_arbitrary_small_harmonic_gaps",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.PhaseXHardening.fifthStepRel"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
     },
     {
       "name": "GRF.PhysicalDiscrimination.SymBobExt",

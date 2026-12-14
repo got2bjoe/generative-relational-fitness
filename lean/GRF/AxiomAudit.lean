@@ -357,3 +357,13 @@ import GRF
 #print axioms GRF.CollectiveWisdomAndIntegration.y8_ce67_periodicity_binding_and_sync_do_not_entail_full_wisdom
 #print axioms GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer
 #print axioms GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge
+
+-- Phase X+1 (Stage 1 — Zero GRF Imports): McClain Yantra Matrices, Atlantis Octaves & Universal Pigeonhole Crowding
+#print axioms GRF.AncientHarmonicMatrices.xplus_mcclain_reciprocal_yantra_and_atlantis_octaves
+#print axioms GRF.AncientHarmonicMatrices.xplus_octave_reduced_fifth_powers_distinct
+#print axioms GRF.AncientHarmonicMatrices.xplus_universal_arbitrary_small_harmonic_gaps
+
+-- Phase X+2 (Stage 2 — Adversarial Hardening): Label Erasure (CE69), Crowding Selectivity (CE70) & All-Step Non-Return
+#print axioms GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse
+#print axioms GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom
+#print axioms GRF.PhaseXHardening.xplus_ce61_all_step_nonreturn_and_harmonic_synthesis

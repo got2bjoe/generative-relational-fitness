@@ -11,11 +11,12 @@
        when two realization pairs sharing a harmonic function disagree on domain admissibility
        (`(C1)` voice-leading boundary break).
     2. Counterexample `CE60` (`x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality`):
-       Canonical functor `gisToGRF : GIS S G → GRFSpace S G` (`Fit s i s' := int s s' = i`) proves
-       every non-trivial `GIS` satisfies both `IsSIW_Strong` and `TrajectorySustainedInfo`,
-       AND simultaneously exposes the exact mathematical obstruction: EVERY `GIS` forces universal
-       carrier-wide viability (`ViableKernel (gisToGRF G) (fun _ => True)`) because group invertibility
-       renders un-constrained `GIS` transition spaces completely permissive!
+       Canonical functor `gisToGRF : GIS S G → GRFSpace S G` (`Fit s i s' := int s s' = i`) forces
+       universal carrier-wide viability (`ViableKernel (gisToGRF G) (fun _ => True)`), AND its
+       unlabelled binary state-reachability projection `gisRel G` (`∃ i, int s s' = i`) fails
+       `IsSIW_Strong` everywhere because `int` totality makes every state pair reachable.
+       Restricting transitions to `pitch12CadenceGRF` restores `IsSIW_Strong` and `TrajectorySustainedInfo`.
+       (See `PhaseXHardening.lean` `CE69` for the explicit labelled-vs-unlabelled contrast.)
     3. Theorem `x7_musical_expectation_presupposes_relational_quotient_vs_modal_equiv`:
        Formalizes Pearce & Wiggins (2012) `IDyOM` contextual expectation weights (`ExpTable`) over a
        relational context quotient (`CtxQuot`), proving statistical expectation presupposes quotient

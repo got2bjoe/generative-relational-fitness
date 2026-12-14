@@ -65,6 +65,7 @@ jobs:
           python experiments/phase_w_relative_fundamentality.py
           python experiments/phase_w_plus_hardening.py
           python experiments/phase_x_musical_constitution.py
+          python experiments/phase_x_plus_hardening.py
           python experiments/phase_y_collective_constitution.py
 
   verify-lean4-proofs:
@@ -145,6 +146,7 @@ jobs:
           python experiments/phase_w_relative_fundamentality.py
           python experiments/phase_w_plus_hardening.py
           python experiments/phase_x_musical_constitution.py
+          python experiments/phase_x_plus_hardening.py
           python experiments/phase_y_collective_constitution.py
 
   verify-legacy-phases-a-to-d:

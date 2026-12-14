@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`1,128` declarations, `395` theorems, `CE1–CE68` refuted-claim records, and `5` isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`1,138` declarations, `401` theorems, `CE1–CE70` refuted-claim records, and `5` isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -89,8 +89,10 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/CollectiveRepresentabilityAudit.lean`](GRF/CollectiveRepresentabilityAudit.lean) | Phase Y1–Y2: `CE63` signature-specific `CE37` vs bipartite `Inc` relocation (fiber `= 3`) & `CE64` pairwise determinism vs non-factorizable `coupledStep3` (choice-free) |
 | [`GRF/CollectiveInformationAndObstruction.lean`](GRF/CollectiveInformationAndObstruction.lean) | Phase Y6–Y7: `CE65` marginal projection loss vs constitutive `Differentiates` (`0` axioms), `HasLocalGlobalGap`, & `CE66` non-isomorphic downward sheaf (`7/8`) vs upward Borromean (`1/8`) obstructions (`0` axioms) |
 | [`GRF/CollectiveWisdomAndIntegration.lean`](GRF/CollectiveWisdomAndIntegration.lean) | Phase Y3, Y8–Y10: `CE67` periodicity/binding/sync vs `IsSIW_Strong`, `CE68` decentralized `Z_3` `choreoGRF` (`IsSIW_Strong`, `TrajectorySustainedInfo`) without central organizer, & `choreoStepRel ↔ cadenceCoreRel` + `CE41` bridge (choice-free) |
+| [`GRF/AncientHarmonicMatrices.lean`](GRF/AncientHarmonicMatrices.lean) | Phase X+1 *(ZERO GRF Imports)*: McClain Chart 3 `30:60`, universal `3^p*5^q` reciprocity, Chart 25 (`144,000`), Atlantis `60^1..60^4` octave bounds, & universal choice-free `< 1/M` fifth-crowding pigeonhole (`3` choice-free theorems) |
+| [`GRF/PhaseXHardening.lean`](GRF/PhaseXHardening.lean) | Phase X+2: `CE69` labelled `gisToGRF` differentiation vs unlabelled `gisRel` collapse, `CE70` crowded fifth carrier retaining `IsSIW_Strong` under `fifthStepRel`, & all-step `.tritone` non-return (`3` choice-free theorems) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `232` audited theorems (`149` `0`-axiom, `80` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `238` audited theorems (`149` `0`-axiom, `86` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

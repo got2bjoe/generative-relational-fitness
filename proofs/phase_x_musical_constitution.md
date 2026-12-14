@@ -56,3 +56,17 @@
 - **X7 Weighted Expectation Equivalence (`x7_musical_expectation_presupposes_relational_quotient_vs_modal_equiv`):** Full `WeightedExp` tables are `rfl`-bi-interpretable with `WeightedGRF`, whereas actual expectation weights (`ctxExpWeight`) vanish (`0 = 0`) unless factored through a relational `KeyContext` quotient (`2 ≠ 0`).
 - **CE61 Comma Holonomy & Generative Dissonance (`x8_ce61_comma_loop_holonomy_and_generative_dissonance`):** Local consonant fifths return after `4` steps with a `81 ≠ 80` comma defect (`+21.506` cents); breaking out of stagnant consonant equilibrium `.consLoop` via dissonant `.tritone` irreversibly unlocks a 3-state differentiating `TrajectorySustainedInfo` cycle.
 - **CE62 Permissiveness–Selectivity Collapse & Living Calculus Bridge (`x9_ce62_permissiveness_selectivity_collapse_unification`, `x9_living_calculus_gis_vs_voice_modulation_bridge`):** Proves universally across arbitrary types `X` and `GRFSpace W P` that total permissiveness collapses both `IsSIW_Strong` and `Differentiates` to zero, uniting Phase V1, X2 comma crowding, and `CE60`; contrasts invertible `GIS` intervals with Phase T8's non-commutative `GenVoice` operators (`CE41`).
+
+---
+
+## 4. Phase X+ Addendum (`X9.1–X9.4`, `CE69–CE70`)
+
+- **Stage 1 (`ZERO GRF.*` Imports) — [`lean/GRF/AncientHarmonicMatrices.lean`](../lean/GRF/AncientHarmonicMatrices.lean):**
+  - `xplus_mcclain_reciprocal_yantra_and_atlantis_octaves`: McClain (1976) Chart 3 `30:60` ratios, universal `3^p * 5^q` reciprocal corner law, Chart 25 `144,000 = 2^7 * 3^2 * 5^3`, & Chart 44–45 Atlantis sexagesimal octave doubles (`30:60` through `6480000:12960000`).
+  - `xplus_octave_reduced_fifth_powers_distinct`: Explicit `octExp3 n` bracket `2^k ≤ 3^n < 2^(k+1)` & universal distinctness `m ≠ n → 3^m * 2^a ≠ 3^n * 2^b`.
+  - `xplus_universal_arbitrary_small_harmonic_gaps`: Choice-free pigeonhole theorem proving distinct octave-reduced fifth pairs share a `1/M` bin for EVERY `M ≥ 1` (replaces bounded `N = 1..6` crowding extrapolation).
+- **Stage 2 — [`lean/GRF/PhaseXHardening.lean`](../lean/GRF/PhaseXHardening.lean):**
+  - **`CE69` (`xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse`):** Unlabelled `gisRel` fails `IsSIW_Strong`, whereas labelled `gisToGRF` preserves `Differentiates` for all `i ≠ j` (correcting `CE60` scope wording & contradictory docstring in `MusicalCompoundingAndIsomorphism.lean`).
+  - **`CE70` (`xplus_ce70_crowded_pitch_space_retains_selective_wisdom`):** Proves arbitrary `< 1/M` fifth crowding coexists with full `IsSIW_Strong` under selective `fifthStepRel` (density ≠ automatic loss of selectivity).
+  - **`xplus_ce61_all_step_nonreturn_and_harmonic_synthesis`:** Upgrades `.tritone` non-return to `.consLoop` from `1` step to ALL step counts `∀ n : Nat`.
+- **Pure-Stdlib Companion Suite:** [`experiments/phase_x_plus_hardening.py`](../experiments/phase_x_plus_hardening.py) → [`experiments/phase_x_plus_results.json`](../experiments/phase_x_plus_results.json).

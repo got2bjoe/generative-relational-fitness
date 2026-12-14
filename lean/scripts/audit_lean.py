@@ -650,6 +650,24 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "missing_assumption": "Distinguishing symmetric cyclic choreography (choreoGRF) from coherent yet self-terminating organization (destCollGRF).",
         "philosophical_consequence": "Proves decentralized collective wisdom is constructively possible without privileging a central controller.",
     },
+    {
+        "id": "CE69",
+        "phase_ref": "X6 / X+2 (CE60 GIS selectivity loss attributed to group symmetry rather than label erasure)",
+        "original_statement": "Embedding a Generalized Interval System (GIS) directly into GRF destroys all selective differentiation because musical symmetry itself eliminates contrast.",
+        "counterexample_theorem": "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+        "corrected_theorem": "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
+        "missing_assumption": "Distinguishing unlabelled binary state-reachability projection gisRel (which erases interval labels i) from labelled ternary incidence gisToGRF (which preserves Differentiates for every i != j).",
+        "philosophical_consequence": "Clarifies CE60 as a projection/label-erasure and state-saturation sensitivity rather than an obstruction from musical group symmetry.",
+    },
+    {
+        "id": "CE70",
+        "phase_ref": "X9 / X+2 (harmonic crowding/density automatically destroys operational selectivity)",
+        "original_statement": "Once octave-reduced harmonic fifth ratios become arbitrarily crowded (< 1/M gaps at all M >= 1), the pitch space necessarily collapses to permissive selectivity loss.",
+        "counterexample_theorem": "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
+        "corrected_theorem": "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
+        "missing_assumption": "Separating geometric pitch-set density/crowding from total permissiveness (forgetting relational bounds); fifthStepRel sustains full IsSIW_Strong on the exact crowded fifth carrier.",
+        "philosophical_consequence": "Prevents conflating dense harmonic availability with total relational permissiveness or acoustic noise.",
+    },
 ]
 
 UNPROVED_OR_EXTERNAL_ITEMS: List[Dict[str, object]] = [

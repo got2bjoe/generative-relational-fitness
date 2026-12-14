@@ -48,3 +48,20 @@ Formalized prior to introducing any `GRF.*` predicate, preserving explicit prima
 
 ### X10 — Epistemological Discipline & Separation of Claims
 All public Phase X modules, proofs, and this report remain strictly mathematical and philosophical. Established music-theory theorems (`Lewin`, `Crans–Fiore–Satyendra`, `Toussaint`, `McClain`, `Barbour`, `Pearce–Wiggins`) are explicitly separated from original GRF bridges and counterexamples (`CE57–CE62`), and background motivational reflections remain preserved separately in [`invariant-ontology-lab`](https://github.com/got2bjoe/invariant-ontology-lab) and *Spirituality and Process Ontology*.
+
+---
+
+## Addendum — Phase X+ Hardening, Ancient Harmonic Matrices & Scope Errata (`X9.1–X9.4`, `CE69–CE70`)
+
+Following independent adversarial review of commit `3169e1e`, Phase X+ closes the identified scope and proof gaps in [`GRF/AncientHarmonicMatrices.lean`](../lean/GRF/AncientHarmonicMatrices.lean), [`GRF/PhaseXHardening.lean`](../lean/GRF/PhaseXHardening.lean), and [`experiments/phase_x_plus_hardening.py`](../experiments/phase_x_plus_hardening.py) while keeping all earlier Phase X theorems intact:
+
+1. **Scope Erratum on `CE60` (Label Erasure vs. Group Symmetry — `CE69`):**
+   - `x6_ce60` proves that the **unlabelled** state-reachability projection `gisRel` (`∃ i, int s s' = i`) collapses to `100%` connectivity because `int` is a total function, not because musical group symmetry itself eliminates differentiation.
+   - `CE69` (`xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse`) proves that the **labelled** ternary space `gisToGRF gis` preserves `Differentiates (gisToGRF gis) s i j` for every `s : S` and every `i ≠ j : G`. The contradictory draft docstring in `MusicalCompoundingAndIsomorphism.lean` has been corrected to match the theorem.
+2. **Scope Erratum on Crowding vs. Selectivity (`CE70` & Universal Pigeonhole):**
+   - Earlier prose equated bounded `N = 1..6` comma crowding with universal density and selectivity collapse. Phase X+ proves **universally in Core Lean 4** (`xplus_universal_arbitrary_small_harmonic_gaps`) that for **every** `M ≥ 1`, distinct octave-reduced fifth ratios (`octExp3`) collide within a `1/M` bin (`7153/524288` Pythagorean comma at `M = 20, 50`; `3.615` cents at `M = 100`).
+   - Simultaneously, **`CE70`** (`xplus_ce70_crowded_pitch_space_retains_selective_wisdom`) proves that crowding/density alone does **not** force selectivity collapse: the same crowded carrier `Nat` retains full `IsSIW_Strong` under selective step relation `fifthStepRel`.
+3. **McClain (1976) Harmonic Matrices & Atlantis Octaves (`xplus_mcclain_reciprocal_yantra_and_atlantis_octaves`):**
+   - Formalizes Chart 3 (`30:60` diatonic `15:16`, `8:9`, `9:10` steps, `11` octave-reduced reciprocal cuts cleared cleanly in `360:720`), universal `3^p · 5^q` yantra multiplicity reciprocity (`yantraVal p q * yantraVal (P - p) (Q - q) = yantraVal P Q`), Chart 25 (`144000 = 2^7 * 3^2 * 5^3` containing `49` entries `3^p * 5^q ≤ 144,000`), and Chart 44–45 Atlantis sexagesimal octave rings (`60^1..60^4` with `8 < 26 < 52 < 89` forward entries). Historical textual interpretations remain separated from integer identities.
+4. **All-Step `CE61` Non-Return & Order-2 Markov Transposition Test:**
+   - `xplus_ce61_all_step_nonreturn_and_harmonic_synthesis` upgrades `.tritone` non-return to **all** step lengths `∀ n : Nat`, while order-2 surface Markov trigrams (`phase_x_plus_hardening.py`) hit `0` context matches on an unseen transposed cadence vs. `100%` on interval-difference transitions. (Stage-1 reconstruction of Jay Kappraff's 2006/2007 PDFs on the currently offline DGX Spark and continuous orbifold geometry remain queued as explicit open items.)
