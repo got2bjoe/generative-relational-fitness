@@ -776,6 +776,42 @@ REFUTED_ORIGINALS: List[Dict[str, object]] = [
         "missing_assumption": "Jointly instantiating MutConst asymmetric unity (CE77), lossy reification (CE79), recursive indispensability (CE80), and full-strength physical rivals (CE78) atop non-well-founded DescendingLayer (W5).",
         "philosophical_consequence": "Demonstrates an invariant three-role ontology can operate coherently without an absolute foundational substance.",
     },
+    {
+        "id": "CE83",
+        "phase_ref": "Z3 / Z+ (derived MutConst on IrreflSys3 vs tautological truth table & non-symmetric fitness)",
+        "original_statement": "Mutual constitution between relational compatibility and becoming holds only by truth-table stipulation, or all relational fitness criteria must be symmetric.",
+        "counterexample_theorem": "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
+        "corrected_theorem": "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
+        "missing_assumption": "Deriving MutConst HasSelectiveCompat HasNontrivialBecoming from structural irreflexivity while separating them on reflexive loopPoint3, paired with strictly asymmetric IsSIW_Strong cycle3AsymStep.",
+        "philosophical_consequence": "Demonstrates non-tautological mutual constitution without requiring relational fitness to be symmetric.",
+    },
+    {
+        "id": "CE84",
+        "phase_ref": "Z2 / Z+ (full-strength 5-way rivals & dynamic-in-block Tegmark structure)",
+        "original_statement": "A static timeless mathematical block structure cannot realize hardened generative fitness IsSIW_Strong, or only simplified 3-cycle proxies have been tested against GRF.",
+        "counterexample_theorem": "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
+        "corrected_theorem": "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
+        "missing_assumption": "Testing Esfeld relative-distance DistConfig, Rovelli coupled observer perspectives, Floridi diaphora, Whiteheadian concrescence, AND time-indexed dynamic-in-block tegmarkDynamicBlockStep — all five satisfy IsSIW_Strong, whereas equality-only tegmarkStaticStep fails.",
+        "philosophical_consequence": "Distinguishes static identity-only stasis from mathematical block encodings of genuine relational transitions.",
+    },
+    {
+        "id": "CE85",
+        "phase_ref": "Z5 / Z6 / Z+ (trajectory record loss, abstract polarities & inert scaffold reuse)",
+        "original_statement": "Record non-recoverability requires arbitrary trace labels, polarity separation depends on life/death biology, and inert traces cannot participate in wider continuation.",
+        "counterexample_theorem": "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse",
+        "corrected_theorem": "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse",
+        "missing_assumption": "Deriving coarse endpointProj loss on actual transition trajectories alongside injective full-history trace, proving ReciprocalPol vs AbsorbingPol non-isomorphism across arbitrary types (A B : Type), and showing coupledScaffoldStep depends on an inert scaffold.",
+        "philosophical_consequence": "Grounds polarity separation and record non-invertibility structurally without biological metaphors or dismissing inert scaffolds.",
+    },
+    {
+        "id": "CE86",
+        "phase_ref": "Z7 / Z8 / Z9 / Z+ (single genesis architecture & kernel X/Y/Z source integration)",
+        "original_statement": "Stage-1 origin and Stage-2 embodied dependence are disconnected regimes forcing universal feedback, and Phase Z has no direct kernel bridges to X/Y source modules.",
+        "counterexample_theorem": "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "corrected_theorem": "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "missing_assumption": "Unifying origin oscillation, genuine form genesis, recursive dependence, stripForm counterfactual collapse, and a passive non-mandatory branch inside unifiedGenStep, while linking all 6 Fiore-Noll ltL pitches (hex6FullStep), edgeFlowStep, Z[omega] Wigner magic, Kappraff, Berry-Fiore, CSW, and CE51.",
+        "philosophical_consequence": "Integrates genetic form emergence with hardened X/Y music, physics, and contextuality sources while keeping CE51 modal equivalence intact.",
+    },
 ]
 
 UNPROVED_OR_EXTERNAL_ITEMS: List[Dict[str, object]] = [
@@ -818,6 +854,22 @@ UNPROVED_OR_EXTERNAL_ITEMS: List[Dict[str, object]] = [
         "kernel_verified": False,
         "python_certificate": "experiments/phase_y_collective_constitution.py (exact finite-model & transcendental bisection)",
         "required_lean_library": "Mathlib v4.36.0 (Analysis.SpecialFunctions.Trigonometric, Analysis.InnerProductSpace.Spectrum)",
+    },
+    {
+        "id": "Z_MTB_EXPLOSIVE",
+        "description": "Continuous nonlinear ODE bifurcation analysis of explosive higher-order Kuramoto synchronization on weighted simplicial complexes (Millan-Torres-Bianconi 2020).",
+        "status": "literature_theorem_stage2_mathlib_pending",
+        "kernel_verified": False,
+        "python_certificate": "experiments/phase_z_integrated_ontology.py (discrete Hodge L1=3I vs hollow C_3 & finite solenoidal relaxation)",
+        "required_lean_library": "Mathlib v4.36.0 (Analysis.ODE.Gronwall, Analysis.SpecialFunctions.Trigonometric)",
+    },
+    {
+        "id": "Z_HOWARD_DISTILL",
+        "description": "Full stabilizer-polytope facet classification for general odd-prime qudits (Howard et al. 2014 Theorem 1) and open general sufficiency of bound magic-state distillability.",
+        "status": "open_conjecture",
+        "kernel_verified": False,
+        "python_certificate": "experiments/phase_z_integrated_ontology.py (exact 1-qutrit Z[omega] 12-stabilizer vs Strange witness)",
+        "required_lean_library": "Mathlib v4.36.0 + open quantum-information distillability conjecture",
     },
 ]
 

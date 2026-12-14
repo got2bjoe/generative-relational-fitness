@@ -413,3 +413,14 @@ import GRF
 #print axioms GRF.KappraffHarmonicLaw.x9_kappraff_nicomachus_triple_mean_table
 #print axioms GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads
 #print axioms GRF.KappraffHarmonicLaw.x9_kappraff_tritone_bracket_49_50_and_pythagorean_enclosure
+
+-- Phase Z+ (Stage 1 — Source-Faithful Topos, Exact Z[omega] Wigner & Filled/Hollow Hodge)
+#print axioms GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies
+#print axioms GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic
+#print axioms GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics
+
+-- Phase Z+ (Stage 2 — Ontological Hardening & Cross-Phase Kernel Integration: CE83-CE86)
+#print axioms GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness
+#print axioms GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead
+#print axioms GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse
+#print axioms GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration

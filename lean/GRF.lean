@@ -77,3 +77,5 @@ import GRF.ThreeOntologiesAndAsymmetry
 import GRF.DerivativeSubstanceAndPolarities
 import GRF.InvariantOntologySynthesis
 import GRF.KappraffHarmonicLaw
+import GRF.PhaseZSourceFoundations
+import GRF.PhaseZHardening

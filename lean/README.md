@@ -22,7 +22,7 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 1. Strips comments and string literals across all `.lean` files under `lean/` and fails non-zero if `sorry`, `admit`, `axiom`, `opaque`, or `constant` appears.
 2. Runs `lake build` (`-DwarningAsError=true`).
 3. Runs `lake env lean GRF/AxiomAudit.lean` (enforcing exact `#print axioms` count parity), rejecting `sorryAx`, `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom, and exporting [`lean/axiom_audit.json`](axiom_audit.json).
-4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`1,387` declarations, `458` theorems, `CE1–CE82` refuted-claim records, and `5` isolated Stage-2 / open conjecture entries).
+4. Runs `lake env lean GRF/DependencyExport.lean` to extract exact kernel dependency edges and exports [`lean/dependency_registry.json`](dependency_registry.json) (`1,486` declarations, `475` theorems, `CE1–CE86` refuted-claim records, and `7` isolated Stage-2 / open conjecture entries).
 
 ---
 
@@ -102,8 +102,10 @@ python3 scripts/audit_lean.py --impact GRF.RedundantSupports.MaintenanceClosed
 | [`GRF/ThreeOntologiesAndAsymmetry.lean`](GRF/ThreeOntologiesAndAsymmetry.lean) | Phase Z Stage 2: `CE77` `MutConst` vs `ConstPrior` + `InseparableAsymPair` (`['propext']`) & `CE78` Esfeld (`Z-F2`) + Rovelli (`Z-F3`) vs static block (`Z-F6`) (`['propext']`) |
 | [`GRF/DerivativeSubstanceAndPolarities.lean`](GRF/DerivativeSubstanceAndPolarities.lean) | Phase Z Stage 2: `CE79` reified trace loss & dual polarity non-isomorphism (`0` axioms `[]`) & `CE80` Stage-2 recursive indispensability without origin reversal (`0` axioms `[]`) |
 | [`GRF/InvariantOntologySynthesis.lean`](GRF/InvariantOntologySynthesis.lean) | Phase Z Stage 2: `CE81` edge Hodge + Wigner magic + hexatonic `IsSIW_Strong` with `CE51` modal equivalence (`['propext']`) & `CE82` joint consistency over `DescendingLayer` (`['propext']`) |
+| [`GRF/PhaseZSourceFoundations.lean`](GRF/PhaseZSourceFoundations.lean) | Phase Z+ Stage 1 *(ZERO GRF Interpretation Imports)*: Fiore–Noll (`X-F8`) 6-ideal `Ω_T`, `χ_C`, uniqueness of all 6 topologies (`j_R={0,1,3,4,6,7,9,10}`) + Kappraff `3^12 > 2^19`, exact `ℤ[ω]` 12-stabilizer vs Strange Wigner negativity (`-6/18`), & filled `L_1 = 3I` vs hollow `C_3` harmonic kernel + `edgeFlowStep` (`3` choice-free theorems) |
+| [`GRF/PhaseZHardening.lean`](GRF/PhaseZHardening.lean) | Phase Z+ Stage 2 (`CE83–CE86`): derived `MutConst` + asymmetric `IsSIW_Strong`, 5-way rivals including dynamic-in-block `tegmarkDynamicBlockStep`, trajectory loss + abstract polarities + inert scaffold reuse, unified `unifiedGenStep` genesis & cross-phase X/Y→Z kernel integration (`4` choice-free theorems) |
 | [`GRF/DependencyExport.lean`](GRF/DependencyExport.lean) | Kernel metaprogram exporting exact direct `GRF.*` dependency edges & axioms into [`lean/dependency_registry.json`](dependency_registry.json) |
-| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `266` audited theorems (`162` `0`-axiom, `101` choice-free quotient/arith, `3` `Classical.choice`) |
+| [`GRF/AxiomAudit.lean`](GRF/AxiomAudit.lean) | Exhaustive `#print axioms` inspection over all `273` audited theorems (`162` `0`-axiom, `108` choice-free quotient/arith, `3` `Classical.choice`) |
 
 ---
 

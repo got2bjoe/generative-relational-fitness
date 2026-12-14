@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 1387,
-  "total_kernel_theorems": 458,
+  "total_kernel_declarations": 1486,
+  "total_kernel_theorems": 475,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -740,6 +740,42 @@
       "corrected_theorem": "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
       "missing_assumption": "Jointly instantiating MutConst asymmetric unity (CE77), lossy reification (CE79), recursive indispensability (CE80), and full-strength physical rivals (CE78) atop non-well-founded DescendingLayer (W5).",
       "philosophical_consequence": "Demonstrates an invariant three-role ontology can operate coherently without an absolute foundational substance."
+    },
+    {
+      "id": "CE83",
+      "phase_ref": "Z3 / Z+ (derived MutConst on IrreflSys3 vs tautological truth table & non-symmetric fitness)",
+      "original_statement": "Mutual constitution between relational compatibility and becoming holds only by truth-table stipulation, or all relational fitness criteria must be symmetric.",
+      "counterexample_theorem": "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
+      "corrected_theorem": "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
+      "missing_assumption": "Deriving MutConst HasSelectiveCompat HasNontrivialBecoming from structural irreflexivity while separating them on reflexive loopPoint3, paired with strictly asymmetric IsSIW_Strong cycle3AsymStep.",
+      "philosophical_consequence": "Demonstrates non-tautological mutual constitution without requiring relational fitness to be symmetric."
+    },
+    {
+      "id": "CE84",
+      "phase_ref": "Z2 / Z+ (full-strength 5-way rivals & dynamic-in-block Tegmark structure)",
+      "original_statement": "A static timeless mathematical block structure cannot realize hardened generative fitness IsSIW_Strong, or only simplified 3-cycle proxies have been tested against GRF.",
+      "counterexample_theorem": "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
+      "corrected_theorem": "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
+      "missing_assumption": "Testing Esfeld relative-distance DistConfig, Rovelli coupled observer perspectives, Floridi diaphora, Whiteheadian concrescence, AND time-indexed dynamic-in-block tegmarkDynamicBlockStep \u2014 all five satisfy IsSIW_Strong, whereas equality-only tegmarkStaticStep fails.",
+      "philosophical_consequence": "Distinguishes static identity-only stasis from mathematical block encodings of genuine relational transitions."
+    },
+    {
+      "id": "CE85",
+      "phase_ref": "Z5 / Z6 / Z+ (trajectory record loss, abstract polarities & inert scaffold reuse)",
+      "original_statement": "Record non-recoverability requires arbitrary trace labels, polarity separation depends on life/death biology, and inert traces cannot participate in wider continuation.",
+      "counterexample_theorem": "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse",
+      "corrected_theorem": "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse",
+      "missing_assumption": "Deriving coarse endpointProj loss on actual transition trajectories alongside injective full-history trace, proving ReciprocalPol vs AbsorbingPol non-isomorphism across arbitrary types (A B : Type), and showing coupledScaffoldStep depends on an inert scaffold.",
+      "philosophical_consequence": "Grounds polarity separation and record non-invertibility structurally without biological metaphors or dismissing inert scaffolds."
+    },
+    {
+      "id": "CE86",
+      "phase_ref": "Z7 / Z8 / Z9 / Z+ (single genesis architecture & kernel X/Y/Z source integration)",
+      "original_statement": "Stage-1 origin and Stage-2 embodied dependence are disconnected regimes forcing universal feedback, and Phase Z has no direct kernel bridges to X/Y source modules.",
+      "counterexample_theorem": "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+      "corrected_theorem": "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+      "missing_assumption": "Unifying origin oscillation, genuine form genesis, recursive dependence, stripForm counterfactual collapse, and a passive non-mandatory branch inside unifiedGenStep, while linking all 6 Fiore-Noll ltL pitches (hex6FullStep), edgeFlowStep, Z[omega] Wigner magic, Kappraff, Berry-Fiore, CSW, and CE51.",
+      "philosophical_consequence": "Integrates genetic form emergence with hardened X/Y music, physics, and contextuality sources while keeping CE51 modal equivalence intact."
     }
   ],
   "unproved_or_external_items": [
@@ -782,6 +818,22 @@
       "kernel_verified": false,
       "python_certificate": "experiments/phase_y_collective_constitution.py (exact finite-model & transcendental bisection)",
       "required_lean_library": "Mathlib v4.36.0 (Analysis.SpecialFunctions.Trigonometric, Analysis.InnerProductSpace.Spectrum)"
+    },
+    {
+      "id": "Z_MTB_EXPLOSIVE",
+      "description": "Continuous nonlinear ODE bifurcation analysis of explosive higher-order Kuramoto synchronization on weighted simplicial complexes (Millan-Torres-Bianconi 2020).",
+      "status": "literature_theorem_stage2_mathlib_pending",
+      "kernel_verified": false,
+      "python_certificate": "experiments/phase_z_integrated_ontology.py (discrete Hodge L1=3I vs hollow C_3 & finite solenoidal relaxation)",
+      "required_lean_library": "Mathlib v4.36.0 (Analysis.ODE.Gronwall, Analysis.SpecialFunctions.Trigonometric)"
+    },
+    {
+      "id": "Z_HOWARD_DISTILL",
+      "description": "Full stabilizer-polytope facet classification for general odd-prime qudits (Howard et al. 2014 Theorem 1) and open general sufficiency of bound magic-state distillability.",
+      "status": "open_conjecture",
+      "kernel_verified": false,
+      "python_certificate": "experiments/phase_z_integrated_ontology.py (exact 1-qutrit Z[omega] 12-stabilizer vs Strange witness)",
+      "required_lean_library": "Mathlib v4.36.0 + open quantum-information distillability conjecture"
     }
   ],
   "nodes": [
@@ -12762,7 +12814,8 @@
         "GRF.ExplanatoryAsymmetry.fromModal",
         "GRF.ExplanatoryAsymmetry.toModal",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.CompleteModalInfo.ModalTrans",
@@ -12771,7 +12824,8 @@
         "GRF.ExplanatoryAsymmetry.fromModal",
         "GRF.ExplanatoryAsymmetry.toModal",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -12796,7 +12850,8 @@
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.fromModal",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -12868,7 +12923,8 @@
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.deadGRF",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -13084,7 +13140,8 @@
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.loopGRF",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -13107,7 +13164,8 @@
         "GRF.ExplanatoryAsymmetry.deadGRF",
         "GRF.ExplanatoryAsymmetry.loopGRF",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.DeadRel",
@@ -13117,7 +13175,8 @@
         "GRF.ExplanatoryAsymmetry.deadGRF",
         "GRF.ExplanatoryAsymmetry.loopGRF",
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -13186,11 +13245,13 @@
       ],
       "direct_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -13215,11 +13276,13 @@
       ],
       "direct_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -13244,11 +13307,13 @@
       ],
       "direct_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -13273,11 +13338,13 @@
       ],
       "direct_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -13320,10 +13387,12 @@
         "GRF.GRFWorldCore.HasFuture"
       ],
       "direct_reverse_dependents": [
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
-        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary"
+        "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -14100,6 +14169,10 @@
         "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
       ],
       "transitive_reverse_dependents": [
@@ -14119,6 +14192,10 @@
         "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
       ]
     },
@@ -16045,6 +16122,7 @@
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
@@ -16079,6 +16157,7 @@
         "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
@@ -16279,6 +16358,7 @@
         "GRF.OperationalQuotientSensitivity.r2_bisimulation_preserves_viability_kernel",
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.timbreGRF",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.SecondOrderConstitution.flattenSecondOrder",
         "GRF.SecondOrderConstitution.openSpawnGRF",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
@@ -16407,6 +16487,7 @@
         "GRF.PhaseXSourceHardening.timbreGRF",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.SecondOrderConstitution.flattenSecondOrder",
         "GRF.SecondOrderConstitution.openSpawnGRF",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
@@ -16512,6 +16593,7 @@
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
@@ -16592,6 +16674,7 @@
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.SecondOrderConstitution.q2_ce20_closed_second_order_flattens_to_first_order",
         "GRF.SecondOrderConstitution.q2_ce21_open_reconditioning_breaks_static_conservation",
         "GRF.SecondOrderConstitution.q2_second_order_non_markovian_on_base_carrier",
@@ -16696,6 +16779,7 @@
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
         "GRF.TransformativeRenewal.u2_dissonant_dissolution_unlocks_wider_fitness",
         "GRF.WisdomAndInformation.w2_ce48_terminal_information_refutes_full_wisdom_constitutive_priority",
@@ -16714,6 +16798,7 @@
         "GRF.GRFWorldCore.q1_reconditioning_enlarges_restricts_and_sustains",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
         "GRF.TransformativeRenewal.u2_dissonant_dissolution_unlocks_wider_fitness",
         "GRF.WisdomAndInformation.w2_ce48_terminal_information_refutes_full_wisdom_constitutive_priority",
@@ -18396,7 +18481,8 @@
         "GRF.HexatonicAndBraidOrbits.tiAct",
         "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.hexSmoothStep",
@@ -18415,7 +18501,8 @@
         "GRF.HexatonicAndBraidOrbits.tiAct",
         "GRF.HexatonicAndBraidOrbits.voiceLeadL1",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -18536,7 +18623,8 @@
         "GRF.HexatonicAndBraidOrbits.plAct",
         "GRF.HexatonicAndBraidOrbits.plComp",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
@@ -18550,7 +18638,8 @@
         "GRF.HexatonicAndBraidOrbits.plAct",
         "GRF.HexatonicAndBraidOrbits.plComp",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -18672,7 +18761,8 @@
         "GRF.HexatonicAndBraidOrbits.tiComp",
         "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
@@ -18687,7 +18777,8 @@
         "GRF.HexatonicAndBraidOrbits.tiComp",
         "GRF.HexatonicAndBraidOrbits.tiPitchCheck",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -19321,12 +19412,14 @@
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -19346,10 +19439,12 @@
         "GRF.HexatonicAndBraidOrbits.PLOp"
       ],
       "direct_reverse_dependents": [
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -19398,14 +19493,16 @@
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.plAct",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.hexSmoothStep",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.plAct",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -19429,14 +19526,16 @@
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.plAct",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.hexSmoothStep",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.plAct",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -19510,12 +19609,14 @@
       "direct_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -19535,10 +19636,12 @@
         "GRF.HexatonicAndBraidOrbits.TIStab"
       ],
       "direct_reverse_dependents": [
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ],
       "transitive_reverse_dependents": [
-        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer"
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
       ]
     },
     {
@@ -19743,8 +19846,12 @@
         "GRF.HexatonicAndBraidOrbits.tiAct",
         "GRF.HexatonicAndBraidOrbits.tiComp"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
     },
     {
       "name": "GRF.HexatonicAndBraidOrbits.x_berry_fiore_hexatonic_smoothness_and_duality",
@@ -22748,10 +22855,13 @@
       "module_sha256": "4ff1a8a7440ac924affc2dc59c3e49642c277f296ed4567a59681db2ba87c9b8",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
-        "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads"
+        "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ],
       "transitive_reverse_dependents": [
-        "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads"
+        "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
       ]
     },
     {
@@ -22811,8 +22921,13 @@
       "transitive_grf_deps": [
         "GRF.KappraffHarmonicLaw.kappraffTable2Entries"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
     },
     {
       "name": "GRF.KappraffHarmonicLaw.x9_kappraff_tritone_bracket_49_50_and_pythagorean_enclosure",
@@ -27533,8 +27648,12 @@
       "module": "GRF.PairwiseBorromeanAndSheafPresheaf",
       "module_sha256": "58cf66dc3276dbb747f2652bae52af842017c709256e8946d4e96fa2d2791639",
       "transitive_grf_deps": [],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
     },
     {
       "name": "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_pairwise_only_borromean_bounded_ground_state",
@@ -28040,6 +28159,3043 @@
         "GRF.PairwiseBorromeanAndSheafPresheaf.subOne1Of12",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_abramsky_brandenburger_presheaf_restriction_and_specker_obstruction",
         "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_csw_pentagon_exclusivity_gap"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.AbsorbingPol",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.DistConfig",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.DistConfig.d12",
+        "GRF.PhaseZHardening.DistConfig.d23",
+        "GRF.PhaseZHardening.DistConfig.d31",
+        "GRF.PhaseZHardening.DistConfig.mk.inj",
+        "GRF.PhaseZHardening.DistConfig.mk.injEq",
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.esfeldValidDist",
+        "GRF.PhaseZHardening.instDecidableEqDistConfig",
+        "GRF.PhaseZHardening.instDecidableEqDistConfig.decEq",
+        "GRF.PhaseZHardening.instReprDistConfig",
+        "GRF.PhaseZHardening.instReprDistConfig.repr",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.DistConfig.d12",
+        "GRF.PhaseZHardening.DistConfig.d23",
+        "GRF.PhaseZHardening.DistConfig.d31",
+        "GRF.PhaseZHardening.DistConfig.mk.inj",
+        "GRF.PhaseZHardening.DistConfig.mk.injEq",
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.esfeldValidDist",
+        "GRF.PhaseZHardening.instDecidableEqDistConfig",
+        "GRF.PhaseZHardening.instDecidableEqDistConfig.decEq",
+        "GRF.PhaseZHardening.instReprDistConfig",
+        "GRF.PhaseZHardening.instReprDistConfig.repr",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.DistConfig.d12",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.instReprDistConfig.repr",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.instReprDistConfig",
+        "GRF.PhaseZHardening.instReprDistConfig.repr",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.DistConfig.d23",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.instReprDistConfig.repr",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.instReprDistConfig",
+        "GRF.PhaseZHardening.instReprDistConfig.repr",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.DistConfig.d31",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.instReprDistConfig.repr",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.instReprDistConfig",
+        "GRF.PhaseZHardening.instReprDistConfig.repr",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.DistConfig.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.DistConfig.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.DistConfig.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.DistConfig.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.DistConfig.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.DistConfig.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.GenMode",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.GenMode.ctorElim",
+        "GRF.PhaseZHardening.GenMode.ctorElimType",
+        "GRF.PhaseZHardening.GenMode.ofNat",
+        "GRF.PhaseZHardening.GenMode.ofNat_ctorIdx",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.mk.inj",
+        "GRF.PhaseZHardening.UnifiedState.mk.injEq",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.instDecidableEqGenMode",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState.decEq",
+        "GRF.PhaseZHardening.instReprGenMode",
+        "GRF.PhaseZHardening.instReprGenMode.repr",
+        "GRF.PhaseZHardening.instReprUnifiedState.repr",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.GenMode.ctorElim",
+        "GRF.PhaseZHardening.GenMode.ctorElimType",
+        "GRF.PhaseZHardening.GenMode.ofNat",
+        "GRF.PhaseZHardening.GenMode.ofNat_ctorIdx",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mk.inj",
+        "GRF.PhaseZHardening.UnifiedState.mk.injEq",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit",
+        "GRF.PhaseZHardening.instDecidableEqGenMode",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState.decEq",
+        "GRF.PhaseZHardening.instReprGenMode",
+        "GRF.PhaseZHardening.instReprGenMode.repr",
+        "GRF.PhaseZHardening.instReprUnifiedState",
+        "GRF.PhaseZHardening.instReprUnifiedState.repr",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.GenMode.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.GenMode.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.GenMode.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.GenMode.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.GenMode.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.GenMode.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.GenMode.ofNat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.GenMode.ofNat_ctorIdx",
+        "GRF.PhaseZHardening.instDecidableEqGenMode"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.GenMode.ofNat_ctorIdx",
+        "GRF.PhaseZHardening.instDecidableEqGenMode",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState.decEq"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.GenMode.ofNat_ctorIdx",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.GenMode.ofNat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.GenMode.ofNat"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.instDecidableEqGenMode"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.instDecidableEqGenMode",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState.decEq"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.HasNontrivialBecoming",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.HasSelectiveCompat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.IrreflSys3",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.IrreflSys3.irrefl",
+        "GRF.PhaseZHardening.IrreflSys3.mk.inj",
+        "GRF.PhaseZHardening.IrreflSys3.mk.injEq",
+        "GRF.PhaseZHardening.IrreflSys3.rel",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.IrreflSys3.irrefl",
+        "GRF.PhaseZHardening.IrreflSys3.mk.inj",
+        "GRF.PhaseZHardening.IrreflSys3.mk.injEq",
+        "GRF.PhaseZHardening.IrreflSys3.rel",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.IrreflSys3.irrefl",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.IrreflSys3",
+        "GRF.PhaseZHardening.IrreflSys3.rel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.IrreflSys3",
+        "GRF.PhaseZHardening.IrreflSys3.rel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.IrreflSys3.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.IrreflSys3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.IrreflSys3"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.IrreflSys3.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.IrreflSys3.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.IrreflSys3.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.IrreflSys3",
+        "GRF.PhaseZHardening.IrreflSys3.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.IrreflSys3",
+        "GRF.PhaseZHardening.IrreflSys3.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.IrreflSys3.rel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.IrreflSys3"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.IrreflSys3"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.IrreflSys3.irrefl",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.IrreflSys3.irrefl",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.ReciprocalPol",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.UnifiedState",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mk.inj",
+        "GRF.PhaseZHardening.UnifiedState.mk.injEq",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState.decEq",
+        "GRF.PhaseZHardening.instReprUnifiedState",
+        "GRF.PhaseZHardening.instReprUnifiedState.repr",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mk.inj",
+        "GRF.PhaseZHardening.UnifiedState.mk.injEq",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState.decEq",
+        "GRF.PhaseZHardening.instReprUnifiedState",
+        "GRF.PhaseZHardening.instReprUnifiedState.repr",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.UnifiedState.hasForm",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.UnifiedState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprUnifiedState.repr",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprUnifiedState",
+        "GRF.PhaseZHardening.instReprUnifiedState.repr",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.UnifiedState.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.UnifiedState.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.UnifiedState.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.UnifiedState.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.UnifiedState.mode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprUnifiedState.repr",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprUnifiedState",
+        "GRF.PhaseZHardening.instReprUnifiedState.repr",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.UnifiedState.phaseBit",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.UnifiedState"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprUnifiedState.repr",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprUnifiedState",
+        "GRF.PhaseZHardening.instReprUnifiedState.repr",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.coupledScaffoldStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.cycle3AsymStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.isValidTraj",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.isValidTraj",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.endpointProj",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.esfeldMetricStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.DistConfig.d12",
+        "GRF.PhaseZHardening.DistConfig.d23",
+        "GRF.PhaseZHardening.DistConfig.d31",
+        "GRF.PhaseZHardening.esfeldValidDist"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.DistConfig.d12",
+        "GRF.PhaseZHardening.DistConfig.d23",
+        "GRF.PhaseZHardening.DistConfig.d31",
+        "GRF.PhaseZHardening.esfeldValidDist"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.esfeldValidDist",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.floridiDiaphoraStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.hex6FullStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.hex6Next",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.ltL"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.hex6Next",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.ltL",
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.hex6Next",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.instDecidableEqDistConfig",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.instDecidableEqDistConfig.decEq"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.instDecidableEqDistConfig.decEq"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.instDecidableEqDistConfig.decEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.instDecidableEqDistConfig"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.instDecidableEqDistConfig"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.instDecidableEqGenMode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.GenMode.ofNat",
+        "GRF.PhaseZHardening.GenMode.ofNat_ctorIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.GenMode.ofNat",
+        "GRF.PhaseZHardening.GenMode.ofNat_ctorIdx"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState.decEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState.decEq"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.instDecidableEqUnifiedState",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState.decEq"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.GenMode.ofNat",
+        "GRF.PhaseZHardening.GenMode.ofNat_ctorIdx",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.instDecidableEqGenMode",
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState.decEq"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.instDecidableEqUnifiedState.decEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.instDecidableEqGenMode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.GenMode.ofNat",
+        "GRF.PhaseZHardening.GenMode.ofNat_ctorIdx",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.instDecidableEqGenMode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.instDecidableEqUnifiedState"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.instReprDistConfig",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.instReprDistConfig.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.DistConfig.d12",
+        "GRF.PhaseZHardening.DistConfig.d23",
+        "GRF.PhaseZHardening.DistConfig.d31",
+        "GRF.PhaseZHardening.instReprDistConfig.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.instReprDistConfig.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.DistConfig.d12",
+        "GRF.PhaseZHardening.DistConfig.d23",
+        "GRF.PhaseZHardening.DistConfig.d31"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.DistConfig.d12",
+        "GRF.PhaseZHardening.DistConfig.d23",
+        "GRF.PhaseZHardening.DistConfig.d31"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprDistConfig"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprDistConfig"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.instReprGenMode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.instReprGenMode.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.instReprGenMode.repr"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprUnifiedState.repr"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprUnifiedState",
+        "GRF.PhaseZHardening.instReprUnifiedState.repr"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.instReprGenMode.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprGenMode"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprGenMode",
+        "GRF.PhaseZHardening.instReprUnifiedState",
+        "GRF.PhaseZHardening.instReprUnifiedState.repr"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.instReprUnifiedState",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.instReprUnifiedState.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit",
+        "GRF.PhaseZHardening.instReprGenMode",
+        "GRF.PhaseZHardening.instReprGenMode.repr",
+        "GRF.PhaseZHardening.instReprUnifiedState.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.instReprUnifiedState.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit",
+        "GRF.PhaseZHardening.instReprGenMode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit",
+        "GRF.PhaseZHardening.instReprGenMode",
+        "GRF.PhaseZHardening.instReprGenMode.repr"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprUnifiedState"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.instReprUnifiedState"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.isValidTraj",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.cycle3AsymStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.cycle3AsymStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.loopPoint3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.rovelliPerspectiveStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.stripForm",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.tegmarkDynamicBlockStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.unifiedGenStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.whiteheadOccasionStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.PhaseZHardening.HasNontrivialBecoming",
+        "GRF.PhaseZHardening.HasSelectiveCompat",
+        "GRF.PhaseZHardening.IrreflSys3",
+        "GRF.PhaseZHardening.IrreflSys3.irrefl",
+        "GRF.PhaseZHardening.IrreflSys3.rel",
+        "GRF.PhaseZHardening.cycle3AsymStep",
+        "GRF.PhaseZHardening.loopPoint3",
+        "GRF.RelativeFundamentality.BaseB",
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.EvalA",
+        "GRF.RelativeFundamentality.EvalEqv",
+        "GRF.RelativeFundamentality.EvalNode",
+        "GRF.RelativeFundamentality.ExplPrior",
+        "GRF.RelativeFundamentality.LogDep",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.RelativeFundamentality.TempPrec",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.PhaseZHardening.HasNontrivialBecoming",
+        "GRF.PhaseZHardening.HasSelectiveCompat",
+        "GRF.PhaseZHardening.IrreflSys3",
+        "GRF.PhaseZHardening.IrreflSys3.irrefl",
+        "GRF.PhaseZHardening.IrreflSys3.rel",
+        "GRF.PhaseZHardening.cycle3AsymStep",
+        "GRF.PhaseZHardening.loopPoint3",
+        "GRF.RelativeFundamentality.BaseB",
+        "GRF.RelativeFundamentality.ConstPrior",
+        "GRF.RelativeFundamentality.EvalA",
+        "GRF.RelativeFundamentality.EvalEqv",
+        "GRF.RelativeFundamentality.EvalNode",
+        "GRF.RelativeFundamentality.ExplPrior",
+        "GRF.RelativeFundamentality.LogDep",
+        "GRF.RelativeFundamentality.MutConst",
+        "GRF.RelativeFundamentality.TempPrec",
+        "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.DistConfig.d12",
+        "GRF.PhaseZHardening.DistConfig.d23",
+        "GRF.PhaseZHardening.DistConfig.d31",
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.esfeldValidDist",
+        "GRF.PhaseZHardening.floridiDiaphoraStep",
+        "GRF.PhaseZHardening.rovelliPerspectiveStep",
+        "GRF.PhaseZHardening.tegmarkDynamicBlockStep",
+        "GRF.PhaseZHardening.whiteheadOccasionStep",
+        "GRF.ThreeOntologiesAndAsymmetry.esfeldStep",
+        "GRF.ThreeOntologiesAndAsymmetry.rovelliRelStep",
+        "GRF.ThreeOntologiesAndAsymmetry.tegmarkStaticStep",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.PhaseZHardening.DistConfig",
+        "GRF.PhaseZHardening.DistConfig.d12",
+        "GRF.PhaseZHardening.DistConfig.d23",
+        "GRF.PhaseZHardening.DistConfig.d31",
+        "GRF.PhaseZHardening.esfeldMetricStep",
+        "GRF.PhaseZHardening.esfeldValidDist",
+        "GRF.PhaseZHardening.floridiDiaphoraStep",
+        "GRF.PhaseZHardening.rovelliPerspectiveStep",
+        "GRF.PhaseZHardening.tegmarkDynamicBlockStep",
+        "GRF.PhaseZHardening.whiteheadOccasionStep",
+        "GRF.ThreeOntologiesAndAsymmetry.esfeldStep",
+        "GRF.ThreeOntologiesAndAsymmetry.rovelliRelStep",
+        "GRF.ThreeOntologiesAndAsymmetry.tegmarkStaticStep",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.zplus_ce85_trajectory_record_loss_abstract_polarities_and_scaffold_reuse",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.PhaseZHardening.AbsorbingPol",
+        "GRF.PhaseZHardening.ReciprocalPol",
+        "GRF.PhaseZHardening.coupledScaffoldStep",
+        "GRF.PhaseZHardening.cycle3AsymStep",
+        "GRF.PhaseZHardening.endpointProj",
+        "GRF.PhaseZHardening.isValidTraj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.PhaseZHardening.AbsorbingPol",
+        "GRF.PhaseZHardening.ReciprocalPol",
+        "GRF.PhaseZHardening.coupledScaffoldStep",
+        "GRF.PhaseZHardening.cycle3AsymStep",
+        "GRF.PhaseZHardening.endpointProj",
+        "GRF.PhaseZHardening.isValidTraj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ExplanatoryAsymmetry.CompleteModalInfo",
+        "GRF.ExplanatoryAsymmetry.ObsNode",
+        "GRF.ExplanatoryAsymmetry.deadGRF",
+        "GRF.ExplanatoryAsymmetry.fromModal",
+        "GRF.ExplanatoryAsymmetry.loopGRF",
+        "GRF.ExplanatoryAsymmetry.toModal",
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.plComp",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiComp",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_csw_pentagon_fractional_upper_bound",
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit",
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.hex6Next",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZSourceFoundations.IsToposLT",
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.b",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.isLeftIdealMask",
+        "GRF.PhaseZSourceFoundations.ltAll",
+        "GRF.PhaseZSourceFoundations.ltDense",
+        "GRF.PhaseZSourceFoundations.ltId",
+        "GRF.PhaseZSourceFoundations.ltL",
+        "GRF.PhaseZSourceFoundations.ltP",
+        "GRF.PhaseZSourceFoundations.ltR",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.PhaseZSourceFoundations.nollMulIdx",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.stabVec",
+        "GRF.PhaseZSourceFoundations.strangeVec",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZHardening",
+      "module_sha256": "fe730de3a888c03c3eaa36ebb6e2bfe485cec979e7b6ba72d1ac0b8c5ba76f38",
+      "transitive_grf_deps": [
+        "GRF.ExplanatoryAsymmetry.CompleteModalInfo",
+        "GRF.ExplanatoryAsymmetry.CompleteModalInfo.ModalTrans",
+        "GRF.ExplanatoryAsymmetry.DeadRel",
+        "GRF.ExplanatoryAsymmetry.LoopRel",
+        "GRF.ExplanatoryAsymmetry.ObsNode",
+        "GRF.ExplanatoryAsymmetry.deadGRF",
+        "GRF.ExplanatoryAsymmetry.fromModal",
+        "GRF.ExplanatoryAsymmetry.loopGRF",
+        "GRF.ExplanatoryAsymmetry.toModal",
+        "GRF.ExplanatoryAsymmetry.w4_ce51_complete_modal_info_recovers_fitness_while_restricted_obs_fails",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.HasFuture",
+        "GRF.HexatonicAndBraidOrbits.HexTriad",
+        "GRF.HexatonicAndBraidOrbits.PLOp",
+        "GRF.HexatonicAndBraidOrbits.TIStab",
+        "GRF.HexatonicAndBraidOrbits.plAct",
+        "GRF.HexatonicAndBraidOrbits.plComp",
+        "GRF.HexatonicAndBraidOrbits.stepL",
+        "GRF.HexatonicAndBraidOrbits.stepP",
+        "GRF.HexatonicAndBraidOrbits.tiAct",
+        "GRF.HexatonicAndBraidOrbits.tiComp",
+        "GRF.HexatonicAndBraidOrbits.x_berry_fiore_group_closure_and_exact_centralizer",
+        "GRF.KappraffHarmonicLaw.kappraffTable2Entries",
+        "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads",
+        "GRF.PairwiseBorromeanAndSheafPresheaf.yplus_csw_pentagon_fractional_upper_bound",
+        "GRF.PhaseZHardening.GenMode",
+        "GRF.PhaseZHardening.UnifiedState",
+        "GRF.PhaseZHardening.UnifiedState.hasForm",
+        "GRF.PhaseZHardening.UnifiedState.mode",
+        "GRF.PhaseZHardening.UnifiedState.phaseBit",
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.hex6Next",
+        "GRF.PhaseZHardening.stripForm",
+        "GRF.PhaseZHardening.unifiedGenStep",
+        "GRF.PhaseZSourceFoundations.IsToposLT",
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.idealMask",
+        "GRF.PhaseZSourceFoundations.idealMeet",
+        "GRF.PhaseZSourceFoundations.isLeftIdealMask",
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.jFrom",
+        "GRF.PhaseZSourceFoundations.ltAll",
+        "GRF.PhaseZSourceFoundations.ltDense",
+        "GRF.PhaseZSourceFoundations.ltId",
+        "GRF.PhaseZSourceFoundations.ltL",
+        "GRF.PhaseZSourceFoundations.ltP",
+        "GRF.PhaseZSourceFoundations.ltR",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.PhaseZSourceFoundations.nollMulIdx",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.stabVec",
+        "GRF.PhaseZSourceFoundations.strangeVec",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.weylEntry",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zZero",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.IsToposLT",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.idealMeet"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.idealMask",
+        "GRF.PhaseZSourceFoundations.idealMeet",
+        "GRF.PhaseZSourceFoundations.nollMulIdx"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.ZOmega",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b",
+        "GRF.PhaseZSourceFoundations.ZOmega.mk.inj",
+        "GRF.PhaseZSourceFoundations.ZOmega.mk.injEq",
+        "GRF.PhaseZSourceFoundations.instDecidableEqZOmega",
+        "GRF.PhaseZSourceFoundations.instDecidableEqZOmega.decEq",
+        "GRF.PhaseZSourceFoundations.instReprZOmega",
+        "GRF.PhaseZSourceFoundations.instReprZOmega.repr",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.stabVec",
+        "GRF.PhaseZSourceFoundations.strangeVec",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.weylEntry",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zZero",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b",
+        "GRF.PhaseZSourceFoundations.ZOmega.mk.inj",
+        "GRF.PhaseZSourceFoundations.ZOmega.mk.injEq",
+        "GRF.PhaseZSourceFoundations.instDecidableEqZOmega",
+        "GRF.PhaseZSourceFoundations.instDecidableEqZOmega.decEq",
+        "GRF.PhaseZSourceFoundations.instReprZOmega",
+        "GRF.PhaseZSourceFoundations.instReprZOmega.repr",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.stabVec",
+        "GRF.PhaseZSourceFoundations.strangeVec",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.weylEntry",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zZero",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.ZOmega.a",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.instReprZOmega.repr",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.instReprZOmega",
+        "GRF.PhaseZSourceFoundations.instReprZOmega.repr",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.ZOmega.b",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.instReprZOmega.repr",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.instReprZOmega",
+        "GRF.PhaseZSourceFoundations.instReprZOmega.repr",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.ZOmega.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.ZOmega.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.ZOmega.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.ZOmega.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.chiTriad",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.derivedUpgrade",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.chiTriad"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.edgeFlowStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.idealAct",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.idealMask",
+        "GRF.PhaseZSourceFoundations.nollMulIdx"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.idealMask",
+        "GRF.PhaseZSourceFoundations.nollMulIdx"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.IsToposLT",
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.IsToposLT",
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.idealMask",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.idealMeet"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.IsToposLT",
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.idealMeet",
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.idealMeet",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.idealMask"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.idealMask"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.IsToposLT",
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.IsToposLT",
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.instDecidableEqZOmega",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.instDecidableEqZOmega.decEq"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.instDecidableEqZOmega.decEq"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.instDecidableEqZOmega.decEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.instDecidableEqZOmega"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.instDecidableEqZOmega"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.instReprZOmega",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.instReprZOmega.repr"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b",
+        "GRF.PhaseZSourceFoundations.instReprZOmega.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.instReprZOmega.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.instReprZOmega"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.instReprZOmega"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.isLeftIdealMask",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.nollMulIdx"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.nollMulIdx"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.isToposLTBool",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.idealMeet",
+        "GRF.PhaseZSourceFoundations.jFrom"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.idealMask",
+        "GRF.PhaseZSourceFoundations.idealMeet",
+        "GRF.PhaseZSourceFoundations.jFrom",
+        "GRF.PhaseZSourceFoundations.nollMulIdx"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.jFrom",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.ltAll",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.ltDense",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.ltId",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.ltL",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.ltP",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.ltR",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.negVec3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.nollElem",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.nollMulIdx",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.isLeftIdealMask",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.IsToposLT",
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.isLeftIdealMask",
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.phasePointEntry",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.weylEntry",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.weylEntry",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.qutritExpect"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.qutritExpect",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.weylEntry",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.stabVec",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.strangeVec",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.wPow",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.stabVec",
+        "GRF.PhaseZSourceFoundations.weylEntry"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.stabVec",
+        "GRF.PhaseZSourceFoundations.weylEntry",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.weylEntry",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.phasePointEntry"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.wigner18",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.qutritExpect"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.weylEntry",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.zAdd",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.zConj",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.zMul",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.zZero",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.stabVec",
+        "GRF.PhaseZSourceFoundations.strangeVec",
+        "GRF.PhaseZSourceFoundations.weylEntry"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.stabVec",
+        "GRF.PhaseZSourceFoundations.strangeVec",
+        "GRF.PhaseZSourceFoundations.weylEntry",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.zplus_exact_qutrit_wigner_stabilizer_vs_strange_magic",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.b",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.stabVec",
+        "GRF.PhaseZSourceFoundations.strangeVec",
+        "GRF.PhaseZSourceFoundations.wigner18"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.ZOmega",
+        "GRF.PhaseZSourceFoundations.ZOmega.a",
+        "GRF.PhaseZSourceFoundations.ZOmega.b",
+        "GRF.PhaseZSourceFoundations.phasePointEntry",
+        "GRF.PhaseZSourceFoundations.qutritExpect",
+        "GRF.PhaseZSourceFoundations.stabVec",
+        "GRF.PhaseZSourceFoundations.strangeVec",
+        "GRF.PhaseZSourceFoundations.wPow",
+        "GRF.PhaseZSourceFoundations.weylEntry",
+        "GRF.PhaseZSourceFoundations.wigner18",
+        "GRF.PhaseZSourceFoundations.zAdd",
+        "GRF.PhaseZSourceFoundations.zConj",
+        "GRF.PhaseZSourceFoundations.zMul",
+        "GRF.PhaseZSourceFoundations.zZero"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.KappraffHarmonicLaw.kappraffTable2Entries",
+        "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads",
+        "GRF.PhaseZSourceFoundations.IsToposLT",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.idealMeet",
+        "GRF.PhaseZSourceFoundations.isLeftIdealMask",
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.jFrom",
+        "GRF.PhaseZSourceFoundations.ltAll",
+        "GRF.PhaseZSourceFoundations.ltDense",
+        "GRF.PhaseZSourceFoundations.ltId",
+        "GRF.PhaseZSourceFoundations.ltL",
+        "GRF.PhaseZSourceFoundations.ltP",
+        "GRF.PhaseZSourceFoundations.ltR",
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.PhaseZSourceFoundations.nollMulIdx",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.KappraffHarmonicLaw.kappraffTable2Entries",
+        "GRF.KappraffHarmonicLaw.x9_kappraff_spiral_fifths_vs_just_numerosity_and_triads",
+        "GRF.PhaseZSourceFoundations.IsToposLT",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.idealAct",
+        "GRF.PhaseZSourceFoundations.idealMask",
+        "GRF.PhaseZSourceFoundations.idealMeet",
+        "GRF.PhaseZSourceFoundations.isLeftIdealMask",
+        "GRF.PhaseZSourceFoundations.isToposLTBool",
+        "GRF.PhaseZSourceFoundations.jFrom",
+        "GRF.PhaseZSourceFoundations.ltAll",
+        "GRF.PhaseZSourceFoundations.ltDense",
+        "GRF.PhaseZSourceFoundations.ltId",
+        "GRF.PhaseZSourceFoundations.ltL",
+        "GRF.PhaseZSourceFoundations.ltP",
+        "GRF.PhaseZSourceFoundations.ltR",
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.PhaseZSourceFoundations.nollMulIdx",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
+        "GRF.ToposOfTriadsAndTimbreDuality.Aff12.t",
+        "GRF.ToposOfTriadsAndTimbreDuality.affApply",
+        "GRF.ToposOfTriadsAndTimbreDuality.affComp",
+        "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
+        "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq",
+        "GRF.ToposOfTriadsAndTimbreDuality.mkAff",
+        "GRF.ToposOfTriadsAndTimbreDuality.triadC"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration"
+      ]
+    },
+    {
+      "name": "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.injEq",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB2",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.PhaseZSourceFoundations",
+      "module_sha256": "eb519b8abefb5fb9e03a33f74efea49a832e55d3f7be5059310c890b5b296140",
+      "transitive_grf_deps": [
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.inj",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.injEq",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x1",
+        "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB1",
+        "GRF.SimplicialHodgeAndContextualityResource.boundB2",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
+        "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
+        "GRF.SimplicialHodgeAndContextualityResource.curlFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
+        "GRF.SimplicialHodgeAndContextualityResource.hodgeL1"
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
@@ -31266,11 +34422,13 @@
         "GRF.RelativeFundamentality.EvalNode"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
@@ -31364,6 +34522,7 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.AbsPrimary",
         "GRF.RelativeFundamentality.RelFundWithoutAbs",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
@@ -31374,6 +34533,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.AbsPrimary",
         "GRF.RelativeFundamentality.RelFundWithoutAbs",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
@@ -31424,11 +34584,13 @@
         "GRF.RelativeFundamentality.EvalNode"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
@@ -31450,11 +34612,13 @@
         "GRF.RelativeFundamentality.EvalNode"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
@@ -31472,6 +34636,7 @@
       "module_sha256": "96be519a7ba8c47410d31733bb11395513e8db2d38cb5387fc5e0ff07d760310",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.BaseB",
         "GRF.RelativeFundamentality.EvalA",
         "GRF.RelativeFundamentality.EvalEqv",
@@ -31482,6 +34647,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.BaseB",
         "GRF.RelativeFundamentality.EvalA",
         "GRF.RelativeFundamentality.EvalEqv",
@@ -31548,11 +34714,13 @@
       "module_sha256": "96be519a7ba8c47410d31733bb11395513e8db2d38cb5387fc5e0ff07d760310",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
@@ -31571,12 +34739,14 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.RelativeFundamentality.w5_relative_fundamentality_without_absolutism",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
@@ -31596,6 +34766,7 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
         "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
@@ -31603,6 +34774,7 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair",
         "GRF.ThreeOntologiesAndAsymmetry.InseparableAsymPair.mutualExtent",
@@ -31725,11 +34897,13 @@
       "module_sha256": "96be519a7ba8c47410d31733bb11395513e8db2d38cb5387fc5e0ff07d760310",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.RelativeFundamentality.w1_seven_way_fundamentality_separation",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
@@ -31767,10 +34941,12 @@
         "GRF.RelativeFundamentality.TempPrec"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce83_derived_mutual_constitution_and_non_symmetric_fitness",
         "GRF.ThreeOntologiesAndAsymmetry.z3_ce77_strict_constprior_fails_on_inseparable_pair_resolved_by_asym_unity"
       ]
     },
@@ -32731,6 +35907,11 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.inj",
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.injEq",
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
@@ -32754,6 +35935,11 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.inj",
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.injEq",
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
@@ -32797,6 +35983,7 @@
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.injEq"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.injEq"
       ]
     },
@@ -32820,8 +36007,12 @@
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int",
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.mk.inj"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics"
+      ]
     },
     {
       "name": "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x0",
@@ -32841,6 +36032,9 @@
       ],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.boundB1",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
@@ -32853,6 +36047,11 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.boundB1",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
@@ -32884,6 +36083,9 @@
       ],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.boundB1",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
@@ -32896,6 +36098,11 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.boundB1",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
@@ -32927,6 +36134,9 @@
       ],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.boundB1",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
@@ -32939,6 +36149,11 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+        "GRF.PhaseZSourceFoundations.negVec3",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.boundB1",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB1T",
         "GRF.SimplicialHodgeAndContextualityResource.coboundB2T",
@@ -32976,11 +36191,15 @@
       ],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ]
@@ -33002,10 +36221,12 @@
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ]
@@ -33033,10 +36254,14 @@
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
         "GRF.SimplicialHodgeAndContextualityResource.hodgeL1"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.hodgeL1Hollow",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.gradFlow",
         "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
@@ -33065,10 +36290,12 @@
         "GRF.SimplicialHodgeAndContextualityResource.Vec3Int.x2"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.hodgeL1",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ]
@@ -33116,10 +36343,16 @@
       ],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.edgeFlowStep",
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ]
     },
@@ -33199,9 +36432,11 @@
         "GRF.SimplicialHodgeAndContextualityResource.coboundB1T"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ]
     },
@@ -33303,9 +36538,11 @@
         "GRF.SimplicialHodgeAndContextualityResource.coboundB2T"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ],
       "transitive_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_hodge_filled_curl_vs_hollow_harmonic_edge_dynamics",
         "GRF.SimplicialHodgeAndContextualityResource.z_millan_hodge_chain_complex_and_edge_dynamics"
       ]
     },
@@ -37007,10 +40244,12 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
       ]
     },
@@ -37095,10 +40334,12 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
       ]
     },
@@ -37116,10 +40357,12 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
       ],
       "transitive_reverse_dependents": [
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
       ]
     },
@@ -37148,10 +40391,12 @@
         "GRF.ThreeOntologiesAndAsymmetry.tegmarkStaticStep"
       ],
       "direct_reverse_dependents": [
-        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
       ],
       "transitive_reverse_dependents": [
-        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits"
+        "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
+        "GRF.PhaseZHardening.zplus_ce84_full_strength_rivals_including_dynamic_block_and_floridi_whitehead"
       ]
     },
     {
@@ -37225,6 +40470,9 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.inj",
         "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.injEq",
         "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
@@ -37246,6 +40494,12 @@
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.inj",
         "GRF.ToposOfTriadsAndTimbreDuality.Aff12.mk.injEq",
         "GRF.ToposOfTriadsAndTimbreDuality.Aff12.s",
@@ -37336,6 +40590,11 @@
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.affApply",
         "GRF.ToposOfTriadsAndTimbreDuality.affComp",
         "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
@@ -37371,6 +40630,11 @@
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.affApply",
         "GRF.ToposOfTriadsAndTimbreDuality.affComp",
         "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
@@ -37682,6 +40946,7 @@
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZSourceFoundations.chiTriad",
         "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
         "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
@@ -37690,6 +40955,11 @@
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
         "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
@@ -37717,11 +40987,15 @@
       ],
       "direct_reverse_dependents": [
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.affComp_apply",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ]
@@ -37779,10 +41053,14 @@
       ],
       "direct_reverse_dependents": [
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ]
     },
@@ -37805,11 +41083,14 @@
         "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12.decEq"
       ],
       "direct_reverse_dependents": [
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ]
@@ -37835,6 +41116,8 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
         "GRF.ToposOfTriadsAndTimbreDuality.instDecidableEqAff12",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
@@ -38044,6 +41327,7 @@
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZSourceFoundations.nollElem",
         "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
         "GRF.ToposOfTriadsAndTimbreDuality.mkAff.congr_simp",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
@@ -38052,6 +41336,12 @@
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.nollElem",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.inNollMonoid",
         "GRF.ToposOfTriadsAndTimbreDuality.mkAff.congr_simp",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
@@ -38192,6 +41482,7 @@
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZSourceFoundations.chiTriad",
         "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ],
@@ -38199,6 +41490,11 @@
         "GRF.PhaseXSourceHardening.nollMonoidGRF",
         "GRF.PhaseXSourceHardening.nollMonoidStep",
         "GRF.PhaseXSourceHardening.xpp_ce74_noll_noninvertible_monoid_vs_gis_group_selectivity",
+        "GRF.PhaseZHardening.hex6FullStep",
+        "GRF.PhaseZHardening.zplus_ce86_single_architecture_form_genesis_intervention_and_xy_integration",
+        "GRF.PhaseZSourceFoundations.chiTriad",
+        "GRF.PhaseZSourceFoundations.derivedUpgrade",
+        "GRF.PhaseZSourceFoundations.zplus_fiore_noll_exact_topos_classifier_and_six_topologies",
         "GRF.ToposOfTriadsAndTimbreDuality.preservesTriadC",
         "GRF.ToposOfTriadsAndTimbreDuality.xpp_noll_triadic_stabilizer_monoid_and_discordance"
       ]
