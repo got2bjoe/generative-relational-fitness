@@ -1,0 +1,75 @@
+{
+  "phase": "A2",
+  "title": "The Generative Participation of Derivative Ontology",
+  "sources": {
+    "hordijk_steel_dittrich_2018": {
+      "closure_all_rx": [
+        "0",
+        "00",
+        "1",
+        "11",
+        "110",
+        "1100",
+        "11011",
+        "110110"
+      ],
+      "closure_sub_rx_r3_r4_r5": [
+        "0",
+        "00",
+        "1",
+        "11"
+      ],
+      "sub_rx_is_f_generated": false,
+      "o2_cot_closed": true,
+      "o2_flux": [
+        0,
+        0,
+        4,
+        3,
+        2
+      ],
+      "o2_net_balance": {
+        "110": 0,
+        "11011": 1,
+        "110110": 1
+      }
+    },
+    "simon_1962": {
+      "hora_10_part_survival_gt_0_9": true,
+      "hora_10_part_survival_float": 0.9043820750088045,
+      "tempus_1000_part_survival_lt_1_over_20000": true,
+      "tempus_1000_part_survival_float": 4.317124741065825e-05,
+      "survival_advantage_ratio": 20948.71307298681
+    },
+    "turing_1952_prigogine_1977": {
+      "discrete_homogeneous": {
+        "tr": -2,
+        "det": 1
+      },
+      "discrete_k2_1_diffusive": {
+        "tr": -9,
+        "det": -1
+      },
+      "brusselator_homogeneous_stable": true,
+      "brusselator_turing_lhs": 17.0,
+      "brusselator_turing_rhs": 9.797959
+    },
+    "gross_blasius_2008": {
+      "frozen_topology_siw_strong": false,
+      "adaptive_coev_siw_strong": true,
+      "adaptive_coev_siw_recurrent": true
+    }
+  },
+  "constructive_tests_CE97_to_CE106": {
+    "CE97_A211a_verified": true,
+    "CE98_A211b_verified": true,
+    "CE99_A25_modes_count": 6,
+    "CE100_A211f_verified": true,
+    "CE101_A211c_verified": true,
+    "CE102_A211de_verified": true,
+    "CE103_A211ij_verified": true,
+    "CE104_A211h_verified": true,
+    "CE105_A29_A212_verified": true,
+    "CE106_A213_A214_verified": true
+  }
+}

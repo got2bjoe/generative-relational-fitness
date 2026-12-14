@@ -8,8 +8,12 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 82,
+  "files_checked": 86,
   "files": [
+    "GRF/A2CrossScaleAndRivals.lean",
+    "GRF/A2DerivativeConstitution.lean",
+    "GRF/A2MediationAndOperationalRecords.lean",
+    "GRF/A2SourceFoundations.lean",
     "GRF/AdversarialReconstruction.lean",
     "GRF/AncientHarmonicMatrices.lean",
     "GRF/AtemporalRenewal.lean",
@@ -93,10 +97,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 291,
+  "theorem_count": 304,
   "category_counts": {
-    "pure_constructive_0_axioms": 165,
-    "intuitionistic_quotient_no_choice": 123,
+    "pure_constructive_0_axioms": 171,
+    "intuitionistic_quotient_no_choice": 130,
     "classical_choice": 3
   },
   "theorems": [
@@ -1888,6 +1892,89 @@
         "Quot.sound"
       ],
       "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.A2SourceFoundations.a2_hordijk_steel_dittrich_raf_cot_and_catalyzed_expansion",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.A2SourceFoundations.a2_simon_stable_intermediate_forms_advantage",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.A2SourceFoundations.a2_turing_diffusion_instability_and_gross_blasius_adaptive_rewiring",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.A2DerivativeConstitution.a2_ce97_substantival_taxonomy_and_identical_origin_divergence",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.A2DerivativeConstitution.a2_ce98_derivative_necessity_without_fundamentality_reversal",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.A2DerivativeConstitution.a2_ce99_two_polarities_six_modes_and_plurality_test",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.A2DerivativeConstitution.a2_ce100_high_consequence_poisoning_and_pathology",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.A2MediationAndOperationalRecords.a2_ce101_operational_vs_descriptive_records_and_ce51_boundary",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.A2MediationAndOperationalRecords.a2_ce102_composite_role_emergence_karoubi_and_boundary_composition",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.A2MediationAndOperationalRecords.a2_ce103_endogenous_vs_external_reset_and_four_reciprocal_directions",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.A2CrossScaleAndRivals.a2_ce104_cross_scale_quotient_derivative_lifting_vs_erasure",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.A2CrossScaleAndRivals.a2_ce105_phase_t_inverse_blindspot_and_three_component_wisdom_split",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.A2CrossScaleAndRivals.a2_ce106_honest_state_augmentation_equivalence_and_substance_rival",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
     }
   ]
 }
