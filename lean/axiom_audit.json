@@ -8,15 +8,13 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 93,
+  "files_checked": 91,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
     "GRF/A2DerivativeConstitution.lean",
     "GRF/A2MediationAndOperationalRecords.lean",
     "GRF/A2SourceFoundations.lean",
-    "GRF/AACompoundingAndTransfer.lean",
-    "GRF/AASecondOrderParticipation.lean",
     "GRF/AdversarialReconstruction.lean",
     "GRF/AncientHarmonicMatrices.lean",
     "GRF/AtemporalRenewal.lean",
@@ -104,10 +102,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 342,
+  "theorem_count": 325,
   "category_counts": {
-    "pure_constructive_0_axioms": 183,
-    "intuitionistic_quotient_no_choice": 156,
+    "pure_constructive_0_axioms": 178,
+    "intuitionistic_quotient_no_choice": 144,
     "classical_choice": 3
   },
   "theorems": [
@@ -2124,121 +2122,6 @@
       "axioms": [
         "propext",
         "Quot.sound"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa3_closed_partsys_flattens_to_augmented_first_order",
-      "axioms": [],
-      "category": "pure_constructive_0_axioms"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_ce121_same_immediate_output_divergent_later_participation",
-      "axioms": [
-        "propext"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_ce122_second_order_manipulation_diminishes_possibilities",
-      "axioms": [
-        "propext"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_ce123_output_repair_vs_condition_correction",
-      "axioms": [],
-      "category": "pure_constructive_0_axioms"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_ce124_repeated_assisted_success_erodes_independent_capacity",
-      "axioms": [],
-      "category": "pure_constructive_0_axioms"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_ce125_compounding_relational_fitness_role_constitution",
-      "axioms": [
-        "propext",
-        "Quot.sound"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_ce126_local_fitting_fails_global_composition_and_echo_chamber",
-      "axioms": [
-        "propext",
-        "Quot.sound"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_siw_recurrent_invariant_under_bijection",
-      "axioms": [],
-      "category": "pure_constructive_0_axioms"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_ce127_representation_invariance_and_quotient_loss",
-      "axioms": [
-        "propext",
-        "Quot.sound"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_ce128_transferable_development_vs_memory_lookup",
-      "axioms": [
-        "propext"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa3_coupled_controller_recond_manipulation_vs_benign",
-      "axioms": [
-        "propext"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa3_rule_repair_vs_output_lookup_balanced_tasks",
-      "axioms": [
-        "propext"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa10_no_order_preserving_and_reflecting_scalar",
-      "axioms": [
-        "propext",
-        "Quot.sound"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa4_mechanically_derived_contrast_store_compounding",
-      "axioms": [
-        "propext",
-        "Quot.sound"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_derived_echo_chamber_under_shared_evidence_filter",
-      "axioms": [
-        "propext",
-        "Quot.sound"
-      ],
-      "category": "intuitionistic_quotient_no_choice"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_phase_t_event_history_dual_projection_loss",
-      "axioms": [],
-      "category": "pure_constructive_0_axioms"
-    },
-    {
-      "theorem": "GRF.PhaseAA.aa8_balanced_transfer_separates_constant_lookup_heuristic_principle",
-      "axioms": [
-        "propext"
       ],
       "category": "intuitionistic_quotient_no_choice"
     }
