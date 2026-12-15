@@ -1,0 +1,59 @@
+{
+  "phase": "C2",
+  "title": "The Constitution of Substance",
+  "exhaustive_n2": {
+    "n": 2,
+    "total_frames_enumerated": 625,
+    "expected_exact_count_5_pow_4": 625,
+    "frames_with_constituted_substance": 238,
+    "total_constituted_substances": 348,
+    "non_idempotent_substances": 222,
+    "passive_substances": 16,
+    "fit_only_substance_counterexamples": 0,
+    "universal_uniform_counterexamples": 0,
+    "diagonal_non_totality_counterexamples": 0
+  },
+  "exhaustive_n3_fit_sweep": {
+    "n": 3,
+    "total_fit_relations": 512,
+    "fit_only_substance_counterexamples": 0,
+    "uniform_full_art_constituted_substances": 0,
+    "diagonal_non_totality_counterexamples": 0,
+    "selective_deterministic_frames_checked": 511,
+    "selective_frames_with_substance": 511,
+    "total_selective_substances": 1344,
+    "non_idempotent_substances": 1088,
+    "passive_substances": 28
+  },
+  "lean_witness_verification": {
+    "CE121_passiveFrame": {
+      "substance_2": true,
+      "idempotent_2": false,
+      "passive_2": true,
+      "diagonal_unrealized": true
+    },
+    "CE122_joint_necessity": {
+      "fit_only_apart_0_1": true,
+      "fit_only_substances": [],
+      "unselective_apart_pairs": [],
+      "unselective_substances": []
+    },
+    "CE123_derivPartFrame": {
+      "substance_2": true,
+      "substance_3": true,
+      "idempotent_2": false,
+      "direct_0_1_to_3": false,
+      "direct_1_0_to_3": false,
+      "diagonal_unrealized": true
+    },
+    "CE124_reentry_pigeonhole": {
+      "total_maps_fin3_to_fin2": 8,
+      "injective_maps_fin3_to_fin2": 0
+    },
+    "CE125_ambigFrame": {
+      "apart_2_3": true,
+      "substance_2": false,
+      "substance_3": false
+    }
+  }
+}

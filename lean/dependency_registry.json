@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 1953,
-  "total_kernel_theorems": 579,
+  "total_kernel_declarations": 1995,
+  "total_kernel_theorems": 599,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -1082,9 +1082,80 @@
       "corrected_theorem": "GRF.B2CrossScaleAndSynthesis.b2_ce120_cross_domain_quorum_catalytic_correspondence_and_honest_bounds",
       "missing_assumption": "Unifying Seeley 15-bee quorum, matched-role coal01, and hsdFullCrs under ParticipatorySignature while documenting unmerged kinematics and preserving CE51 & CE106 (W x D + substFirstTransition).",
       "philosophical_consequence": "Establishes structural correspondence across biology, chemistry, and multi-agent dynamics without overclaiming ontological exclusivity."
+    },
+    {
+      "id": "CE121",
+      "phase_ref": "C2.1 (substance without persistence, recurrence, or activity)",
+      "original_statement": "Every constituted substantial participant requires self-idempotence, persistence, dynamical recurrence, or active generative output.",
+      "counterexample_theorem": "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+      "corrected_theorem": "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+      "missing_assumption": "Replacing persistence/activity assumptions with RPFrame genesis + determinate congruence + non-trivial relational profile (IsConstitutedSubstance).",
+      "philosophical_consequence": "Separates constitutional determinacy of substance from persistence, recurrence, and independent generative capacity."
+    },
+    {
+      "id": "CE122",
+      "phase_ref": "C2.2 (joint necessity of fitting and articulation)",
+      "original_statement": "Relational fitting without processual articulation (or unselective universal fitting and articulation) suffices to constitute substantial participants.",
+      "counterexample_theorem": "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+      "corrected_theorem": "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+      "missing_assumption": "Both selective fitting (RPApart) AND selective processual articulation (art) jointly constrain IsConstitutedSubstance.",
+      "philosophical_consequence": "Establishes that consequential differentiation alone (fitOnlyFrame) or indiscriminate articulation alone (unselectiveFrame) yields zero constituted substances."
+    },
+    {
+      "id": "CE123",
+      "phase_ref": "C2.3 (non-circular derivative participation without hasForm)",
+      "original_statement": "Subsequent participation of a derivative substance in further becoming requires an independently stipulated hasForm : Bool primitive or self-idempotent persistence.",
+      "counterexample_theorem": "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+      "corrected_theorem": "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+      "missing_assumption": "Eliminating CE86 hasForm token via derivPartFrame where non-idempotent constituted 2 participates with 0 to articulate 3.",
+      "philosophical_consequence": "Replaces Phase Z's Boolean hasForm flag with purely relational-processual determinacy across subsequent articulations."
+    },
+    {
+      "id": "CE124",
+      "phase_ref": "C2.4 (two-sorted re-entry & cardinality obstruction)",
+      "original_statement": "Consequential occurrences in a separate articulated sort O automatically acquire determinate participant identity in P without an explicit re-entry embedding.",
+      "counterexample_theorem": "GRF.SubstanceObstructions.c2_ce124_two_sorted_reentry_obstruction",
+      "corrected_theorem": "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+      "missing_assumption": "Explicit cross-sort embedding or single-sorted arena plus pigeonhole cardinality compatibility (Fin 3 -> Fin 2 fails injectivity).",
+      "philosophical_consequence": "Demonstrates via Foundation Zero that a bare occurrence sort O is invariant under arbitrary relabeling until re-entry into the participant domain is provided."
+    },
+    {
+      "id": "CE125",
+      "phase_ref": "C2.4 (single-sorted congruence obstruction)",
+      "original_statement": "Sharing one ambient carrier X already guarantees that articulated outcomes are determinate substantial participants.",
+      "counterexample_theorem": "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction",
+      "corrected_theorem": "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+      "missing_assumption": "Determinate congruence under RPIndist: indistinguishable inputs must articulate indistinguishable outcomes (violated by ambigFrame).",
+      "philosophical_consequence": "Single-sorted carrier typing alone relocates ambiguity rather than constituting substance unless congruence closes over indistinguishability."
+    },
+    {
+      "id": "CE126",
+      "phase_ref": "C2.5 (universal Lawvere/Cantor diagonal non-totality)",
+      "original_statement": "Every consequential differentiation predicate D : X -> Prop can be manifested as the relational profile of a constituted substantial participant.",
+      "counterexample_theorem": "GRF.SubstanceObstructions.c2_ce126_diagonal_non_totality_of_substance",
+      "corrected_theorem": "GRF.SubstanceObstructions.c2_ce126_diagonal_non_totality_of_substance",
+      "missing_assumption": "Diagonal predicate D(x) := not fit x x universally separates consequential differentiation (X -> Prop) from substantial participants (X) on every carrier.",
+      "philosophical_consequence": "Universal impossibility theorem: no extensional substrate can reify all consequential differentiations as constituted substances."
+    },
+    {
+      "id": "CE127",
+      "phase_ref": "C2.6 (Foundation Zero substance-first underdetermination)",
+      "original_statement": "A single-sorted RPFrame formalization establishes relation-process ontological primacy over a static substance-first encoding by pure extensional mathematics alone.",
+      "counterexample_theorem": "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+      "corrected_theorem": "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+      "missing_assumption": "Extra-formal ontological interpretation beyond the exact rfl bijection RPFrame X <-> SubstFirstFrame X (preserving CE12, CE51, CE106).",
+      "philosophical_consequence": "Honest Foundation Zero boundary: RPFrame eliminates hasForm circularity and gives sharp constitutional criteria inside X, while single-sorted carrier X underdetermines ontological primacy."
     }
   ],
   "unproved_or_external_items": [
+    {
+      "id": "C2_NON_EXTENSIONAL_REENTRY",
+      "description": "Whether a non-extensional or natively process-first foundation (beyond fixed set/type carrier X) can internalize occurrence-to-participant re-entry without either a cross-sort embedding or a shared carrier assumption.",
+      "status": "open_conjecture",
+      "kernel_verified": false,
+      "python_certificate": "experiments/phase_c2_substance_constitution.py (finite extensional RPFrame sweep & CE124-CE127 bounds)",
+      "required_lean_library": "Open foundational problem (beyond extensional single-sorted type carriers; unproved everywhere)"
+    },
     {
       "id": "B2_COOK_UNIVERSALITY",
       "description": "Full infinite-tape Turing completeness construction via cyclic-tag glider collisions on Elementary Cellular Automaton Rule 110 (Cook 2004 Theorem 1).",
@@ -52752,6 +52823,1306 @@
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceConstitution.IsConstitutedSubstance",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.RPApart",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.RPFrame",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPFrame.mk.inj",
+        "GRF.SubstanceConstitution.RPFrame.mk.injEq",
+        "GRF.SubstanceConstitution.RPFrame.sound",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.RPQuot",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceConstitution.derivPartFrame",
+        "GRF.SubstanceConstitution.fitOnlyFrame",
+        "GRF.SubstanceConstitution.liftFit",
+        "GRF.SubstanceConstitution.passiveFrame",
+        "GRF.SubstanceConstitution.rpIndist_refl",
+        "GRF.SubstanceConstitution.rpIndist_symm",
+        "GRF.SubstanceConstitution.rpIndist_trans",
+        "GRF.SubstanceConstitution.unselectiveFrame",
+        "GRF.SubstanceObstructions.ambigFrame",
+        "GRF.SubstanceObstructions.c2_ce126_diagonal_non_totality_of_substance",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+        "GRF.SubstanceObstructions.fromSubstFirst",
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPFrame.mk.inj",
+        "GRF.SubstanceConstitution.RPFrame.mk.injEq",
+        "GRF.SubstanceConstitution.RPFrame.sound",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.RPQuot",
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceConstitution.derivPartFrame",
+        "GRF.SubstanceConstitution.fitOnlyFrame",
+        "GRF.SubstanceConstitution.liftFit",
+        "GRF.SubstanceConstitution.passiveFrame",
+        "GRF.SubstanceConstitution.rpIndist_refl",
+        "GRF.SubstanceConstitution.rpIndist_symm",
+        "GRF.SubstanceConstitution.rpIndist_trans",
+        "GRF.SubstanceConstitution.unselectiveFrame",
+        "GRF.SubstanceObstructions.ambigFrame",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction",
+        "GRF.SubstanceObstructions.c2_ce126_diagonal_non_totality_of_substance",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+        "GRF.SubstanceObstructions.fromSubstFirst",
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.RPFrame.art",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame.sound",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceConstitution.liftFit",
+        "GRF.SubstanceConstitution.rpIndist_refl",
+        "GRF.SubstanceConstitution.rpIndist_symm",
+        "GRF.SubstanceConstitution.rpIndist_trans",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction",
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame.sound",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.RPQuot",
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceConstitution.liftFit",
+        "GRF.SubstanceConstitution.rpIndist_refl",
+        "GRF.SubstanceConstitution.rpIndist_symm",
+        "GRF.SubstanceConstitution.rpIndist_trans",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.RPFrame.fit",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame.sound",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceConstitution.liftFit",
+        "GRF.SubstanceConstitution.rpIndist_refl",
+        "GRF.SubstanceConstitution.rpIndist_symm",
+        "GRF.SubstanceConstitution.rpIndist_trans",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction",
+        "GRF.SubstanceObstructions.c2_ce126_diagonal_non_totality_of_substance",
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame.sound",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.RPQuot",
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceConstitution.liftFit",
+        "GRF.SubstanceConstitution.rpIndist_refl",
+        "GRF.SubstanceConstitution.rpIndist_symm",
+        "GRF.SubstanceConstitution.rpIndist_trans",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction",
+        "GRF.SubstanceObstructions.c2_ce126_diagonal_non_totality_of_substance",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.RPFrame.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.RPFrame.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.RPFrame.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.RPFrame.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceConstitution.RPFrame.sound",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.RPIndist",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPQuot",
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceConstitution.liftFit",
+        "GRF.SubstanceConstitution.rpIndist_refl",
+        "GRF.SubstanceConstitution.rpIndist_symm",
+        "GRF.SubstanceConstitution.rpIndist_trans",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPQuot",
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceConstitution.liftFit",
+        "GRF.SubstanceConstitution.rpIndist_refl",
+        "GRF.SubstanceConstitution.rpIndist_symm",
+        "GRF.SubstanceConstitution.rpIndist_trans",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.RPQuot",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPIndist"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.liftFit"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+        "GRF.SubstanceConstitution.liftFit"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.passiveFrame",
+        "GRF.SubstanceConstitution.rpIndist_refl"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.passiveFrame",
+        "GRF.SubstanceConstitution.rpIndist_refl"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.fitOnlyFrame",
+        "GRF.SubstanceConstitution.unselectiveFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.fitOnlyFrame",
+        "GRF.SubstanceConstitution.unselectiveFrame"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.derivPartFrame",
+        "GRF.SubstanceConstitution.rpIndist_refl"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.derivPartFrame",
+        "GRF.SubstanceConstitution.rpIndist_refl"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy",
+      "decl_kind": "theorem",
+      "role": "corrected_theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.liftFit"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.RPQuot",
+        "GRF.SubstanceConstitution.liftFit"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceConstitution.derivPartFrame",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.fitOnlyFrame",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.liftFit",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.RPQuot"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.RPQuot"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_constituted_substance_quotient_determinacy"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.passiveFrame",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.rpIndist_refl",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce121_substance_without_persistence_recurrence_or_activity",
+        "GRF.SubstanceConstitution.c2_ce123_non_circular_derivative_participation_without_hasForm",
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.rpIndist_symm",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceConstitution.rpIndist_trans",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceConstitution.unselectiveFrame",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceConstitution",
+      "module_sha256": "ed3949be48b2d67d095bbec7f2fea085af8f82e5422b4ed9ddf1e24b7348c34d",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceConstitution.c2_ce122_joint_necessity_of_fitting_and_articulation"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.SubstFirstFrame",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat",
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat_guard",
+        "GRF.SubstanceObstructions.SubstFirstFrame.interact",
+        "GRF.SubstanceObstructions.SubstFirstFrame.mk.inj",
+        "GRF.SubstanceObstructions.SubstFirstFrame.mk.injEq",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+        "GRF.SubstanceObstructions.fromSubstFirst",
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat",
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat_guard",
+        "GRF.SubstanceObstructions.SubstFirstFrame.interact",
+        "GRF.SubstanceObstructions.SubstFirstFrame.mk.inj",
+        "GRF.SubstanceObstructions.SubstFirstFrame.mk.injEq",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+        "GRF.SubstanceObstructions.fromSubstFirst",
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.SubstFirstFrame.compat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.SubstFirstFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.SubstFirstFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat_guard",
+        "GRF.SubstanceObstructions.fromSubstFirst"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat_guard",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+        "GRF.SubstanceObstructions.fromSubstFirst"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.SubstFirstFrame.compat_guard",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.SubstFirstFrame",
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat",
+        "GRF.SubstanceObstructions.SubstFirstFrame.interact"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.SubstFirstFrame",
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat",
+        "GRF.SubstanceObstructions.SubstFirstFrame.interact"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.fromSubstFirst"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+        "GRF.SubstanceObstructions.fromSubstFirst"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.SubstFirstFrame.interact",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.SubstFirstFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.SubstFirstFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat_guard",
+        "GRF.SubstanceObstructions.fromSubstFirst"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat_guard",
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+        "GRF.SubstanceObstructions.fromSubstFirst"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.SubstFirstFrame.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.SubstFirstFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.SubstFirstFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.SubstFirstFrame.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.SubstFirstFrame.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.SubstFirstFrame.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.SubstFirstFrame",
+        "GRF.SubstanceObstructions.SubstFirstFrame.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.SubstFirstFrame",
+        "GRF.SubstanceObstructions.SubstFirstFrame.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceObstructions.TwoSortedRP",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.TwoSortedRP.art",
+        "GRF.SubstanceObstructions.TwoSortedRP.fit",
+        "GRF.SubstanceObstructions.TwoSortedRP.mk.inj",
+        "GRF.SubstanceObstructions.TwoSortedRP.mk.injEq",
+        "GRF.SubstanceObstructions.TwoSortedRP.sound",
+        "GRF.SubstanceObstructions.c2_ce124_two_sorted_reentry_obstruction",
+        "GRF.SubstanceObstructions.relabelTwoSorted"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.TwoSortedRP.art",
+        "GRF.SubstanceObstructions.TwoSortedRP.fit",
+        "GRF.SubstanceObstructions.TwoSortedRP.mk.inj",
+        "GRF.SubstanceObstructions.TwoSortedRP.mk.injEq",
+        "GRF.SubstanceObstructions.TwoSortedRP.sound",
+        "GRF.SubstanceObstructions.c2_ce124_two_sorted_reentry_obstruction",
+        "GRF.SubstanceObstructions.relabelTwoSorted"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.TwoSortedRP.art",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.TwoSortedRP.sound",
+        "GRF.SubstanceObstructions.c2_ce124_two_sorted_reentry_obstruction",
+        "GRF.SubstanceObstructions.relabelTwoSorted"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.TwoSortedRP.sound",
+        "GRF.SubstanceObstructions.c2_ce124_two_sorted_reentry_obstruction",
+        "GRF.SubstanceObstructions.relabelTwoSorted"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.TwoSortedRP.fit",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.TwoSortedRP.sound",
+        "GRF.SubstanceObstructions.c2_ce124_two_sorted_reentry_obstruction",
+        "GRF.SubstanceObstructions.relabelTwoSorted"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.TwoSortedRP.sound",
+        "GRF.SubstanceObstructions.c2_ce124_two_sorted_reentry_obstruction",
+        "GRF.SubstanceObstructions.relabelTwoSorted"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.TwoSortedRP.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.TwoSortedRP.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.TwoSortedRP.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.TwoSortedRP.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP",
+        "GRF.SubstanceObstructions.TwoSortedRP.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP",
+        "GRF.SubstanceObstructions.TwoSortedRP.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceObstructions.TwoSortedRP.sound",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP",
+        "GRF.SubstanceObstructions.TwoSortedRP.art",
+        "GRF.SubstanceObstructions.TwoSortedRP.fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP",
+        "GRF.SubstanceObstructions.TwoSortedRP.art",
+        "GRF.SubstanceObstructions.TwoSortedRP.fit"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.relabelTwoSorted"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce124_two_sorted_reentry_obstruction",
+        "GRF.SubstanceObstructions.relabelTwoSorted"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.ambigFrame",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.c2_ce124_two_sorted_reentry_obstruction",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP",
+        "GRF.SubstanceObstructions.TwoSortedRP.art",
+        "GRF.SubstanceObstructions.TwoSortedRP.fit",
+        "GRF.SubstanceObstructions.relabelTwoSorted"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP",
+        "GRF.SubstanceObstructions.TwoSortedRP.art",
+        "GRF.SubstanceObstructions.TwoSortedRP.fit",
+        "GRF.SubstanceObstructions.TwoSortedRP.sound",
+        "GRF.SubstanceObstructions.relabelTwoSorted"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceObstructions.c2_ce125_single_sorted_congruence_obstruction",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.rpIndist_refl",
+        "GRF.SubstanceConstitution.rpIndist_symm",
+        "GRF.SubstanceObstructions.ambigFrame"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceConstitution.rpIndist_refl",
+        "GRF.SubstanceConstitution.rpIndist_symm",
+        "GRF.SubstanceObstructions.ambigFrame"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceObstructions.c2_ce126_diagonal_non_totality_of_substance",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.fit"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.fit"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination",
+      "decl_kind": "theorem",
+      "role": "counterexample",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceObstructions.SubstFirstFrame",
+        "GRF.SubstanceObstructions.fromSubstFirst",
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.IsConstitutedSubstance",
+        "GRF.SubstanceConstitution.RPApart",
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPFrame.sound",
+        "GRF.SubstanceConstitution.RPIndist",
+        "GRF.SubstanceObstructions.SubstFirstFrame",
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat",
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat_guard",
+        "GRF.SubstanceObstructions.SubstFirstFrame.interact",
+        "GRF.SubstanceObstructions.fromSubstFirst",
+        "GRF.SubstanceObstructions.toSubstFirst"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.SubstanceObstructions.fromSubstFirst",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceObstructions.SubstFirstFrame",
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat",
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat_guard",
+        "GRF.SubstanceObstructions.SubstFirstFrame.interact"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceObstructions.SubstFirstFrame",
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat",
+        "GRF.SubstanceObstructions.SubstFirstFrame.compat_guard",
+        "GRF.SubstanceObstructions.SubstFirstFrame.interact"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.relabelTwoSorted",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP",
+        "GRF.SubstanceObstructions.TwoSortedRP.art",
+        "GRF.SubstanceObstructions.TwoSortedRP.fit",
+        "GRF.SubstanceObstructions.TwoSortedRP.sound"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceObstructions.TwoSortedRP",
+        "GRF.SubstanceObstructions.TwoSortedRP.art",
+        "GRF.SubstanceObstructions.TwoSortedRP.fit",
+        "GRF.SubstanceObstructions.TwoSortedRP.sound"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce124_two_sorted_reentry_obstruction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce124_two_sorted_reentry_obstruction"
+      ]
+    },
+    {
+      "name": "GRF.SubstanceObstructions.toSubstFirst",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPFrame.sound",
+        "GRF.SubstanceObstructions.SubstFirstFrame"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.SubstanceObstructions",
+      "module_sha256": "6f3d953f8f8008b100e7bb9b33c7a1e6ecbd2e9a678237cdfa0cf7d0dee0c070",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.RPFrame",
+        "GRF.SubstanceConstitution.RPFrame.art",
+        "GRF.SubstanceConstitution.RPFrame.fit",
+        "GRF.SubstanceConstitution.RPFrame.sound",
+        "GRF.SubstanceObstructions.SubstFirstFrame"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.SubstanceObstructions.c2_ce127_substance_first_extensional_underdetermination"
+      ]
     },
     {
       "name": "GRF.SubstrateIndependentWisdom.ChemExch",
