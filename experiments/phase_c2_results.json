@@ -1,59 +1,75 @@
 {
-  "phase": "C2",
-  "title": "The Constitution of Substance",
-  "exhaustive_n2": {
-    "n": 2,
-    "total_frames_enumerated": 625,
-    "expected_exact_count_5_pow_4": 625,
-    "frames_with_constituted_substance": 238,
-    "total_constituted_substances": 348,
-    "non_idempotent_substances": 222,
-    "passive_substances": 16,
-    "fit_only_substance_counterexamples": 0,
-    "universal_uniform_counterexamples": 0,
-    "diagonal_non_totality_counterexamples": 0
+  "phase": "C2 (Corrected)",
+  "title": "The Constitution of Substance Through Unified Compositional Participation",
+  "lewis_and_linear_competition": {
+    "adduct_profile": {
+      "donor": [
+        0
+      ],
+      "acceptor": [
+        0
+      ]
+    },
+    "adduct_is_derived_substance": true,
+    "adduct_persistent_self_fits": false,
+    "adduct_any_bounded_future_fits": false,
+    "nh3_is_derived_substance": false,
+    "bf3_is_derived_substance": false,
+    "linear_pool_initial_fitted_pairs": [
+      [
+        "NH3",
+        "BF3"
+      ],
+      [
+        "NH3",
+        "BCl3"
+      ]
+    ],
+    "linear_pool_post_reaction_fitted_pairs": [],
+    "fitted_but_unrealized_pair": [
+      "NH3",
+      "BCl3"
+    ]
   },
-  "exhaustive_n3_fit_sweep": {
-    "n": 3,
-    "total_fit_relations": 512,
-    "fit_only_substance_counterexamples": 0,
-    "uniform_full_art_constituted_substances": 0,
-    "diagonal_non_totality_counterexamples": 0,
-    "selective_deterministic_frames_checked": 511,
-    "selective_frames_with_substance": 511,
-    "total_selective_substances": 1344,
-    "non_idempotent_substances": 1088,
-    "passive_substances": 28
-  },
-  "lean_witness_verification": {
-    "CE121_passiveFrame": {
-      "substance_2": true,
-      "idempotent_2": false,
-      "passive_2": true,
-      "diagonal_unrealized": true
+  "covalent_and_peptide_chemistry": {
+    "covalent_molecules_residual_valence": {
+      "OH_radical": 1,
+      "H2O": 0,
+      "NH3": 0,
+      "CH4": 0,
+      "O2_double_bond": 0,
+      "CO2_double_bonds": 0
     },
-    "CE122_joint_necessity": {
-      "fit_only_apart_0_1": true,
-      "fit_only_substances": [],
-      "unselective_apart_pairs": [],
-      "unselective_substances": []
-    },
-    "CE123_derivPartFrame": {
-      "substance_2": true,
-      "substance_3": true,
-      "idempotent_2": false,
-      "direct_0_1_to_3": false,
-      "direct_1_0_to_3": false,
-      "diagonal_unrealized": true
-    },
-    "CE124_reentry_pigeonhole": {
-      "total_maps_fin3_to_fin2": 8,
-      "injective_maps_fin3_to_fin2": 0
-    },
-    "CE125_ambigFrame": {
-      "apart_2_3": true,
-      "substance_2": false,
-      "substance_3": false
+    "all_saturated_novel_vs_atomic_1_to_4": true,
+    "peptide_tripeptide_distinct_trees": true,
+    "peptide_tripeptide_ctx_indist": true,
+    "peptide_tripeptide_interface": {
+      "donor": [
+        1
+      ],
+      "acceptor": [
+        1
+      ]
     }
+  },
+  "stepwise_and_associativity_ce123_ce126": {
+    "direct_donorA_acceptorB_fits": false,
+    "mid_is_derived_substance": true,
+    "mid_self_persistent": false,
+    "final_left_is_derived": true,
+    "final_right_is_derived": true,
+    "distinct_trees": true,
+    "quotient_collapse_ctx_indist": true
+  },
+  "exhaustive_bounded_checks": {
+    "congruence_violations_over_6561_quads": 0,
+    "two_atom_bases_checked": 81,
+    "bases_yielding_novel_one_step_substance": 53,
+    "total_one_step_derived_substance_instances": 95,
+    "non_persistent_instances": 14,
+    "completely_passive_instances": 2,
+    "uncomposed_atom_counterexamples": 0,
+    "k0_unselective_derived_substances": 0,
+    "ce124_fin3_to_fin2_injective_maps": 0
   }
 }

@@ -1,7 +1,7 @@
 # Foundational Research Charter — Generative Relational Fitness (GRF)
 
 **Established:** 2026-12-06 (Post-Phase H Foundational Reorientation)  
-**Updated:** 2026-12-06 — Corrective Maintenance & Publication Boundary Alignment  
+**Updated:** 2026-12-14 — Foundational Evaluation Criterion & Phase C2 Corrective Alignment  
 **Scope:** Standing governance document for all GRF research phases (`Phase I+` and retroactive boundary compliance). **Consult this charter before proposing, designing, or executing any new phase** so context compaction never obscures the original philosophical proposition or public/private publication boundary.  
 **Rights:** Prose in `docs/` is Copyright © Joseph Michael Garrity (All Rights Reserved).
 
@@ -17,6 +17,8 @@ Working analytic definitions (distinguished by explanatory role, **not** chronol
 - **Wisdom (Generative Relational Fitness):** *The relational fitness through which possibilities can become coherent, consequential, and capable of further becoming.* **Relational fitting belongs to wisdom**, not generative production. Constitutive priority is **explanatory**, not temporal, and posits no external cosmic designer.
 
 **Central Research Objective:** Investigate (a) the invariant structural role of **intelligence** (informational organization and its compositional/recursive elaborations across substrates, scales, and representations), (b) the explanatory priority of **wisdom** (relational fitting) without conflating fitting with generation, and (c) whether their co-constitutive relationship reveals invariant structural principles of reality (**Invariant Ontology** / **Foundation Zero**).
+
+**Foundational Scientific Evaluation Criterion:** Every GRF investigation must be evaluated primarily by its contribution to establishing our original ontology—specifically whether it derives relational differentiation, complementary relation–process constitution, and derivative substantial manifestation with defensible connections to independently established natural phenomena—and never merely by formal mathematical validity, theorem quantity, or computational productivity.
 
 ---
 
@@ -50,6 +52,7 @@ No GRF argument counts as establishing priority if it smuggles the conclusion in
 - **Mathematical Primitives $\neq$ Ontological Primitives:** A representation-dependent artifact must never be claimed as an invariant of reality.
 - **Canonical GitHub Format:** Markdown (`.md`) is the canonical research document format for GitHub; Word (`.docx`) and PDF exports are generated only when needed for external publication or submission.
 - **Lean 4 Publication & Audit Policy (Retroactive & Forward):** All Lean 4 formalizations (`lean/` source files), forbidden-token/axiom audit scripts (`lean/scripts/audit_lean.py`), and machine-readable theorem dependency registries (`lean/dependency_registry.json`, `lean/axiom_audit.json`) are published directly on GitHub alongside canonical Markdown research papers and reports—covering Phases A–U and all future phases going forward. Counterexamples exposing false, over-broad, or under-specified claims must preserve the original proposition, verify its formal negation in Lean, isolate unproved/Stage-2 items from kernel-verified theorems, and trigger downstream reverification via the dependency registry.
+- **No Pre-Existing Element Classification as Derivation:** Independently supplying external predicates (`fit`, `art`, `hasForm`) over an assumed set of elements and tagging certain pre-existing elements as substances does not derive substantial manifestation. Constitutional investigations must begin from one unified structure of compositional participation and derive derivative determinations through composition itself.
 - **Discovery Over Confirmation:** Counterexamples, impossibility theorems, underdetermination proofs, and failures of GRF formalizations are first-class scientific/philosophical outputs. Do not patch definitions artificially to shield preferred claims.
 
 ---
@@ -62,3 +65,4 @@ Before initiating any new formal research phase, explicitly answer all five ques
 3. **Rival Separation:** Which specific claim separates GRF from a **Strong Information-First** or **Kolchinsky–Wolpert / Montévil–Mossio** reformulation, and what negative result would show they are equivalent?
 4. **Imported Assumptions:** What primitives (carriers, equality, composition, valuations, fixed rules) does the chosen mathematics silently presuppose?
 5. **Preservation & Truthfulness:** Are all existing manuscripts (`papers/`), blinded submissions (`submissions/`), dual-scope licenses (`experiments/LICENSE` MIT vs root All Rights Reserved), and verified Phase A–H artifacts preserved untouched?
+6. **Ontological Contribution & Natural Grounding:** Does the investigation materially advance the original relational-processual ontology—distinguishing unrealized possibilities of fitting from actual articulations—and establish an independently justified connection to natural phenomena rather than manufacturing an illustrative toy model?

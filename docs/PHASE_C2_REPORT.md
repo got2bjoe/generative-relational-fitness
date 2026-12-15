@@ -1,40 +1,29 @@
-# Phase C2 — Working Technical Report: The Constitution of Substance (`C2.1–C2.6`, `CE121–CE127`)
+# Phase C2 — Corrected Technical Report: The Constitution of Substance (`C2.1–C2.6`, `CE121–CE127`)
 
 **Copyright (c) 2026 Joseph Michael Garrity. All Rights Reserved.**  
-**Status:** **Working Research Checkpoint (Completed & Machine-Verified).** Machine-checked in Core Lean 4 (`v4.36.0`, `-DwarningAsError=true`, `0` `sorry`, `0` new `Classical.choice` across all `8` Phase C2 audited theorems) + Pure-Stdlib Python Exhaustive Search ([phase_c2_substance_constitution.py](../experiments/phase_c2_substance_constitution.py), [phase_c2_results.json](../experiments/phase_c2_results.json)).  
+**Status:** **Corrected Research Checkpoint (Machine-Verified in Core Lean 4 + Natural-Science Python Suite).** Verified in Core Lean 4 (`v4.36.0`, `-DwarningAsError=true`, `0` `sorry`, `0` new `Classical.choice` across all `8` Phase C2 audited theorems) + Pure-Stdlib Python Natural Chemistry & Bounded Enumeration ([phase_c2_substance_constitution.py](../experiments/phase_c2_substance_constitution.py), [phase_c2_results.json](../experiments/phase_c2_results.json)).  
 **Scope Note:** Strictly secular mathematical, scientific, and philosophical investigation adhering to established public/private separation boundaries.
 
 ---
 
-## Plain-English Summary
+## Plain-English Summary & Corrective Resolution
 
-Phase C2 investigates one foundational question: **how does the complementary unity of relational fitting and processual articulation constitute a determinate substantial participant—without smuggling in a pre-baked `hasForm` flag, and without assuming that substance must persist, loop back on itself, or act on its own?**
+The earlier draft of Phase C2 supplied two separate relations (`fit` and `art`) over an already existing set of objects and labeled some of those pre-existing objects as "substances." That classified objects inside an assumed container rather than deriving new substantial determinations from one relational-processual process of composition, left `IsConstitutedSubstance` non-invariant under quotient equivalence, left a loophole in `CE122` where selectivity could hide inside `art`, and over-interpreted a standard Cantor diagonalization in `CE126`.
 
-We preserve our three foundational definitions verbatim:
-- **Information** is consequential differentiation.
-- **Intelligence** is the organization of information.
-- **Wisdom** is the relational fitness through which possibilities can become coherent, consequential, and capable of further becoming.
+This corrective revision replaces that model from the ground up with **one unified structure of compositional participation**—Typed Port-Contraction (`PortProfile k`, `FitsAt`, `contract`, `RawTerm`/`ValidTerm`)—and connects it directly to independently established chemistry (Lewis 1916 / Pauling 1939 donor-acceptor and covalent valence bonding, peptide condensation, and Baez–Pollard 2017 open reaction networks):
 
-Neither relational fitting (`fit`) nor processual articulation (`art`) is assumed independently prior to the other. Working inside a single-sorted relation-process frame `RPFrame X` (`fit : X → X → Prop`, `art : X → X → X → Prop`, `sound : art a b s → fit a b`), we define a constituted substantial participant (`IsConstitutedSubstance F s`) purely internally by three conditions:
-1. **Relational-Processual Genesis:** some fitting pair `(a, b)` articulates `s` (`fit a b ∧ art a b s`);
-2. **Determinate Congruence:** indistinguishable inputs (`RPIndist`) produce indistinguishable outcomes (`RPIndist F s s'`);
-3. **Non-Trivial Relational Profile:** `s` is relationally apart (`RPApart`) from at least one element in `F`.
-
-### Key Discoveries & Honest Boundaries
-
-1. **Non-Circular Constitution Without `hasForm` or Persistence (`c2_constituted_substance_quotient_determinacy`, `CE121`, `CE123`):**
-   - Determinate substantial identity lifts canonically onto the indistinguishability quotient `RPQuot F` (`[propext, Quot.sound]`, `0` `Classical.choice`), eliminating Phase Z `CE86`'s stipulated `hasForm : Bool` flag.
-   - `CE121` (`passiveFrame` on `Fin 3`, `['propext']`) proves that a genuinely constituted substance (`2`) requires **zero** self-idempotence (`¬ art 2 2 2`), zero dynamical recurrence, and zero outgoing or incoming processual activity.
-   - `CE123` (`derivPartFrame` on `Fin 4`, `['propext']`) proves that a non-idempotent constituted derivative (`2`) can enter into further relation (`art 0 2 3`) to constitute a new substantial participant (`3`) that `(0, 1)` never directly generates—entirely without `hasForm : Bool`.
-   - Exhaustive Python enumeration over all `625 = 5⁴` binary (`n = 2`) `RPFrame`s confirms `348` substantial instances across `238` frames, of which **`222` (`63.8%`) are non-idempotent** and **`16` (`4.6%`) are strictly processually passive** (`0` fit-only, `0` universal-uniform, `0` diagonal counterexamples). Across all `512` `n = 3` `fit` relations, the same zero-counterexample invariants hold (`1,088/1,344` non-idempotent and `28/1,344` passive in the canonical deterministic sweep).
-2. **Joint Necessity of Fitting & Articulation (`CE122`, `[]`):**
-   - `fitOnlyFrame` proves consequential relational differentiation (`RPApart`) without processual articulation constitutes `0` substances.
-   - `unselectiveFrame` proves universal indiscriminate articulation without selective contrast flattens all apartness and constitutes `0` substances.
-3. **Foundation Zero Obstructions — What Pure Extensional Mathematics Cannot Derive (`CE124–CE127`):**
-   - **Two-Sorted Re-Entry Obstruction (`CE124`, `['propext']`):** If occurrences live in a separate sort `O` with no map `O → P`, arbitrary relabelings of `O` leave `fit` and existential articulation invariant, and cardinality mismatches (`Fin 3 ↛ Fin 2`, all `8/8` maps failing injectivity) obstruct faithful re-entry.
-   - **Single-Sorted Congruence Obstruction (`CE125`, `['propext']`):** Even inside a single shared type `X`, unifying outcomes and participants does not automatically confer substantial determinacy (`ambigFrame` articulates apart outcomes `2` and `3` from `(0, 1)`). Merely saying "an occurrence can enter other relations" relocates the ambiguity unless congruence closes over indistinguishability.
-   - **Universal Lawvere/Cantor Diagonal Non-Totality (`CE126`, `[]`):** For **every** carrier `X` and relation `R`, `D x := ¬ F.fit x x` fails to be represented as `F.fit s` for any `s : X`. Consequential differentiation (`X → Prop`) is universally strictly wider than substantial manifestation (`X`).
-   - **Substance-First Extensional Underdetermination (`CE127`, `[]`):** Extending `CE12`, `CE51`, and `CE106`, `RPFrame X` stands in an exact `rfl` bijection with static `SubstFirstFrame X`. Extensional single-sorted mathematics gives exact intrinsic criteria for constituted substance inside `X`, while underdetermining extra-formal ontological priority without a non-extensional/process-native foundation (`C2_NON_EXTENSIONAL_REENTRY` isolated as open).
+1. **One Unified Compositional Structure (No Independent `fit` and `art` Predicates):**
+   Every participant carries channel-typed donor/acceptor interfaces (`PortProfile k`). **Relational fitting** (`FitsAt p q c`) is the possibility of channel compatibility (`0 < p.donor c ∧ 0 < q.acceptor c`), while **processual articulation** (`contract`, `ValidTerm.comp`) is an actual compositional step bonding one donor and one acceptor port to yield a new external interface.
+2. **Unrealized Fitted Possibilities (`CE122`, Linear Pool `{NH₃, BF₃, BCl₃}`):**
+   Fitting is **not** equated with actual articulation. In the pool `{NH₃, BF₃, BCl₃}`, both `(NH₃, BF₃)` and `(NH₃, BCl₃)` fit initially (`2` fitted possibilities), yet once linear coordination consumes `NH₃` with `BF₃` to constitute `H₃N–BF₃`, the residual pool has zero fitted pairings—leaving `(NH₃, BCl₃)` relationally fitted yet unarticulated. Moreover, setting selective port types to zero (`k = 0`) eliminates every constituted derivative across all base repertoires without any loophole where selectivity could hide in `art`.
+3. **Derivative Substance Derived Through Composition (`CE121`, `CE123`, Natural Chemistry):**
+   A **constituted derivative substance** (`IsDerivedSubstance`) is **not** an uncomposed base element: it arises through compositional contraction producing a residual interface profile (`CtxApart`) strictly absent from every elementary base atom—without `hasForm : Bool` and without assuming persistence, recurrence, or subsequent activity:
+   - **Lewis acid-base coordination (`CE121`):** `NH₃ (1,0) + BF₃ (0,1) → H₃N–BF₃ (0,0)` derives a novel inert adduct (`IsDerivedSubstance`) with zero self-persistence and zero future interactive fitness.
+   - **Covalent valence & multi-step bridge synthesis (`CE123`):** `H(1), O(2), N(3), C(4)` bond via `v(A ⋆ B) = v(A) + v(B) - 2` through non-persistent radical intermediates (`OH•`) into novel saturated molecules (`H₂O, NH₃, CH₄, O₂, CO₂`, residual valence `0 ∉ {1..4}`); similarly `donorA` and `acceptorB` (unable to fit directly) compose via a non-idempotent intermediate `bridgeAB` in `2` steps without `hasForm`.
+4. **Strict Quotient Invariance (`c2_constituted_substance_quotient_invariance`, `CE125`, `CE126`):**
+   `IsDerivedSubstance` is strictly invariant across all contextually indistinguishable valid terms (`CtxIndist`) and lifts cleanly onto `SubstanceQuot`. Distinct compositional histories (`(donorA ⋆₀ bridgeAB) ⋆₁ acceptorB ≠ donorA ⋆₀ (bridgeAB ⋆₁ acceptorB)`, or tripeptide `(Gly ⋆ Ala) ⋆ Gly ≠ Gly ⋆ (Ala ⋆ Gly)`) collapse cleanly onto the same invariant derivative substance (`CE126`, replacing the prior diagonal claim and linking to `CE79` / `CE101`), while breaking congruence (`ambigStep`, `CE125`) destroys quotient determinacy.
+5. **Honest Foundation Zero Boundary (`CE124`, `CE127`) & Updated Charter:**
+   Uncoupled two-sorted models fail re-entry (`CE124`), and single-sorted typed-port monoids still admit an exact `rfl` bijection with static multiset markings `MarkingState k` (`CE127`, extending `CE12`, `CE51`, `CE106`; open non-extensional frontier `C2_NON_EXTENSIONAL_COMPOSITION`). [`docs/FOUNDATIONAL_RESEARCH_CHARTER.md`](FOUNDATIONAL_RESEARCH_CHARTER.md) has been updated to codify this foundational ontological evaluation criterion explicitly.
 
 ---
 
@@ -42,14 +31,14 @@ Neither relational fitting (`fit`) nor processual articulation (`art`) is assume
 
 | Theorem / ID | Lean Declaration & Module | Axioms | Verified Result |
 |---|---|---|---|
-| **C2.1** | `c2_constituted_substance_quotient_determinacy` (`GRF.SubstanceConstitution`) | `['propext', 'Quot.sound']` | Canonical quotient determinacy on `RPQuot F` + well-defined `liftFit` |
-| **CE121** | `c2_ce121_substance_without_persistence_recurrence_or_activity` (`GRF.SubstanceConstitution`) | `['propext']` | `IsConstitutedSubstance passiveFrame 2` with zero persistence, recurrence, or activity |
-| **CE122** | `c2_ce122_joint_necessity_of_fitting_and_articulation` (`GRF.SubstanceConstitution`) | `[]` | `fitOnlyFrame` vs. `unselectiveFrame` both yield `0` substantial participants |
-| **CE123** | `c2_ce123_non_circular_derivative_participation_without_hasForm` (`GRF.SubstanceConstitution`) | `['propext']` | Non-idempotent `2` participates with `0` to constitute `3` without `hasForm : Bool` |
-| **CE124** | `c2_ce124_two_sorted_reentry_obstruction` (`GRF.SubstanceObstructions`) | `['propext']` | `O`-relabeling invariance + `Fin 3 ↛ Fin 2` injective re-entry impossibility |
-| **CE125** | `c2_ce125_single_sorted_congruence_obstruction` (`GRF.SubstanceObstructions`) | `['propext']` | Shared carrier `Fin 4` fails congruence on `ambigFrame` (`2` vs. `3`) |
-| **CE126** | `c2_ce126_diagonal_non_totality_of_substance` (`GRF.SubstanceObstructions`) | `[]` | Universal diagonal proof that `D x := ¬ F.fit x x` escapes substantial manifestation |
-| **CE127** | `c2_ce127_substance_first_extensional_underdetermination` (`GRF.SubstanceObstructions`) | `[]` | Exact `rfl` round-trip bijection `RPFrame X ↔ SubstFirstFrame X` preserving `IsConstitutedSubstance` |
+| **C2.1** | `c2_constituted_substance_quotient_invariance` (`GRF.SubstanceConstitution`) | `['propext']` | `CtxIndist` congruence on `FitsAt`/`contract` + strict invariance & `SubstanceQuot` lift of `IsDerivedSubstance` |
+| **CE121** | `c2_ce121_adduct_substance_without_persistence_recurrence_or_activity` (`GRF.SubstanceConstitution`) | `['propext']` | `NH₃ + BF₃ → H₃N–BF₃` (`(0,0)`) satisfies `IsDerivedSubstance` with zero persistence, recurrence, or future `Fits` |
+| **CE122** | `c2_ce122_fitting_vs_articulation_and_joint_necessity` (`GRF.SubstanceConstitution`) | `['propext']` | Linear pool `{NH₃, BF₃, BCl₃}` unrealized fit + `k = 0` zero-substance collapse (no `art` loophole) + uncomposed atoms fail |
+| **CE123** | `c2_ce123_multi_step_derivative_participation_without_hasForm` (`GRF.SubstanceConstitution`) | `[]` | 2-channel `donorA ⋆₀ bridgeAB ⋆₁ acceptorB` via non-idempotent `mid` without `hasForm : Bool` |
+| **CE124** | `c2_ce124_two_sorted_reentry_obstruction` (`GRF.SubstanceObstructions`) | `['propext']` | Uncoupled two-sorted `O`-relabeling invariance + `Fin 3 ↛ Fin 2` injective obstruction |
+| **CE125** | `c2_ce125_ambiguous_composition_congruence_obstruction` (`GRF.SubstanceObstructions`) | `[]` | Non-congruent `ambigStep` breaks quotient determinacy on shared `PortProfile 1` |
+| **CE126** | `c2_ce126_compositional_history_abstraction_and_associativity` (`GRF.SubstanceObstructions`) | `['propext', 'Quot.sound']` | Distinct left/right valid trees collapse to identical `SubstanceQuot` class (lossy history reconstruction) |
+| **CE127** | `c2_ce127_monoid_extensional_underdetermination` (`GRF.SubstanceObstructions`) | `[]` | Exact `rfl` round-trip bijection `PortProfile k ↔ MarkingState k` preserving `IsDerivedSubstance` |
 
-- **Lean 4 Full Audit (`audit_lean.py`):** `93` files clean (`0` `sorry`/`admit`/`axiom`/`opaque`/`constant`); **`333` audited theorems** (`181` `0`-axiom `[]`, `149` intuitionistic choice-free, **`3` legacy `Classical.choice`** — `0` added in Phase C2); `1,995` declarations (`599` theorems); `CE1–CE127` registered; `13` isolated non-kernel items (`C2_NON_EXTENSIONAL_REENTRY` added).
-- **Pure-Stdlib Python (`phase_c2_substance_constitution.py`):** All exhaustive `n = 2` (`625` frames), `n = 3` (`512` `fit` relations), and `CE121–CE125` witness checks passed, output saved to [`experiments/phase_c2_results.json`](../experiments/phase_c2_results.json), wired into [`.github/workflows/verify-experiments.yml`](../.github/workflows/verify-experiments.yml).
+- **Lean 4 Full Audit (`audit_lean.py`):** `93` files clean (`0` `sorry`/`admit`/`axiom`/`opaque`/`constant`); **`333` audited theorems** (`181` `0`-axiom `[]`, `149` intuitionistic choice-free, **`3` legacy `Classical.choice`** — `0` added in Phase C2); `2,048` declarations (`610` theorems); `CE1–CE127` registered; `13` isolated non-kernel items (`C2_NON_EXTENSIONAL_COMPOSITION`).
+- **Pure-Stdlib Python (`phase_c2_substance_constitution.py`):** Lewis/covalent/peptide chemical groundings (`H₂O, NH₃, CH₄, O₂, CO₂`, `OH•`, tripeptide associativity), `0` congruence violations across all `6,561` quadruples (`81` two-atom `k=1` bases yielding `53` substance-forming bases, `95` instances: `14` non-persistent, `2` completely passive), `0` uncomposed-atom / `k=0` counterexamples, and `0/8` injective `Fin 3 → Fin 2` maps; output saved to [`experiments/phase_c2_results.json`](../experiments/phase_c2_results.json).

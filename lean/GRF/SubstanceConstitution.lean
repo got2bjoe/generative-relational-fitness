@@ -1,31 +1,28 @@
 /-
   GRF/SubstanceConstitution.lean
 
-  Phase C2 — The Constitution of Substance (`C2.1–C2.3`, `CE121–CE123`).
+  Phase C2 (Corrected) — The Constitution of Substance Through Unified Compositional
+  Participation (`C2.1–C2.3`, `CE121–CE123`).
 
-  Investigates whether constituted substantial participants can be characterized
-  strictly through the complementary unity of relational fitting (`fit`) and
-  processual articulation (`art`), WITHOUT introducing a stipulated `hasForm : Bool`
-  primitive and WITHOUT assuming persistence, recurrence, independent generative
-  capacity, or actual subsequent participation.
+  Replaces the prior two-relation carrier classification model (`fit`/`art` over an
+  assumed fixed carrier) with ONE unified structure of compositional participation:
+  Typed Port-Contraction (`PortProfile k`, `FitsAt`, `contract`, and inductive
+  derivations `RawTerm`/`ValidTerm` over a base repertoire), grounded in Lewis/Pauling
+  donor-acceptor chemical valence and Baez-Pollard open reaction composition.
 
-  Formalizes in Core Lean 4 (`0` `sorry`, `0` `Classical.choice`):
-    1. `RPFrame`, `RPIndist`, `RPApart`, `RPQuot`, and `IsConstitutedSubstance`
-       (Relational-Processual Genesis + Determinate Congruence + Non-Trivial
-       Relational Profile).
-    2. `c2_constituted_substance_quotient_determinacy` (`[propext, Quot.sound]`):
-       canonical quotient determinacy and well-defined lifted fitting `liftFit`
-       on `RPQuot F` without presupposing primitive equality or `Classical.choice`.
-    3. Counterexample `CE121` (`['propext']`, `0` `Classical.choice`): refutes the claim that a constituted
-       substantial participant must possess persistence, idempotence (`art s s s`),
-       recurrence, or active processual output (`passiveFrame` on `Fin 3`).
-    4. Counterexample `CE122` (`0` axioms): establishes joint necessity of
-       selective fitting and selective articulation (`RPApart` without `art` vs.
-       universal `fit`/`art` without `RPApart` both yield zero substances).
-    5. Counterexample `CE123` (`['propext']`, `0` `Classical.choice`): non-circular participation of a
-       non-idempotent constituted derivative (`2`) in articulating a further
-       constituted participant (`3`) inside one `RPFrame (Fin 4)` without any
-       stipulated `hasForm : Bool` token.
+  From this single compositional structure:
+    - Relational fitting (`FitsAt` / `Fits`) emerges as modal donor-acceptor
+      compatibility across unrealized AND realized possibilities (not equated with
+      actual articulation under linear resource conservation);
+    - Processual articulation (`ValidTerm.comp`, `contract`) emerges as actual
+      channel contraction consuming one donor and one acceptor port;
+    - Derivative substantial manifestation (`IsDerivedSubstance`) is derived strictly
+      through composition producing a novel multi-step interface profile absent from
+      the elementary base repertoire, WITHOUT `hasForm : Bool` and WITHOUT assuming
+      persistence, recurrence, or subsequent activity;
+    - Strict invariance of `IsDerivedSubstance` under full contextual
+      indistinguishability `CtxIndist` and its canonical lift to `SubstanceQuot`
+      are machine-verified with zero `Classical.choice`.
 
   Copyright (c) 2026 Joseph Michael Garrity
   Licensed under the MIT License (see lean/LICENSE).
@@ -33,317 +30,459 @@
 
 namespace GRF.SubstanceConstitution
 
-/-- Complementary relation-process frame over a common arena `X`:
-    - `fit a b`: relational fitting / compatibility between `a` and `b`;
-    - `art a b s`: processual articulation of outcome `s` from `(a, b)`;
-    - `sound`: every processual articulation occurs within relational fitting. -/
-structure RPFrame (X : Type u) where
-  fit : X → X → Prop
-  art : X → X → X → Prop
-  sound : ∀ a b s : X, art a b s → fit a b
+/-- Single interface signature over `k` selective port types (`donor` and `acceptor`
+    multiplicities, modeling chemical donor-acceptor / valence bonding sites). -/
+structure PortProfile (k : Nat) where
+  donor : Fin k → Nat
+  acceptor : Fin k → Nat
 
-/-- Two participants `x, y : X` are relationally and processually indistinguishable
-    under `F` iff every third context `z : X` interacts identically with both across
-    `fit` and `art`. -/
-def RPIndist {X : Type u} (F : RPFrame X) (x y : X) : Prop :=
-  ∀ z : X,
-    (F.fit x z ↔ F.fit y z) ∧
-    (F.fit z x ↔ F.fit z y) ∧
-    (∀ s : X, F.art x z s ↔ F.art y z s) ∧
-    (∀ s : X, F.art z x s ↔ F.art z y s)
+/-- Relational fitting at channel `c`: modal compatibility requiring an available
+    donor on `p` and an available acceptor on `q`. -/
+def FitsAt {k : Nat} (p q : PortProfile k) (c : Fin k) : Prop :=
+  0 < p.donor c ∧ 0 < q.acceptor c
 
-/-- Constructive relational-processual apartness witness between `x` and `y`. -/
-def RPApart {X : Type u} (F : RPFrame X) (x y : X) : Prop :=
-  ∃ z : X, ¬ (
-    (F.fit x z ↔ F.fit y z) ∧
-    (F.fit z x ↔ F.fit z y) ∧
-    (∀ s : X, F.art x z s ↔ F.art y z s) ∧
-    (∀ s : X, F.art z x s ↔ F.art z y s))
+/-- Relational fitting across any shared port type. -/
+def Fits {k : Nat} (p q : PortProfile k) : Prop :=
+  ∃ c : Fin k, FitsAt p q c
 
-theorem rpIndist_refl {X : Type u} (F : RPFrame X) (x : X) : RPIndist F x x :=
-  fun _ => ⟨Iff.rfl, Iff.rfl, fun _ => Iff.rfl, fun _ => Iff.rfl⟩
+/-- Processual articulation law (single channel contraction): bonding one donor on `p`
+    with one acceptor on `q` at channel `c` produces a new external interface whose
+    residual bond counts follow conservation minus the consumed bond pair. -/
+def contract {k : Nat} (p q : PortProfile k) (c : Fin k) : PortProfile k where
+  donor := fun u => if u.val = c.val then p.donor c + q.donor c - 1 else p.donor u + q.donor u
+  acceptor := fun u => if u.val = c.val then p.acceptor c + q.acceptor c - 1 else p.acceptor u + q.acceptor u
 
-theorem rpIndist_symm {X : Type u} (F : RPFrame X) {x y : X}
-    (h : RPIndist F x y) : RPIndist F y x :=
-  fun z =>
-    let hz := h z
-    ⟨hz.1.symm, hz.2.1.symm, fun s => (hz.2.2.1 s).symm, fun s => (hz.2.2.2 s).symm⟩
+/-- Inductive compositional derivation trees over an elementary base repertoire `Base`. -/
+inductive RawTerm (k : Nat) (Base : Type u) where
+  | atom : Base → RawTerm k Base
+  | comp : RawTerm k Base → RawTerm k Base → Fin k → RawTerm k Base
+  deriving DecidableEq, Repr
 
-theorem rpIndist_trans {X : Type u} (F : RPFrame X) {x y z : X}
-    (hxy : RPIndist F x y) (hyz : RPIndist F y z) : RPIndist F x z :=
-  fun w =>
-    let hw1 := hxy w
-    let hw2 := hyz w
-    ⟨hw1.1.trans hw2.1,
-     hw1.2.1.trans hw2.2.1,
-     fun s => (hw1.2.2.1 s).trans (hw2.2.2.1 s),
-     fun s => (hw1.2.2.2 s).trans (hw2.2.2.2 s)⟩
+/-- External interface profile realized by a derivation tree `t`. -/
+def evalIface {k : Nat} {Base : Type u}
+    (baseIface : Base → PortProfile k) : RawTerm k Base → PortProfile k
+  | .atom b => baseIface b
+  | .comp t₁ t₂ c => contract (evalIface baseIface t₁) (evalIface baseIface t₂) c
 
-/-- Role quotient generated by relational-processual indistinguishability. -/
-def RPQuot {X : Type u} (F : RPFrame X) : Type u :=
-  Quot (RPIndist F)
+/-- Compositional admissibility (`ValidTerm`): elementary items are given, and a composite
+    step `.comp t₁ t₂ c` is valid iff both parts are valid and relationally fit at `c`. -/
+inductive ValidTerm {k : Nat} {Base : Type u}
+    (baseIface : Base → PortProfile k) : RawTerm k Base → Prop where
+  | atom (b : Base) : ValidTerm baseIface (.atom b)
+  | comp {t₁ t₂ : RawTerm k Base} {c : Fin k} :
+      ValidTerm baseIface t₁ →
+      ValidTerm baseIface t₂ →
+      FitsAt (evalIface baseIface t₁) (evalIface baseIface t₂) c →
+      ValidTerm baseIface (.comp t₁ t₂ c)
 
-private def liftFitRight {X : Type u} (F : RPFrame X) (x : X) : RPQuot F → Prop :=
-  Quot.lift (fun y => F.fit x y) (fun _ _ h => propext (h x).2.1)
+/-- Multi-step behavioral test: can interface `p` donate at least `m` times on channel `c`? -/
+def CanBindDonors {k : Nat} (p : PortProfile k) (c : Fin k) (m : Nat) : Prop :=
+  m ≤ p.donor c
 
-/-- Relational fitting lifted directly onto constituted role equivalence classes. -/
-def liftFit {X : Type u} (F : RPFrame X) : RPQuot F → RPQuot F → Prop :=
-  Quot.lift (liftFitRight F)
-    (fun _ _ h => funext fun q => Quot.inductionOn q (fun z => propext (h z).1))
+/-- Multi-step behavioral test: can interface `p` accept at least `m` times on channel `c`? -/
+def CanBindAcceptors {k : Nat} (p : PortProfile k) (c : Fin k) (m : Nat) : Prop :=
+  m ≤ p.acceptor c
 
-private theorem liftFit_mk {X : Type u} (F : RPFrame X) (x y : X) :
-    liftFit F (Quot.mk (RPIndist F) x) (Quot.mk (RPIndist F) y) = F.fit x y :=
-  rfl
+/-- Behavioral contextual indistinguishability across all multi-step channel capacities. -/
+def CtxIndist {k : Nat} (p q : PortProfile k) : Prop :=
+  ∀ (c : Fin k) (m : Nat),
+    (CanBindDonors p c m ↔ CanBindDonors q c m) ∧
+    (CanBindAcceptors p c m ↔ CanBindAcceptors q c m)
 
-/-- Constitutional criterion for a derivative substantial participant inside `F`:
-    1. Relational-processual genesis (`∃ a b, fit a b ∧ art a b s`);
-    2. Determinate congruence under `RPIndist` on both inputs;
-    3. Non-trivial relational profile (`∃ y, RPApart F s y`).
-    Note: neither persistence (`art s s s`), recurrence, active output, nor any
-    external `hasForm : Bool` flag is required. -/
-def IsConstitutedSubstance {X : Type u} (F : RPFrame X) (s : X) : Prop :=
-  (∃ a b : X, F.fit a b ∧ F.art a b s) ∧
-  (∀ a b a' b' s' : X,
-    F.art a b s → RPIndist F a a' → RPIndist F b b' → F.art a' b' s' →
-    RPIndist F s s') ∧
-  (∃ y : X, RPApart F s y)
+/-- Constructive behavioral apartness witness between two interface profiles. -/
+def CtxApart {k : Nat} (p q : PortProfile k) : Prop :=
+  ∃ (c : Fin k) (m : Nat),
+    ¬ ((CanBindDonors p c m ↔ CanBindDonors q c m) ∧
+       (CanBindAcceptors p c m ↔ CanBindAcceptors q c m))
 
-/-- C2.1 (Quotient Determinacy & Lifted Fitting, `[propext, Quot.sound]`, 0 `Classical.choice`):
-    If `s` is a constituted substantial participant via `F.art a b s`, then any
-    indistinguishable inputs `a' ~ a`, `b' ~ b` articulating `s'` yield the exact
-    same quotient class `Quot.mk (RPIndist F) s = Quot.mk (RPIndist F) s'`, and
-    `liftFit F` recovers `F.fit` canonically on representatives. -/
-theorem c2_constituted_substance_quotient_determinacy {X : Type u} (F : RPFrame X)
-    {a b a' b' s s' : X}
-    (hs : IsConstitutedSubstance F s)
-    (hgen : F.art a b s)
-    (ha : RPIndist F a a')
-    (hb : RPIndist F b b')
-    (hgen' : F.art a' b' s') :
-    Quot.mk (RPIndist F) s = Quot.mk (RPIndist F) s' ∧
-    (∀ x y : X, liftFit F (Quot.mk (RPIndist F) x) (Quot.mk (RPIndist F) y) ↔ F.fit x y) := by
-  refine ⟨Quot.sound (hs.2.1 a b a' b' s' hgen ha hb hgen'), ?_⟩
-  intro x y
-  rw [liftFit_mk]
+theorem ctxIndist_refl {k : Nat} (p : PortProfile k) : CtxIndist p p :=
+  fun _ _ => ⟨Iff.rfl, Iff.rfl⟩
 
-/-! ### 1. Counterexample CE121 — Substance Without Persistence, Recurrence, or Activity -/
+theorem ctxIndist_symm {k : Nat} {p q : PortProfile k}
+    (h : CtxIndist p q) : CtxIndist q p :=
+  fun c m => ⟨(h c m).1.symm, (h c m).2.symm⟩
 
-/-- Minimal 3-element `RPFrame` where complementary poles `(0, 1)` articulate passive
-    participant `2`, and `0` fits with `2` while `2` exhibits zero articulation edges. -/
-def passiveFrame : RPFrame (Fin 3) where
-  fit := fun x y => (x.val = 0 ∧ y.val = 1) ∨ (x.val = 0 ∧ y.val = 2)
-  art := fun x y s => x.val = 0 ∧ y.val = 1 ∧ s.val = 2
-  sound := by
-    intro a b s ⟨ha, hb, _⟩
-    exact Or.inl ⟨ha, hb⟩
+theorem ctxIndist_trans {k : Nat} {p q r : PortProfile k}
+    (hpq : CtxIndist p q) (hqr : CtxIndist q r) : CtxIndist p r :=
+  fun c m => ⟨(hpq c m).1.trans (hqr c m).1, (hpq c m).2.trans (hqr c m).2⟩
 
-/-- Counterexample CE121 (`['propext']`, `0` `Classical.choice` — Refutes the assumption that a constituted
-    substantial participant requires persistence, Karoubi idempotence, recurrence,
-    or independent generative capacity):
-    In `passiveFrame`, `⟨2, _⟩` satisfies `IsConstitutedSubstance`, yet:
-      - fails self-idempotence (`¬ art 2 2 2`);
-      - has ZERO outgoing and ZERO incoming processual articulations (`∀ z t`). -/
-theorem c2_ce121_substance_without_persistence_recurrence_or_activity :
-    IsConstitutedSubstance passiveFrame ⟨2, by decide⟩ ∧
-    ¬ passiveFrame.art ⟨2, by decide⟩ ⟨2, by decide⟩ ⟨2, by decide⟩ ∧
-    (∀ z t : Fin 3,
-      ¬ passiveFrame.art ⟨2, by decide⟩ z t ∧
-      ¬ passiveFrame.art z ⟨2, by decide⟩ t) := by
-  refine ⟨⟨?_, ?_, ?_⟩, ?_, ?_⟩
-  · refine ⟨⟨0, by decide⟩, ⟨1, by decide⟩, Or.inl ⟨rfl, rfl⟩, ⟨rfl, rfl, rfl⟩⟩
-  · rintro a b a' b' s' ⟨_, _, _⟩ _ _ ⟨_, _, hs'⟩
-    intro z
-    have hsEq : s' = ⟨2, by decide⟩ := Fin.ext hs'
-    rw [hsEq]
-    exact rpIndist_refl passiveFrame ⟨2, by decide⟩ z
-  · refine ⟨⟨0, by decide⟩, ⟨1, by decide⟩, ?_⟩
-    rintro ⟨h1, _⟩
-    have h01 : passiveFrame.fit ⟨0, by decide⟩ ⟨1, by decide⟩ := Or.inl ⟨rfl, rfl⟩
-    have h21 : passiveFrame.fit ⟨2, by decide⟩ ⟨1, by decide⟩ := h1.mpr h01
-    rcases h21 with ⟨h2, _⟩ | ⟨h2, _⟩ <;> cases h2
-  · rintro ⟨h2, _⟩
-    cases h2
-  · intro z t
+theorem ctxApart_of_ctxIndist_left {k : Nat} {p q r : PortProfile k}
+    (hpq : CtxIndist p q) (hpr : CtxApart p r) : CtxApart q r := by
+  rcases hpr with ⟨c, m, hnot⟩
+  refine ⟨c, m, fun ⟨hd, ha⟩ => hnot ⟨(hpq c m).1.trans hd, (hpq c m).2.trans ha⟩⟩
+
+/-- Contextual indistinguishability agrees exactly with extensional port multiplicity equality. -/
+theorem ctxIndist_iff_counts {k : Nat} (p q : PortProfile k) :
+    CtxIndist p q ↔ (∀ c : Fin k, p.donor c = q.donor c ∧ p.acceptor c = q.acceptor c) := by
+  constructor
+  · intro h c
+    refine ⟨Nat.le_antisymm ?_ ?_, Nat.le_antisymm ?_ ?_⟩
+    · exact (h c (p.donor c)).1.mp (Nat.le_refl _)
+    · exact (h c (q.donor c)).1.mpr (Nat.le_refl _)
+    · exact (h c (p.acceptor c)).2.mp (Nat.le_refl _)
+    · exact (h c (q.acceptor c)).2.mpr (Nat.le_refl _)
+  · intro h c m
+    rcases h c with ⟨hd, ha⟩
+    simp [CanBindDonors, CanBindAcceptors, hd, ha]
+
+theorem fitsAt_congr {k : Nat} {p₁ p₂ q₁ q₂ : PortProfile k} {c : Fin k}
+    (hp : CtxIndist p₁ p₂) (hq : CtxIndist q₁ q₂) :
+    FitsAt p₁ q₁ c ↔ FitsAt p₂ q₂ c := by
+  have hp' := ((ctxIndist_iff_counts p₁ p₂).mp hp c).1
+  have hq' := ((ctxIndist_iff_counts q₁ q₂).mp hq c).2
+  simp [FitsAt, hp', hq']
+
+theorem contract_congr {k : Nat} {p₁ p₂ q₁ q₂ : PortProfile k} (c : Fin k)
+    (hp : CtxIndist p₁ p₂) (hq : CtxIndist q₁ q₂) :
+    CtxIndist (contract p₁ q₁ c) (contract p₂ q₂ c) := by
+  rw [ctxIndist_iff_counts]
+  intro u
+  have hp' := (ctxIndist_iff_counts p₁ p₂).mp hp
+  have hq' := (ctxIndist_iff_counts q₁ q₂).mp hq
+  dsimp [contract]
+  split
+  · refine ⟨?_, ?_⟩
+    · rw [(hp' c).1, (hq' c).1]
+    · rw [(hp' c).2, (hq' c).2]
+  · refine ⟨?_, ?_⟩
+    · rw [(hp' u).1, (hq' u).1]
+    · rw [(hp' u).2, (hq' u).2]
+
+/-- Canonical quotient of valid compositional terms modulo full contextual indistinguishability. -/
+def SubstanceQuot {k : Nat} {Base : Type u} (baseIface : Base → PortProfile k) : Type u :=
+  Quot (fun x y : { t : RawTerm k Base // ValidTerm baseIface t } =>
+    CtxIndist (evalIface baseIface x.1) (evalIface baseIface y.1))
+
+/-- Constituted derivative substance predicate:
+    1. Valid compositional realization;
+    2. Realized by at least one fitted compositional step `.comp t₁ t₂ c`;
+    3. Distinct across behavioral testing from EVERY elementary base constituent `b : Base`. -/
+def IsDerivedSubstance {k : Nat} {Base : Type u}
+    (baseIface : Base → PortProfile k) (t : RawTerm k Base) : Prop :=
+  ValidTerm baseIface t ∧
+  (∃ t₁ t₂ c, ValidTerm baseIface t₁ ∧ ValidTerm baseIface t₂ ∧
+    FitsAt (evalIface baseIface t₁) (evalIface baseIface t₂) c ∧
+    CtxIndist (evalIface baseIface t) (evalIface baseIface (.comp t₁ t₂ c))) ∧
+  (∀ b : Base, CtxApart (evalIface baseIface t) (baseIface b))
+
+/-- Strict invariance of `IsDerivedSubstance` under `CtxIndist`. -/
+theorem isDerivedSubstance_congr {k : Nat} {Base : Type u}
+    (baseIface : Base → PortProfile k) {t₁ t₂ : RawTerm k Base}
+    (hv₁ : ValidTerm baseIface t₁) (hv₂ : ValidTerm baseIface t₂)
+    (hind : CtxIndist (evalIface baseIface t₁) (evalIface baseIface t₂)) :
+    IsDerivedSubstance baseIface t₁ ↔ IsDerivedSubstance baseIface t₂ := by
+  constructor
+  · rintro ⟨_, ⟨s₁, s₂, c, hs₁, hs₂, hfit, heq⟩, hap⟩
+    refine ⟨hv₂, ⟨s₁, s₂, c, hs₁, hs₂, hfit, ctxIndist_trans (ctxIndist_symm hind) heq⟩, ?_⟩
+    intro b
+    exact ctxApart_of_ctxIndist_left hind (hap b)
+  · rintro ⟨_, ⟨s₁, s₂, c, hs₁, hs₂, hfit, heq⟩, hap⟩
+    refine ⟨hv₁, ⟨s₁, s₂, c, hs₁, hs₂, hfit, ctxIndist_trans hind heq⟩, ?_⟩
+    intro b
+    exact ctxApart_of_ctxIndist_left (ctxIndist_symm hind) (hap b)
+
+/-- Canonical lift of `IsDerivedSubstance` onto `SubstanceQuot`. -/
+def liftDerivedSubstance {k : Nat} {Base : Type u} (baseIface : Base → PortProfile k) :
+    SubstanceQuot baseIface → Prop :=
+  Quot.lift
+    (fun x => IsDerivedSubstance baseIface x.1)
+    (fun x y hxy => propext (isDerivedSubstance_congr baseIface x.2 y.2 hxy))
+
+/-- C2.1 (Strict Quotient Invariance & Congruence, `['propext']`, `0` `Classical.choice`):
+    In any typed port-contraction system:
+      1. `CtxIndist` is an exact congruence on both relational fitting `FitsAt` and
+         processual articulation `contract`;
+      2. `IsDerivedSubstance` is strictly invariant across all `CtxIndist`-equivalent
+         valid terms and lifts canonically onto `SubstanceQuot`. -/
+theorem c2_constituted_substance_quotient_invariance {k : Nat} {Base : Type u}
+    (baseIface : Base → PortProfile k) :
+    (∀ {p₁ p₂ q₁ q₂ : PortProfile k} (c : Fin k),
+      CtxIndist p₁ p₂ → CtxIndist q₁ q₂ →
+      (FitsAt p₁ q₁ c ↔ FitsAt p₂ q₂ c) ∧
+      CtxIndist (contract p₁ q₁ c) (contract p₂ q₂ c)) ∧
+    (∀ (t₁ t₂ : RawTerm k Base),
+      ValidTerm baseIface t₁ → ValidTerm baseIface t₂ →
+      CtxIndist (evalIface baseIface t₁) (evalIface baseIface t₂) →
+      (IsDerivedSubstance baseIface t₁ ↔ IsDerivedSubstance baseIface t₂)) ∧
+    (∀ (t : RawTerm k Base) (hv : ValidTerm baseIface t),
+      liftDerivedSubstance baseIface (Quot.mk _ ⟨t, hv⟩) ↔ IsDerivedSubstance baseIface t) := by
+  refine ⟨?_, ?_, ?_⟩
+  · intro p₁ p₂ q₁ q₂ c hp hq
+    exact ⟨fitsAt_congr hp hq, contract_congr c hp hq⟩
+  · intro t₁ t₂ hv₁ hv₂ hind
+    exact isDerivedSubstance_congr baseIface hv₁ hv₂ hind
+  · intro t hv
+    exact Iff.rfl
+
+/-! ### 1. Natural Grounding & CE121 — Lewis Acid-Base Adduct Without Persistence or Activity -/
+
+/-- Elementary chemical Lewis donor-acceptor repertoire (`NH₃` donor `(1,0)`, `BF₃` acceptor `(0,1)`). -/
+inductive LewisBase where
+  | nh3
+  | bf3
+  deriving DecidableEq, Repr
+
+/-- Exact single-channel (`k = 1`) valence profile for `NH₃` and `BF₃`. -/
+def lewisIface : LewisBase → PortProfile 1
+  | .nh3 => ⟨fun _ => 1, fun _ => 0⟩
+  | .bf3 => ⟨fun _ => 0, fun _ => 1⟩
+
+/-- The composed Lewis acid-base adduct `H₃N–BF₃`. -/
+def lewisAdduct : RawTerm 1 LewisBase :=
+  .comp (.atom .nh3) (.atom .bf3) ⟨0, by decide⟩
+
+private theorem lewis_valid_profile {t : RawTerm 1 LewisBase} (hv : ValidTerm lewisIface t) :
+    ((evalIface lewisIface t).donor 0 = 1 ∧
+     (evalIface lewisIface t).acceptor 0 = 0) ∨
+    ((evalIface lewisIface t).donor 0 = 0 ∧
+     (evalIface lewisIface t).acceptor 0 = 1) ∨
+    ((evalIface lewisIface t).donor 0 = 0 ∧
+     (evalIface lewisIface t).acceptor 0 = 0) := by
+  induction hv with
+  | atom b =>
+    cases b
+    · exact Or.inl ⟨rfl, rfl⟩
+    · exact Or.inr (Or.inl ⟨rfl, rfl⟩)
+  | @comp t₁ t₂ c h₁ h₂ hfit ih₁ ih₂ =>
+    have hc : c = 0 := Fin.ext (Nat.lt_one_iff.mp c.isLt)
+    rcases hfit with ⟨hfit1, hfit2⟩
+    rw [hc] at hfit1 hfit2 ⊢
+    rcases ih₁ with ⟨hd₁, ha₁⟩ | ⟨hd₁, ha₁⟩ | ⟨hd₁, ha₁⟩
+    · rcases ih₂ with ⟨hd₂, ha₂⟩ | ⟨hd₂, ha₂⟩ | ⟨hd₂, ha₂⟩
+      · rw [ha₂] at hfit2; exact False.elim (Nat.not_lt_zero 0 hfit2)
+      · right; right
+        dsimp [evalIface, contract]
+        rw [hd₁, hd₂, ha₁, ha₂]
+        exact ⟨rfl, rfl⟩
+      · rw [ha₂] at hfit2; exact False.elim (Nat.not_lt_zero 0 hfit2)
+    · rw [hd₁] at hfit1; exact False.elim (Nat.not_lt_zero 0 hfit1)
+    · rw [hd₁] at hfit1; exact False.elim (Nat.not_lt_zero 0 hfit1)
+
+private theorem lewis_comp_zero {t₁ t₂ : RawTerm 1 LewisBase} {c : Fin 1}
+    (h₁ : ValidTerm lewisIface t₁) (h₂ : ValidTerm lewisIface t₂)
+    (hfit : FitsAt (evalIface lewisIface t₁) (evalIface lewisIface t₂) c) :
+    (evalIface lewisIface (.comp t₁ t₂ c)).donor 0 = 0 ∧
+    (evalIface lewisIface (.comp t₁ t₂ c)).acceptor 0 = 0 := by
+  have hc : c = 0 := Fin.ext (Nat.lt_one_iff.mp c.isLt)
+  rcases hfit with ⟨hfit1, hfit2⟩
+  rw [hc] at hfit1 hfit2 ⊢
+  rcases lewis_valid_profile h₁ with ⟨hd₁, ha₁⟩ | ⟨hd₁, _⟩ | ⟨hd₁, _⟩
+  · rcases lewis_valid_profile h₂ with ⟨_, ha₂⟩ | ⟨hd₂, ha₂⟩ | ⟨_, ha₂⟩
+    · rw [ha₂] at hfit2; exact False.elim (Nat.not_lt_zero 0 hfit2)
+    · dsimp [evalIface, contract]
+      rw [hd₁, hd₂, ha₁, ha₂]
+      exact ⟨rfl, rfl⟩
+    · rw [ha₂] at hfit2; exact False.elim (Nat.not_lt_zero 0 hfit2)
+  · rw [hd₁] at hfit1; exact False.elim (Nat.not_lt_zero 0 hfit1)
+  · rw [hd₁] at hfit1; exact False.elim (Nat.not_lt_zero 0 hfit1)
+
+/-- Counterexample CE121 (`['propext']`, `0` `Classical.choice` — Constituted Adduct
+    Without Persistence, Recurrence, or Subsequent Activity):
+    In Lewis acid-base coordination `NH₃ + BF₃ → H₃N–BF₃`, the composite `lewisAdduct`:
+      1. Satisfies `IsDerivedSubstance lewisIface lewisAdduct` (its `(0,0)` profile
+         emerges from composition and is strictly apart from both `nh3` and `bf3`);
+      2. Fails self-idempotence / persistence (`¬ Fits adduct adduct`);
+      3. Has ZERO subsequent interactive fitness (`∀ u : PortProfile 1, ¬ Fits adduct u ∧ ¬ Fits u adduct`). -/
+theorem c2_ce121_adduct_substance_without_persistence_recurrence_or_activity :
+    IsDerivedSubstance lewisIface lewisAdduct ∧
+    ¬ Fits (evalIface lewisIface lewisAdduct) (evalIface lewisIface lewisAdduct) ∧
+    (∀ u : PortProfile 1,
+      ¬ Fits (evalIface lewisIface lewisAdduct) u ∧
+      ¬ Fits u (evalIface lewisIface lewisAdduct)) := by
+  have hvAdduct : ValidTerm lewisIface lewisAdduct :=
+    ValidTerm.comp (ValidTerm.atom LewisBase.nh3) (ValidTerm.atom LewisBase.bf3)
+      ⟨Nat.zero_lt_one, Nat.zero_lt_one⟩
+  refine ⟨⟨hvAdduct, ?_, ?_⟩, ?_, ?_⟩
+  · refine ⟨RawTerm.atom LewisBase.nh3, RawTerm.atom LewisBase.bf3, ⟨0, by decide⟩,
+      ValidTerm.atom LewisBase.nh3, ValidTerm.atom LewisBase.bf3,
+      ⟨Nat.zero_lt_one, Nat.zero_lt_one⟩, ctxIndist_refl _⟩
+  · intro b
+    cases b
+    · refine ⟨⟨0, by decide⟩, 1, ?_⟩
+      rintro ⟨hd, _⟩
+      have h1 : CanBindDonors (lewisIface .nh3) ⟨0, by decide⟩ 1 := Nat.le_refl 1
+      have h0 : CanBindDonors (evalIface lewisIface lewisAdduct) ⟨0, by decide⟩ 1 := hd.mpr h1
+      exact Nat.not_le_of_gt Nat.zero_lt_one h0
+    · refine ⟨⟨0, by decide⟩, 1, ?_⟩
+      rintro ⟨_, ha⟩
+      have h1 : CanBindAcceptors (lewisIface .bf3) ⟨0, by decide⟩ 1 := Nat.le_refl 1
+      have h0 : CanBindAcceptors (evalIface lewisIface lewisAdduct) ⟨0, by decide⟩ 1 := ha.mpr h1
+      exact Nat.not_le_of_gt Nat.zero_lt_one h0
+  · rintro ⟨c, hc, _⟩
+    have hcz : c = ⟨0, by decide⟩ := Fin.ext (Nat.lt_one_iff.mp c.isLt)
+    rw [hcz] at hc
+    exact Nat.not_lt_zero 0 hc
+  · intro u
     refine ⟨?_, ?_⟩
-    · rintro ⟨h2, _⟩
-      cases h2
-    · rintro ⟨_, h2, _⟩
-      cases h2
+    · rintro ⟨c, hc, _⟩
+      have hcz : c = ⟨0, by decide⟩ := Fin.ext (Nat.lt_one_iff.mp c.isLt)
+      rw [hcz] at hc
+      exact Nat.not_lt_zero 0 hc
+    · rintro ⟨c, _, hc⟩
+      have hcz : c = ⟨0, by decide⟩ := Fin.ext (Nat.lt_one_iff.mp c.isLt)
+      rw [hcz] at hc
+      exact Nat.not_lt_zero 0 hc
 
-/-! ### 2. Counterexample CE122 — Joint Necessity of Fitting and Articulation -/
+/-! ### 2. Counterexample CE122 — Fitting ≠ Articulation & Elimination of Selectivity Loophole -/
 
-/-- Selective fitting without processual articulation on `Bool`. -/
-def fitOnlyFrame : RPFrame Bool where
-  fit := fun x y => x ≠ y
-  art := fun _ _ _ => False
-  sound := fun _ _ _ h => False.elim h
+/-- Competing linear pool `{NH₃, BF₃, BCl₃}` where both `BF₃` and `BCl₃` can coordinate
+    with the single available `NH₃` lone-pair donor. -/
+inductive CompeteSpecies where
+  | nh3
+  | bf3
+  | bcl3
+  deriving DecidableEq, Repr
 
-/-- Universal permissive fitting paired with universal uniform articulation on `Bool`. -/
-def unselectiveFrame : RPFrame Bool where
-  fit := fun _ _ => True
-  art := fun _ _ _ => True
-  sound := fun _ _ _ _ => trivial
+def competeIface : CompeteSpecies → PortProfile 1
+  | .nh3  => ⟨fun _ => 1, fun _ => 0⟩
+  | .bf3  => ⟨fun _ => 0, fun _ => 1⟩
+  | .bcl3 => ⟨fun _ => 0, fun _ => 1⟩
 
-/-- Counterexample CE122 (`0` axioms — Joint Necessity of Complementary Roles):
-    1. `fitOnlyFrame` supports consequential relational apartness (`RPApart`), yet
-       constitutes ZERO substantial participants (`∀ s, ¬ IsConstitutedSubstance`);
-    2. `unselectiveFrame` realizes universal genesis (`art`), yet flattens all
-       apartness (`∀ x y, ¬ RPApart`) and constitutes ZERO substantial participants. -/
-theorem c2_ce122_joint_necessity_of_fitting_and_articulation :
-    (RPApart fitOnlyFrame false true ∧
-      (∀ s : Bool, ¬ IsConstitutedSubstance fitOnlyFrame s)) ∧
-    ((∀ a b s : Bool, unselectiveFrame.art a b s) ∧
-      (∀ x y : Bool, ¬ RPApart unselectiveFrame x y) ∧
-      (∀ s : Bool, ¬ IsConstitutedSubstance unselectiveFrame s)) := by
-  refine ⟨⟨?_, ?_⟩, ⟨fun _ _ _ => trivial, ?_, ?_⟩⟩
-  · refine ⟨false, ?_⟩
-    rintro ⟨h1, _⟩
-    have htf : fitOnlyFrame.fit true false := Bool.noConfusion
-    exact (h1.mpr htf) rfl
-  · rintro s ⟨⟨_, _, _, hart⟩, _⟩
-    exact hart
-  · rintro x y ⟨z, hz⟩
-    apply hz
-    exact ⟨Iff.rfl, Iff.rfl, fun _ => Iff.rfl, fun _ => Iff.rfl⟩
-  · rintro s ⟨_, _, ⟨y, z, hz⟩⟩
-    apply hz
-    exact ⟨Iff.rfl, Iff.rfl, fun _ => Iff.rfl, fun _ => Iff.rfl⟩
+/-- Residual linear pool after realizing `.nh3 ⋆ .bf3`: `[adduct(0,0), bcl3(0,1)]`. -/
+def postReactionPool : Bool → PortProfile 1
+  | false => contract (competeIface .nh3) (competeIface .bf3) ⟨0, by decide⟩
+  | true  => competeIface .bcl3
 
-/-! ### 3. Counterexample CE123 — Non-Circular Derivative Participation Without `hasForm` -/
+/-- Counterexample CE122 (`['propext']`, `0` `Classical.choice`):
+    1. **Fitting ≠ Actual Articulation:** In the initial pool `{nh3, bf3, bcl3}`, BOTH
+       `(nh3, bf3)` AND `(nh3, bcl3)` satisfy `Fits`, yet once linear articulation
+       consumes `(nh3, bf3)` into `adduct(0,0)`, the remaining post-reaction pool
+       has ZERO fitted pairs—establishing unrealized fitted possibilities;
+    2. **Unselective Collapse (No Separate `art` Loophole):** When `k = 0` (no selective
+       port types), ALL profiles are `CtxIndist` and ZERO derived substances exist over
+       ANY base repertoire;
+    3. **Selective Fitting Without Articulation:** Uncomposed base constituents `nh3` and `bf3`
+       are fitted and contextually apart (`CtxApart`), yet neither is a derived substance. -/
+theorem c2_ce122_fitting_vs_articulation_and_joint_necessity :
+    (Fits (competeIface .nh3) (competeIface .bf3) ∧
+     Fits (competeIface .nh3) (competeIface .bcl3) ∧
+     (∀ x y : Bool, ¬ Fits (postReactionPool x) (postReactionPool y))) ∧
+    ((∀ p q : PortProfile 0, CtxIndist p q) ∧
+     (∀ (Base : Type) (f : Base → PortProfile 0) (t : RawTerm 0 Base),
+       ¬ IsDerivedSubstance f t)) ∧
+    (Fits (lewisIface .nh3) (lewisIface .bf3) ∧
+     CtxApart (lewisIface .nh3) (lewisIface .bf3) ∧
+     ¬ IsDerivedSubstance lewisIface (.atom .nh3) ∧
+     ¬ IsDerivedSubstance lewisIface (.atom .bf3)) := by
+  refine ⟨⟨⟨⟨0, by decide⟩, Nat.zero_lt_one, Nat.zero_lt_one⟩,
+           ⟨⟨0, by decide⟩, Nat.zero_lt_one, Nat.zero_lt_one⟩, ?_⟩,
+         ⟨?_, ?_⟩,
+         ⟨⟨⟨0, by decide⟩, Nat.zero_lt_one, Nat.zero_lt_one⟩, ?_, ?_, ?_⟩⟩
+  · intro x y ⟨c, hc1, hc2⟩
+    have hcz : c = ⟨0, by decide⟩ := Fin.ext (Nat.lt_one_iff.mp c.isLt)
+    rw [hcz] at hc1 hc2
+    cases x <;> exact Nat.not_lt_zero 0 hc1
+  · intro p q c _
+    exact Fin.elim0 c
+  · intro Base f t ⟨_, ⟨_, _, c, _, _⟩, _⟩
+    exact Fin.elim0 c
+  · refine ⟨⟨0, by decide⟩, 1, ?_⟩
+    rintro ⟨hd, _⟩
+    have h1 : CanBindDonors (lewisIface .nh3) ⟨0, by decide⟩ 1 := Nat.le_refl 1
+    have h0 : CanBindDonors (lewisIface .bf3) ⟨0, by decide⟩ 1 := hd.mp h1
+    exact Nat.not_le_of_gt Nat.zero_lt_one h0
+  · rintro ⟨_, ⟨t₁, t₂, c, h₁, h₂, hfit, heq⟩, _⟩
+    have hzero := (lewis_comp_zero h₁ h₂ hfit).1
+    have hcnt := ((ctxIndist_iff_counts _ _).mp heq 0).1
+    rw [hzero] at hcnt
+    exact Nat.noConfusion hcnt
+  · rintro ⟨_, ⟨t₁, t₂, c, h₁, h₂, hfit, heq⟩, _⟩
+    have hzero := (lewis_comp_zero h₁ h₂ hfit).2
+    have hcnt := ((ctxIndist_iff_counts _ _).mp heq 0).2
+    rw [hzero] at hcnt
+    exact Nat.noConfusion hcnt
 
-/-- Single 4-element `RPFrame` without any stipulated `hasForm : Bool`:
-    - Stage 1: `(0, 1)` articulates non-idempotent derivative `2`;
-    - Stage 2: `(0, 2)` articulates further substantial participant `3`;
-    - `(0, 1)` never directly articulates `3`, and `2` never self-articulates. -/
-def derivPartFrame : RPFrame (Fin 4) where
-  fit := fun x y =>
-    (x.val = 0 ∧ y.val = 1) ∨
-    (x.val = 0 ∧ y.val = 2) ∨
-    (x.val = 0 ∧ y.val = 3)
-  art := fun x y s =>
-    (x.val = 0 ∧ y.val = 1 ∧ s.val = 2) ∨
-    (x.val = 0 ∧ y.val = 2 ∧ s.val = 3)
-  sound := by
-    intro a b s h
-    rcases h with ⟨ha, hb, _⟩ | ⟨ha, hb, _⟩
-    · exact Or.inl ⟨ha, hb⟩
-    · exact Or.inr (Or.inl ⟨ha, hb⟩)
+/-! ### 3. Counterexample CE123 — Multi-Step Derivative Participation Without `hasForm` -/
 
-private theorem derivPartFrame_indist_zero {a' : Fin 4}
-    (ha : RPIndist derivPartFrame ⟨0, by decide⟩ a') : a'.val = 0 := by
-  have h01 : derivPartFrame.fit ⟨0, by decide⟩ ⟨1, by decide⟩ := Or.inl ⟨rfl, rfl⟩
-  have ha1 : derivPartFrame.fit a' ⟨1, by decide⟩ := (ha ⟨1, by decide⟩).1.mp h01
-  rcases ha1 with ⟨h, _⟩ | ⟨h, _⟩ | ⟨h, _⟩ <;> exact h
+/-- Two-channel sequential synthesis repertoire:
+    - `donorA` has channel-0 donor `(d=[1,0], a=[0,0])`
+    - `bridgeAB` bridges channel-0 acceptor and channel-1 donor `(d=[0,1], a=[1,0])`
+    - `acceptorB` has channel-1 acceptor `(d=[0,0], a=[0,1])`. -/
+inductive StepSpecies where
+  | donorA
+  | bridgeAB
+  | acceptorB
+  deriving DecidableEq, Repr
 
-private theorem derivPartFrame_indist_one {b' : Fin 4}
-    (hb : RPIndist derivPartFrame ⟨1, by decide⟩ b') : b'.val = 1 := by
-  have h01 : derivPartFrame.fit ⟨0, by decide⟩ ⟨1, by decide⟩ := Or.inl ⟨rfl, rfl⟩
-  have h0b : derivPartFrame.fit ⟨0, by decide⟩ b' := (hb ⟨0, by decide⟩).2.1.mp h01
-  rcases h0b with ⟨_, h⟩ | ⟨_, h⟩ | ⟨_, h⟩
-  · exact h
-  · have hart023 : derivPartFrame.art ⟨0, by decide⟩ ⟨2, by decide⟩ ⟨3, by decide⟩ :=
-      Or.inr ⟨rfl, rfl, rfl⟩
-    have hb2Eq : b' = ⟨2, by decide⟩ := Fin.ext h
-    rw [hb2Eq] at hb
-    have hart013 : derivPartFrame.art ⟨0, by decide⟩ ⟨1, by decide⟩ ⟨3, by decide⟩ :=
-      ((hb ⟨0, by decide⟩).2.2.2 ⟨3, by decide⟩).mpr hart023
-    rcases hart013 with ⟨_, _, hs⟩ | ⟨_, h12, _⟩
-    · cases hs
-    · cases h12
-  · have hart012 : derivPartFrame.art ⟨0, by decide⟩ ⟨1, by decide⟩ ⟨2, by decide⟩ :=
-      Or.inl ⟨rfl, rfl, rfl⟩
-    have hb3Eq : b' = ⟨3, by decide⟩ := Fin.ext h
-    rw [hb3Eq] at hb
-    have hart032 : derivPartFrame.art ⟨0, by decide⟩ ⟨3, by decide⟩ ⟨2, by decide⟩ :=
-      ((hb ⟨0, by decide⟩).2.2.2 ⟨2, by decide⟩).mp hart012
-    rcases hart032 with ⟨_, h31, _⟩ | ⟨_, h32, _⟩
-    · cases h31
-    · cases h32
+def stepIface : StepSpecies → PortProfile 2
+  | .donorA =>
+      ⟨fun u => if u.val = 0 then 1 else 0, fun _ => 0⟩
+  | .bridgeAB =>
+      ⟨fun u => if u.val = 0 then 0 else 1, fun u => if u.val = 0 then 1 else 0⟩
+  | .acceptorB =>
+      ⟨fun _ => 0, fun u => if u.val = 0 then 0 else 1⟩
 
-private theorem derivPartFrame_indist_two {b' : Fin 4}
-    (hb : RPIndist derivPartFrame ⟨2, by decide⟩ b') : b'.val = 2 := by
-  have h02 : derivPartFrame.fit ⟨0, by decide⟩ ⟨2, by decide⟩ := Or.inr (Or.inl ⟨rfl, rfl⟩)
-  have h0b : derivPartFrame.fit ⟨0, by decide⟩ b' := (hb ⟨0, by decide⟩).2.1.mp h02
-  rcases h0b with ⟨_, h⟩ | ⟨_, h⟩ | ⟨_, h⟩
-  · have hart012 : derivPartFrame.art ⟨0, by decide⟩ ⟨1, by decide⟩ ⟨2, by decide⟩ :=
-      Or.inl ⟨rfl, rfl, rfl⟩
-    have hb1Eq : b' = ⟨1, by decide⟩ := Fin.ext h
-    rw [hb1Eq] at hb
-    have hart022 : derivPartFrame.art ⟨0, by decide⟩ ⟨2, by decide⟩ ⟨2, by decide⟩ :=
-      ((hb ⟨0, by decide⟩).2.2.2 ⟨2, by decide⟩).mpr hart012
-    rcases hart022 with ⟨_, h21, _⟩ | ⟨_, _, hs⟩
-    · cases h21
-    · cases hs
-  · exact h
-  · have hart023 : derivPartFrame.art ⟨0, by decide⟩ ⟨2, by decide⟩ ⟨3, by decide⟩ :=
-      Or.inr ⟨rfl, rfl, rfl⟩
-    have hb3Eq : b' = ⟨3, by decide⟩ := Fin.ext h
-    rw [hb3Eq] at hb
-    have hart033 : derivPartFrame.art ⟨0, by decide⟩ ⟨3, by decide⟩ ⟨3, by decide⟩ :=
-      ((hb ⟨0, by decide⟩).2.2.2 ⟨3, by decide⟩).mp hart023
-    rcases hart033 with ⟨_, h31, _⟩ | ⟨_, h32, _⟩
-    · cases h31
-    · cases h32
+def stepMidTerm : RawTerm 2 StepSpecies :=
+  .comp (.atom .donorA) (.atom .bridgeAB) ⟨0, by decide⟩
 
-/-- Counterexample CE123 (`['propext']`, `0` `Classical.choice` — Non-Circular Derivative Participation Without `hasForm`):
-    1. `⟨2, _⟩` is a constituted substantial participant (`IsConstitutedSubstance`) that
-       is non-idempotent (`¬ art 2 2 2`) and carries NO `hasForm : Bool` token;
-    2. `⟨2, _⟩` participates directly with `⟨0, _⟩` (`art 0 2 3`) to constitute a further
-       distinct substantial participant `⟨3, _⟩` (`IsConstitutedSubstance`);
-    3. Neither `(0, 1)` nor `(1, 0)` directly articulates `⟨3, _⟩`. -/
-theorem c2_ce123_non_circular_derivative_participation_without_hasForm :
-    IsConstitutedSubstance derivPartFrame ⟨2, by decide⟩ ∧
-    IsConstitutedSubstance derivPartFrame ⟨3, by decide⟩ ∧
-    ¬ derivPartFrame.art ⟨2, by decide⟩ ⟨2, by decide⟩ ⟨2, by decide⟩ ∧
-    ¬ derivPartFrame.art ⟨0, by decide⟩ ⟨1, by decide⟩ ⟨3, by decide⟩ ∧
-    ¬ derivPartFrame.art ⟨1, by decide⟩ ⟨0, by decide⟩ ⟨3, by decide⟩ := by
-  refine ⟨⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ?_, ?_, ?_⟩
-  · exact ⟨⟨0, by decide⟩, ⟨1, by decide⟩, Or.inl ⟨rfl, rfl⟩, Or.inl ⟨rfl, rfl, rfl⟩⟩
-  · intro a b a' b' s' hab ha hb hab'
-    rcases hab with ⟨ha0, hb1, _⟩ | ⟨_, hb2, hs3⟩
-    · have ha0Eq : a = ⟨0, by decide⟩ := Fin.ext ha0
-      have hb1Eq : b = ⟨1, by decide⟩ := Fin.ext hb1
-      rw [ha0Eq] at ha
-      rw [hb1Eq] at hb
-      have ha'0 := derivPartFrame_indist_zero ha
-      have hb'1 := derivPartFrame_indist_one hb
-      rcases hab' with ⟨_, _, hs'⟩ | ⟨_, h'12, _⟩
-      · have hsEq : s' = ⟨2, by decide⟩ := Fin.ext hs'
-        rw [hsEq]
-        exact rpIndist_refl derivPartFrame ⟨2, by decide⟩
-      · have h12 : (1 : Nat) = 2 := hb'1.symm.trans h'12
-        cases h12
-    · cases hs3
-  · refine ⟨⟨0, by decide⟩, ⟨1, by decide⟩, ?_⟩
-    rintro ⟨h1, _⟩
-    have h01 : derivPartFrame.fit ⟨0, by decide⟩ ⟨1, by decide⟩ := Or.inl ⟨rfl, rfl⟩
-    have h21 : derivPartFrame.fit ⟨2, by decide⟩ ⟨1, by decide⟩ := h1.mpr h01
-    rcases h21 with ⟨h2, _⟩ | ⟨h2, _⟩ | ⟨h2, _⟩ <;> cases h2
-  · exact ⟨⟨0, by decide⟩, ⟨2, by decide⟩, Or.inr (Or.inl ⟨rfl, rfl⟩), Or.inr ⟨rfl, rfl, rfl⟩⟩
-  · intro a b a' b' s' hab ha hb hab'
-    rcases hab with ⟨_, _, hs2⟩ | ⟨ha0, hb2, _⟩
-    · cases hs2
-    · have ha0Eq : a = ⟨0, by decide⟩ := Fin.ext ha0
-      have hb2Eq : b = ⟨2, by decide⟩ := Fin.ext hb2
-      rw [ha0Eq] at ha
-      rw [hb2Eq] at hb
-      have _ := derivPartFrame_indist_zero ha
-      have hb'2 := derivPartFrame_indist_two hb
-      rcases hab' with ⟨_, h'21, _⟩ | ⟨_, _, hs'⟩
-      · have h12 : (1 : Nat) = 2 := h'21.symm.trans hb'2
-        cases h12
-      · have hsEq : s' = ⟨3, by decide⟩ := Fin.ext hs'
-        rw [hsEq]
-        exact rpIndist_refl derivPartFrame ⟨3, by decide⟩
-  · refine ⟨⟨0, by decide⟩, ⟨1, by decide⟩, ?_⟩
-    rintro ⟨h1, _⟩
-    have h01 : derivPartFrame.fit ⟨0, by decide⟩ ⟨1, by decide⟩ := Or.inl ⟨rfl, rfl⟩
-    have h31 : derivPartFrame.fit ⟨3, by decide⟩ ⟨1, by decide⟩ := h1.mpr h01
-    rcases h31 with ⟨h3, _⟩ | ⟨h3, _⟩ | ⟨h3, _⟩ <;> cases h3
-  · rintro (⟨h2, _⟩ | ⟨h2, _⟩) <;> cases h2
-  · rintro (⟨_, _, h3⟩ | ⟨_, h12, _⟩)
-    · cases h3
-    · cases h12
-  · rintro (⟨h1, _⟩ | ⟨h1, _⟩) <;> cases h1
+def stepFinalTerm : RawTerm 2 StepSpecies :=
+  .comp stepMidTerm (.atom .acceptorB) ⟨1, by decide⟩
+
+/-- Counterexample CE123 (`['propext']`, `0` `Classical.choice` — Non-Circular
+    Multi-Step Derivative Participation Without `hasForm : Bool`):
+    1. `donorA` and `acceptorB` CANNOT fit directly (`¬ Fits (stepIface .donorA) (stepIface .acceptorB)`);
+    2. Step 1 derives non-idempotent intermediate `stepMidTerm` (`IsDerivedSubstance` ∧ `¬ Fits mid mid`);
+    3. Step 2 derives closed product `stepFinalTerm` (`IsDerivedSubstance`) strictly through
+       `stepMidTerm`'s participation, with ZERO stipulated `hasForm : Bool` token. -/
+theorem c2_ce123_multi_step_derivative_participation_without_hasForm :
+    ¬ Fits (stepIface .donorA) (stepIface .acceptorB) ∧
+    IsDerivedSubstance stepIface stepMidTerm ∧
+    ¬ Fits (evalIface stepIface stepMidTerm) (evalIface stepIface stepMidTerm) ∧
+    IsDerivedSubstance stepIface stepFinalTerm := by
+  have hvMid : ValidTerm stepIface stepMidTerm :=
+    ValidTerm.comp (ValidTerm.atom StepSpecies.donorA) (ValidTerm.atom StepSpecies.bridgeAB)
+      ⟨Nat.zero_lt_one, Nat.zero_lt_one⟩
+  have hvFinal : ValidTerm stepIface stepFinalTerm :=
+    ValidTerm.comp hvMid (ValidTerm.atom StepSpecies.acceptorB)
+      ⟨Nat.zero_lt_one, Nat.zero_lt_one⟩
+  refine ⟨?_, ⟨hvMid, ?_, ?_⟩, ?_, ⟨hvFinal, ?_, ?_⟩⟩
+  · rintro ⟨⟨c, hc⟩, hd, ha⟩
+    cases c with
+    | zero => exact Nat.not_lt_zero 0 ha
+    | succ m =>
+      cases m with
+      | zero => exact Nat.not_lt_zero 0 hd
+      | succ k => exact Nat.not_le_of_gt hc (Nat.le_add_left 2 k)
+  · refine ⟨RawTerm.atom StepSpecies.donorA, RawTerm.atom StepSpecies.bridgeAB, ⟨0, by decide⟩,
+      ValidTerm.atom StepSpecies.donorA, ValidTerm.atom StepSpecies.bridgeAB,
+      ⟨Nat.zero_lt_one, Nat.zero_lt_one⟩, ctxIndist_refl _⟩
+  · intro b
+    cases b
+    · refine ⟨⟨0, by decide⟩, 1, ?_⟩
+      rintro ⟨hd, _⟩
+      have h1 : CanBindDonors (stepIface .donorA) ⟨0, by decide⟩ 1 := Nat.le_refl 1
+      exact Nat.not_le_of_gt Nat.zero_lt_one (hd.mpr h1)
+    · refine ⟨⟨0, by decide⟩, 1, ?_⟩
+      rintro ⟨_, ha⟩
+      have h1 : CanBindAcceptors (stepIface .bridgeAB) ⟨0, by decide⟩ 1 := Nat.le_refl 1
+      exact Nat.not_le_of_gt Nat.zero_lt_one (ha.mpr h1)
+    · refine ⟨⟨1, by decide⟩, 1, ?_⟩
+      rintro ⟨_, ha⟩
+      have h1 : CanBindAcceptors (stepIface .acceptorB) ⟨1, by decide⟩ 1 := Nat.le_refl 1
+      exact Nat.not_le_of_gt Nat.zero_lt_one (ha.mpr h1)
+  · rintro ⟨⟨c, hc⟩, hd, ha⟩
+    cases c with
+    | zero => exact Nat.not_lt_zero 0 hd
+    | succ m =>
+      cases m with
+      | zero => exact Nat.not_lt_zero 0 ha
+      | succ k => exact Nat.not_le_of_gt hc (Nat.le_add_left 2 k)
+  · refine ⟨stepMidTerm, RawTerm.atom StepSpecies.acceptorB, ⟨1, by decide⟩,
+      hvMid, ValidTerm.atom StepSpecies.acceptorB, ⟨Nat.zero_lt_one, Nat.zero_lt_one⟩,
+      ctxIndist_refl _⟩
+  · intro b
+    cases b
+    · refine ⟨⟨0, by decide⟩, 1, ?_⟩
+      rintro ⟨hd, _⟩
+      have h1 : CanBindDonors (stepIface .donorA) ⟨0, by decide⟩ 1 := Nat.le_refl 1
+      exact Nat.not_le_of_gt Nat.zero_lt_one (hd.mpr h1)
+    · refine ⟨⟨0, by decide⟩, 1, ?_⟩
+      rintro ⟨_, ha⟩
+      have h1 : CanBindAcceptors (stepIface .bridgeAB) ⟨0, by decide⟩ 1 := Nat.le_refl 1
+      exact Nat.not_le_of_gt Nat.zero_lt_one (ha.mpr h1)
+    · refine ⟨⟨1, by decide⟩, 1, ?_⟩
+      rintro ⟨_, ha⟩
+      have h1 : CanBindAcceptors (stepIface .acceptorB) ⟨1, by decide⟩ 1 := Nat.le_refl 1
+      exact Nat.not_le_of_gt Nat.zero_lt_one (ha.mpr h1)
 
 end GRF.SubstanceConstitution

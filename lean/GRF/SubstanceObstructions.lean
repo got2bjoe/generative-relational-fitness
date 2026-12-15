@@ -1,28 +1,28 @@
 /-
   GRF/SubstanceObstructions.lean
 
-  Phase C2 — Foundation Zero Obstructions & Boundaries (`C2.4–C2.6`, `CE124–CE127`).
+  Phase C2 (Corrected) — Foundation Zero Obstructions, History Abstraction &
+  Extensional Boundaries (`C2.4–C2.6`, `CE124–CE127`).
 
-  Applies Foundation Zero directly to the assumptions of `RPFrame` and
-  `IsConstitutedSubstance`, proving four exact obstruction / boundary results
-  in Core Lean 4 (`0` `sorry`, `0` `Classical.choice` across all four theorems):
-    1. `CE124` (`['propext']`): Two-Sorted Re-Entry Obstruction (`TwoSortedRP P O`) — occurrences
-       in a separate output sort `O` are invariant under arbitrary `O`-relabelings
-       when viewed from `P`, and cardinality/injectivity obstructions forbid free
-       re-entry into `P` without an explicit cross-sort embedding (`Fin 3 ↛ Fin 2`).
-    2. `CE125` (`['propext']`): Single-Sorted Congruence Obstruction (`ambigFrame : RPFrame (Fin 4)`) —
-       sharing a single carrier `X` (a single-sorted type) does NOT automatically
-       yield determinate substantial participants when one relational pair `(0, 1)`
-       articulates apart outcomes `2` and `3`.
-    3. `CE126`: Universal Lawvere/Cantor Diagonal Non-Totality (`∀ X R`) — for EVERY
-       carrier `X` and EVERY relation `R : X → X → Prop`, consequential differentiation
-       (`X → Prop`) is strictly wider than substantial manifestation (`{ R s | s : X }`),
-       witnessed constructively by `D := fun x => ¬ R x x`.
-    4. `CE127`: Substance-First Extensional Underdetermination (`SubstFirstFrame X`) —
-       `RPFrame X` stands in an exact `rfl` bijection with a static object-first
-       compatibility/interaction table (`SubstFirstFrame X`), demonstrating that
-       single-sorted extensional relational structures underdetermine ontological
-       primacy claims (`CE12` / `CE51` / `CE106` boundary).
+  Formalizes in Core Lean 4 (`0` `sorry`, `0` `Classical.choice` across all `4` theorems):
+    1. `CE124` (`TwoSortedRP P O`): Why uncoupled two-sorted relation/occurrence models
+       fail to derive re-entrant participation—`O`-relabeling invariance + `Fin 3 ↛ Fin 2`
+       pigeonhole obstruction—motivating the single unified compositional structure
+       (`PortProfile k`, `ValidTerm.comp`) of `SubstanceConstitution.lean`.
+    2. `CE125` (`AmbiguousComp`): Even with a unified interface sort `PortProfile 1`,
+       non-deterministic / non-congruent composition producing `CtxApart` outcomes
+       `(0,0)` and `(1,1)` from the same fitted pair breaks quotient determinacy.
+    3. `CE126` (`c2_ce126_compositional_history_abstraction_and_associativity`):
+       Replaces the prior over-interpreted diagonal claim with genuine compositional
+       associativity and history abstraction: `stepTermLeft := (A ⋆₀ B) ⋆₁ C` and
+       `stepTermRight := A ⋆₀ (B ⋆₁ C)` are strictly distinct valid derivation trees
+       (`stepTermLeft ≠ stepTermRight`), yet satisfy `CtxIndist` and collapse to the
+       EXACT same constituted substance in `SubstanceQuot stepIface` (connecting directly
+       to Phase Z `CE79` and Phase A2 `CE101`).
+    4. `CE127` (`c2_ce127_monoid_extensional_underdetermination`):
+       `PortProfile k` stands in an exact `rfl` round-trip bijection with static
+       entity-state vectors `MarkingState k`, preserving `CtxIndist` and
+       `IsDerivedSubstance` identically (`CE12` / `CE51` / `CE106` Foundation Zero boundary).
 
   Copyright (c) 2026 Joseph Michael Garrity
   Licensed under the MIT License (see lean/LICENSE).
@@ -34,28 +34,28 @@ namespace GRF.SubstanceObstructions
 
 open GRF.SubstanceConstitution
 
-/-! ### 1. Counterexample CE124 — Two-Sorted Re-Entry & Cardinality Obstruction -/
+/-! ### 1. Counterexample CE124 — Why Uncoupled Two-Sorted Models Fail Re-Entry -/
 
-/-- Two-sorted relation-process structure with distinct participant sort `P`
-    and articulated-occurrence sort `O`, WITHOUT any built-in re-entry `O → P`. -/
+/-- Two-sorted relation-process structure with separated participant sort `P`
+    and outcome sort `O`, lacking an internal compositional re-entry law. -/
 structure TwoSortedRP (P : Type u) (O : Type v) where
   fit : P → P → Prop
   art : P → P → O → Prop
   sound : ∀ a b : P, ∀ o : O, art a b o → fit a b
 
-/-- Transport articulated occurrences along an arbitrary bijection `σ : O → O`. -/
+/-- Relabel outcome sort `O` along an arbitrary bijection inverse `σInv`. -/
 def relabelTwoSorted {P : Type u} {O : Type v} (T : TwoSortedRP P O)
     (σInv : O → O) : TwoSortedRP P O where
   fit := T.fit
   art := fun a b o => T.art a b (σInv o)
   sound := fun a b o h => T.sound a b (σInv o) h
 
-/-- Counterexample CE124 (`['propext']`, `0` `Classical.choice` — Two-Sorted Re-Entry Obstruction):
-    1. Relabeling the occurrence sort `O` by ANY bijection `(σ, σInv)` leaves
-       `fit` AND existential articulation `(∃ o, art a b o)` identically invariant,
-       showing `O` carries no internal `P`-participant identity without a re-entry law;
-    2. Even with a fixed carrier `P = Fin 2` and `O = Fin 3`, NO injective re-entry
-       map `ι : Fin 3 → Fin 2` exists to fold all articulated occurrences into `P`. -/
+/-- Counterexample CE124 (`['propext']`, `0` `Classical.choice`):
+    Without a unified compositional interface law folding articulated outcomes
+    back into participations:
+      1. Outcome labels in `O` are invisible to `fit` and existential `∃ o, art a b o`
+         under arbitrary `O`-bijections;
+      2. Cardinality bottlenecks (`Fin 3 ↛ Fin 2`) forbid faithful injective embedding. -/
 theorem c2_ce124_two_sorted_reentry_obstruction :
     (∀ {P : Type} {O : Type} (T : TwoSortedRP P O) (σ σInv : O → O),
       (∀ o, σInv (σ o) = o) →
@@ -64,7 +64,7 @@ theorem c2_ce124_two_sorted_reentry_obstruction :
       (∀ a b : P, (∃ o : O, (relabelTwoSorted T σInv).art a b o) ↔ (∃ o : O, T.art a b o))) ∧
     (¬ ∃ ι : Fin 3 → Fin 2, ∀ x y : Fin 3, ι x = ι y → x = y) := by
   refine ⟨?_, ?_⟩
-  · intro P O T σ σInv hL hR
+  · intro P O T σ σInv hL _
     refine ⟨rfl, fun a b => ?_⟩
     constructor
     · rintro ⟨o, ho⟩
@@ -137,111 +137,134 @@ theorem c2_ce124_two_sorted_reentry_obstruction :
         rw [hn0] at h0
         exact Nat.not_le_of_gt h0 (Nat.le_add_left 2 m0)
 
-/-! ### 2. Counterexample CE125 — Single-Sorted Congruence Obstruction -/
+/-! ### 2. Counterexample CE125 — Ambiguous Non-Congruent Composition Breaks Determinacy -/
 
-/-- Single-sorted `RPFrame` on `Fin 4` where `(0, 1)` articulates BOTH `2` and `3`,
-    while `fit 0 2` holds and `fit 0 3` fails, making `2` and `3` apart. -/
-def ambigFrame : RPFrame (Fin 4) where
-  fit := fun x y => (x.val = 0 ∧ y.val = 1) ∨ (x.val = 0 ∧ y.val = 2)
-  art := fun x y s => x.val = 0 ∧ y.val = 1 ∧ (s.val = 2 ∨ s.val = 3)
-  sound := by
-    intro a b s ⟨ha, hb, _⟩
-    exact Or.inl ⟨ha, hb⟩
+/-- Neutral `(0,0)` and bifunctional `(1,1)` profiles on a single channel (`k = 1`). -/
+def prof00 : PortProfile 1 := ⟨fun _ => 0, fun _ => 0⟩
+def prof11 : PortProfile 1 := ⟨fun _ => 1, fun _ => 1⟩
 
-/-- Counterexample CE125 (`['propext']`, `0` `Classical.choice` — Single-Sorted Re-Entry Is Insufficient):
-    Merely sharing one ambient sort `Fin 4` does NOT make articulated outcomes into
-    determinate substantial participants: `(0, 1)` articulates both `2` and `3`
-    (`RPApart ambigFrame 2 3`), breaking congruence for both. -/
-theorem c2_ce125_single_sorted_congruence_obstruction :
-    ambigFrame.art ⟨0, by decide⟩ ⟨1, by decide⟩ ⟨2, by decide⟩ ∧
-    ambigFrame.art ⟨0, by decide⟩ ⟨1, by decide⟩ ⟨3, by decide⟩ ∧
-    RPApart ambigFrame ⟨2, by decide⟩ ⟨3, by decide⟩ ∧
-    ¬ IsConstitutedSubstance ambigFrame ⟨2, by decide⟩ ∧
-    ¬ IsConstitutedSubstance ambigFrame ⟨3, by decide⟩ := by
-  have h23 : ¬ RPIndist ambigFrame ⟨2, by decide⟩ ⟨3, by decide⟩ := by
-    intro hind
-    have h02 : ambigFrame.fit ⟨0, by decide⟩ ⟨2, by decide⟩ := Or.inr ⟨rfl, rfl⟩
-    have h03 : ambigFrame.fit ⟨0, by decide⟩ ⟨3, by decide⟩ := (hind ⟨0, by decide⟩).2.1.mp h02
-    rcases h03 with ⟨_, h3⟩ | ⟨_, h3⟩ <;> cases h3
-  refine ⟨⟨rfl, rfl, Or.inl rfl⟩, ⟨rfl, rfl, Or.inr rfl⟩, ⟨⟨0, by decide⟩, ?_⟩, ?_, ?_⟩
-  · intro ⟨_, hfit, _⟩
-    apply h23
-    intro z
-    have h02 : ambigFrame.fit ⟨0, by decide⟩ ⟨2, by decide⟩ := Or.inr ⟨rfl, rfl⟩
-    have h03 : ambigFrame.fit ⟨0, by decide⟩ ⟨3, by decide⟩ := hfit.mp h02
-    rcases h03 with ⟨_, h3⟩ | ⟨_, h3⟩ <;> cases h3
-  · rintro ⟨_, hcong, _⟩
-    exact h23 (hcong ⟨0, by decide⟩ ⟨1, by decide⟩ ⟨0, by decide⟩ ⟨1, by decide⟩ ⟨3, by decide⟩
-      ⟨rfl, rfl, Or.inl rfl⟩
-      (rpIndist_refl ambigFrame ⟨0, by decide⟩)
-      (rpIndist_refl ambigFrame ⟨1, by decide⟩)
-      ⟨rfl, rfl, Or.inr rfl⟩)
-  · rintro ⟨_, hcong, _⟩
-    have h32 := hcong ⟨0, by decide⟩ ⟨1, by decide⟩ ⟨0, by decide⟩ ⟨1, by decide⟩ ⟨2, by decide⟩
-      ⟨rfl, rfl, Or.inr rfl⟩
-      (rpIndist_refl ambigFrame ⟨0, by decide⟩)
-      (rpIndist_refl ambigFrame ⟨1, by decide⟩)
-      ⟨rfl, rfl, Or.inl rfl⟩
-    exact h23 (rpIndist_symm ambigFrame h32)
+/-- Non-deterministic multi-valued composition step over `PortProfile 1` yielding both
+    `prof00` and `prof11` from identical fitted inputs `(nh3, bf3)`. -/
+def ambigStep (p q r : PortProfile 1) : Prop :=
+  FitsAt p q ⟨0, by decide⟩ ∧
+  CtxIndist p (lewisIface .nh3) ∧
+  CtxIndist q (lewisIface .bf3) ∧
+  (CtxIndist r prof00 ∨ CtxIndist r prof11)
 
-/-! ### 3. Counterexample CE126 — Universal Lawvere/Cantor Diagonal Obstruction -/
+/-- Counterexample CE125 (`['propext']`, `0` `Classical.choice`):
+    Even when inputs and outputs share the single interface type `PortProfile 1`,
+    a multi-valued non-congruent transition `ambigStep` realizes `CtxApart prof00 prof11`
+    from identical inputs, obstructing determinate quotient constitution. -/
+theorem c2_ce125_ambiguous_composition_congruence_obstruction :
+    ambigStep (lewisIface .nh3) (lewisIface .bf3) prof00 ∧
+    ambigStep (lewisIface .nh3) (lewisIface .bf3) prof11 ∧
+    CtxApart prof00 prof11 ∧
+    ¬ (∀ a a' b b' r r' : PortProfile 1,
+        ambigStep a b r → CtxIndist a a' → CtxIndist b b' → ambigStep a' b' r' →
+        CtxIndist r r') := by
+  have hap : CtxApart prof00 prof11 := by
+    refine ⟨⟨0, by decide⟩, 1, ?_⟩
+    rintro ⟨hd, _⟩
+    exact Nat.not_le_of_gt Nat.zero_lt_one (hd.mpr (Nat.le_refl 1))
+  refine ⟨?_, ?_, hap, ?_⟩
+  · exact ⟨⟨Nat.zero_lt_one, Nat.zero_lt_one⟩, ctxIndist_refl _, ctxIndist_refl _, Or.inl (ctxIndist_refl _)⟩
+  · exact ⟨⟨Nat.zero_lt_one, Nat.zero_lt_one⟩, ctxIndist_refl _, ctxIndist_refl _, Or.inr (ctxIndist_refl _)⟩
+  · intro hcong
+    rcases hap with ⟨c, m, hnot⟩
+    have hind := hcong (lewisIface .nh3) (lewisIface .nh3) (lewisIface .bf3) (lewisIface .bf3) prof00 prof11
+      ⟨⟨Nat.zero_lt_one, Nat.zero_lt_one⟩, ctxIndist_refl _, ctxIndist_refl _, Or.inl (ctxIndist_refl _)⟩
+      (ctxIndist_refl _) (ctxIndist_refl _)
+      ⟨⟨Nat.zero_lt_one, Nat.zero_lt_one⟩, ctxIndist_refl _, ctxIndist_refl _, Or.inr (ctxIndist_refl _)⟩
+    exact hnot (hind c m)
 
-/-- Counterexample CE126 (`0` axioms — Universal Non-Totality of Substance):
-    1. Across EVERY carrier `X : Type u` and EVERY binary relation `R : X → X → Prop`,
-       there is NO map `re : (X → Prop) → X` representing all relational profiles `D`
-       by elements `re D` (`R (re D) x ↔ D x`);
-    2. Consequently, inside EVERY `RPFrame X`, there always exists a consequential
-       differentiation predicate `D : X → Prop` (explicitly `fun x => ¬ F.fit x x`)
-       that is NOT realized as the relational profile `F.fit s` of ANY substantial
-       participant `s : X`. -/
-theorem c2_ce126_diagonal_non_totality_of_substance :
-    (∀ {X : Type u} (R : X → X → Prop),
-      ¬ ∃ re : (X → Prop) → X, ∀ (D : X → Prop) (x : X), R (re D) x ↔ D x) ∧
-    (∀ {X : Type u} (F : RPFrame X),
-      ∃ D : X → Prop, ∀ s : X, ¬ (∀ x : X, F.fit s x ↔ D x)) := by
-  refine ⟨?_, ?_⟩
-  · intro X R ⟨re, hre⟩
-    let D : X → Prop := fun x => ¬ R x x
-    have h := hre D (re D)
-    exact (fun hr => (h.mp hr) hr) (h.mpr (fun hr => (h.mp hr) hr))
-  · intro X F
-    refine ⟨fun x => ¬ F.fit x x, ?_⟩
-    intro s hs
-    have h := hs s
-    exact (fun hf => (h.mp hf) hf) (h.mpr (fun hf => (h.mp hf) hf))
+/-! ### 3. Counterexample CE126 — Compositional Associativity & Lossy History Abstraction -/
 
-/-! ### 4. Counterexample CE127 — Substance-First Extensional Underdetermination -/
+/-- Right-associated derivation `(donorA ⋆₀ (bridgeAB ⋆₁ acceptorB))` in `StepSpecies`. -/
+def stepRightTerm : RawTerm 2 StepSpecies :=
+  .comp (.atom .donorA) (.comp (.atom .bridgeAB) (.atom .acceptorB) ⟨1, by decide⟩) ⟨0, by decide⟩
 
-/-- Static substance/object-first compatibility and interaction table over a carrier `X`. -/
-structure SubstFirstFrame (X : Type u) where
-  compat : X → X → Prop
-  interact : X → X → X → Prop
-  compat_guard : ∀ a b s : X, interact a b s → compat a b
+/-- Counterexample CE126 (`['propext', 'Quot.sound']`, `0` `Classical.choice` — Associativity &
+    History Abstraction Without Over-Claiming Cantor Totality):
+    In `StepSpecies`, left-associated `stepFinalTerm` and right-associated `stepRightTerm`:
+      1. Are BOTH valid derived substantial participations (`IsDerivedSubstance`);
+      2. Are strictly distinct compositional histories (`stepFinalTerm ≠ stepRightTerm`);
+      3. Realize indistinguishable interface profiles (`CtxIndist`) and collapse to the
+         EXACT SAME quotient substance `Quot.mk _ ⟨stepFinalTerm, _⟩ = Quot.mk _ ⟨stepRightTerm, _⟩`;
+      4. Prove lossy history abstraction (`¬ ∃ dec : SubstanceQuot stepIface → RawTerm 2 StepSpecies`),
+         extending `CE79` and `CE101` cleanly into compositional substance constitution. -/
+theorem c2_ce126_compositional_history_abstraction_and_associativity :
+    ∃ (hvL : ValidTerm stepIface stepFinalTerm) (hvR : ValidTerm stepIface stepRightTerm),
+      IsDerivedSubstance stepIface stepFinalTerm ∧
+      IsDerivedSubstance stepIface stepRightTerm ∧
+      stepFinalTerm ≠ stepRightTerm ∧
+      CtxIndist (evalIface stepIface stepFinalTerm) (evalIface stepIface stepRightTerm) ∧
+      (Quot.mk _ ⟨stepFinalTerm, hvL⟩ : SubstanceQuot stepIface) =
+        (Quot.mk _ ⟨stepRightTerm, hvR⟩ : SubstanceQuot stepIface) ∧
+      ¬ ∃ dec : SubstanceQuot stepIface → RawTerm 2 StepSpecies,
+        ∀ x : { t : RawTerm 2 StepSpecies // ValidTerm stepIface t },
+          dec (Quot.mk _ x) = x.1 := by
+  have hvMid : ValidTerm stepIface stepMidTerm :=
+    ValidTerm.comp (ValidTerm.atom StepSpecies.donorA) (ValidTerm.atom StepSpecies.bridgeAB)
+      ⟨Nat.zero_lt_one, Nat.zero_lt_one⟩
+  have hvL : ValidTerm stepIface stepFinalTerm :=
+    ValidTerm.comp hvMid (ValidTerm.atom StepSpecies.acceptorB) ⟨Nat.zero_lt_one, Nat.zero_lt_one⟩
+  have hvRInner : ValidTerm stepIface (.comp (.atom .bridgeAB) (.atom .acceptorB) ⟨1, by decide⟩) :=
+    ValidTerm.comp (ValidTerm.atom StepSpecies.bridgeAB) (ValidTerm.atom StepSpecies.acceptorB)
+      ⟨Nat.zero_lt_one, Nat.zero_lt_one⟩
+  have hvR : ValidTerm stepIface stepRightTerm :=
+    ValidTerm.comp (ValidTerm.atom StepSpecies.donorA) hvRInner ⟨Nat.zero_lt_one, Nat.zero_lt_one⟩
+  have hindLR : CtxIndist (evalIface stepIface stepFinalTerm) (evalIface stepIface stepRightTerm) := by
+    rw [ctxIndist_iff_counts]
+    intro ⟨cv, hcv⟩
+    match cv with
+    | 0 => exact ⟨rfl, rfl⟩
+    | 1 => exact ⟨rfl, rfl⟩
+    | k + 2 => exact False.elim (Nat.not_le_of_gt hcv (Nat.le_add_left 2 k))
+  have hSubL : IsDerivedSubstance stepIface stepFinalTerm :=
+    c2_ce123_multi_step_derivative_participation_without_hasForm.2.2.2
+  have hSubR : IsDerivedSubstance stepIface stepRightTerm :=
+    (isDerivedSubstance_congr stepIface hvL hvR hindLR).mp hSubL
+  have hQuotEq :
+      (Quot.mk _ ⟨stepFinalTerm, hvL⟩ : SubstanceQuot stepIface) =
+      (Quot.mk _ ⟨stepRightTerm, hvR⟩ : SubstanceQuot stepIface) :=
+    Quot.sound hindLR
+  refine ⟨hvL, hvR, hSubL, hSubR, ?_, hindLR, hQuotEq, ?_⟩
+  · intro hEq
+    cases hEq
+  · rintro ⟨dec, hdec⟩
+    have h1 := hdec ⟨stepFinalTerm, hvL⟩
+    have h2 := hdec ⟨stepRightTerm, hvR⟩
+    rw [hQuotEq] at h1
+    have hEqTree : stepFinalTerm = stepRightTerm := h1.symm.trans h2
+    cases hEqTree
 
-/-- Lossless translation from relation-process `RPFrame X` to object-first `SubstFirstFrame X`. -/
-def toSubstFirst {X : Type u} (F : RPFrame X) : SubstFirstFrame X where
-  compat := F.fit
-  interact := F.art
-  compat_guard := F.sound
+/-! ### 4. Counterexample CE127 — Static Multiset/Marking Extensional Underdetermination -/
 
-/-- Lossless translation from object-first `SubstFirstFrame X` back to `RPFrame X`. -/
-def fromSubstFirst {X : Type u} (S : SubstFirstFrame X) : RPFrame X where
-  fit := S.compat
-  art := S.interact
-  sound := S.compat_guard
+/-- Static entity-state / Petrie-marking encoding (`pos`, `neg : Fin k → Nat`) over `k` channels. -/
+structure MarkingState (k : Nat) where
+  pos : Fin k → Nat
+  neg : Fin k → Nat
 
-/-- Counterexample CE127 (`0` axioms — Foundation Zero Extensional Underdetermination):
-    `RPFrame X` and `SubstFirstFrame X` admit an exact definitional (`rfl`)
-    round-trip bijection preserving `IsConstitutedSubstance` identically.
-    Therefore, a single-sorted extensional relational table on `X` preserves
-    constitutional criteria invariance (`CE12`/`CE51`/`CE106`), while underdetermining
-    any extra-formal claim of ontological priority over a substance-first coding. -/
-theorem c2_ce127_substance_first_extensional_underdetermination :
-    (∀ {X : Type u} (F : RPFrame X), fromSubstFirst (toSubstFirst F) = F) ∧
-    (∀ {X : Type u} (S : SubstFirstFrame X), toSubstFirst (fromSubstFirst S) = S) ∧
-    (∀ {X : Type u} (F : RPFrame X) (s : X),
-      IsConstitutedSubstance (fromSubstFirst (toSubstFirst F)) s ↔
-      IsConstitutedSubstance F s) :=
+def toMarkingState {k : Nat} (p : PortProfile k) : MarkingState k where
+  pos := p.donor
+  neg := p.acceptor
+
+def fromMarkingState {k : Nat} (m : MarkingState k) : PortProfile k where
+  donor := m.pos
+  acceptor := m.neg
+
+/-- Counterexample CE127 (`0` axioms `[]` — Foundation Zero Extensional Underdetermination):
+    `PortProfile k` and static entity-state `MarkingState k` stand in an exact `rfl`
+    round-trip bijection preserving `CtxIndist` and `IsDerivedSubstance` identically.
+    Thus extensional single-sorted mathematics cleanly characterizes constitutional
+    derivation criteria while underdetermining extra-formal ontological priority claims
+    (`CE12` / `CE51` / `CE106` boundary). -/
+theorem c2_ce127_monoid_extensional_underdetermination :
+    (∀ {k : Nat} (p : PortProfile k), fromMarkingState (toMarkingState p) = p) ∧
+    (∀ {k : Nat} (m : MarkingState k), toMarkingState (fromMarkingState m) = m) ∧
+    (∀ {k : Nat} {Base : Type u} (f : Base → PortProfile k) (t : RawTerm k Base),
+      IsDerivedSubstance (fun b => fromMarkingState (toMarkingState (f b))) t ↔
+      IsDerivedSubstance f t) :=
   ⟨fun _ => rfl, fun _ => rfl, fun _ _ => Iff.rfl⟩
 
 end GRF.SubstanceObstructions
