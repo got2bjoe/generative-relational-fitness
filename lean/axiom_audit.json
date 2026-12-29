@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 111,
+  "files_checked": 112,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -116,16 +116,17 @@
     "GRF/ThreeOntologiesAndAsymmetry.lean",
     "GRF/ToposOfTriadsAndTimbreDuality.lean",
     "GRF/TransformativeRenewal.lean",
+    "GRF/UnifiedParticipatoryCore.lean",
     "GRF/UnifiedRelationalObstruction.lean",
     "GRF/WisdomAndInformation.lean",
     "GRF/WisdomAndIntelligence.lean",
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 507,
+  "theorem_count": 521,
   "category_counts": {
-    "pure_constructive_0_axioms": 265,
-    "intuitionistic_quotient_no_choice": 239,
+    "pure_constructive_0_axioms": 271,
+    "intuitionistic_quotient_no_choice": 247,
     "classical_choice": 3
   },
   "theorems": [
@@ -3292,6 +3293,94 @@
         "propext"
       ],
       "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.local_to_global_obstruction_derived_from_comp",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
     }
   ]
 }

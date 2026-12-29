@@ -113,3 +113,4 @@ import GRF.ProcessFirstVsStrongestRivals
 import GRF.UnifiedRelationalObstruction
 import GRF.EndogenousConstraintRewriting
 import GRF.FoundationalOntologicalInvariants
+import GRF.UnifiedParticipatoryCore

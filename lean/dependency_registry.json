@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 2997,
-  "total_kernel_theorems": 953,
+  "total_kernel_declarations": 3050,
+  "total_kernel_theorems": 975,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -34033,6 +34033,10 @@
         "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+        "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
+        "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
+        "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core",
         "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems"
       ],
       "transitive_reverse_dependents": [
@@ -34098,6 +34102,10 @@
         "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+        "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
+        "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
+        "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core",
         "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems"
       ]
     },
@@ -90544,6 +90552,1593 @@
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.Aff",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.CoreHom",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.injEq",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.injEq",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.CoreHom.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.CtxEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.Gen",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenWithout",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation",
+        "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenWithout",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation",
+        "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.GenStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.GenTree",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElimType",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.inj",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.injEq",
+        "GRF.UnifiedParticipatoryCore.UsesNode",
+        "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees",
+        "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElimType",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.inj",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.injEq",
+        "GRF.UnifiedParticipatoryCore.UsesNode",
+        "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees",
+        "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
+        "GRF.UnifiedParticipatoryCore.UsesNode"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
+        "GRF.UnifiedParticipatoryCore.UsesNode",
+        "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElimType",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElimType",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.GenTree.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.GenTree.step.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenTree.step.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenTree.step.injEq"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.GenTree.step.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.GenWithout",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.compWithout"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.compWithout"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.IsCompClosed",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.IsDerivative",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.injEq",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElimType",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.inj",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.injEq",
+        "GRF.UnifiedParticipatoryCore.GenWithout",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.mk.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.mk.injEq",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.UsesNode",
+        "GRF.UnifiedParticipatoryCore.compWithout",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
+        "GRF.UnifiedParticipatoryCore.coreFragile",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+        "GRF.UnifiedParticipatoryCore.coreRedundant",
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse",
+        "GRF.UnifiedParticipatoryCore.deadEndCore",
+        "GRF.UnifiedParticipatoryCore.derivCore",
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock",
+        "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation",
+        "GRF.UnifiedParticipatoryCore.noveltyCore",
+        "GRF.UnifiedParticipatoryCore.obstructCore",
+        "GRF.UnifiedParticipatoryCore.polarityCore",
+        "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse",
+        "GRF.UnifiedParticipatoryCore.riverbedCore",
+        "GRF.UnifiedParticipatoryCore.selfLockCore",
+        "GRF.UnifiedParticipatoryCore.twinCore",
+        "GRF.UnifiedParticipatoryCore.unboundedCore",
+        "GRF.UnifiedParticipatoryCore.viableCore"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.injEq",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElimType",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.inj",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.injEq",
+        "GRF.UnifiedParticipatoryCore.GenWithout",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.mk.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.mk.injEq",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.UsesNode",
+        "GRF.UnifiedParticipatoryCore.compWithout",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
+        "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty",
+        "GRF.UnifiedParticipatoryCore.coreFragile",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+        "GRF.UnifiedParticipatoryCore.coreRedundant",
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse",
+        "GRF.UnifiedParticipatoryCore.deadEndCore",
+        "GRF.UnifiedParticipatoryCore.derivCore",
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
+        "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock",
+        "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation",
+        "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core",
+        "GRF.UnifiedParticipatoryCore.local_to_global_obstruction_derived_from_comp",
+        "GRF.UnifiedParticipatoryCore.noveltyCore",
+        "GRF.UnifiedParticipatoryCore.obstructCore",
+        "GRF.UnifiedParticipatoryCore.polarityCore",
+        "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse",
+        "GRF.UnifiedParticipatoryCore.riverbedCore",
+        "GRF.UnifiedParticipatoryCore.selfLockCore",
+        "GRF.UnifiedParticipatoryCore.twinCore",
+        "GRF.UnifiedParticipatoryCore.unboundedCore",
+        "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope",
+        "GRF.UnifiedParticipatoryCore.viableCore"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.injEq",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElimType",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.inj",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.injEq",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.UsesNode",
+        "GRF.UnifiedParticipatoryCore.compWithout",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
+        "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+        "GRF.UnifiedParticipatoryCore.coreRedundant",
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse",
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
+        "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation",
+        "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core",
+        "GRF.UnifiedParticipatoryCore.local_to_global_obstruction_derived_from_comp",
+        "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse",
+        "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
+        "GRF.UnifiedParticipatoryCore.CoreHom.mk.injEq",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
+        "GRF.UnifiedParticipatoryCore.GenTree.ctorElimType",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.inj",
+        "GRF.UnifiedParticipatoryCore.GenTree.step.injEq",
+        "GRF.UnifiedParticipatoryCore.GenWithout",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.UsesNode",
+        "GRF.UnifiedParticipatoryCore.compWithout",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
+        "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+        "GRF.UnifiedParticipatoryCore.coreRedundant",
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse",
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
+        "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock",
+        "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation",
+        "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core",
+        "GRF.UnifiedParticipatoryCore.local_to_global_obstruction_derived_from_comp",
+        "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse",
+        "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.ParticipatoryCore.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.ParticipatoryCore.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.Step",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+        "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
+        "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock",
+        "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core",
+        "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+        "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
+        "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock",
+        "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core",
+        "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.UsesNode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.addEnv",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.compWithout",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenWithout",
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.GenWithout",
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.noveltyCore"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.noveltyCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.coreFragile",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.coreRedundant",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.coreRedundant",
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.coreRedundant",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.coreFragile"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.coreFragile"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.deadEndCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.derivCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenWithout",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.compWithout",
+        "GRF.UnifiedParticipatoryCore.derivCore"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenWithout",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.compWithout",
+        "GRF.UnifiedParticipatoryCore.derivCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.selfLockCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.selfLockCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.addEnv",
+        "GRF.UnifiedParticipatoryCore.polarityCore"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.addEnv",
+        "GRF.UnifiedParticipatoryCore.polarityCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.addEnv",
+        "GRF.UnifiedParticipatoryCore.riverbedCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.addEnv",
+        "GRF.UnifiedParticipatoryCore.riverbedCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.UsesNode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.UsesNode"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenWithout",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.compWithout",
+        "GRF.UnifiedParticipatoryCore.coreFragile",
+        "GRF.UnifiedParticipatoryCore.coreRedundant"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenWithout",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.compWithout",
+        "GRF.UnifiedParticipatoryCore.coreFragile",
+        "GRF.UnifiedParticipatoryCore.coreRedundant"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.deadEndCore",
+        "GRF.UnifiedParticipatoryCore.viableCore"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.deadEndCore",
+        "GRF.UnifiedParticipatoryCore.viableCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.local_to_global_obstruction_derived_from_comp",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.obstructCore"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.obstructCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.noveltyCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.obstructCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.local_to_global_obstruction_derived_from_comp"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.local_to_global_obstruction_derived_from_comp"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.polarityCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.twinCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.twinCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.riverbedCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.selfLockCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.twinCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.unboundedCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.unboundedCore"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.unboundedCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedParticipatoryCore.viableCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedParticipatoryCore",
+      "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedParticipatoryCore.intelligence_ordering_separated_from_wisdom_in_core"
+      ]
     },
     {
       "name": "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
