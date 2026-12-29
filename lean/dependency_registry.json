@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 2829,
-  "total_kernel_theorems": 886,
+  "total_kernel_declarations": 2914,
+  "total_kernel_theorems": 919,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -12084,6 +12084,805 @@
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassArr",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassObj",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapElemNode",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelEdge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelNode",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.inj",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.injEq",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassArr",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassObj",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapElemNode",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelEdge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelNode",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.inj",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.injEq",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassArr",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassArr",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassArr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassObj",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapElemNode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelEdge",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelNode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.inj",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.inj",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.StructureMap",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.fn",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.mk.inj",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.mk.injEq",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.preservesRel",
+        "GRF.CTNetMorphismsAndTransfer.sysToggleMap"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.fn",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.mk.inj",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.mk.injEq",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.preservesRel",
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer",
+        "GRF.CTNetMorphismsAndTransfer.sysToggleMap"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.StructureMap.fn",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.preservesRel",
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.preservesRel",
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.StructureMap.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.StructureMap.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.StructureMap.preservesRel",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.fn"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.fn"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.targetCTNet",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge",
+        "GRF.RelationalProfunctorsAndOpenFibers.toyCTNet"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.targetCTNet",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge",
+        "GRF.RelationalProfunctorsAndOpenFibers.toyCTNet"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.pushRel",
+        "GRF.CTNetMorphismsAndTransfer.targetCTNet",
+        "GRF.CTNetMorphismsAndTransfer.toggleRel",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge",
+        "GRF.RelationalProfunctorsAndOpenFibers.toyCTNet"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.pushRel",
+        "GRF.CTNetMorphismsAndTransfer.targetCTNet",
+        "GRF.CTNetMorphismsAndTransfer.toggleRel",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge",
+        "GRF.RelationalProfunctorsAndOpenFibers.toyCTNet"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassArr",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassArr",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.idCTNetMor",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.targetCTNet",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge",
+        "GRF.RelationalProfunctorsAndOpenFibers.toyCTNet"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.targetCTNet",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.proj_edge",
+        "GRF.RelationalProfunctorsAndOpenFibers.toyCTNet"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.loopRel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.profComp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.profunctor_comp_associative",
+        "GRF.CTNetMorphismsAndTransfer.profunctor_comp_strictly_widens_multi_branch_fiber"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.profunctor_comp_associative",
+        "GRF.CTNetMorphismsAndTransfer.profunctor_comp_strictly_widens_multi_branch_fiber"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.profunctor_comp_associative",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.profComp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.profComp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.profunctor_comp_strictly_widens_multi_branch_fiber",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.profComp",
+        "GRF.CTNetMorphismsAndTransfer.splitFour",
+        "GRF.CTNetMorphismsAndTransfer.splitTwo"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.profComp",
+        "GRF.CTNetMorphismsAndTransfer.splitFour",
+        "GRF.CTNetMorphismsAndTransfer.splitTwo"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.pushRel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.toggleRel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.toggleRel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.fn",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.preservesRel",
+        "GRF.CTNetMorphismsAndTransfer.loopRel",
+        "GRF.CTNetMorphismsAndTransfer.pushRel",
+        "GRF.CTNetMorphismsAndTransfer.sysToggleMap",
+        "GRF.CTNetMorphismsAndTransfer.toggleRel",
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.fn",
+        "GRF.CTNetMorphismsAndTransfer.StructureMap.preservesRel",
+        "GRF.CTNetMorphismsAndTransfer.loopRel",
+        "GRF.CTNetMorphismsAndTransfer.pushRel",
+        "GRF.CTNetMorphismsAndTransfer.sysToggleMap",
+        "GRF.CTNetMorphismsAndTransfer.toggleRel",
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.splitFour",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.profunctor_comp_strictly_widens_multi_branch_fiber"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.profunctor_comp_strictly_widens_multi_branch_fiber"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.splitTwo",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.profunctor_comp_strictly_widens_multi_branch_fiber"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.profunctor_comp_strictly_widens_multi_branch_fiber"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.sysToggleMap",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap",
+        "GRF.CTNetMorphismsAndTransfer.toggleRel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.CTNetMorphismsAndTransfer.StructureMap",
+        "GRF.CTNetMorphismsAndTransfer.toggleRel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.targetCTNet",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.toyCTNet"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [
+        "GRF.RelationalProfunctorsAndOpenFibers.CTNetData",
+        "GRF.RelationalProfunctorsAndOpenFibers.toyCTNet"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor"
+      ]
+    },
+    {
+      "name": "GRF.CTNetMorphismsAndTransfer.toggleRel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CTNetMorphismsAndTransfer",
+      "module_sha256": "f2fb141bf27779e5708db76780278bf720ccf2de96f4f92fb41d5f824ed37426",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.pushRel",
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer",
+        "GRF.CTNetMorphismsAndTransfer.sysToggleMap"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.pushRel",
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer",
+        "GRF.CTNetMorphismsAndTransfer.sysToggleMap"
+      ]
     },
     {
       "name": "GRF.CollectiveInformationAndObstruction.BorromeanFamily",
@@ -29352,6 +30151,198 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.EuclideanCadenceVsRenewal.cyclicStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EuclideanCadenceVsRenewal",
+      "module_sha256": "70ee62b26ec5da963654d5a5ad7a63f72677c281a7718f02e656702ee56ad1e6",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.tresilloStep"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.tresilloStep"
+      ]
+    },
+    {
+      "name": "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EuclideanCadenceVsRenewal.cyclicStep",
+        "GRF.EuclideanCadenceVsRenewal.tresilloStep",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ReciprocalInductionAndCadence.countTrue",
+        "GRF.ReciprocalInductionAndCadence.euclideanRhythm",
+        "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.EuclideanCadenceVsRenewal",
+      "module_sha256": "70ee62b26ec5da963654d5a5ad7a63f72677c281a7718f02e656702ee56ad1e6",
+      "transitive_grf_deps": [
+        "GRF.EuclideanCadenceVsRenewal.cyclicStep",
+        "GRF.EuclideanCadenceVsRenewal.tresilloStep",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ReciprocalInductionAndCadence.bjorklundLoop",
+        "GRF.ReciprocalInductionAndCadence.countTrue",
+        "GRF.ReciprocalInductionAndCadence.euclideanRhythm",
+        "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses",
+        "GRF.ReciprocalInductionAndCadence.pairBlocks",
+        "GRF.ReciprocalInductionAndCadence.totalLen",
+        "GRF.ReciprocalInductionAndCadence.totalOnes"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EuclideanCadenceVsRenewal.iterOpenRenewal",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EuclideanCadenceVsRenewal",
+      "module_sha256": "70ee62b26ec5da963654d5a5ad7a63f72677c281a7718f02e656702ee56ad1e6",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.open_renewal_escapes_periodic_cadence_ceiling"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.open_renewal_escapes_periodic_cadence_ceiling"
+      ]
+    },
+    {
+      "name": "GRF.EuclideanCadenceVsRenewal.iterStepMod",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EuclideanCadenceVsRenewal",
+      "module_sha256": "70ee62b26ec5da963654d5a5ad7a63f72677c281a7718f02e656702ee56ad1e6",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.periodic_cadence_returns_within_n_steps"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.periodic_cadence_returns_within_n_steps"
+      ]
+    },
+    {
+      "name": "GRF.EuclideanCadenceVsRenewal.open_renewal_escapes_periodic_cadence_ceiling",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EuclideanCadenceVsRenewal.iterOpenRenewal"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.EuclideanCadenceVsRenewal",
+      "module_sha256": "70ee62b26ec5da963654d5a5ad7a63f72677c281a7718f02e656702ee56ad1e6",
+      "transitive_grf_deps": [
+        "GRF.EuclideanCadenceVsRenewal.iterOpenRenewal"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EuclideanCadenceVsRenewal.periodic_cadence_returns_within_n_steps",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EuclideanCadenceVsRenewal.iterStepMod"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.EuclideanCadenceVsRenewal",
+      "module_sha256": "70ee62b26ec5da963654d5a5ad7a63f72677c281a7718f02e656702ee56ad1e6",
+      "transitive_grf_deps": [
+        "GRF.EuclideanCadenceVsRenewal.iterStepMod"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EuclideanCadenceVsRenewal.tresilloStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EuclideanCadenceVsRenewal.cyclicStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EuclideanCadenceVsRenewal",
+      "module_sha256": "70ee62b26ec5da963654d5a5ad7a63f72677c281a7718f02e656702ee56ad1e6",
+      "transitive_grf_deps": [
+        "GRF.EuclideanCadenceVsRenewal.cyclicStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ReciprocalInductionAndCadence.countTrue",
+        "GRF.ReciprocalInductionAndCadence.euclideanRhythm",
+        "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.EuclideanCadenceVsRenewal",
+      "module_sha256": "70ee62b26ec5da963654d5a5ad7a63f72677c281a7718f02e656702ee56ad1e6",
+      "transitive_grf_deps": [
+        "GRF.ReciprocalInductionAndCadence.bjorklundLoop",
+        "GRF.ReciprocalInductionAndCadence.countTrue",
+        "GRF.ReciprocalInductionAndCadence.euclideanRhythm",
+        "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses",
+        "GRF.ReciprocalInductionAndCadence.pairBlocks",
+        "GRF.ReciprocalInductionAndCadence.totalLen",
+        "GRF.ReciprocalInductionAndCadence.totalOnes"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
       "name": "GRF.ExplanatoryAsymmetry.CompleteModalInfo",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -32614,15 +33605,20 @@
         "GRF.B2CrossScaleAndSynthesis.b2_ce118_cross_scale_participatory_compounding_and_collapse_split",
         "GRF.B2CrossScaleAndSynthesis.b2_ce120_cross_domain_quorum_catalytic_correspondence_and_honest_bounds",
         "GRF.B2PossessionAndConstitution.b2_ce112_six_constitution_mechanisms_and_ce63_scope",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer",
         "GRF.CollectiveWisdomAndIntegration.y8_ce67_periodicity_binding_and_sync_do_not_entail_full_wisdom",
         "GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer",
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong",
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse",
@@ -32637,6 +33633,7 @@
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce90_four_level_constraint_transformation_hierarchy",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
@@ -32665,15 +33662,20 @@
         "GRF.B2CrossScaleAndSynthesis.b2_ce118_cross_scale_participatory_compounding_and_collapse_split",
         "GRF.B2CrossScaleAndSynthesis.b2_ce120_cross_domain_quorum_catalytic_correspondence_and_honest_bounds",
         "GRF.B2PossessionAndConstitution.b2_ce112_six_constitution_mechanisms_and_ce63_scope",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer",
         "GRF.CollectiveWisdomAndIntegration.y8_ce67_periodicity_binding_and_sync_do_not_entail_full_wisdom",
         "GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer",
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong",
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
         "GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse",
@@ -32688,6 +33690,7 @@
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce90_four_level_constraint_transformation_hierarchy",
         "GRF.MultiscaleOrganizationalFitting.x_ms_ce91_cross_domain_correspondence_and_rival_obstructions",
         "GRF.MusicalCompoundingAndIsomorphism.x6_ce60_gis_embeds_in_grf_but_symmetry_causes_permissive_triviality",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.PhaseXHardening.xplus_ce69_labeled_gis_preserves_differentiation_vs_unlabeled_collapse",
         "GRF.PhaseXHardening.xplus_ce70_crowded_pitch_space_retains_selective_wisdom",
         "GRF.PhaseXSourceHardening.xpp_ce73_consonance_not_intrinsic_to_interval_or_timbre_alone",
@@ -38550,6 +39553,1035 @@
         "GRF.HexatonicAndBraidOrbits.wordFigure8",
         "GRF.HexatonicAndBraidOrbits.wordMothI",
         "GRF.HexatonicAndBraidOrbits.wordYinYangI"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.like",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.mk.inj",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.mk.injEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior1",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior2",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierTrapModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.inversionModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.like",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.mk.inj",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.mk.injEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior1",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior2",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierTrapModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.inversionModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.like",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior1",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior2",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.codebookBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.exceptionBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.mk.inj",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.mk.injEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.rawBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.streamBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqMDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqMDLCost.decEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.codebookBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.exceptionBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.mk.inj",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.mk.injEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.rawBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.streamBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqMDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqMDLCost.decEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.codebookBits",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.exceptionBits",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.codebookBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.exceptionBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.streamBits"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.codebookBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.exceptionBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.streamBits"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.rawBits",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.streamBits",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.ctorElim",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.ctorElimType",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.matched.inj",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.matched.injEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.raw.inj",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.raw.injEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqSplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqSplitRecord.decEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprSplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprSplitRecord.repr",
+        "GRF.HierarchicalBayesAndFullCostMDL.splitDecode",
+        "GRF.HierarchicalBayesAndFullCostMDL.splitEncode",
+        "GRF.HierarchicalBayesAndFullCostMDL.split_stream_codec_lossless_even_under_wrong_split"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.ctorElim",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.ctorElimType",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.matched.inj",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.matched.injEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.raw.inj",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.raw.injEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqSplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqSplitRecord.decEq",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprSplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprSplitRecord.repr",
+        "GRF.HierarchicalBayesAndFullCostMDL.splitDecode",
+        "GRF.HierarchicalBayesAndFullCostMDL.splitEncode",
+        "GRF.HierarchicalBayesAndFullCostMDL.split_stream_codec_lossless_even_under_wrong_split"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.ctorElim",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.ctorElimType"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.ctorElimType"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.ctorElimType",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.ctorElim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.ctorElim"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.matched.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.matched.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.matched.injEq"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.matched.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.matched.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.matched.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.raw.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.raw.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.raw.injEq"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.raw.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.raw.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord.raw.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.rawBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.streamBits"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.codebookBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.exceptionBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.rawBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.streamBits"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.hierTrapModel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.like",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior1",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior2",
+        "GRF.HierarchicalBayesAndFullCostMDL.inversionModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.like",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior1",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior2",
+        "GRF.HierarchicalBayesAndFullCostMDL.inversionModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.like",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior1",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior2",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierTrapModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore",
+        "GRF.ProbabilisticExpectationVsFitness.stagnantSys",
+        "GRF.ProbabilisticExpectationVsFitness.viableToggleSys"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.like",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior1",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior2",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierTrapModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.jointScore",
+        "GRF.ProbabilisticExpectationVsFitness.stagnantSys",
+        "GRF.ProbabilisticExpectationVsFitness.viableToggleSys"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqMDLCost",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqMDLCost.decEq"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqMDLCost.decEq"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqMDLCost.decEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqMDLCost"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqMDLCost"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqSplitRecord",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqSplitRecord.decEq"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqSplitRecord.decEq"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqSplitRecord.decEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqSplitRecord"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.instDecidableEqSplitRecord"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.codebookBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.exceptionBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.rawBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.streamBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.codebookBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.exceptionBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.rawBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.streamBits"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.codebookBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.exceptionBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.rawBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.streamBits"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprMDLCost"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.instReprSplitRecord",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprSplitRecord.repr"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprSplitRecord.repr"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.instReprSplitRecord.repr",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprSplitRecord"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.instReprSplitRecord"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.inversionModel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.jointScore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.like",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior1",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior2"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.like",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior1",
+        "GRF.HierarchicalBayesAndFullCostMDL.HierBayesModel.prior2"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.ProbabilisticExpectationVsFitness.stagnantSys",
+        "GRF.ProbabilisticExpectationVsFitness.viableToggleSys"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.codebookBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.exceptionBits",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.fullCost",
+        "GRF.HierarchicalBayesAndFullCostMDL.MDLCost.streamBits",
+        "GRF.ProbabilisticExpectationVsFitness.stagnantSys",
+        "GRF.ProbabilisticExpectationVsFitness.viableToggleSys"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.splitDecode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.split_stream_codec_lossless_even_under_wrong_split"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.split_stream_codec_lossless_even_under_wrong_split"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.splitEncode",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.split_stream_codec_lossless_even_under_wrong_split"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.split_stream_codec_lossless_even_under_wrong_split"
+      ]
+    },
+    {
+      "name": "GRF.HierarchicalBayesAndFullCostMDL.split_stream_codec_lossless_even_under_wrong_split",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.splitDecode",
+        "GRF.HierarchicalBayesAndFullCostMDL.splitEncode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.HierarchicalBayesAndFullCostMDL",
+      "module_sha256": "50ce415198a8dda41782a43379466a3aab3004f7c80dc3025ba1a55cd2d85cf2",
+      "transitive_grf_deps": [
+        "GRF.HierarchicalBayesAndFullCostMDL.SplitRecord",
+        "GRF.HierarchicalBayesAndFullCostMDL.splitDecode",
+        "GRF.HierarchicalBayesAndFullCostMDL.splitEncode"
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
@@ -52026,6 +54058,239 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.OpenFiberAndReciprocalBridges.asymDisclosureGraph",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ReciprocalInductionAndCadence.BipartiteCorpus"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenFiberAndReciprocalBridges",
+      "module_sha256": "1ab23eb01713bda6324e42182a68bfbcd24ea0443f534e51fec72ff49b3fbfe4",
+      "transitive_grf_deps": [
+        "GRF.ReciprocalInductionAndCadence.BipartiteCorpus"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph"
+      ]
+    },
+    {
+      "name": "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RelationalProfunctorsAndOpenFibers.CauseMask",
+        "GRF.RelationalProfunctorsAndOpenFibers.SurfaceVec",
+        "GRF.RelationalProfunctorsAndOpenFibers.composeMask",
+        "GRF.RelationalProfunctorsAndOpenFibers.coreCause",
+        "GRF.RelationalProfunctorsAndOpenFibers.frameCause",
+        "GRF.RelationalProfunctorsAndOpenFibers.interleavedWeights",
+        "GRF.RelationalProfunctorsAndOpenFibers.multiple_cause_underdetermination",
+        "GRF.RelationalProfunctorsAndOpenFibers.realize",
+        "GRF.RelationalProfunctorsAndOpenFibers.redundantWeights"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.OpenFiberAndReciprocalBridges",
+      "module_sha256": "1ab23eb01713bda6324e42182a68bfbcd24ea0443f534e51fec72ff49b3fbfe4",
+      "transitive_grf_deps": [
+        "GRF.RelationalProfunctorsAndOpenFibers.BipartiteWeights",
+        "GRF.RelationalProfunctorsAndOpenFibers.CauseMask",
+        "GRF.RelationalProfunctorsAndOpenFibers.SurfaceVec",
+        "GRF.RelationalProfunctorsAndOpenFibers.composeMask",
+        "GRF.RelationalProfunctorsAndOpenFibers.coreCause",
+        "GRF.RelationalProfunctorsAndOpenFibers.frameCause",
+        "GRF.RelationalProfunctorsAndOpenFibers.interleavedWeights",
+        "GRF.RelationalProfunctorsAndOpenFibers.multiple_cause_underdetermination",
+        "GRF.RelationalProfunctorsAndOpenFibers.realize",
+        "GRF.RelationalProfunctorsAndOpenFibers.redundantWeights"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RelationalProfunctorsAndOpenFibers.CauseMask",
+        "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState",
+        "GRF.RelationalProfunctorsAndOpenFibers.activateCause",
+        "GRF.RelationalProfunctorsAndOpenFibers.coreCause"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenFiberAndReciprocalBridges",
+      "module_sha256": "1ab23eb01713bda6324e42182a68bfbcd24ea0443f534e51fec72ff49b3fbfe4",
+      "transitive_grf_deps": [
+        "GRF.RelationalProfunctorsAndOpenFibers.CauseMask",
+        "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState",
+        "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.active",
+        "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.obstructed",
+        "GRF.RelationalProfunctorsAndOpenFibers.activateCause",
+        "GRF.RelationalProfunctorsAndOpenFibers.coreCause"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ReciprocalInductionAndCadence.avgRefR",
+        "GRF.ReciprocalInductionAndCadence.baseScoreP",
+        "GRF.ReciprocalInductionAndCadence.degR",
+        "GRF.ReciprocalInductionAndCadence.falseFriendCorpus",
+        "GRF.ReciprocalInductionAndCadence.false_friend_demoted_without_blacklist",
+        "GRF.ReciprocalInductionAndCadence.sumStepR"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.OpenFiberAndReciprocalBridges",
+      "module_sha256": "1ab23eb01713bda6324e42182a68bfbcd24ea0443f534e51fec72ff49b3fbfe4",
+      "transitive_grf_deps": [
+        "GRF.ReciprocalInductionAndCadence.BipartiteCorpus",
+        "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.adj",
+        "GRF.ReciprocalInductionAndCadence.avgRefR",
+        "GRF.ReciprocalInductionAndCadence.baseScoreP",
+        "GRF.ReciprocalInductionAndCadence.degP",
+        "GRF.ReciprocalInductionAndCadence.degR",
+        "GRF.ReciprocalInductionAndCadence.falseFriendCorpus",
+        "GRF.ReciprocalInductionAndCadence.false_friend_demoted_without_blacklist",
+        "GRF.ReciprocalInductionAndCadence.sumScores",
+        "GRF.ReciprocalInductionAndCadence.sumStepR"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.OpenFiberAndReciprocalBridges.asymDisclosureGraph",
+        "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.adj",
+        "GRF.ReciprocalInductionAndCadence.degP",
+        "GRF.ReciprocalInductionAndCadence.degR"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenFiberAndReciprocalBridges",
+      "module_sha256": "1ab23eb01713bda6324e42182a68bfbcd24ea0443f534e51fec72ff49b3fbfe4",
+      "transitive_grf_deps": [
+        "GRF.OpenFiberAndReciprocalBridges.asymDisclosureGraph",
+        "GRF.ReciprocalInductionAndCadence.BipartiteCorpus",
+        "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.adj",
+        "GRF.ReciprocalInductionAndCadence.degP",
+        "GRF.ReciprocalInductionAndCadence.degR"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.OpenFiberAndReciprocalBridges.unitBipartite",
+        "GRF.OpenFiberAndReciprocalBridges.unitLoop",
+        "GRF.ReciprocalInductionAndCadence.avgRefP",
+        "GRF.ReciprocalInductionAndCadence.avgRefR",
+        "GRF.ReciprocalInductionAndCadence.baseScoreP",
+        "GRF.ReciprocalInductionAndCadence.baseScoreR"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.OpenFiberAndReciprocalBridges",
+      "module_sha256": "1ab23eb01713bda6324e42182a68bfbcd24ea0443f534e51fec72ff49b3fbfe4",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.OpenFiberAndReciprocalBridges.unitBipartite",
+        "GRF.OpenFiberAndReciprocalBridges.unitLoop",
+        "GRF.ReciprocalInductionAndCadence.BipartiteCorpus",
+        "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.adj",
+        "GRF.ReciprocalInductionAndCadence.avgRefP",
+        "GRF.ReciprocalInductionAndCadence.avgRefR",
+        "GRF.ReciprocalInductionAndCadence.baseScoreP",
+        "GRF.ReciprocalInductionAndCadence.baseScoreR",
+        "GRF.ReciprocalInductionAndCadence.degP",
+        "GRF.ReciprocalInductionAndCadence.degR",
+        "GRF.ReciprocalInductionAndCadence.sumScores",
+        "GRF.ReciprocalInductionAndCadence.sumStepP",
+        "GRF.ReciprocalInductionAndCadence.sumStepR"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.OpenFiberAndReciprocalBridges.unitBipartite",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ReciprocalInductionAndCadence.BipartiteCorpus"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenFiberAndReciprocalBridges",
+      "module_sha256": "1ab23eb01713bda6324e42182a68bfbcd24ea0443f534e51fec72ff49b3fbfe4",
+      "transitive_grf_deps": [
+        "GRF.ReciprocalInductionAndCadence.BipartiteCorpus"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.OpenFiberAndReciprocalBridges.unitLoop",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.OpenFiberAndReciprocalBridges",
+      "module_sha256": "1ab23eb01713bda6324e42182a68bfbcd24ea0443f534e51fec72ff49b3fbfe4",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong"
+      ]
+    },
+    {
       "name": "GRF.OpenHierarchyAndLimits.IsInjective",
       "decl_kind": "definition",
       "role": "definition",
@@ -59481,11 +61746,15 @@
       "module_sha256": "57baa1000dbdd24bcd6a24e82706d3957ede04dfca769a776e247b62b6bbc8a3",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong",
         "GRF.ProbabilisticExpectationVsFitness.bayes_map_selects_obstructed_over_viable",
         "GRF.ProbabilisticExpectationVsFitness.posterior_equivalence_does_not_preserve_fitness",
         "GRF.ProbabilisticExpectationVsFitness.zero_surprise_deadlock_vs_high_surprise_renewal"
       ],
       "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong",
         "GRF.ProbabilisticExpectationVsFitness.bayes_map_selects_obstructed_over_viable",
         "GRF.ProbabilisticExpectationVsFitness.posterior_equivalence_does_not_preserve_fitness",
         "GRF.ProbabilisticExpectationVsFitness.zero_surprise_deadlock_vs_high_surprise_renewal"
@@ -59573,11 +61842,15 @@
       "module_sha256": "57baa1000dbdd24bcd6a24e82706d3957ede04dfca769a776e247b62b6bbc8a3",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong",
         "GRF.ProbabilisticExpectationVsFitness.bayes_map_selects_obstructed_over_viable",
         "GRF.ProbabilisticExpectationVsFitness.posterior_equivalence_does_not_preserve_fitness",
         "GRF.ProbabilisticExpectationVsFitness.zero_surprise_deadlock_vs_high_surprise_renewal"
       ],
       "transitive_reverse_dependents": [
+        "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+        "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong",
         "GRF.ProbabilisticExpectationVsFitness.bayes_map_selects_obstructed_over_viable",
         "GRF.ProbabilisticExpectationVsFitness.posterior_equivalence_does_not_preserve_fitness",
         "GRF.ProbabilisticExpectationVsFitness.zero_surprise_deadlock_vs_high_surprise_renewal"
@@ -68686,6 +70959,8 @@
       "module_sha256": "cc9f216364973dd9f7ebc4034cb3b15898af96fefccaae0ebe45ea5daee36931",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.asymDisclosureGraph",
+        "GRF.OpenFiberAndReciprocalBridges.unitBipartite",
         "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.adj",
         "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.mk.inj",
         "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.mk.injEq",
@@ -68712,6 +70987,11 @@
         "GRF.ReciprocalInductionAndCadence.sumStepR_mono"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.asymDisclosureGraph",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
+        "GRF.OpenFiberAndReciprocalBridges.unitBipartite",
         "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.adj",
         "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.mk.inj",
         "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.mk.injEq",
@@ -68757,6 +71037,7 @@
         "GRF.ReciprocalInductionAndCadence.BipartiteCorpus"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph",
         "GRF.ReciprocalInductionAndCadence.degP",
         "GRF.ReciprocalInductionAndCadence.degR",
         "GRF.ReciprocalInductionAndCadence.isolated_coincidence_floor",
@@ -68769,6 +71050,9 @@
         "GRF.ReciprocalInductionAndCadence.unnormalized_sum_k22_exponential"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.avgRefP",
         "GRF.ReciprocalInductionAndCadence.avgRefP_bounded",
         "GRF.ReciprocalInductionAndCadence.avgRefR",
@@ -68902,11 +71186,13 @@
         "GRF.ReciprocalInductionAndCadence.sumStepP"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.avgRefP_bounded",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef.eq_def"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.avgRefP_bounded",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef.eq_def",
@@ -68972,6 +71258,8 @@
         "GRF.ReciprocalInductionAndCadence.sumStepR"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.avgRefR_bounded",
         "GRF.ReciprocalInductionAndCadence.avgRefR_mono",
         "GRF.ReciprocalInductionAndCadence.false_friend_demoted_without_blacklist",
@@ -68980,6 +71268,8 @@
         "GRF.ReciprocalInductionAndCadence.iterAvgRef.eq_def"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.avgRefR_bounded",
         "GRF.ReciprocalInductionAndCadence.avgRefR_mono",
         "GRF.ReciprocalInductionAndCadence.false_friend_demoted_without_blacklist",
@@ -69077,6 +71367,8 @@
         "GRF.ReciprocalInductionAndCadence.degP"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.false_friend_demoted_without_blacklist",
         "GRF.ReciprocalInductionAndCadence.isolated_coincidence_floor",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef",
@@ -69085,6 +71377,8 @@
         "GRF.ReciprocalInductionAndCadence.iterSum"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.false_friend_demoted_without_blacklist",
         "GRF.ReciprocalInductionAndCadence.isolated_coincidence_floor",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef",
@@ -69114,12 +71408,14 @@
         "GRF.ReciprocalInductionAndCadence.degR"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef.eq_def",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef_bounded",
         "GRF.ReciprocalInductionAndCadence.iterSum"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef.eq_def",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef_bounded",
@@ -69148,6 +71444,8 @@
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses"
       ],
       "transitive_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast",
         "GRF.ReciprocalInductionAndCadence.classic_toussaint_rhythms_exact",
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm",
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses"
@@ -69187,11 +71485,15 @@
       "module_sha256": "cc9f216364973dd9f7ebc4034cb3b15898af96fefccaae0ebe45ea5daee36931",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast",
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses",
         "GRF.ReciprocalInductionAndCadence.rotateR_preserves_length_and_pulses",
         "GRF.ReciprocalInductionAndCadence.totalOnes"
       ],
       "transitive_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast",
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses",
         "GRF.ReciprocalInductionAndCadence.rotateR_preserves_length_and_pulses",
         "GRF.ReciprocalInductionAndCadence.totalOnes"
@@ -69216,6 +71518,7 @@
         "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.adj"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph",
         "GRF.ReciprocalInductionAndCadence.avgRefP",
         "GRF.ReciprocalInductionAndCadence.avgRefP_bounded",
         "GRF.ReciprocalInductionAndCadence.baseScoreP",
@@ -69224,6 +71527,9 @@
         "GRF.ReciprocalInductionAndCadence.sumStepP_le_deg_mul_bound"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.avgRefP",
         "GRF.ReciprocalInductionAndCadence.avgRefP_bounded",
         "GRF.ReciprocalInductionAndCadence.baseScoreP",
@@ -69256,6 +71562,8 @@
         "GRF.ReciprocalInductionAndCadence.BipartiteCorpus.adj"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph",
         "GRF.ReciprocalInductionAndCadence.avgRefR",
         "GRF.ReciprocalInductionAndCadence.avgRefR_bounded",
         "GRF.ReciprocalInductionAndCadence.avgRefR_mono",
@@ -69266,6 +71574,9 @@
         "GRF.ReciprocalInductionAndCadence.sumStepR_le_deg_mul_bound"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.avgRefR",
         "GRF.ReciprocalInductionAndCadence.avgRefR_bounded",
         "GRF.ReciprocalInductionAndCadence.avgRefR_mono",
@@ -69348,10 +71659,14 @@
         "GRF.ReciprocalInductionAndCadence.pairBlocks"
       ],
       "direct_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast",
         "GRF.ReciprocalInductionAndCadence.classic_toussaint_rhythms_exact",
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses"
       ],
       "transitive_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast",
         "GRF.ReciprocalInductionAndCadence.classic_toussaint_rhythms_exact",
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses"
       ]
@@ -69384,8 +71699,14 @@
         "GRF.ReciprocalInductionAndCadence.totalLen",
         "GRF.ReciprocalInductionAndCadence.totalOnes"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast"
+      ]
     },
     {
       "name": "GRF.ReciprocalInductionAndCadence.falseFriendCorpus",
@@ -69404,9 +71725,11 @@
         "GRF.ReciprocalInductionAndCadence.BipartiteCorpus"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
         "GRF.ReciprocalInductionAndCadence.false_friend_demoted_without_blacklist"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
         "GRF.ReciprocalInductionAndCadence.false_friend_demoted_without_blacklist"
       ]
     },
@@ -69441,8 +71764,12 @@
         "GRF.ReciprocalInductionAndCadence.sumScores",
         "GRF.ReciprocalInductionAndCadence.sumStepR"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller"
+      ]
     },
     {
       "name": "GRF.ReciprocalInductionAndCadence.isRotationOf",
@@ -69706,6 +72033,8 @@
         "GRF.ReciprocalInductionAndCadence.pairBlocks.eq_def"
       ],
       "transitive_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast",
         "GRF.ReciprocalInductionAndCadence.bjorklundLoop",
         "GRF.ReciprocalInductionAndCadence.classic_toussaint_rhythms_exact",
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm",
@@ -69826,6 +72155,8 @@
         "GRF.ReciprocalInductionAndCadence.unnormalized_sum_k22_exponential"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.avgRefP",
         "GRF.ReciprocalInductionAndCadence.avgRefP_bounded",
         "GRF.ReciprocalInductionAndCadence.avgRefR",
@@ -69872,6 +72203,7 @@
         "GRF.ReciprocalInductionAndCadence.sumStepP_le_deg_mul_bound"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.avgRefP",
         "GRF.ReciprocalInductionAndCadence.avgRefP_bounded",
         "GRF.ReciprocalInductionAndCadence.iterAvgRef",
@@ -69938,6 +72270,7 @@
         "GRF.ReciprocalInductionAndCadence.sumScores"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
         "GRF.ReciprocalInductionAndCadence.avgRefR",
         "GRF.ReciprocalInductionAndCadence.avgRefR_bounded",
         "GRF.ReciprocalInductionAndCadence.avgRefR_mono",
@@ -69948,6 +72281,8 @@
         "GRF.ReciprocalInductionAndCadence.sumStepR_mono"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+        "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
         "GRF.ReciprocalInductionAndCadence.avgRefR",
         "GRF.ReciprocalInductionAndCadence.avgRefR_bounded",
         "GRF.ReciprocalInductionAndCadence.avgRefR_mono",
@@ -70067,6 +72402,8 @@
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses"
       ],
       "transitive_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast",
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses"
       ]
     },
@@ -70090,6 +72427,8 @@
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses"
       ],
       "transitive_reverse_dependents": [
+        "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+        "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast",
         "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses"
       ]
     },
@@ -71955,6 +74294,7 @@
         "GRF.RelationalProfunctorsAndOpenFibers.redundantWeights"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node",
         "GRF.RelationalProfunctorsAndOpenFibers.interleavedWeights",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_associativity",
@@ -71978,6 +74318,20 @@
       "module_sha256": "1dc4e0e27c1dfa71c207d57530e1abf3dca6bf1a5f8cfcda80296156a1d1fb5f",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassArr",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassObj",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapElemNode",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelEdge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelNode",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.inj",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.injEq",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.targetCTNet",
         "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.H_edge",
         "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.H_obj",
         "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.mk.inj",
@@ -71987,6 +74341,21 @@
         "GRF.RelationalProfunctorsAndOpenFibers.toyCTNet"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassArr",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassObj",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapElemNode",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelEdge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelNode",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.inj",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.injEq",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.targetCTNet",
         "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.H_edge",
         "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.H_obj",
         "GRF.RelationalProfunctorsAndOpenFibers.CTNetData.mk.inj",
@@ -72098,9 +74467,31 @@
         "GRF.RelationalProfunctorsAndOpenFibers.CTNetData"
       ],
       "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.inj",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.injEq",
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor",
         "GRF.RelationalProfunctorsAndOpenFibers.ct_net_projection_groups_distinct_instances"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.comm_proj_edge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassArr",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapClassObj",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapElemNode",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelEdge",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mapSkelNode",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.inj",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.mk.injEq",
+        "GRF.CTNetMorphismsAndTransfer.CTNetMorphism.shiftEdge",
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor",
         "GRF.RelationalProfunctorsAndOpenFibers.ct_net_projection_groups_distinct_instances"
       ]
     },
@@ -72136,6 +74527,8 @@
       "module_sha256": "1dc4e0e27c1dfa71c207d57530e1abf3dca6bf1a5f8cfcda80296156a1d1fb5f",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.active",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.mk.inj",
@@ -72153,6 +74546,8 @@
         "GRF.RelationalProfunctorsAndOpenFibers.shared_fiber_composability_and_guard_noncommutation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.active",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.mk.inj",
@@ -73556,6 +75951,7 @@
         "GRF.RelationalProfunctorsAndOpenFibers.CauseMask"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.active",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.mk.inj",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.mk.injEq",
@@ -73565,6 +75961,7 @@
         "GRF.RelationalProfunctorsAndOpenFibers.shared_fiber_composability_and_guard_noncommutation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.active",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.mk.inj",
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.mk.injEq",
@@ -73598,6 +75995,7 @@
         "GRF.RelationalProfunctorsAndOpenFibers.shared_fiber_composability_and_guard_noncommutation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
         "GRF.RelationalProfunctorsAndOpenFibers.activateCause",
         "GRF.RelationalProfunctorsAndOpenFibers.obstructFiber",
         "GRF.RelationalProfunctorsAndOpenFibers.shared_fiber_composability_and_guard_noncommutation"
@@ -73675,6 +76073,7 @@
         "GRF.RelationalProfunctorsAndOpenFibers.shared_fiber_composability_and_guard_noncommutation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
         "GRF.RelationalProfunctorsAndOpenFibers.activateCause",
         "GRF.RelationalProfunctorsAndOpenFibers.shared_fiber_composability_and_guard_noncommutation"
       ]
@@ -74643,12 +77042,14 @@
       "module_sha256": "1dc4e0e27c1dfa71c207d57530e1abf3dca6bf1a5f8cfcda80296156a1d1fb5f",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_associativity",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_commutativity",
         "GRF.RelationalProfunctorsAndOpenFibers.multiple_cause_underdetermination",
         "GRF.RelationalProfunctorsAndOpenFibers.realize"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_associativity",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_commutativity",
@@ -74680,9 +77081,11 @@
         "GRF.RelationalProfunctorsAndOpenFibers.OpenFiberState.obstructed"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
         "GRF.RelationalProfunctorsAndOpenFibers.shared_fiber_composability_and_guard_noncommutation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
         "GRF.RelationalProfunctorsAndOpenFibers.shared_fiber_composability_and_guard_noncommutation"
       ]
     },
@@ -74795,12 +77198,14 @@
         "GRF.RelationalProfunctorsAndOpenFibers.CauseMask"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_associativity",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_commutativity",
         "GRF.RelationalProfunctorsAndOpenFibers.realize_compose_eq_or"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_associativity",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_commutativity",
@@ -74824,10 +77229,14 @@
         "GRF.RelationalProfunctorsAndOpenFibers.CauseMask"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node",
         "GRF.RelationalProfunctorsAndOpenFibers.shared_fiber_composability_and_guard_noncommutation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node",
         "GRF.RelationalProfunctorsAndOpenFibers.shared_fiber_composability_and_guard_noncommutation"
       ]
@@ -75072,9 +77481,11 @@
         "GRF.RelationalProfunctorsAndOpenFibers.CauseMask"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node"
       ]
     },
@@ -75262,9 +77673,11 @@
         "GRF.RelationalProfunctorsAndOpenFibers.BipartiteWeights"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node"
       ]
     },
@@ -75356,8 +77769,12 @@
         "GRF.RelationalProfunctorsAndOpenFibers.realize",
         "GRF.RelationalProfunctorsAndOpenFibers.redundantWeights"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier"
+      ]
     },
     {
       "name": "GRF.RelationalProfunctorsAndOpenFibers.neverTrue",
@@ -75453,6 +77870,7 @@
         "GRF.RelationalProfunctorsAndOpenFibers.SurfaceVec"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_associativity",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_commutativity",
@@ -75460,6 +77878,7 @@
         "GRF.RelationalProfunctorsAndOpenFibers.realize_compose_eq_or"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_associativity",
         "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_commutativity",
@@ -75518,9 +77937,11 @@
         "GRF.RelationalProfunctorsAndOpenFibers.BipartiteWeights"
       ],
       "direct_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.multiple_cause_underdetermination"
       ],
       "transitive_reverse_dependents": [
+        "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
         "GRF.RelationalProfunctorsAndOpenFibers.multiple_cause_underdetermination"
       ]
     },
@@ -75794,9 +78215,17 @@
         "GRF.RelationalProfunctorsAndOpenFibers.CTNetData"
       ],
       "direct_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.targetCTNet",
         "GRF.RelationalProfunctorsAndOpenFibers.ct_net_projection_groups_distinct_instances"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CTNetMorphismsAndTransfer.collapsingCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+        "GRF.CTNetMorphismsAndTransfer.idCTNetMor",
+        "GRF.CTNetMorphismsAndTransfer.targetCTNet",
         "GRF.RelationalProfunctorsAndOpenFibers.ct_net_projection_groups_distinct_instances"
       ]
     },

@@ -44,3 +44,23 @@ All **49** newly added audited theorems are now strictly choice-free (`21` pure 
 - **No empirical claims added:** All results are formal structural invariants, countermodels, and universal constructive theorems.
 - **Living Calculus remains suspended**; public/private repository boundaries are preserved.
 - **`13` non-kernel pending/open items** in `lean/dependency_registry.json` remain unchanged and cleanly isolated.
+
+---
+
+## 4. Stage-2 Deepening — Wiring Recovered Sources Into Existing GRF Phases (`+19` Choice-Free Theorems; `107` Files Clean, `483` Audited Theorems)
+
+**Final Verification (`python3 lean/scripts/audit_lean.py`):** **PASSED**
+- **107** Lean files clean *(up from 103)*
+- **483** audited theorems *(exact `+19` from 464; `+68` total in Cycle-2 consolidation)*:
+  - `pure_constructive_0_axioms`: **250** (`+11`)
+  - `intuitionistic_quotient_no_choice`: **230** (`+8`)
+  - `classical_choice`: **3** *(unchanged — all 68 new theorems are 100% choice-free)*
+- **Dependency registry:** **2,914** declarations (**919** theorems), **127** formal refutations (`CE1–CE127`), **13** non-kernel pending/open items cleanly isolated.
+- **Secular scan:** `0` hits across all 4 Stage-2 Lean modules.
+
+| Stage-2 Module | Target GRF Phases | Source Lineage | Theorems | Axiom Profile (`[]` / `[propext|Quot]` / `choice`) | Core Contribution |
+| --- | :---: | --- | :---: | :---: | --- |
+| [`lean/GRF/CTNetMorphismsAndTransfer.lean`](../lean/GRF/CTNetMorphismsAndTransfer.lean) | **X, W+, F2** | Popoff & Andreatta (2023 Def. 6 & §4 p. 11), Bénabou (1973), Falkenhainer–Forbus–Gentner (1986 SME) | **5** | `4` / `1` / `0` | Commuting `CTNetMorphism` preserves class equivalence; collapsing local shifts destroy `IsSIW_Strong`; universal associativity of profunctor composition `P ⋄ Q`; fiber-widening 1→2→4 composition; SME systematicity vs. surface matching. |
+| [`lean/GRF/OpenFiberAndReciprocalBridges.lean`](../lean/GRF/OpenFiberAndReciprocalBridges.lean) | **B2, C2, E2, F2, W+** | Meyer & Dickinson (2016), Khaliq & Carroll (2013), Kleinberg (1999) | **5** | `2` / `3` / `0` | Single unmutated cause with dual contextual role (`E2`); composite realization without single carrier (`C2`); distributed hub demotion without central controller (`B2`); asymmetric left-vs-right bipartite disclosure (`F2`); exact reciprocal fixed point insufficient for `IsSIW_Strong` (`W+` boundary). |
+| [`lean/GRF/HierarchicalBayesAndFullCostMDL.lean`](../lean/GRF/HierarchicalBayesAndFullCostMDL.lean) | **W+, F2** | Temperley (2009), Wiseman & Gefner (2007 §4.1), Rissanen (1978 MDL) | **5** | `5` / `0` / `0` | Two-level joint Bayesian ranking inversion over single-level MAP; joint MAP still separated from `IsSIW_Strong`; lossless split-stream codec even under arbitrary wrong split; full-cost MDL codebook illusion; minimal MDL ≠ `IsSIW_Strong`. |
+| [`lean/GRF/EuclideanCadenceVsRenewal.lean`](../lean/GRF/EuclideanCadenceVsRenewal.lean) | **X, V2, W+, F2** | Toussaint (2005), Bjorklund (2003) | **4** | `0` / `4` / `0` | `E(3, 8)` tresillo cycle satisfies `IsSIW_Strong`; uniform `E(0, n)`/`E(n, n)` lack onset contrast; universal `n`-step periodicity ceiling; strictly monotone open renewal escapes every periodic ceiling. |

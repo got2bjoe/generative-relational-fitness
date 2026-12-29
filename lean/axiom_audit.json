@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 103,
+  "files_checked": 107,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -25,6 +25,7 @@
     "GRF/B2PossessionAndConstitution.lean",
     "GRF/B2SourceFoundations.lean",
     "GRF/BellAndGhostworldAudit.lean",
+    "GRF/CTNetMorphismsAndTransfer.lean",
     "GRF/CollectiveInformationAndObstruction.lean",
     "GRF/CollectiveRepresentabilityAudit.lean",
     "GRF/CollectiveWisdomAndIntegration.lean",
@@ -48,6 +49,7 @@
     "GRF/EmergentCorrelationBounds.lean",
     "GRF/EmergentGenerativeCapacity.lean",
     "GRF/EndogenousBoundaries.lean",
+    "GRF/EuclideanCadenceVsRenewal.lean",
     "GRF/ExplanatoryAsymmetry.lean",
     "GRF/ExplanatoryNecessity.lean",
     "GRF/ExplanatoryPowerLimits.lean",
@@ -63,6 +65,7 @@
     "GRF/HarmonicSelectivityAndObstruction.lean",
     "GRF/HexatonicAndBraidHardening.lean",
     "GRF/HexatonicAndBraidOrbits.lean",
+    "GRF/HierarchicalBayesAndFullCostMDL.lean",
     "GRF/HigherOrderAndSheafContextuality.lean",
     "GRF/InformationalOrganization.lean",
     "GRF/InvariantConstitution.lean",
@@ -75,6 +78,7 @@
     "GRF/MusicTransformationalTheory.lean",
     "GRF/MusicalCompoundingAndIsomorphism.lean",
     "GRF/MusicalInformationAndNoise.lean",
+    "GRF/OpenFiberAndReciprocalBridges.lean",
     "GRF/OpenHierarchyAndLimits.lean",
     "GRF/OpenNetworksAndConstraintClosure.lean",
     "GRF/OperationalQuotientSensitivity.lean",
@@ -114,10 +118,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 464,
+  "theorem_count": 483,
   "category_counts": {
-    "pure_constructive_0_axioms": 239,
-    "intuitionistic_quotient_no_choice": 222,
+    "pure_constructive_0_axioms": 250,
+    "intuitionistic_quotient_no_choice": 230,
     "classical_choice": 3
   },
   "theorems": [
@@ -3024,6 +3028,124 @@
       "theorem": "GRF.ArbitraryCarrierGeneralizations.d2_gen_anti_self_certification_universal",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CTNetMorphismsAndTransfer.profunctor_comp_associative",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CTNetMorphismsAndTransfer.profunctor_comp_strictly_widens_multi_branch_fiber",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.HierarchicalBayesAndFullCostMDL.split_stream_codec_lossless_even_under_wrong_split",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.EuclideanCadenceVsRenewal.periodic_cadence_returns_within_n_steps",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.EuclideanCadenceVsRenewal.open_renewal_escapes_periodic_cadence_ceiling",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
     }
   ]
 }

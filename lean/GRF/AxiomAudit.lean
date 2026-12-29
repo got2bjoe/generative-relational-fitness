@@ -649,3 +649,30 @@ import GRF
 #print axioms GRF.ArbitraryCarrierGeneralizations.f2_gen_surjective_fiber_lifting_preserves_siw_strong
 #print axioms GRF.ArbitraryCarrierGeneralizations.d2_gen_additive_scalar_masks_arbitrary_participant_harm
 #print axioms GRF.ArbitraryCarrierGeneralizations.d2_gen_anti_self_certification_universal
+
+-- Cycle-2 Stage 2: CT-Net Morphisms, Profunctor Composition & SME Transfer (5 theorems)
+#print axioms GRF.CTNetMorphismsAndTransfer.ctnet_morphism_commutes_with_class_projection
+#print axioms GRF.CTNetMorphismsAndTransfer.ctnet_local_shift_can_preserve_or_break_siw_strong
+#print axioms GRF.CTNetMorphismsAndTransfer.profunctor_comp_associative
+#print axioms GRF.CTNetMorphismsAndTransfer.profunctor_comp_strictly_widens_multi_branch_fiber
+#print axioms GRF.CTNetMorphismsAndTransfer.sme_surface_match_without_systematicity_fails_fitness_transfer
+
+-- Cycle-2 Stage 2: Open-Fiber & Reciprocal Bipartite Bridges into B2/C2/E2/F2 (5 theorems)
+#print axioms GRF.OpenFiberAndReciprocalBridges.open_fiber_single_cause_dual_contextual_role
+#print axioms GRF.OpenFiberAndReciprocalBridges.open_fiber_composite_realization_without_single_carrier
+#print axioms GRF.OpenFiberAndReciprocalBridges.reciprocal_bipartite_stabilizes_without_central_controller
+#print axioms GRF.OpenFiberAndReciprocalBridges.reciprocal_disclosure_asymmetry_in_bipartite_graph
+#print axioms GRF.OpenFiberAndReciprocalBridges.reciprocal_fixed_point_insufficient_for_siw_strong
+
+-- Cycle-2 Stage 2: Hierarchical Bayesian Inference & Full-Cost MDL (5 theorems)
+#print axioms GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_inversion_over_single_level
+#print axioms GRF.HierarchicalBayesAndFullCostMDL.hierarchical_bayes_joint_map_still_separated_from_siw_strong
+#print axioms GRF.HierarchicalBayesAndFullCostMDL.split_stream_codec_lossless_even_under_wrong_split
+#print axioms GRF.HierarchicalBayesAndFullCostMDL.full_cost_mdl_exposes_hidden_codebook_illusion
+#print axioms GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong
+
+-- Cycle-2 Stage 2: Periodic Euclidean Cadence vs. Open-Ended Renewal (4 theorems)
+#print axioms GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong
+#print axioms GRF.EuclideanCadenceVsRenewal.uniform_all_pulse_and_all_rest_lack_onset_contrast
+#print axioms GRF.EuclideanCadenceVsRenewal.periodic_cadence_returns_within_n_steps
+#print axioms GRF.EuclideanCadenceVsRenewal.open_renewal_escapes_periodic_cadence_ceiling
