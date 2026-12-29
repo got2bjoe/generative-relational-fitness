@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 93,
+  "files_checked": 97,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -37,16 +37,19 @@
     "GRF/CounterexampleAudit.lean",
     "GRF/CrossCulturalEpistemologies.lean",
     "GRF/CrossDomainInvariance.lean",
+    "GRF/D2AppliedWisdomAndMoralParticipation.lean",
     "GRF/DependencyExport.lean",
     "GRF/DerivativeSubstanceAndPolarities.lean",
     "GRF/DissipativeCatalysis.lean",
     "GRF/DistillationAndSymmetry.lean",
+    "GRF/E2InternalPolarityAndGenerativeInnocence.lean",
     "GRF/EmergentCorrelationBounds.lean",
     "GRF/EmergentGenerativeCapacity.lean",
     "GRF/EndogenousBoundaries.lean",
     "GRF/ExplanatoryAsymmetry.lean",
     "GRF/ExplanatoryNecessity.lean",
     "GRF/ExplanatoryPowerLimits.lean",
+    "GRF/F2WisdomIndividuationAndNovelty.lean",
     "GRF/FiberFactorization.lean",
     "GRF/FormalHardening.lean",
     "GRF/FoundationalInvariance.lean",
@@ -81,6 +84,7 @@
     "GRF/PhaseZSourceFoundations.lean",
     "GRF/PhysicalDiscrimination.lean",
     "GRF/PrincipleConstitution.lean",
+    "GRF/ProcessDiscoveryFoundations.lean",
     "GRF/QuantitativeConstitution.lean",
     "GRF/RedundantSupports.lean",
     "GRF/RelationalDiscernment.lean",
@@ -104,10 +108,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 333,
+  "theorem_count": 409,
   "category_counts": {
-    "pure_constructive_0_axioms": 181,
-    "intuitionistic_quotient_no_choice": 149,
+    "pure_constructive_0_axioms": 216,
+    "intuitionistic_quotient_no_choice": 190,
     "classical_choice": 3
   },
   "theorems": [
@@ -2175,6 +2179,478 @@
     },
     {
       "theorem": "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.branchFiber_never_empty",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.mixed_resolved_and_unknown_stays_openPartial",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.mixed_resolved_and_obstructed_preserves_provenance",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.all_obstructed_accounted_vs_incomplete",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.invalid_branch_dominates_closure",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.constant_output_lacks_structural_contrast",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.constant_output_high_accuracy_zero_obstruction_recall",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.tiebreak_accuracy_masks_zero_direct_contrast",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.shorter_description_length_can_erase_obstruction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.collapsing_unknown_to_obstructed_creates_false_obstruction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.profileEq_refl",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.profileEq_symm",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.profileEq_trans",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.supportedProcessEquiv_symm",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.supportedProcessEquiv_trans",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.all_unknown_profiles_satisfy_profileEq_but_fail_supported_equiv",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.bijective_relabeling_preserves_profileEq",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.homograph_splits_under_branch_profile",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.cross_core_process_unity_witness",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.premature_argmax_collapse_loses_valid_and_provenance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.branch_quotient_preserves_resolved_seq",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.branch_quotient_reflects_resolved_seq",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.branch_quotient_preserves_and_reflects_unresolved_seq",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.branch_quotient_preserves_and_reflects_obstructed_seq",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.branch_quotient_preserves_and_reflects_invalid_seq",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.branch_quotient_forbids_promoting_openPartial_to_closedUnique",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.forward_only_branch_quotient_fabricates_chain_and_erases_obstruction",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.existential_projection_hides_coexisting_unknown",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.finite_rel_matrix_shared_state_noncommutation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.direction1_org_discloses_hidden_fit",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.direction2_fit_disambiguates_org_fiber",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.reciprocal_disclosure_asymmetric_not_bijection",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessDiscovery.arbitrary_organization_does_not_guarantee_fit",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t1_single_point_exclusivity_vs_cross_scope_coexistence",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t2_no_exclusive_binary_or_context_binary_classifier",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t3_no_universal_involution_or_sign_bijection",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t4_context_shift_and_underdetermination",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t5_foundational_reciprocity_non_reducible_to_derivative_orientation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t6_necessity_antitone_in_alternatives_and_non_absolute",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t7_reconditioning_recovers_fitting_without_mutating_derivative",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t8_horizon_inversion_local_amplification_erodes_reproduction",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t9_generative_participation_disjoint_from_possession_and_distortion",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t10_five_participation_conditions_mutually_independent",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t11_single_innocent_derivative_admits_all_three_couplings",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t12_pole_isolation_yields_flood_or_stasis_distortion",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t13_branch_quotient_preserves_open_innocence_vs_lossy_erasure",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t14_descriptive_repair_independent_of_accountability_and_prior_harm",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.E2InternalPolarityAndGenerativeInnocence.e2_t15_irreversible_lockin_separates_constitutional_potential_from_reachability",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t1_wisdom_partial_order_and_incomparability",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t2_five_proxies_fail_to_entail_wisdom",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t3_becoming_across_dissolution_vs_rigid_persistence",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t4_constant_output_filter_separates_conditioning_from_inert_wire",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t5_constant_output_filter_insufficient_for_wisdom",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.fin_pigeonhole_succ",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t6_open_rule_generation_escapes_finite_fixed_rule_envelope",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t7_operational_affordance_novelty_distinct_from_state_relabeling",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t8_observer_refinement_splits_supported_processes",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t9_four_way_individuation_separation",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t10_asymmetric_reciprocal_disclosure_not_inverse",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t11_surface_bijection_does_not_preserve_relational_consequence",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t12_atemporal_diamond_enforces_causal_constraint_without_total_clock",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.F2WisdomIndividuationAndNovelty.f2_t13_grounding_distinct_from_set_inclusion",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t1_same_descriptive_graph_distinct_supplied_obligations",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t2_normative_constraint_can_forbid_descriptively_fitting_act",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t3_patiency_and_agency_four_way_separation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t4_substrate_independence_without_consciousness_claim",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t5_scalar_sum_masks_vulnerable_participant_foreclosure",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t6_local_win_incompatible_with_cross_scope_ethical_participation",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t7_same_action_diverges_on_intent_knowledge_and_outcome",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t8_accountability_and_restitution_distinct_from_descriptive_repair",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t9_tragic_conflict_no_harm_free_option_without_collapse",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t10_epistemic_uncertainty_forbids_premature_moral_closure",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t11_anti_self_certification_forbids_evaluator_self_approval",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t12_appeal_exit_and_provenance_mutually_independent",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t13_contestable_challenge_without_bypass",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t14_applied_wisdom_interface_integrates_f2_wisdom_and_d2_patiency",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }

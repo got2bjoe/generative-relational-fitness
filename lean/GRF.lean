@@ -95,3 +95,7 @@ import GRF.B2GenerativeInnocenceAndIntelligence
 import GRF.B2CrossScaleAndSynthesis
 import GRF.SubstanceConstitution
 import GRF.SubstanceObstructions
+import GRF.ProcessDiscoveryFoundations
+import GRF.E2InternalPolarityAndGenerativeInnocence
+import GRF.F2WisdomIndividuationAndNovelty
+import GRF.D2AppliedWisdomAndMoralParticipation
