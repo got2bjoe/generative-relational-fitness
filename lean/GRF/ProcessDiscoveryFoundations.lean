@@ -2,6 +2,8 @@
   Foundational Contracts for Evidence-Sensitive Process Discovery (Revised)
   Toolchain: leanprover/lean4:v4.36.0
   Status: Constructive proof suite (zero sorry, zero native_decide, zero Classical.choice)
+  Source Lineage: Popoff & Andreatta (2023), Meyer & Dickinson (2016), and Khaliq & Carroll (2013)
+    (adapted to domain-agnostic, secular structural invariants; see LC-31/LC-34 provenance).
   Scope: Domain-agnostic, secular structural invariants and countermodels for:
     1. Non-collapsing `BranchFiber` evidence and `DomainAccounting` closure
        (replaces exclusive 3-way status for all multi-branch reasoning; empty

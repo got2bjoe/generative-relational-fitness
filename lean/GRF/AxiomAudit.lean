@@ -582,3 +582,11 @@ import GRF
 #print axioms GRF.D2AppliedWisdomAndMoralParticipation.d2_t12_appeal_exit_and_provenance_mutually_independent
 #print axioms GRF.D2AppliedWisdomAndMoralParticipation.d2_t13_contestable_challenge_without_bypass
 #print axioms GRF.D2AppliedWisdomAndMoralParticipation.d2_t14_applied_wisdom_interface_integrates_f2_wisdom_and_d2_patiency
+
+-- Invariant Constitution — Foundational Convergence Investigation (6 core theorems)
+#print axioms GRF.InvariantConstitution.bool_rpcs_bootstrap_barrier_iff
+#print axioms GRF.InvariantConstitution.rpcs_dual_collapse_and_nonuniversality
+#print axioms GRF.InvariantConstitution.ce51_ce106_extensional_nonidentifiability
+#print axioms GRF.InvariantConstitution.subst_machine_interventional_invariance
+#print axioms GRF.InvariantConstitution.cross_substrate_hsd_and_fiore_noll_transfer
+#print axioms GRF.InvariantConstitution.derivative_three_role_ambivalence

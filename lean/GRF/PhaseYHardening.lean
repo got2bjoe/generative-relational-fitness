@@ -2,6 +2,8 @@
   GRF/PhaseYHardening.lean
 
   Phase Y+2 (Stage 2 — Adversarial Hardening of Phase Y: CE71–CE72).
+  Primary Sources: Abramsky & Brandenburger (2011) and Kochen & Specker (1967) (alongside
+  Cabello–Severini–Winter exclusivity contextuality).
 
   Directly closes the scientific substitutions exposed by Muse's audit, GPT's Phase Y review
   (`eb1cc6b3`), and direct reading of the DGX `.21` Phase Y PDFs:

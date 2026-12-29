@@ -3,6 +3,7 @@
 
   Phase X5–X7 — Musical Compounding Boundaries (`CE59`), GIS → GRF Functorial Permissiveness (`CE60`)
   and Musical Expectation Quotients vs. Modal Equivalence (`X7`).
+  Primary Sources: Lewin (1987) (`GIS` / transformational theory) and Pearce & Wiggins (2012) (`IDyOM`).
 
   Tests the central Phase X structural hypotheses cleanly against GRF (`0` `Classical.choice`):
     1. Counterexample `CE59` (`x5_ce59_musical_compounding_requires_boundary_compatibility`):

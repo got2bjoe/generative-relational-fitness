@@ -3,6 +3,7 @@
 
   Phase R3 — Emergent Correlation Bounds, BS09 Wiring Collapse (CE26) &
   All-Dimension Inner-Product Separation.
+  Primary Sources: Brunner & Skrzypczyk (2009) and Tsirelson (1980) (`2√2` quantum bound).
 
   Proves constructively (`0` `Classical.choice` throughout):
     1. `r3_commuting_local_grf_forces_classical_chsh_le_two`:

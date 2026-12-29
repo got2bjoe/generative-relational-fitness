@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 97,
+  "files_checked": 98,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -63,6 +63,7 @@
     "GRF/HexatonicAndBraidOrbits.lean",
     "GRF/HigherOrderAndSheafContextuality.lean",
     "GRF/InformationalOrganization.lean",
+    "GRF/InvariantConstitution.lean",
     "GRF/InvariantOntologySynthesis.lean",
     "GRF/KappraffHarmonicLaw.lean",
     "GRF/MultiscaleCorrectiveAudit.lean",
@@ -108,10 +109,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 409,
+  "theorem_count": 415,
   "category_counts": {
-    "pure_constructive_0_axioms": 216,
-    "intuitionistic_quotient_no_choice": 190,
+    "pure_constructive_0_axioms": 218,
+    "intuitionistic_quotient_no_choice": 194,
     "classical_choice": 3
   },
   "theorems": [
@@ -2651,6 +2652,48 @@
     },
     {
       "theorem": "GRF.D2AppliedWisdomAndMoralParticipation.d2_t14_applied_wisdom_interface_integrates_f2_wisdom_and_d2_patiency",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InvariantConstitution.bool_rpcs_bootstrap_barrier_iff",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.InvariantConstitution.rpcs_dual_collapse_and_nonuniversality",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.InvariantConstitution.ce51_ce106_extensional_nonidentifiability",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.InvariantConstitution.subst_machine_interventional_invariance",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.InvariantConstitution.cross_substrate_hsd_and_fiore_noll_transfer",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.InvariantConstitution.derivative_three_role_ambivalence",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }

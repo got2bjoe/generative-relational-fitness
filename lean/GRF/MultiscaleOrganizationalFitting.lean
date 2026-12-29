@@ -7,7 +7,7 @@
   Builds directly on Phases I, L, R (`OperationalQuotientSensitivity`), T (`CompetingEpistemologies`),
   K/O (`OpenHierarchyAndLimits`), W (`ExplanatoryAsymmetry` `CE51`), W+ (`FormalHardening` `IsSIW_Strong`,
   `CE53–CE56`), and Stage 1 primary-source reconstructions (`MultiscaleMusicAndComposition`,
-  `OpenNetworksAndConstraintClosure`).
+  `OpenNetworksAndConstraintClosure`), including Baez & Pollard (2017) open reaction networks.
 
   Machine-checks five new theorems / counterexamples (`CE87–CE91`):
     - CE87 (`x_ms_ce87_phase_t_overlap_flattening_and_completed_work_scope`):

@@ -16,7 +16,8 @@
        surface substitution) & §4.1 Fig. 7 (Ellington "Satin Doll" A-section non-local
        subtree adjacency `D7 – A♭m7`).
     3. Non-hierarchical polymetric & Euclidean counterpoint (`3:4` over cycle 12 and
-       interlocking `E(3,8)` + `E(5,8)`), proving mutual non-subsumption across voices
+       interlocking `E(3,8)` + `E(5,8)`), following Toussaint (2005) and Bjorklund (2003),
+       proving mutual non-subsumption across voices
        as a direct counterbalance to tonal tree dominance (Rohrmeier et al. 2015).
 
   Copyright (c) 2026 Joseph Michael Garrity

@@ -2,6 +2,7 @@
   GRF/ExplanatoryNecessity.lean
 
   Phase O3 — Necessity, Independence & Quantitative Prerequisites (Counterexamples CE14–CE15).
+  Primary Sources: Popescu & Rohrlich (1994) and Tsirelson (1980) (`2√2` quantum bound).
 
   Proves cleanly why qualitative relational fitness (`Adm`, `FitProj`,
   `HasArticulation`, and Boolean `||`/`&&` semiring evaluation) is NOT

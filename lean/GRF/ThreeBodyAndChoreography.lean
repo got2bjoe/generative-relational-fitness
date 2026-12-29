@@ -25,6 +25,7 @@
   Primary Sources:
     - Chenciner & Montgomery (2000), *Annals of Mathematics* 152, 881–901
     - Kapela & Zgliczyński (2003), *Nonlinearity* 16, 1899–1918; Simó (2001, 2002)
+    - Šuvakov & Dmitrašinović (2013), *Phys. Rev. Lett.* 110, 114301
     - Yagasaki (2022), *Celestial Mechanics and Dynamical Astronomy*
     - Efimov (1970), *Phys. Lett. B* 33, 563–564; Goy, Richard & Fleck (1995), *Phys. Rev. A* 52
 

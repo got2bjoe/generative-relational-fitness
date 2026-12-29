@@ -99,3 +99,4 @@ import GRF.ProcessDiscoveryFoundations
 import GRF.E2InternalPolarityAndGenerativeInnocence
 import GRF.F2WisdomIndividuationAndNovelty
 import GRF.D2AppliedWisdomAndMoralParticipation
+import GRF.InvariantConstitution
