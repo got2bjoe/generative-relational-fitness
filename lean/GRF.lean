@@ -100,3 +100,8 @@ import GRF.E2InternalPolarityAndGenerativeInnocence
 import GRF.F2WisdomIndividuationAndNovelty
 import GRF.D2AppliedWisdomAndMoralParticipation
 import GRF.InvariantConstitution
+import GRF.RelationalProfunctorsAndOpenFibers
+import GRF.ReciprocalInductionAndCadence
+import GRF.ProbabilisticExpectationVsFitness
+import GRF.DynamicInterfaceAndNonExtensionalAudit
+import GRF.ArbitraryCarrierGeneralizations

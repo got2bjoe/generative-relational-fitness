@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 98,
+  "files_checked": 103,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -17,6 +17,7 @@
     "GRF/A2SourceFoundations.lean",
     "GRF/AdversarialReconstruction.lean",
     "GRF/AncientHarmonicMatrices.lean",
+    "GRF/ArbitraryCarrierGeneralizations.lean",
     "GRF/AtemporalRenewal.lean",
     "GRF/AxiomAudit.lean",
     "GRF/B2CrossScaleAndSynthesis.lean",
@@ -42,6 +43,7 @@
     "GRF/DerivativeSubstanceAndPolarities.lean",
     "GRF/DissipativeCatalysis.lean",
     "GRF/DistillationAndSymmetry.lean",
+    "GRF/DynamicInterfaceAndNonExtensionalAudit.lean",
     "GRF/E2InternalPolarityAndGenerativeInnocence.lean",
     "GRF/EmergentCorrelationBounds.lean",
     "GRF/EmergentGenerativeCapacity.lean",
@@ -85,11 +87,14 @@
     "GRF/PhaseZSourceFoundations.lean",
     "GRF/PhysicalDiscrimination.lean",
     "GRF/PrincipleConstitution.lean",
+    "GRF/ProbabilisticExpectationVsFitness.lean",
     "GRF/ProcessDiscoveryFoundations.lean",
     "GRF/QuantitativeConstitution.lean",
+    "GRF/ReciprocalInductionAndCadence.lean",
     "GRF/RedundantSupports.lean",
     "GRF/RelationalDiscernment.lean",
     "GRF/RelationalNonseparability.lean",
+    "GRF/RelationalProfunctorsAndOpenFibers.lean",
     "GRF/RelativeFundamentality.lean",
     "GRF/RootModulationAlgebra.lean",
     "GRF/SecondOrderConstitution.lean",
@@ -109,10 +114,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 415,
+  "theorem_count": 464,
   "category_counts": {
-    "pure_constructive_0_axioms": 218,
-    "intuitionistic_quotient_no_choice": 194,
+    "pure_constructive_0_axioms": 239,
+    "intuitionistic_quotient_no_choice": 222,
     "classical_choice": 3
   },
   "theorems": [
@@ -2694,6 +2699,329 @@
     },
     {
       "theorem": "GRF.InvariantConstitution.derivative_three_role_ambivalence",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.gis_faithful_action_cannot_obstruct",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.cocycle_pair_category_indiscrete",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.rel_elements_id_left",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.rel_elements_id_right",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.rel_elements_assoc",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.evidence_fiber_separates_unknown_from_obstructed",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.ct_net_projection_groups_distinct_instances",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.arrow_presheaf_sieve_has_three_truth_values",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.rel_profunctor_exceeds_single_valued_function",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.realize_compose_eq_or",
+      "axioms": [
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_commutativity",
+      "axioms": [
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.intra_layer_associativity",
+      "axioms": [
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.discontinuous_cause_preserved_as_single_node",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.singleton_nonidentity_cannot_both_compose",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.singleton_chain_disjoint_initial_domains",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.shared_fiber_composability_and_guard_noncommutation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RelationalProfunctorsAndOpenFibers.multiple_cause_underdetermination",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.sumStepR_le_deg_mul_bound",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.sumStepP_le_deg_mul_bound",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.avgRefR_bounded",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.avgRefP_bounded",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.iterAvgRef_bounded",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.sumStepR_mono",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.avgRefR_mono",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.isolated_coincidence_floor",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.false_friend_demoted_without_blacklist",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.unnormalized_sum_k22_exponential",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.alternating_exchange_period2_nonconvergence",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.euclideanRhythm_length_and_pulses",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.rotateR_preserves_length_and_pulses",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.classic_toussaint_rhythms_exact",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.e49_interval_vector_is_euclidean_string",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ReciprocalInductionAndCadence.e58_interval_vector_not_euclidean_string",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProbabilisticExpectationVsFitness.bayes_map_selects_obstructed_over_viable",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProbabilisticExpectationVsFitness.zero_surprise_deadlock_vs_high_surprise_renewal",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProbabilisticExpectationVsFitness.bayes_update_cannot_create_unrepresented_support",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProbabilisticExpectationVsFitness.posterior_equivalence_does_not_preserve_fitness",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProbabilisticExpectationVsFitness.scalar_likelihood_product_commutes_unlike_relational_composition",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.DynamicInterfaceAndNonExtensionalAudit.dynamic_interface_escapes_fixed_arity_ceiling",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.DynamicInterfaceAndNonExtensionalAudit.fixed_arity_bound_cannot_cover_unbounded_spawning",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.DynamicInterfaceAndNonExtensionalAudit.profunctor_join_preserves_multi_branch_openness",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.DynamicInterfaceAndNonExtensionalAudit.provenance_retaining_tree_separates_extensional_twins",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.DynamicInterfaceAndNonExtensionalAudit.extensional_interface_quotient_obstruction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ArbitraryCarrierGeneralizations.e2_gen_no_context_free_binary_classifier",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ArbitraryCarrierGeneralizations.e2_gen_counterfactual_necessity_antitone",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ArbitraryCarrierGeneralizations.f2_gen_pointwise_preorder_and_incomparability",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ArbitraryCarrierGeneralizations.f2_gen_surjective_fiber_lifting_preserves_siw_strong",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ArbitraryCarrierGeneralizations.d2_gen_additive_scalar_masks_arbitrary_participant_harm",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ArbitraryCarrierGeneralizations.d2_gen_anti_self_certification_universal",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }
