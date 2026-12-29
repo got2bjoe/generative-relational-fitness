@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 107,
+  "files_checked": 110,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -49,6 +49,7 @@
     "GRF/EmergentCorrelationBounds.lean",
     "GRF/EmergentGenerativeCapacity.lean",
     "GRF/EndogenousBoundaries.lean",
+    "GRF/EndogenousConstraintRewriting.lean",
     "GRF/EuclideanCadenceVsRenewal.lean",
     "GRF/ExplanatoryAsymmetry.lean",
     "GRF/ExplanatoryNecessity.lean",
@@ -93,6 +94,7 @@
     "GRF/PrincipleConstitution.lean",
     "GRF/ProbabilisticExpectationVsFitness.lean",
     "GRF/ProcessDiscoveryFoundations.lean",
+    "GRF/ProcessFirstVsStrongestRivals.lean",
     "GRF/QuantitativeConstitution.lean",
     "GRF/ReciprocalInductionAndCadence.lean",
     "GRF/RedundantSupports.lean",
@@ -113,15 +115,16 @@
     "GRF/ThreeOntologiesAndAsymmetry.lean",
     "GRF/ToposOfTriadsAndTimbreDuality.lean",
     "GRF/TransformativeRenewal.lean",
+    "GRF/UnifiedRelationalObstruction.lean",
     "GRF/WisdomAndInformation.lean",
     "GRF/WisdomAndIntelligence.lean",
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 483,
+  "theorem_count": 497,
   "category_counts": {
-    "pure_constructive_0_axioms": 250,
-    "intuitionistic_quotient_no_choice": 230,
+    "pure_constructive_0_axioms": 260,
+    "intuitionistic_quotient_no_choice": 234,
     "classical_choice": 3
   },
   "theorems": [
@@ -3146,6 +3149,86 @@
         "Quot.sound"
       ],
       "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessFirstVsStrongestRivals.composition_breaks_intrinsic_substance_prediction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessFirstVsStrongestRivals.scm_value_clamping_vs_relational_channel_creation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedRelationalObstruction.possibilistic_section_exists_while_additive_conservation_fails",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedRelationalObstruction.hitting_cut_eliminates_all_global_viable_realizations",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.EndogenousConstraintRewriting.endogenous_rewrite_can_self_lock_and_fail_siw_strong",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.EndogenousConstraintRewriting.lossy_coarse_graining_hides_deadlock_unlike_faithful_quotient",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.EndogenousConstraintRewriting.complementary_relation_process_co_constitution",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
     }
   ]
 }

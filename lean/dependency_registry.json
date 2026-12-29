@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 2914,
-  "total_kernel_theorems": 919,
+  "total_kernel_declarations": 2964,
+  "total_kernel_theorems": 939,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -30151,6 +30151,386 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.EndogenousConstraintRewriting.EndoConfig",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig.mk.inj",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.mk.injEq",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.rule",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.state",
+        "GRF.EndogenousConstraintRewriting.endoStepUnlock",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig.mk.inj",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.mk.injEq",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.rule",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.state",
+        "GRF.EndogenousConstraintRewriting.endoStepUnlock",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ]
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.EndoConfig.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.EndoConfig.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.EndoConfig.rule",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.endoStepUnlock",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.endoStepUnlock",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ]
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.EndoConfig.state",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.endoStepUnlock",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.endoStepUnlock",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ]
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.complementary_relation_process_co_constitution",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.ruleUnlocked",
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.ruleUnlocked",
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.dying3",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.lossy_coarse_graining_hides_deadlock_unlike_faithful_quotient",
+        "GRF.EndogenousConstraintRewriting.pushedQ"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.lossy_coarse_graining_hides_deadlock_unlike_faithful_quotient",
+        "GRF.EndogenousConstraintRewriting.pushedQ"
+      ]
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.endoStepUnlock",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.rule",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.state"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.rule",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.state"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ]
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.endogenous_rewrite_can_self_lock_and_fail_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.ruleSelfLock",
+        "GRF.EndogenousConstraintRewriting.ruleUnlocked",
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.ruleSelfLock",
+        "GRF.EndogenousConstraintRewriting.ruleUnlocked",
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.rule",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.state",
+        "GRF.EndogenousConstraintRewriting.endoStepUnlock",
+        "GRF.EndogenousConstraintRewriting.ruleBlocked",
+        "GRF.EndogenousConstraintRewriting.ruleUnlocked"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.EndoConfig",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.rule",
+        "GRF.EndogenousConstraintRewriting.EndoConfig.state",
+        "GRF.EndogenousConstraintRewriting.endoStepUnlock",
+        "GRF.EndogenousConstraintRewriting.ruleBlocked",
+        "GRF.EndogenousConstraintRewriting.ruleUnlocked"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.lossyQ",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.lossy_coarse_graining_hides_deadlock_unlike_faithful_quotient",
+        "GRF.EndogenousConstraintRewriting.pushedQ"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.lossy_coarse_graining_hides_deadlock_unlike_faithful_quotient",
+        "GRF.EndogenousConstraintRewriting.pushedQ"
+      ]
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.lossy_coarse_graining_hides_deadlock_unlike_faithful_quotient",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.dying3",
+        "GRF.EndogenousConstraintRewriting.lossyQ",
+        "GRF.EndogenousConstraintRewriting.pushedQ",
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.dying3",
+        "GRF.EndogenousConstraintRewriting.lossyQ",
+        "GRF.EndogenousConstraintRewriting.pushedQ",
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.pushedQ",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.dying3",
+        "GRF.EndogenousConstraintRewriting.lossyQ"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [
+        "GRF.EndogenousConstraintRewriting.dying3",
+        "GRF.EndogenousConstraintRewriting.lossyQ"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.lossy_coarse_graining_hides_deadlock_unlike_faithful_quotient"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.lossy_coarse_graining_hides_deadlock_unlike_faithful_quotient"
+      ]
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.ruleBlocked",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ]
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.ruleSelfLock",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_can_self_lock_and_fail_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_can_self_lock_and_fail_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.EndogenousConstraintRewriting.ruleUnlocked",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.EndogenousConstraintRewriting",
+      "module_sha256": "19d9c9e43ec6dc6ee43cd57909c9d5aac9e068ff78a28733e91df3ec7f6dd5d4",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.complementary_relation_process_co_constitution",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_can_self_lock_and_fail_siw_strong",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.EndogenousConstraintRewriting.complementary_relation_process_co_constitution",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_can_self_lock_and_fail_siw_strong",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_unlocks_previously_inadmissible_step"
+      ]
+    },
+    {
       "name": "GRF.EuclideanCadenceVsRenewal.cyclicStep",
       "decl_kind": "definition",
       "role": "definition",
@@ -33611,6 +33991,9 @@
         "GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer",
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.EndogenousConstraintRewriting.complementary_relation_process_co_constitution",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_can_self_lock_and_fail_siw_strong",
+        "GRF.EndogenousConstraintRewriting.lossy_coarse_graining_hides_deadlock_unlike_faithful_quotient",
         "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
@@ -33645,7 +34028,11 @@
         "GRF.ProbabilisticExpectationVsFitness.bayes_map_selects_obstructed_over_viable",
         "GRF.ProbabilisticExpectationVsFitness.posterior_equivalence_does_not_preserve_fitness",
         "GRF.ProbabilisticExpectationVsFitness.zero_surprise_deadlock_vs_high_surprise_renewal",
-        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
+        "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence",
+        "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
+        "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems"
       ],
       "transitive_reverse_dependents": [
         "GRF.A2CorrectiveAudit.a2_corr_ce107_polarity_quotient_factor_and_original_six_modes",
@@ -33668,6 +34055,9 @@
         "GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer",
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
         "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
+        "GRF.EndogenousConstraintRewriting.complementary_relation_process_co_constitution",
+        "GRF.EndogenousConstraintRewriting.endogenous_rewrite_can_self_lock_and_fail_siw_strong",
+        "GRF.EndogenousConstraintRewriting.lossy_coarse_graining_hides_deadlock_unlike_faithful_quotient",
         "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
@@ -33702,7 +34092,11 @@
         "GRF.ProbabilisticExpectationVsFitness.bayes_map_selects_obstructed_over_viable",
         "GRF.ProbabilisticExpectationVsFitness.posterior_equivalence_does_not_preserve_fitness",
         "GRF.ProbabilisticExpectationVsFitness.zero_surprise_deadlock_vs_high_surprise_renewal",
-        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block"
+        "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence",
+        "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
+        "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
+        "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems"
       ]
     },
     {
@@ -70040,6 +70434,359 @@
       ]
     },
     {
+      "name": "GRF.ProcessFirstVsStrongestRivals.FixedSCM",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.eqY",
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.mk.inj",
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.mk.injEq",
+        "GRF.ProcessFirstVsStrongestRivals.scmReachable",
+        "GRF.ProcessFirstVsStrongestRivals.scm_value_clamping_vs_relational_channel_creation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.eqY",
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.mk.inj",
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.mk.injEq",
+        "GRF.ProcessFirstVsStrongestRivals.scmReachable",
+        "GRF.ProcessFirstVsStrongestRivals.scm_value_clamping_vs_relational_channel_creation"
+      ]
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.FixedSCM.eqY",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.scmReachable",
+        "GRF.ProcessFirstVsStrongestRivals.scm_value_clamping_vs_relational_channel_creation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.scmReachable",
+        "GRF.ProcessFirstVsStrongestRivals.scm_value_clamping_vs_relational_channel_creation"
+      ]
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.FixedSCM.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.FixedSCM.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM",
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM",
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.closedToggle",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence"
+      ]
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ProcessFirstVsStrongestRivals.closedToggle",
+        "GRF.ProcessFirstVsStrongestRivals.openCouplingTrap",
+        "GRF.ProcessFirstVsStrongestRivals.openCouplingViable"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ProcessFirstVsStrongestRivals.closedToggle",
+        "GRF.ProcessFirstVsStrongestRivals.openCouplingTrap",
+        "GRF.ProcessFirstVsStrongestRivals.openCouplingViable"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.composition_breaks_intrinsic_substance_prediction",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ProcessFirstVsStrongestRivals.mmClosedStep",
+        "GRF.ProcessFirstVsStrongestRivals.mmDissolvedStep"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ProcessFirstVsStrongestRivals.mmClosedStep",
+        "GRF.ProcessFirstVsStrongestRivals.mmDissolvedStep"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ProcessFirstVsStrongestRivals.kwHomeostat"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ProcessFirstVsStrongestRivals.kwHomeostat"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.kwHomeostat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation"
+      ]
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.mmClosedStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
+        "GRF.ProcessFirstVsStrongestRivals.mmDissolvedStep"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
+        "GRF.ProcessFirstVsStrongestRivals.mmDissolvedStep"
+      ]
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.mmDissolvedStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.mmClosedStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.mmClosedStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution"
+      ]
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.openCouplingTrap",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence"
+      ]
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.openCouplingViable",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence"
+      ]
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.scmReachable",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM",
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.eqY"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM",
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.eqY"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.scm_value_clamping_vs_relational_channel_creation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ProcessFirstVsStrongestRivals.scm_value_clamping_vs_relational_channel_creation"
+      ]
+    },
+    {
+      "name": "GRF.ProcessFirstVsStrongestRivals.scm_value_clamping_vs_relational_channel_creation",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM",
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.eqY",
+        "GRF.ProcessFirstVsStrongestRivals.scmReachable"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ProcessFirstVsStrongestRivals",
+      "module_sha256": "6d4f0c9baa61d07e7507ac9fa7a259e6d8f526e47751f31a8e15c1d63f11dda8",
+      "transitive_grf_deps": [
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM",
+        "GRF.ProcessFirstVsStrongestRivals.FixedSCM.eqY",
+        "GRF.ProcessFirstVsStrongestRivals.scmReachable"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
       "name": "GRF.QuantitativeConstitution.QualOrdMonoid",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -89025,6 +89772,457 @@
         "GRF.TransformativeRenewal.rigidHomeostasis",
         "GRF.TransformativeRenewal.staticFrozen",
         "GRF.TransformativeRenewal.turnoverSys"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.mk.inj",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.mk.injEq",
+        "GRF.UnifiedRelationalObstruction.ambivalenceCover",
+        "GRF.UnifiedRelationalObstruction.borromeanCover",
+        "GRF.UnifiedRelationalObstruction.holonomyCover",
+        "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
+        "GRF.UnifiedRelationalObstruction.permissiveCover"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.mk.inj",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.mk.injEq",
+        "GRF.UnifiedRelationalObstruction.ambivalenceCover",
+        "GRF.UnifiedRelationalObstruction.borromeanCover",
+        "GRF.UnifiedRelationalObstruction.holonomyCover",
+        "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
+        "GRF.UnifiedRelationalObstruction.permissiveCover",
+        "GRF.UnifiedRelationalObstruction.possibilistic_section_exists_while_additive_conservation_fails",
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
+        "GRF.UnifiedRelationalObstruction.possibilistic_section_exists_while_additive_conservation_fails",
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
+        "GRF.UnifiedRelationalObstruction.possibilistic_section_exists_while_additive_conservation_fails",
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
+        "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
+        "GRF.UnifiedRelationalObstruction.possibilistic_section_exists_while_additive_conservation_fails",
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
+        "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
+        "GRF.UnifiedRelationalObstruction.possibilistic_section_exists_while_additive_conservation_fails",
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.LocalCoverSystem.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.LocalCoverSystem.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.ambivalenceCover",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.borromeanCover",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedRelationalObstruction.gluedAB",
+        "GRF.UnifiedRelationalObstruction.subsysA",
+        "GRF.UnifiedRelationalObstruction.subsysB"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedRelationalObstruction.gluedAB",
+        "GRF.UnifiedRelationalObstruction.subsysA",
+        "GRF.UnifiedRelationalObstruction.subsysB"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.gluedAB",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.subsysA",
+        "GRF.UnifiedRelationalObstruction.subsysB"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.subsysA",
+        "GRF.UnifiedRelationalObstruction.subsysB"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.hitting_cut_eliminates_all_global_viable_realizations",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.holonomyCover",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.permissiveCover",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.possibilistic_section_exists_while_additive_conservation_fails"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.possibilistic_section_exists_while_additive_conservation_fails"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.possibilistic_section_exists_while_additive_conservation_fails",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm",
+        "GRF.UnifiedRelationalObstruction.permissiveCover"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm",
+        "GRF.UnifiedRelationalObstruction.permissiveCover"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.subsysA",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems",
+        "GRF.UnifiedRelationalObstruction.gluedAB"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems",
+        "GRF.UnifiedRelationalObstruction.gluedAB"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.subsysB",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems",
+        "GRF.UnifiedRelationalObstruction.gluedAB"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedRelationalObstruction.collective_viability_from_individually_obstructed_subsystems",
+        "GRF.UnifiedRelationalObstruction.gluedAB"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm",
+        "GRF.UnifiedRelationalObstruction.ambivalenceCover",
+        "GRF.UnifiedRelationalObstruction.borromeanCover",
+        "GRF.UnifiedRelationalObstruction.holonomyCover"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedRelationalObstruction",
+      "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
+      "transitive_grf_deps": [
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm",
+        "GRF.UnifiedRelationalObstruction.ambivalenceCover",
+        "GRF.UnifiedRelationalObstruction.borromeanCover",
+        "GRF.UnifiedRelationalObstruction.holonomyCover"
       ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []

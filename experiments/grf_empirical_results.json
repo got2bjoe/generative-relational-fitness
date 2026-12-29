@@ -1,0 +1,454 @@
+{
+  "description": "GRF First Real-World Empirical Tests Across Two Independently Established Natural Systems",
+  "ecoli_core": {
+    "model": "BiGG e_coli_core (Orth et al. 2010)",
+    "url": "https://bigg.ucsd.edu/static/models/e_coli_core.json",
+    "sha256": "7bedec10576cfe935b19218dc881f3fb14f890a1871448fc19a9b4ee15b448d8",
+    "n_metabolites": 72,
+    "n_reactions": 95,
+    "n_genes": 137,
+    "wt_biomass_flux": 0.873922,
+    "bootstrap_ladder_a2_rpcs": {
+      "food_only_caf_test": "1/16",
+      "food_plus_cofactors": "4/16",
+      "food_plus_cofactors_plus_pep_c_raf_test": "16/16"
+    },
+    "wt_qual_biomass_reactants_reached": "16/16",
+    "benchmark_1a_single_gene_essentiality": {
+      "n_essential_fba": 7,
+      "essential_genes": [
+        "b0720",
+        "b1136",
+        "b1779",
+        "b2415",
+        "b2416",
+        "b2779",
+        "b2926"
+      ],
+      "grf_qualitative_reachability_ce46": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 5,
+        "precision": 0.5,
+        "recall": 0.2857,
+        "f1": 0.3636,
+        "base_rate": 0.051095,
+        "enrichment_over_random": 9.79
+      },
+      "grf_sole_producer_cut_ce47_proxy": {
+        "tp": 0,
+        "fp": 6,
+        "fn": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "base_rate": 0.051095,
+        "enrichment_over_random": 0.0
+      },
+      "substance_gene_degree_at_k": {
+        "tp": 0,
+        "fp": 7,
+        "fn": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "base_rate": 0.051095,
+        "enrichment_over_random": 0.0
+      },
+      "substance_max_metabolite_degree_at_k": {
+        "tp": 1,
+        "fp": 6,
+        "fn": 6,
+        "precision": 0.1429,
+        "recall": 0.1429,
+        "f1": 0.1429,
+        "base_rate": 0.051095,
+        "enrichment_over_random": 2.8
+      },
+      "qualitative_missed_essential_genes": [
+        "b1779",
+        "b2415",
+        "b2416",
+        "b2779",
+        "b2926"
+      ]
+    },
+    "benchmark_1b_pairwise_synthetic_lethality": {
+      "n_non_essential_genes": 130,
+      "n_pairs_tested": 8385,
+      "n_unique_blocked_rxn_sets": 485,
+      "n_true_synthetic_lethal_pairs": 53,
+      "grf_gpr_2cut": {
+        "tp": 9,
+        "fp": 20,
+        "fn": 44,
+        "precision": 0.3103,
+        "recall": 0.1698,
+        "f1": 0.2195,
+        "base_rate": 0.006321,
+        "enrichment_over_random": 49.1
+      },
+      "grf_sole_producer_2cut": {
+        "tp": 2,
+        "fp": 61,
+        "fn": 51,
+        "precision": 0.0317,
+        "recall": 0.0377,
+        "f1": 0.0345,
+        "base_rate": 0.006321,
+        "enrichment_over_random": 5.02
+      },
+      "grf_union_gpr_or_producer_2cut": {
+        "tp": 10,
+        "fp": 79,
+        "fn": 43,
+        "precision": 0.1124,
+        "recall": 0.1887,
+        "f1": 0.1408,
+        "base_rate": 0.006321,
+        "enrichment_over_random": 17.78
+      },
+      "grf_qualitative_reachability_2cut": {
+        "tp": 13,
+        "fp": 248,
+        "fn": 40,
+        "precision": 0.0498,
+        "recall": 0.2453,
+        "f1": 0.0828,
+        "base_rate": 0.006321,
+        "enrichment_over_random": 7.88
+      },
+      "substance_degree_sum_at_n_sl": {
+        "tp": 1,
+        "fp": 52,
+        "fn": 52,
+        "precision": 0.0189,
+        "recall": 0.0189,
+        "f1": 0.0189,
+        "base_rate": 0.006321,
+        "enrichment_over_random": 2.99
+      },
+      "substance_degree_prod_at_n_sl": {
+        "tp": 1,
+        "fp": 52,
+        "fn": 52,
+        "precision": 0.0189,
+        "recall": 0.0189,
+        "f1": 0.0189,
+        "base_rate": 0.006321,
+        "enrichment_over_random": 2.99
+      },
+      "substance_degree_prod_at_k_union": {
+        "tp": 1,
+        "fp": 88,
+        "fn": 52,
+        "precision": 0.0112,
+        "recall": 0.0189,
+        "f1": 0.0141,
+        "base_rate": 0.006321,
+        "enrichment_over_random": 1.78
+      },
+      "n_sl_unexplained_by_local_2cut_flux_conservation": 43,
+      "sample_true_sl_pairs": [
+        [
+          "b0118",
+          "b1276"
+        ],
+        [
+          "b0451",
+          "s0001"
+        ],
+        [
+          "b0721",
+          "b3956"
+        ],
+        [
+          "b0722",
+          "b3956"
+        ],
+        [
+          "b0723",
+          "b3956"
+        ],
+        [
+          "b0724",
+          "b3956"
+        ],
+        [
+          "b0767",
+          "b3919"
+        ],
+        [
+          "b0767",
+          "b4025"
+        ],
+        [
+          "b1297",
+          "b3870"
+        ],
+        [
+          "b1761",
+          "b3212"
+        ],
+        [
+          "b1761",
+          "b3213"
+        ],
+        [
+          "b1817",
+          "b2417"
+        ],
+        [
+          "b1818",
+          "b2417"
+        ],
+        [
+          "b1819",
+          "b2417"
+        ],
+        [
+          "b1852",
+          "b3919"
+        ]
+      ],
+      "sample_flux_conservation_sl_pairs": [
+        [
+          "b0721",
+          "b3956"
+        ],
+        [
+          "b0722",
+          "b3956"
+        ],
+        [
+          "b0723",
+          "b3956"
+        ],
+        [
+          "b0724",
+          "b3956"
+        ],
+        [
+          "b0767",
+          "b3919"
+        ],
+        [
+          "b0767",
+          "b4025"
+        ],
+        [
+          "b1761",
+          "b3212"
+        ],
+        [
+          "b1761",
+          "b3213"
+        ],
+        [
+          "b1852",
+          "b3919"
+        ],
+        [
+          "b1852",
+          "b4025"
+        ]
+      ]
+    }
+  },
+  "ecological_M_PL_001": {
+    "network_name": "M_PL_001",
+    "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_001",
+    "sha256": "93cd25de9a90065aaedeac4e0ce690f2d2cf6bf2fe9d0243d82b229ac724e0bf",
+    "n_plants": 84,
+    "n_pollinators": 101,
+    "n_links": 361,
+    "benchmark_2a_single_keystone": {
+      "n_keystone_pollinators": 14,
+      "grf_minimal_1cut_exact": {
+        "tp": 14,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "base_rate": 0.138614,
+        "enrichment_over_random": 7.21
+      },
+      "substance_degree_at_k": {
+        "tp": 6,
+        "fp": 8,
+        "fn": 8,
+        "precision": 0.4286,
+        "recall": 0.4286,
+        "f1": 0.4286,
+        "base_rate": 0.138614,
+        "enrichment_over_random": 3.09
+      },
+      "substance_weight_sum_at_k": {
+        "tp": 6,
+        "fp": 8,
+        "fn": 8,
+        "precision": 0.4286,
+        "recall": 0.4286,
+        "f1": 0.4286,
+        "base_rate": 0.138614,
+        "enrichment_over_random": 3.09
+      }
+    },
+    "benchmark_2b_pairwise_synthetic_extinction": {
+      "n_non_keystone_pollinators": 87,
+      "n_pairs_tested": 3741,
+      "n_true_synthetic_extinction_pairs": 1,
+      "grf_minimal_2cut_exact": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "base_rate": 0.000267,
+        "enrichment_over_random": 3741.0
+      },
+      "substance_degree_sum_at_n_syn": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "base_rate": 0.000267,
+        "enrichment_over_random": 0.0
+      },
+      "substance_degree_prod_at_n_syn": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "base_rate": 0.000267,
+        "enrichment_over_random": 0.0
+      },
+      "substance_weight_sum_at_n_syn": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "base_rate": 0.000267,
+        "enrichment_over_random": 0.0
+      },
+      "sample_synthetic_pairs": [
+        {
+          "a": "Liphanthus sp1 M_PL_001",
+          "b": "Liphanthus sp2 M_PL_001",
+          "n_plants_extinct": 1
+        }
+      ]
+    }
+  },
+  "ecological_M_PL_044": {
+    "network_name": "M_PL_044",
+    "url": "https://www.web-of-life.es/get_networks.php?network_name=M_PL_044",
+    "sha256": "836f6be2cde5d28bc5709132d1e5e0ce70295bd84b3766c2f2d9b50bb9728675",
+    "n_plants": 110,
+    "n_pollinators": 609,
+    "n_links": 1125,
+    "benchmark_2a_single_keystone": {
+      "n_keystone_pollinators": 23,
+      "grf_minimal_1cut_exact": {
+        "tp": 23,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "base_rate": 0.037767,
+        "enrichment_over_random": 26.48
+      },
+      "substance_degree_at_k": {
+        "tp": 8,
+        "fp": 15,
+        "fn": 15,
+        "precision": 0.3478,
+        "recall": 0.3478,
+        "f1": 0.3478,
+        "base_rate": 0.037767,
+        "enrichment_over_random": 9.21
+      },
+      "substance_weight_sum_at_k": {
+        "tp": 4,
+        "fp": 19,
+        "fn": 19,
+        "precision": 0.1739,
+        "recall": 0.1739,
+        "f1": 0.1739,
+        "base_rate": 0.037767,
+        "enrichment_over_random": 4.6
+      }
+    },
+    "benchmark_2b_pairwise_synthetic_extinction": {
+      "n_non_keystone_pollinators": 586,
+      "n_pairs_tested": 171405,
+      "n_true_synthetic_extinction_pairs": 3,
+      "grf_minimal_2cut_exact": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "base_rate": 1.8e-05,
+        "enrichment_over_random": 57135.0
+      },
+      "substance_degree_sum_at_n_syn": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "base_rate": 1.8e-05,
+        "enrichment_over_random": 0.0
+      },
+      "substance_degree_prod_at_n_syn": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "base_rate": 1.8e-05,
+        "enrichment_over_random": 0.0
+      },
+      "substance_weight_sum_at_n_syn": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "base_rate": 1.8e-05,
+        "enrichment_over_random": 0.0
+      },
+      "sample_synthetic_pairs": [
+        {
+          "a": "Attalus chujoanus ",
+          "b": "Calliphora lata ",
+          "n_plants_extinct": 1
+        },
+        {
+          "a": "Bibio sp1 M_PL_044",
+          "b": "Elaphromyia imcompleta ",
+          "n_plants_extinct": 1
+        },
+        {
+          "a": "Chaticodoma sculpturalis ",
+          "b": "Unidentified sp259 M_PL_044",
+          "n_plants_extinct": 1
+        }
+      ]
+    }
+  }
+}

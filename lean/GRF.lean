@@ -109,3 +109,6 @@ import GRF.CTNetMorphismsAndTransfer
 import GRF.OpenFiberAndReciprocalBridges
 import GRF.HierarchicalBayesAndFullCostMDL
 import GRF.EuclideanCadenceVsRenewal
+import GRF.ProcessFirstVsStrongestRivals
+import GRF.UnifiedRelationalObstruction
+import GRF.EndogenousConstraintRewriting
