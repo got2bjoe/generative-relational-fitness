@@ -105,3 +105,25 @@ Because glucose import (`GLCpts`) requires `pep_c` to produce `g6p_c` and `pyr_c
 | Complementary relation–process co-constitution & endogenous rewriting | **Established constructively** (including honest self-lock pathology and lossy coarse-graining deadlock masking). |
 | Empirical grounding in independently established natural systems | **First real-data grounding achieved** (*E. coli* `pep_c` bootstrap barrier `1/16 → 4/16 → 16/16`, `49.1×` synthetic-lethality enrichment, `CE15`/`CE47` conservation boundary `81.1%`, and two real plant-pollinator webs). |
 | **Still Honestly Open** | (1) `C2_NON_EXTENSIONAL_COMPOSITION` (purely extensional quotient obstruction proved; non-extensional foundation remains open); (2) non-monotone intrinsic combiners; (3) dynamic/weighted ecological cascades (beyond static bipartite extinction) and genome-scale metabolic models (`iML1515`); (4) `8` continuous Stage-2 Mathlib theorems & `3` legacy `Classical.choice` theorems. |
+
+---
+
+## 5. Foundational Ontological Investigation — Pre-`IsSIW_Strong` Complementarity, Compositional Novelty & Compositional Black-Box Rivals (`+10` Choice-Free Theorems; `111` Files Clean, `507` Audited Theorems)
+
+Per Joseph's and ChatGPT's foundational priority decision, further applied wet-lab bioinformatics benchmarking (e.g., Keio Collection *in vivo* survival) is **intentionally deferred** in favor of directly advancing the core ontological thesis. [`lean/GRF/FoundationalOntologicalInvariants.lean`](../lean/GRF/FoundationalOntologicalInvariants.lean) (`10` theorems: **`5`** pure `[]`, **`3`** `[propext]`, **`2`** `[propext, Quot.sound]`, **`0`** `Classical.choice`; secular scan `0` hits) establishes:
+
+- **Part A — Relation–Process Complementarity Without Presupposing `IsSIW_Strong` (Theorems 1–3, all `[]`):**
+  - `pure_unconstrained_process_erases_consequential_distinction`: Universal `{S O : Type}` proof that unconstrained process (`∀ x y, R x y`) erases all reachable observational distinction—zero `IsSIW_Strong` assumed.
+  - `pure_static_relation_without_actualizing_transition_is_operationally_inert`: Universal `{S : Type}` proof that any two static relations generate identical (empty) state changes under an inert identity process.
+  - `metaphysical_fork_static_platonism_not_refuted_by_logic_alone`: **Honest boundary**—static relations remain mathematically distinct even under an inert process, so logic alone refutes static Platonism only given the ontological premise of actualized consequential differentiation.
+- **Part B — Ontological Novelty Through Composition (Theorems 4–6):**
+  - `compositional_superadditive_affordance_emergence`: Neither part admits `()` alone, yet `compose a b` admits `()`.
+  - `compositional_subadditive_constraint_emergence`: Both parts admit `()` alone, yet `compose a b` forbids `()` (new operative constraints emerge alongside new enabling capacities).
+  - `unbounded_compositional_novelty_escapes_every_finite_catalog`: Universal proof that unboundedly generated affordance levels escape every finite static `Fin K` catalog.
+- **Part C — Invariant Ontology vs. Newman Vacuity & Compositional Black-Box Rivals (Theorems 7–10):**
+  - `shallow_redescription_vacuity_newman_bound` (Newman 1928): Transport along any bijection reproduces relational structure trivially—shared notation across equinumerous domains proves nothing ontologically without independent constraints.
+  - `non_isomorphic_substrate_invariant_forcing`: Constructive `Fin 4 ↛ Fin 3` proof paired with identical minimal enabling-cut collapse across non-isomorphic substrates.
+  - `smc_blackbox_equivalence_hides_interior_participatory_vulnerability` (**head-to-head vs. Baez & Pollard 2017 open-network black-boxing**): Two open networks (`netFragile`, `netRedundant`) with **identical** external input-to-output black-box relations behave **oppositely** when interior node `1` is surgically removed (`netRedundant` survives, `netFragile` collapses).
+  - `co_constitutive_triad_irreducibility_without_circularity`: Separates ordering without fitting (`orderedDeadEnd`), compatibility without differentiation (`totalCompat`), and joint selective participation (`selectiveToggle`).
+
+**Updated Repository Verification (`python3 lean/scripts/audit_lean.py`):** **PASSED** — **`111`** Lean files clean (`0` `sorry`/`admit`/`axiom`/`opaque`/`constant`), **`507`** audited theorems (`265` `[]`, `239` intuitionistic-no-choice, `3` legacy `Classical.choice`), **`2,997`** declarations (**`953`** theorems), `127` formal refutations (`CE1–CE127`), `13` non-kernel pending/open items isolated.

@@ -112,3 +112,4 @@ import GRF.EuclideanCadenceVsRenewal
 import GRF.ProcessFirstVsStrongestRivals
 import GRF.UnifiedRelationalObstruction
 import GRF.EndogenousConstraintRewriting
+import GRF.FoundationalOntologicalInvariants

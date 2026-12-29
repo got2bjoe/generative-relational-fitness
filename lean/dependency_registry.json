@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 2964,
-  "total_kernel_theorems": 939,
+  "total_kernel_declarations": 2997,
+  "total_kernel_theorems": 953,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -33997,6 +33997,7 @@
         "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
+        "GRF.FoundationalOntologicalInvariants.co_constitutive_triad_irreducibility_without_circularity",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
@@ -34061,6 +34062,7 @@
         "GRF.EuclideanCadenceVsRenewal.euclidean_tresillo_cycle_satisfies_siw_strong",
         "GRF.FormalHardening.wplus_ce53_weak_siw_admits_stagnant_loop_refuted_by_strong_siw",
         "GRF.FormalHardening.wplus_hardened_synthesis_bridge",
+        "GRF.FoundationalOntologicalInvariants.co_constitutive_triad_irreducibility_without_circularity",
         "GRF.HarmonicSelectivityAndObstruction.x9_ce62_permissiveness_selectivity_collapse_unification",
         "GRF.HexatonicAndBraidHardening.x_ce75_hexatonic_smoothness_independent_of_acoustic_consonance",
         "GRF.HexatonicAndBraidHardening.y_ce76_braid_topology_underdetermines_dynamics_while_avoiding_collision",
@@ -35327,6 +35329,773 @@
       "transitive_reverse_dependents": [
         "GRF.FoundationalInvariance.m4_full_triad_transport_invariance"
       ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.admits",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.compose",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.mk.inj",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.mk.injEq",
+        "GRF.FoundationalOntologicalInvariants.subaddSys",
+        "GRF.FoundationalOntologicalInvariants.superaddSys"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.admits",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.compose",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.mk.inj",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.mk.injEq",
+        "GRF.FoundationalOntologicalInvariants.compositional_subadditive_constraint_emergence",
+        "GRF.FoundationalOntologicalInvariants.compositional_superadditive_affordance_emergence",
+        "GRF.FoundationalOntologicalInvariants.subaddSys",
+        "GRF.FoundationalOntologicalInvariants.superaddSys"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.admits",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.compositional_subadditive_constraint_emergence",
+        "GRF.FoundationalOntologicalInvariants.compositional_superadditive_affordance_emergence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.compositional_subadditive_constraint_emergence",
+        "GRF.FoundationalOntologicalInvariants.compositional_superadditive_affordance_emergence"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.compose",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.compositional_subadditive_constraint_emergence",
+        "GRF.FoundationalOntologicalInvariants.compositional_superadditive_affordance_emergence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.compositional_subadditive_constraint_emergence",
+        "GRF.FoundationalOntologicalInvariants.compositional_superadditive_affordance_emergence"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.OpenNet",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet.activeEdge",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.mk.inj",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.mk.injEq",
+        "GRF.FoundationalOntologicalInvariants.blackBox",
+        "GRF.FoundationalOntologicalInvariants.netFragile",
+        "GRF.FoundationalOntologicalInvariants.netRedundant",
+        "GRF.FoundationalOntologicalInvariants.removeNode1"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet.activeEdge",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.mk.inj",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.mk.injEq",
+        "GRF.FoundationalOntologicalInvariants.blackBox",
+        "GRF.FoundationalOntologicalInvariants.netFragile",
+        "GRF.FoundationalOntologicalInvariants.netRedundant",
+        "GRF.FoundationalOntologicalInvariants.removeNode1",
+        "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.OpenNet.activeEdge",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.blackBox",
+        "GRF.FoundationalOntologicalInvariants.netRedundant",
+        "GRF.FoundationalOntologicalInvariants.removeNode1",
+        "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.blackBox",
+        "GRF.FoundationalOntologicalInvariants.netRedundant",
+        "GRF.FoundationalOntologicalInvariants.removeNode1",
+        "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.OpenNet.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.OpenNet.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.mk.inj"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.mk.inj"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.actualized",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.metaphysical_fork_static_platonism_not_refuted_by_logic_alone",
+        "GRF.FoundationalOntologicalInvariants.pure_static_relation_without_actualizing_transition_is_operationally_inert"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.metaphysical_fork_static_platonism_not_refuted_by_logic_alone",
+        "GRF.FoundationalOntologicalInvariants.pure_static_relation_without_actualizing_transition_is_operationally_inert"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.blackBox",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.activeEdge"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.activeEdge"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.co_constitutive_triad_irreducibility_without_circularity",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.FoundationalOntologicalInvariants.orderedDeadEnd",
+        "GRF.FoundationalOntologicalInvariants.selectiveToggle",
+        "GRF.FoundationalOntologicalInvariants.totalCompat"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.FoundationalOntologicalInvariants.orderedDeadEnd",
+        "GRF.FoundationalOntologicalInvariants.selectiveToggle",
+        "GRF.FoundationalOntologicalInvariants.totalCompat"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.compositional_subadditive_constraint_emergence",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.admits",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.compose",
+        "GRF.FoundationalOntologicalInvariants.subaddSys"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.admits",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.compose",
+        "GRF.FoundationalOntologicalInvariants.subaddSys"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.compositional_superadditive_affordance_emergence",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.admits",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.compose",
+        "GRF.FoundationalOntologicalInvariants.superaddSys"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.admits",
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem.compose",
+        "GRF.FoundationalOntologicalInvariants.superaddSys"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.cutCollapses",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.non_isomorphic_substrate_invariant_forcing"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.non_isomorphic_substrate_invariant_forcing"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.inertStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.metaphysical_fork_static_platonism_not_refuted_by_logic_alone",
+        "GRF.FoundationalOntologicalInvariants.pure_static_relation_without_actualizing_transition_is_operationally_inert"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.metaphysical_fork_static_platonism_not_refuted_by_logic_alone",
+        "GRF.FoundationalOntologicalInvariants.pure_static_relation_without_actualizing_transition_is_operationally_inert"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.metaphysical_fork_static_platonism_not_refuted_by_logic_alone",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.actualized",
+        "GRF.FoundationalOntologicalInvariants.inertStep",
+        "GRF.FoundationalOntologicalInvariants.pure_static_relation_without_actualizing_transition_is_operationally_inert",
+        "GRF.FoundationalOntologicalInvariants.staticRelA",
+        "GRF.FoundationalOntologicalInvariants.staticRelB"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.actualized",
+        "GRF.FoundationalOntologicalInvariants.inertStep",
+        "GRF.FoundationalOntologicalInvariants.pure_static_relation_without_actualizing_transition_is_operationally_inert",
+        "GRF.FoundationalOntologicalInvariants.staticRelA",
+        "GRF.FoundationalOntologicalInvariants.staticRelB"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.netFragile",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.netRedundant",
+        "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.netRedundant",
+        "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.netRedundant",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.activeEdge",
+        "GRF.FoundationalOntologicalInvariants.netFragile"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.activeEdge",
+        "GRF.FoundationalOntologicalInvariants.netFragile"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.non_isomorphic_substrate_invariant_forcing",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.cutCollapses"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.cutCollapses"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.orderedDeadEnd",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.co_constitutive_triad_irreducibility_without_circularity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.co_constitutive_triad_irreducibility_without_circularity"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.pure_static_relation_without_actualizing_transition_is_operationally_inert",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.actualized",
+        "GRF.FoundationalOntologicalInvariants.inertStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.actualized",
+        "GRF.FoundationalOntologicalInvariants.inertStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.metaphysical_fork_static_platonism_not_refuted_by_logic_alone"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.metaphysical_fork_static_platonism_not_refuted_by_logic_alone"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.pure_unconstrained_process_erases_consequential_distinction",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.removeNode1",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.activeEdge"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.activeEdge"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.selectiveToggle",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.co_constitutive_triad_irreducibility_without_circularity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.co_constitutive_triad_irreducibility_without_circularity"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.shallow_redescription_vacuity_newman_bound",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.smc_blackbox_equivalence_hides_interior_participatory_vulnerability",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet.activeEdge",
+        "GRF.FoundationalOntologicalInvariants.blackBox",
+        "GRF.FoundationalOntologicalInvariants.netFragile",
+        "GRF.FoundationalOntologicalInvariants.netRedundant",
+        "GRF.FoundationalOntologicalInvariants.removeNode1"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.OpenNet",
+        "GRF.FoundationalOntologicalInvariants.OpenNet.activeEdge",
+        "GRF.FoundationalOntologicalInvariants.blackBox",
+        "GRF.FoundationalOntologicalInvariants.netFragile",
+        "GRF.FoundationalOntologicalInvariants.netRedundant",
+        "GRF.FoundationalOntologicalInvariants.removeNode1"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.staticRelA",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.metaphysical_fork_static_platonism_not_refuted_by_logic_alone"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.metaphysical_fork_static_platonism_not_refuted_by_logic_alone"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.staticRelB",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.metaphysical_fork_static_platonism_not_refuted_by_logic_alone"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.metaphysical_fork_static_platonism_not_refuted_by_logic_alone"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.subaddSys",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.compositional_subadditive_constraint_emergence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.compositional_subadditive_constraint_emergence"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.superaddSys",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [
+        "GRF.FoundationalOntologicalInvariants.CompositionalAffordanceSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.compositional_superadditive_affordance_emergence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.compositional_superadditive_affordance_emergence"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.totalCompat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.co_constitutive_triad_irreducibility_without_circularity"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.FoundationalOntologicalInvariants.co_constitutive_triad_irreducibility_without_circularity"
+      ]
+    },
+    {
+      "name": "GRF.FoundationalOntologicalInvariants.unbounded_compositional_novelty_escapes_every_finite_catalog",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.FoundationalOntologicalInvariants",
+      "module_sha256": "16ada4ad200cd39908091c1fc442693cfed510d2637fa09fda4eef1534c9aa6d",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
     },
     {
       "name": "GRF.Foundations.ConsequentialDiff",
