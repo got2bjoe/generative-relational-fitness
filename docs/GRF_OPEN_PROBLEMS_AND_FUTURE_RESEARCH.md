@@ -163,6 +163,24 @@ These adjacent research programs anchor critical comparison before asserting exp
 - **`[18]`** Floridi, L. (2011). *The Philosophy of Information*. Oxford University Press; Bateson, G. (1972). *Steps to an Ecology of Mind*. Ballantine Books.
 - **`[19]`** Putnam, H. (1967). Psychological predicates. In W. H. Capitan & D. D. Merrill (Eds.), *Art, Mind, and Religion*. University of Pittsburgh Press; Fodor, J. A. (1974). Special sciences (or: The disunity of science as a working hypothesis). *Synthese*, 28, 97–115.
 
+---
+
+### Addendum — Post-Phase C2 Foundational Open Problems *(Proposed Update, Pinned to `aaa7553`)*
+
+*The sections above preserve the Post-Phase W+ (`a946efb`) open-problems snapshot unchanged. Phases X, Y, Z, A2, B2, and C2 (`CE57–CE127`) resolved several scoped constructions while clarifying three additional domain-agnostic frontiers proposed for Cycle-2 continuation (none started or authorized yet; subject to `FOUNDATIONAL_RESEARCH_CHARTER.md` §5):*
+
+1. **Applied wisdom, moral patiency, and contestable evaluator governance *(Proposed Phase D2)*:**
+   - Formalize the boundary separating descriptive relational fitness from explicitly supplied normative commitments, moral patiency, agency, vulnerability, intention vs. consequence, accountability, and repair — including independence countermodels where identical descriptive structures carry distinct obligations or where local gains foreclose vulnerable participants.
+   - Formalize evaluators as bounded participants inside the system, specifying revision authority, appeal/exit paths, provenance, and anti-self-certifying checks without creating a monolithic normative score.
+2. **Nonexclusive internal polarity of derivative substance and counterfactual role attribution *(Proposed Phase E2)*:**
+   - Following the `A2`/`B2` results (`CE99`, `CE107`, `CE111–CE120`), investigate whether derivative determinations exhibit a general internal polarity without assuming life/death, good/evil, sign reversal, or binary involution — explicitly allowing the invariant to remain underdetermined.
+   - Extend matched-role results to general counterfactual role attribution over reconditionable contexts, showing how identical artifacts can simultaneously enable and impair distinct participants across horizons.
+3. **Discovery-layer separations, quotient reflection, individuation, and asymmetric disclosure *(Proposed Phase F2 — prospective cluster to be decomposed by actual question when initiated)*:**
+   - **Proxy separation:** Construct explicit countermodels separating relational fitness from majority/constant-output accuracy, raw hub degree, and compression ratio (complementing `CE48`, `CE50`, `CE53–CE55`), and formalize constant-output informational filters alongside `IsCoupledInfoOrg`.
+   - **Evidence-sensitive quotient reflection:** Extend the forward relational simulation and coarse-equivalence analysis (`CE27`) to multivalued evidence-sensitive quotients, preserving and reflecting continuations and distinguishing obstruction from missing evidence.
+   - **Continuation-indexed process individuation & asymmetric disclosure:** Characterize process identity across ambiguous multi-cause factorizations and changing contexts, and formalize non-symmetric, non-guaranteed reciprocal disclosure between informational organization and relational fitting.
+   - **Open-ended rule emergence & atemporal scope:** Maintain the open questions of genuinely open-ended constraint transformation beyond `ruleEmergGRF` and non-extensional rivalry against modal-information / substance accounts, keeping clock-free mathematical representation strictly distinct from physical cosmology.
+
 ### Research priorities and publication status
 
 Directions 1–4 directly strengthen the core philosophical and foundational synthesis; Directions 5–6 open standalone mathematical and empirical research streams; Direction 7 sharpens methodology across all of them. Ordering is provisional rather than an obligation to complete all directions before publishing established work.
