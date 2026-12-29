@@ -114,3 +114,4 @@ import GRF.UnifiedRelationalObstruction
 import GRF.EndogenousConstraintRewriting
 import GRF.FoundationalOntologicalInvariants
 import GRF.UnifiedParticipatoryCore
+import GRF.UnifiedCoreTheory

@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 112,
+  "files_checked": 113,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -116,6 +116,7 @@
     "GRF/ThreeOntologiesAndAsymmetry.lean",
     "GRF/ToposOfTriadsAndTimbreDuality.lean",
     "GRF/TransformativeRenewal.lean",
+    "GRF/UnifiedCoreTheory.lean",
     "GRF/UnifiedParticipatoryCore.lean",
     "GRF/UnifiedRelationalObstruction.lean",
     "GRF/WisdomAndInformation.lean",
@@ -123,10 +124,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 521,
+  "theorem_count": 531,
   "category_counts": {
-    "pure_constructive_0_axioms": 271,
-    "intuitionistic_quotient_no_choice": 247,
+    "pure_constructive_0_axioms": 278,
+    "intuitionistic_quotient_no_choice": 250,
     "classical_choice": 3
   },
   "theorems": [
@@ -3379,6 +3380,64 @@
     },
     {
       "theorem": "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }

@@ -65,3 +65,39 @@ Zero extra fields, zero `hasForm : Bool`, zero `Orientation` enum, zero external
 1. **Finite witnesses vs. continuous dynamics:** While Theorems 1, 2, 11, 13, and 8 hold over arbitrary/infinite carriers (`{P : Type}` / `Nat`), the concrete polarity, novelty, obstruction, and black-box vulnerability witnesses operate on finite discrete `Fin n` carriers.
 2. **`C2_NON_EXTENSIONAL_COMPOSITION` remains OPEN:** Theorem 14 sharpens why proof-relevant provenance (`Type`) separates derivation history whereas `Prop`/element quotients erase it.
 3. **Metaphysical fork & empirical validation:** Pure logic does not refute static Platonism without actualized consequential differentiation; independent wet-lab validation remains intentionally deferred; the `13` isolated Stage-2 Mathlib/open items and `3` legacy `Classical.choice` theorems remain unchanged.
+
+---
+
+## 5. Second Pass — `UnifiedCoreTheory.lean` (`+10` Choice-Free Theorems)
+
+**Module:** [`lean/GRF/UnifiedCoreTheory.lean`](../lean/GRF/UnifiedCoreTheory.lean)  
+**Updated Audit Status:** `python3 lean/scripts/audit_lean.py` **PASSED**  
+- **113** Lean files clean *(up from 112)*
+- **531** audited theorems *(exact `+10` from 521)*:
+  - `pure_constructive_0_axioms`: **278** (`+7`)
+  - `intuitionistic_quotient_no_choice`: **250** (`+3`)
+  - `classical_choice`: **3** *(unchanged — all 24 Unified Participatory Core theorems are 100% choice-free)*
+- **Dependency registry:** **3,080** declarations (**990** theorems), **127** formal refutations (`CE1–CE127`), **13** non-kernel pending/open items cleanly isolated.
+- **Secular scan:** `0` hits (`SECULAR_SCAN_CLEAN`).
+
+This second pass directly answers three foundational questions raised after `UnifiedParticipatoryCore.lean` (`eddfb97`): (1) genuinely deriving earlier GRF structures rather than only building analogous examples, (2) constituting new operative rules endogenously rather than only growing a fixed-rule envelope, and (3) establishing recursive structural invariance — while sharpening the `C2_NON_EXTENSIONAL_COMPOSITION` boundary.
+
+| # | Theorem | Axioms | What It Establishes |
+| :---: | --- | --- | --- |
+| 1 | `coreToGRFSpace_equiv_and_twoSorted_embedding` | `['propext']` | Distinguishes **representational equivalence** (`ParticipatoryCore P ≃ GRFSpace P P`, `Admissible ↔ Aff`) from a **genuine two-sorted embedding** `twoSortedToCore : GRFSpace W P → ParticipatoryCore (W ⊕ P)` preserving `Fit`, `Admissible`, `CompFit`, and `CtxEq → ObsEquiv`. |
+| 2 | `portProfileCore_derives_c2_fits_and_contraction` | `[]` | Derives Phase C2 modal fitting (`Fits ↔ Aff`), single-step `contract`, and `ValidTerm` interface generation inside `portProfileCore k` (noting projection forgets channel provenance when two channels produce equal profiles). |
+| 3 | `coreToLocalCover_derives_obstruction_schema` | `['propext', 'Quot.sound']` | Derives `LocalCoverSystem` local satisfiability and global sections directly from per-context and simultaneous `Aff` compatibility, instantiating directly to `obstructCore`. |
+| 4 | `endogenous_rule_constitution_escapes_base_rule_algebra` | `[]` | Constituted derivative `2` (`0 + 1 ⇝ 2`) indexes object-level rule `RuleOf ruleGenCore 2` containing `2 → 3`, strictly outside `R0`, `R1`, union, intersection, `R0 ∘ R1`, `R1 ∘ R0`, and the entire positive relational algebra `BaseRuleAlg R0 R1`. |
+| 5 | `second_order_endogenous_rule_transformation_creates_siw_strong` | `[]` | Neither base rules `0`, `1` nor first-order derivative rule `2` satisfies `IsSIW_Strong`, yet second-order derivative `3` (`2 + 2 ⇝ 3`) indexes an object-level toggle `0 ↔ 1` satisfying `IsSIW_Strong`. |
+| 6 | `invHomComp_preserves_invariance_conditions_recursively` | `['propext', 'Quot.sound']` | Universal `{P1 P2 P3 : Type}` composition closure of `InvCoreHom`, preserving `stepReflects`, `nonCollapsing`, `Gen`, and `IsSIW_Strong` inductively along arbitrary finite chains. |
+| 7 | `genStep_recursive_monotonicity_barrier_and_equivariance` | `[]` | Universal across arbitrary `{P1 P2 : Type}` and all depths `n : Nat`: `GenStep` monotonicity, soundness into `Gen`, bootstrap barriers from any `IsCompClosed` set, and `CoreHom` equivariance. |
+| 8 | `genStep_siw_strong_not_automatically_invariant` | `[]` | Honest countermodel on `Fin 5` (`depthOscCore`): `IsSIW_Strong` oscillates `False` (`n = 0`) → `True` (`n = 1`) → `False` (`n = 2`) when constituted flooder `2` destroys contrast. |
+| 9 | `ctxEq_input_congruence_universal` | `[]` | Universal `{P : Type}` proof that `comp` is always extensional in both input slots modulo `CtxEq`. |
+| 10 | `nondeterministic_core_forbids_functional_quotient_factorization` | `[]` | Universal `{P : Type}` impossibility: whenever `(a, b)` yields two `CtxEq`-distinguishable outcomes `c1, c2`, no function `f : P → P → P` characterizes `C.comp` modulo `CtxEq` (witnessed explicitly on `Fin 3` `nondetCore`). |
+
+### Honest Limits of the Second Pass
+
+1. **Object-level rules vs. meta-level `comp`:** Theorems 4–5 establish genuine endogenous constitution and second-order transformation of **object-level** operative rules `RuleOf C r := fun x y => C.comp x r y`, while the ambient ternary meta-relation `comp` remains fixed. A self-modifying meta-relation would require a different (higher-order or stratified) mathematical foundation.
+2. **Representational equivalence vs. derivation:** Theorem 1 explicitly distinguishes the definitional equivalence on `W = P` from genuine embedding of distinct carriers `W ⊕ P`; Theorems 2–3 derive C2 fitting/contraction and `LocalCoverSystem` obstruction directly from `comp`, without yet collapsing every specialized Mathlib/Stage-2 module into `ParticipatoryCore`.
+3. **Depth invariance is conditional, not automatic:** Theorem 8 proves `IsSIW_Strong` is **not** preserved automatically across generation depth; preservation requires explicit non-flooding / morphism conditions (Theorems 6–7).
+4. **`C2_NON_EXTENSIONAL_COMPOSITION` remains OPEN:** Theorems 9–10 sharpen the exact boundary — input slots are always `CtxEq`-congruent, while nondeterministic open-fiber outcomes forbid functional quotient factorization modulo `CtxEq`.

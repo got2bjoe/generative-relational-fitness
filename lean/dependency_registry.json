@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 3050,
-  "total_kernel_theorems": 975,
+  "total_kernel_declarations": 3080,
+  "total_kernel_theorems": 990,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -34033,6 +34033,9 @@
         "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
         "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
         "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
@@ -34102,6 +34105,9 @@
         "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
         "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
         "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
@@ -36844,6 +36850,7 @@
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
         "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation",
         "GRF.TransformativeRenewal.u2_dissonant_dissolution_unlocks_wider_fitness",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
         "GRF.WisdomAndInformation.w2_ce48_terminal_information_refutes_full_wisdom_constitutive_priority",
         "GRF.WisdomAndInformation.w2_sustained_information_requires_generative_wisdom",
         "GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation",
@@ -36886,6 +36893,7 @@
         "GRF.StructuralSelectivity.v1_ce42_rarity_is_not_explanatory_fitness",
         "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation",
         "GRF.TransformativeRenewal.u2_dissonant_dissolution_unlocks_wider_fitness",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
         "GRF.WisdomAndInformation.w2_ce48_terminal_information_refutes_full_wisdom_constitutive_priority",
         "GRF.WisdomAndInformation.w2_sustained_information_requires_generative_wisdom",
         "GRF.WisdomAndIntelligence.w3_evaluative_vs_constitutive_priority_separation",
@@ -36911,10 +36919,12 @@
         "GRF.GRFWorldCore.GRFSpace.Fit"
       ],
       "direct_reverse_dependents": [
-        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes"
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding"
       ],
       "transitive_reverse_dependents": [
-        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes"
+        "GRF.GRFWorldDynamics.q5_ce23_grf_world_separates_from_static_gpt_and_non_commutes",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding"
       ]
     },
     {
@@ -37113,6 +37123,10 @@
         "GRF.TransformativeRenewal.staticFrozen",
         "GRF.TransformativeRenewal.turnoverSys",
         "GRF.TransformativeRenewal.u2_four_way_renewal_separation",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.grfSpaceToCoreHom",
+        "GRF.UnifiedCoreTheory.twoSortedToCore",
         "GRF.WisdomAndInformation.SustainedInfo",
         "GRF.WisdomAndInformation.termGRF",
         "GRF.WisdomAndInformation.w2_sustained_information_requires_generative_wisdom",
@@ -37255,6 +37269,10 @@
         "GRF.TransformativeRenewal.u2_ce32_static_viability_misses_turnover_renewal",
         "GRF.TransformativeRenewal.u2_dissonant_dissolution_unlocks_wider_fitness",
         "GRF.TransformativeRenewal.u2_four_way_renewal_separation",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.grfSpaceToCoreHom",
+        "GRF.UnifiedCoreTheory.twoSortedToCore",
         "GRF.WisdomAndInformation.SustainedInfo",
         "GRF.WisdomAndInformation.termGRF",
         "GRF.WisdomAndInformation.w2_ce48_terminal_information_refutes_full_wisdom_constitutive_priority",
@@ -37353,6 +37371,9 @@
         "GRF.TransformativeRenewal.u2_ce32_static_viability_misses_turnover_renewal",
         "GRF.TransformativeRenewal.u2_dissonant_dissolution_unlocks_wider_fitness",
         "GRF.TransformativeRenewal.u2_four_way_renewal_separation",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.grfSpaceToCoreHom",
+        "GRF.UnifiedCoreTheory.twoSortedToCore",
         "GRF.WisdomAndInformation.w2_ce48_terminal_information_refutes_full_wisdom_constitutive_priority",
         "GRF.WisdomAndInformation.w2_sustained_information_requires_generative_wisdom",
         "GRF.WisdomAndIntelligence.w3_ce50_intelligence_does_not_constitutively_require_full_wisdom",
@@ -37442,6 +37463,9 @@
         "GRF.TransformativeRenewal.u2_ce32_static_viability_misses_turnover_renewal",
         "GRF.TransformativeRenewal.u2_dissonant_dissolution_unlocks_wider_fitness",
         "GRF.TransformativeRenewal.u2_four_way_renewal_separation",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.grfSpaceToCoreHom",
+        "GRF.UnifiedCoreTheory.twoSortedToCore",
         "GRF.WisdomAndInformation.SustainedInfo",
         "GRF.WisdomAndInformation.w2_ce48_terminal_information_refutes_full_wisdom_constitutive_priority",
         "GRF.WisdomAndInformation.w2_sustained_information_requires_generative_wisdom",
@@ -37590,7 +37614,8 @@
         "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
-        "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation"
+        "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding"
       ],
       "transitive_reverse_dependents": [
         "GRF.CompositionalViability.DiffViableKernel",
@@ -37600,7 +37625,8 @@
         "GRF.GRFWorldCore.q1_role_quot_induces_well_defined_admissibility",
         "GRF.GRFWorldDynamics.q4_ce22_persistence_and_max_growth_fail_relational_fitness",
         "GRF.OperationalQuotientSensitivity.r2_ce27_coarse_quotient_breaks_viability_invariance",
-        "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation"
+        "GRF.StructuralViabilityTheory.s4_ce29_multi_role_viable_region_need_not_preserve_differentiation",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding"
       ]
     },
     {
@@ -83598,13 +83624,15 @@
         "GRF.SubstanceConstitution.c2_ce121_adduct_substance_without_persistence_recurrence_or_activity",
         "GRF.SubstanceConstitution.c2_ce122_fitting_vs_articulation_and_joint_necessity",
         "GRF.SubstanceConstitution.c2_ce123_multi_step_derivative_participation_without_hasForm",
-        "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity"
+        "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ],
       "transitive_reverse_dependents": [
         "GRF.SubstanceConstitution.c2_ce121_adduct_substance_without_persistence_recurrence_or_activity",
         "GRF.SubstanceConstitution.c2_ce122_fitting_vs_articulation_and_joint_necessity",
         "GRF.SubstanceConstitution.c2_ce123_multi_step_derivative_participation_without_hasForm",
-        "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity"
+        "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ]
     },
     {
@@ -83639,7 +83667,9 @@
         "GRF.SubstanceConstitution.isDerivedSubstance_congr",
         "GRF.SubstanceObstructions.ambigStep",
         "GRF.SubstanceObstructions.c2_ce125_ambiguous_composition_congruence_obstruction",
-        "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity"
+        "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ],
       "transitive_reverse_dependents": [
         "GRF.SubstanceConstitution.Fits",
@@ -83656,7 +83686,9 @@
         "GRF.SubstanceObstructions.ambigStep",
         "GRF.SubstanceObstructions.c2_ce125_ambiguous_composition_congruence_obstruction",
         "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
-        "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination"
+        "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ]
     },
     {
@@ -83903,7 +83935,9 @@
         "GRF.SubstanceObstructions.fromMarkingState",
         "GRF.SubstanceObstructions.prof00",
         "GRF.SubstanceObstructions.prof11",
-        "GRF.SubstanceObstructions.toMarkingState"
+        "GRF.SubstanceObstructions.toMarkingState",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ],
       "transitive_reverse_dependents": [
         "GRF.SubstanceConstitution.CanBindAcceptors",
@@ -83945,7 +83979,9 @@
         "GRF.SubstanceObstructions.fromMarkingState",
         "GRF.SubstanceObstructions.prof00",
         "GRF.SubstanceObstructions.prof11",
-        "GRF.SubstanceObstructions.toMarkingState"
+        "GRF.SubstanceObstructions.toMarkingState",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ]
     },
     {
@@ -84007,7 +84043,9 @@
         "GRF.SubstanceObstructions.c2_ce125_ambiguous_composition_congruence_obstruction",
         "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
         "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination",
-        "GRF.SubstanceObstructions.toMarkingState"
+        "GRF.SubstanceObstructions.toMarkingState",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ]
     },
     {
@@ -84069,7 +84107,9 @@
         "GRF.SubstanceObstructions.c2_ce125_ambiguous_composition_congruence_obstruction",
         "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
         "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination",
-        "GRF.SubstanceObstructions.toMarkingState"
+        "GRF.SubstanceObstructions.toMarkingState",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ]
     },
     {
@@ -84158,7 +84198,8 @@
         "GRF.SubstanceConstitution.stepMidTerm",
         "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
         "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination",
-        "GRF.SubstanceObstructions.stepRightTerm"
+        "GRF.SubstanceObstructions.stepRightTerm",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ],
       "transitive_reverse_dependents": [
         "GRF.SubstanceConstitution.IsDerivedSubstance",
@@ -84188,7 +84229,8 @@
         "GRF.SubstanceConstitution.stepMidTerm",
         "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
         "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination",
-        "GRF.SubstanceObstructions.stepRightTerm"
+        "GRF.SubstanceObstructions.stepRightTerm",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ]
     },
     {
@@ -84297,7 +84339,8 @@
         "GRF.SubstanceConstitution.isDerivedSubstance_congr",
         "GRF.SubstanceConstitution.liftDerivedSubstance",
         "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
-        "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination"
+        "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ]
     },
     {
@@ -84603,7 +84646,8 @@
         "GRF.SubstanceConstitution.c2_constituted_substance_quotient_invariance",
         "GRF.SubstanceConstitution.isDerivedSubstance_congr",
         "GRF.SubstanceConstitution.liftDerivedSubstance",
-        "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity"
+        "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ],
       "transitive_reverse_dependents": [
         "GRF.SubstanceConstitution.IsDerivedSubstance",
@@ -84615,7 +84659,8 @@
         "GRF.SubstanceConstitution.isDerivedSubstance_congr",
         "GRF.SubstanceConstitution.liftDerivedSubstance",
         "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
-        "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination"
+        "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ]
     },
     {
@@ -84896,7 +84941,9 @@
         "GRF.SubstanceConstitution.c2_constituted_substance_quotient_invariance",
         "GRF.SubstanceConstitution.contract_congr",
         "GRF.SubstanceConstitution.evalIface",
-        "GRF.SubstanceConstitution.postReactionPool"
+        "GRF.SubstanceConstitution.postReactionPool",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ],
       "transitive_reverse_dependents": [
         "GRF.SubstanceConstitution.IsDerivedSubstance",
@@ -84912,7 +84959,9 @@
         "GRF.SubstanceConstitution.liftDerivedSubstance",
         "GRF.SubstanceConstitution.postReactionPool",
         "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
-        "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination"
+        "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ]
     },
     {
@@ -85168,7 +85217,8 @@
         "GRF.SubstanceConstitution.c2_constituted_substance_quotient_invariance",
         "GRF.SubstanceConstitution.isDerivedSubstance_congr",
         "GRF.SubstanceConstitution.liftDerivedSubstance",
-        "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity"
+        "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ],
       "transitive_reverse_dependents": [
         "GRF.SubstanceConstitution.IsDerivedSubstance",
@@ -85181,7 +85231,8 @@
         "GRF.SubstanceConstitution.isDerivedSubstance_congr",
         "GRF.SubstanceConstitution.liftDerivedSubstance",
         "GRF.SubstanceObstructions.c2_ce126_compositional_history_abstraction_and_associativity",
-        "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination"
+        "GRF.SubstanceObstructions.c2_ce127_monoid_extensional_underdetermination",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
       ]
     },
     {
@@ -90554,6 +90605,960 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.UnifiedCoreTheory.BaseRuleAlg",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.InvCoreHom",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.RuleOf",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.coreToGRFSpace",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.CompFit",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace",
+        "GRF.UnifiedCoreTheory.grfSpaceToCoreHom",
+        "GRF.UnifiedCoreTheory.twoSortedToCore",
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.Admissible",
+        "GRF.GRFWorldCore.CompFit",
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.GRFWorldCore.ObsEquiv",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace",
+        "GRF.UnifiedCoreTheory.grfSpaceToCoreHom",
+        "GRF.UnifiedCoreTheory.twoSortedToCore",
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.coreToLocalCover",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover",
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.local_to_global_obstruction_derived_from_comp",
+        "GRF.UnifiedParticipatoryCore.obstructCore",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover",
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.local_to_global_obstruction_derived_from_comp",
+        "GRF.UnifiedParticipatoryCore.obstructCore",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
+        "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.depthOscCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.BaseRuleAlg",
+        "GRF.UnifiedCoreTheory.RuleOf",
+        "GRF.UnifiedCoreTheory.ruleGenCore",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.BaseRuleAlg",
+        "GRF.UnifiedCoreTheory.RuleOf",
+        "GRF.UnifiedCoreTheory.ruleGenCore",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedCoreTheory.depthOscCore",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedCoreTheory.depthOscCore",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.grfSpaceToCoreHom",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.img",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.img_comp_iff",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.img_comp_iff",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.img_comp_iff",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.img"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.img"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.invHomComp"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.invHomComp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedCoreTheory.img_comp_iff",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedCoreTheory.img_comp_iff",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedCoreTheory.img_comp_iff",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.nondetCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.nondetCore",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.nondetCore",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.portProfileCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.FitsAt",
+        "GRF.SubstanceConstitution.PortProfile",
+        "GRF.SubstanceConstitution.contract",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.FitsAt",
+        "GRF.SubstanceConstitution.PortProfile",
+        "GRF.SubstanceConstitution.PortProfile.acceptor",
+        "GRF.SubstanceConstitution.PortProfile.donor",
+        "GRF.SubstanceConstitution.contract",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.SubstanceConstitution.Fits",
+        "GRF.SubstanceConstitution.FitsAt",
+        "GRF.SubstanceConstitution.PortProfile",
+        "GRF.SubstanceConstitution.RawTerm",
+        "GRF.SubstanceConstitution.ValidTerm",
+        "GRF.SubstanceConstitution.contract",
+        "GRF.SubstanceConstitution.evalIface",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.SubstanceConstitution.Fits",
+        "GRF.SubstanceConstitution.FitsAt",
+        "GRF.SubstanceConstitution.PortProfile",
+        "GRF.SubstanceConstitution.PortProfile.acceptor",
+        "GRF.SubstanceConstitution.PortProfile.donor",
+        "GRF.SubstanceConstitution.RawTerm",
+        "GRF.SubstanceConstitution.RawTerm.brecOn.go",
+        "GRF.SubstanceConstitution.ValidTerm",
+        "GRF.SubstanceConstitution.contract",
+        "GRF.SubstanceConstitution.evalIface",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.ruleGenCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.secondOrderRuleCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedCoreTheory.RuleOf",
+        "GRF.UnifiedCoreTheory.secondOrderRuleCore",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.UnifiedCoreTheory.RuleOf",
+        "GRF.UnifiedCoreTheory.secondOrderRuleCore",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.UnifiedCoreTheory.twoSortedToCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.UnifiedCoreTheory",
+      "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
+      "transitive_grf_deps": [
+        "GRF.GRFWorldCore.GRFSpace",
+        "GRF.GRFWorldCore.GRFSpace.Fit",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding"
+      ]
+    },
+    {
       "name": "GRF.UnifiedParticipatoryCore.Aff",
       "decl_kind": "definition",
       "role": "definition",
@@ -90572,9 +91577,15 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
         "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
         "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty"
       ]
     },
@@ -90597,6 +91608,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.invHomComp",
         "GRF.UnifiedParticipatoryCore.CoreHom.fn",
         "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
         "GRF.UnifiedParticipatoryCore.CoreHom.mk.injEq",
@@ -90604,6 +91621,15 @@
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
         "GRF.UnifiedParticipatoryCore.CoreHom.fn",
         "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
         "GRF.UnifiedParticipatoryCore.CoreHom.mk.injEq",
@@ -90631,10 +91657,27 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
         "GRF.UnifiedParticipatoryCore.CoreHom.pres",
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
         "GRF.UnifiedParticipatoryCore.CoreHom.pres",
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
       ]
@@ -90716,9 +91759,14 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.invHomComp",
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
       ]
     },
@@ -90741,9 +91789,15 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
         "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
         "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse"
       ]
     },
@@ -90766,6 +91820,11 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.GenWithout",
         "GRF.UnifiedParticipatoryCore.IsDerivative",
         "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
@@ -90776,6 +91835,11 @@
         "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.GenWithout",
         "GRF.UnifiedParticipatoryCore.IsDerivative",
         "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
@@ -90805,9 +91869,13 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
       ]
     },
@@ -91062,9 +92130,11 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
       ]
     },
@@ -91088,10 +92158,14 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
         "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
         "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
       ]
@@ -91109,6 +92183,32 @@
       "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.RuleOf",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.coreToLocalCover",
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedCoreTheory.depthOscCore",
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.grfSpaceToCoreHom",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
+        "GRF.UnifiedCoreTheory.nondetCore",
+        "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
+        "GRF.UnifiedCoreTheory.ruleGenCore",
+        "GRF.UnifiedCoreTheory.secondOrderRuleCore",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
+        "GRF.UnifiedCoreTheory.twoSortedToCore",
         "GRF.UnifiedParticipatoryCore.Aff",
         "GRF.UnifiedParticipatoryCore.CoreHom",
         "GRF.UnifiedParticipatoryCore.CoreHom.fn",
@@ -91156,6 +92256,33 @@
         "GRF.UnifiedParticipatoryCore.viableCore"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.RuleOf",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.coreToLocalCover",
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedCoreTheory.depthOscCore",
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
+        "GRF.UnifiedCoreTheory.grfSpaceToCoreHom",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
+        "GRF.UnifiedCoreTheory.nondetCore",
+        "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
+        "GRF.UnifiedCoreTheory.portProfileCore",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
+        "GRF.UnifiedCoreTheory.ruleGenCore",
+        "GRF.UnifiedCoreTheory.secondOrderRuleCore",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
+        "GRF.UnifiedCoreTheory.twoSortedToCore",
         "GRF.UnifiedParticipatoryCore.Aff",
         "GRF.UnifiedParticipatoryCore.CoreHom",
         "GRF.UnifiedParticipatoryCore.CoreHom.fn",
@@ -91226,6 +92353,19 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.RuleOf",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.coreToLocalCover",
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.Aff",
         "GRF.UnifiedParticipatoryCore.CoreHom",
         "GRF.UnifiedParticipatoryCore.CoreHom.mk.inj",
@@ -91261,6 +92401,26 @@
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.RuleOf",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace",
+        "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
+        "GRF.UnifiedCoreTheory.coreToLocalCover",
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
+        "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
+        "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
+        "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
+        "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
+        "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.Aff",
         "GRF.UnifiedParticipatoryCore.CoreHom",
         "GRF.UnifiedParticipatoryCore.CoreHom.fn",
@@ -91365,6 +92525,14 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
         "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
         "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
@@ -91373,6 +92541,15 @@
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.InvCoreHom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.hom",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
+        "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
+        "GRF.UnifiedCoreTheory.InvCoreHom.nonCollapsing",
+        "GRF.UnifiedCoreTheory.InvCoreHom.stepReflects",
+        "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
+        "GRF.UnifiedCoreTheory.invHomComp",
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates",
         "GRF.UnifiedParticipatoryCore.endogenous_composition_can_self_lock_pathology",
         "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
@@ -91569,8 +92746,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
         "GRF.UnifiedParticipatoryCore.Step"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
+      ]
     },
     {
       "name": "GRF.UnifiedParticipatoryCore.coreRedundant",
@@ -91619,8 +92800,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization"
+      ]
     },
     {
       "name": "GRF.UnifiedParticipatoryCore.deadEndCore",
@@ -91898,8 +93083,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
         "GRF.UnifiedParticipatoryCore.obstructCore"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema"
+      ]
     },
     {
       "name": "GRF.UnifiedParticipatoryCore.noveltyCore",
@@ -91941,9 +93130,11 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
         "GRF.UnifiedParticipatoryCore.local_to_global_obstruction_derived_from_comp"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
         "GRF.UnifiedParticipatoryCore.local_to_global_obstruction_derived_from_comp"
       ]
     },
@@ -92153,6 +93344,7 @@
       "module_sha256": "f4470e982ee6b7f321fb5c179b821e8a611cc092f80ff9f718d40d2424f988eb",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover",
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm",
@@ -92165,6 +93357,8 @@
         "GRF.UnifiedRelationalObstruction.permissiveCover"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover",
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm",
@@ -92198,11 +93392,13 @@
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
         "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
         "GRF.UnifiedRelationalObstruction.possibilistic_section_exists_while_additive_conservation_fails",
         "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
         "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
         "GRF.UnifiedRelationalObstruction.possibilistic_section_exists_while_additive_conservation_fails",
         "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
@@ -92227,9 +93423,11 @@
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.localAdm"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
         "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
         "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
       ]
     },
@@ -92250,6 +93448,7 @@
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem"
       ],
       "direct_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
         "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
@@ -92257,6 +93456,7 @@
         "GRF.UnifiedRelationalObstruction.unified_cover_schema_captures_borromean_holonomy_and_ambivalence"
       ],
       "transitive_reverse_dependents": [
+        "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.HasGlobalSection",
         "GRF.UnifiedRelationalObstruction.LocalCoverSystem.LocallySatisfiable",
         "GRF.UnifiedRelationalObstruction.obstruction_monotone_under_constraint_refinement",
