@@ -187,3 +187,26 @@ The mathematics of Pass 3 directly tests and refines our earlier philosophical f
 | 4 | `free_hist_core_lifts_comp_and_separates_distinct_origins` | `[]` | Constructs `freeHistCore` over `HistElem C Base`, proving soundness, completeness, and strict structural origin injectivity (`a1 = a2 ∧ b1 = b2`) for every `{P : Type}`. |
 | 5 | `endogenous_composition_creates_novel_derived_interface` | `[]` | Constituted derivative `2` (`0 + 1 ⇝ 2`) acquires affordance `4` absent from both `0` and `1` (and their union and intersection) — with zero pre-supplied `PortProfile`. |
 | 6 | `balanced_conservation_permits_bounded_siw_strong` | `['propext']` | Positive dual of `bounded_strict_conservation_forbids_siw_strong`: a globally bounded *balanced* valuation (`val x = val y ≤ 1`) permits `IsSIW_Strong` on `cyc2Core`. |
+
+---
+
+## 9. Sixth Pass — `TrackedInvarianceAndMinimalHistory.lean` (`+6` Choice-Free Theorems)
+
+**Module:** [`lean/GRF/TrackedInvarianceAndMinimalHistory.lean`](../lean/GRF/TrackedInvarianceAndMinimalHistory.lean)  
+**Updated Audit Status:** `python3 lean/scripts/audit_lean.py` **PASSED**  
+- **117** Lean files clean *(up from 116)*
+- **561** audited theorems *(exact `+6` from 555)*:
+  - `pure_constructive_0_axioms`: **296** (`+2`)
+  - `intuitionistic_quotient_no_choice`: **262** (`+4`)
+  - `classical_choice`: **3** *(unchanged — all 54 Unified Participatory Core theorems are 100% choice-free)*
+- **Dependency registry:** **3,195** declarations (**1,043** theorems), **127** formal refutations (`CE1–CE127`), **13** non-kernel pending/open items cleanly isolated.
+- **Secular scan:** `0` hits (`SECULAR_SCAN_CLEAN`).
+
+| # | Theorem | Axioms | What It Establishes |
+| :---: | --- | --- | --- |
+| 1 | `existential_siw_preservation_can_erase_specific_contrast` | `['propext']` | Valid parity `FitBisim` `mod2Fn : Fin 4 → Fin 2` preserves `IsSIW_Strong` yet erases the specific contrast `(0, 2, 1)` because `mod2Fn 0 = mod2Fn 2 = 0`. |
+| 2 | `trackedChain_preserves_same_consequential_differentiation` | `[]` | Arbitrary-length `TrackedChain` over `TrackedDiffStep` tracks all three nodes and transports the *exact same* `DiffWitness` intact across scales. |
+| 3 | `three_scale_chain_tracks_same_parity_contrast` | `['propext']` | Verified 2-hop `TrackedChain` (`cyc8Core → cyc4Core → cyc2Core`) transporting parity contrast `(0, 1, 1)` intact across both non-injective quotients. |
+| 4 | `minimal_lossless_history_forgetting_is_ctxEq` | `[]` | Myhill–Nerode optimality on arbitrary `{P Q : Type}`: every lossless summary quotient of a higher-order history core `H` refines `CtxEq H`. |
+| 5 | `history_quotient_lifts_participation_without_choice` | `['propext', 'Quot.sound']` | Choice-free lift `quotComp H` over `HistQuot H = Quot (CtxEq H)` (nested `Quot.lift`), preserving input congruence modulo `CtxEq H`. |
+| 6 | `partial_history_forgetting_strictly_between_free_and_endpoint` | `['propext']` | Concrete selective-forgetting witness (`histCoreMid`): distinct trees `t1` (`0+1⇝2⇝4`) and `t2` (`1+0⇝2⇝4`) are safely forgettable (`CtxEq`), while `t1` vs. `t3` (`0+1⇝3⇝4`) stay irreducibly distinct (`¬ FactorsThroughEndpoints`). |

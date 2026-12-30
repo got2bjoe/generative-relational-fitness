@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 116,
+  "files_checked": 117,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -118,6 +118,7 @@
     "GRF/ThreeBodyAndChoreography.lean",
     "GRF/ThreeOntologiesAndAsymmetry.lean",
     "GRF/ToposOfTriadsAndTimbreDuality.lean",
+    "GRF/TrackedInvarianceAndMinimalHistory.lean",
     "GRF/TransformativeRenewal.lean",
     "GRF/UnifiedCoreTheory.lean",
     "GRF/UnifiedParticipatoryCore.lean",
@@ -127,10 +128,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 555,
+  "theorem_count": 561,
   "category_counts": {
-    "pure_constructive_0_axioms": 294,
-    "intuitionistic_quotient_no_choice": 258,
+    "pure_constructive_0_axioms": 296,
+    "intuitionistic_quotient_no_choice": 262,
     "classical_choice": 3
   },
   "theorems": [
@@ -3575,6 +3576,45 @@
     },
     {
       "theorem": "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
       "axioms": [
         "propext"
       ],

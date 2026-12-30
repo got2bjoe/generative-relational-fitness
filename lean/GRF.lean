@@ -118,3 +118,4 @@ import GRF.UnifiedCoreTheory
 import GRF.RecursiveConstitutionAndInvariance
 import GRF.CrossScaleFitnessAndConservation
 import GRF.MultiScaleRecursiveFitness
+import GRF.TrackedInvarianceAndMinimalHistory

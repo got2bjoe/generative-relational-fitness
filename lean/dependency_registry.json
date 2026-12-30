@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 3176,
-  "total_kernel_theorems": 1031,
+  "total_kernel_declarations": 3195,
+  "total_kernel_theorems": 1043,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -19319,10 +19319,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
-        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations"
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint"
       ],
       "transitive_reverse_dependents": [
-        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations"
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint"
       ]
     },
     {
@@ -19343,7 +19345,8 @@
         "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
         "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
-        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong"
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
@@ -19358,7 +19361,8 @@
         "GRF.MultiScaleRecursiveFitness.MultiScaleChain",
         "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
-        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong"
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ]
     },
     {
@@ -19384,13 +19388,25 @@
         "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
         "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
         "GRF.MultiScaleRecursiveFitness.freeHistCore",
-        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins"
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
+        "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
         "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
         "GRF.MultiScaleRecursiveFitness.freeHistCore",
-        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins"
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
+        "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp"
       ]
     },
     {
@@ -19530,8 +19546,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
         "GRF.UnifiedParticipatoryCore.Step"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
+      ]
     },
     {
       "name": "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
@@ -19594,7 +19614,8 @@
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
-        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ]
     },
     {
@@ -19621,8 +19642,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint"
+      ]
     },
     {
       "name": "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
@@ -34510,6 +34535,7 @@
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
         "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
@@ -34591,6 +34617,7 @@
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
         "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
@@ -48361,10 +48388,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
-        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
       ],
       "transitive_reverse_dependents": [
-        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
       ]
     },
     {
@@ -48507,10 +48536,14 @@
       "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
-        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
       ],
       "transitive_reverse_dependents": [
-        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
       ]
     },
     {
@@ -48526,10 +48559,12 @@
       "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
-        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
       ],
       "transitive_reverse_dependents": [
-        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
       ]
     },
     {
@@ -75140,7 +75175,8 @@
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ]
     },
     {
@@ -75169,7 +75205,8 @@
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ]
     },
     {
@@ -75198,7 +75235,8 @@
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ]
     },
     {
@@ -75875,7 +75913,10 @@
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.bisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
@@ -75896,7 +75937,18 @@
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.bisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX'",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.sepY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.uniqY",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
       ]
     },
     {
@@ -75917,7 +75969,8 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
@@ -75925,7 +75978,10 @@
         "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
       ]
     },
     {
@@ -75947,7 +76003,8 @@
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
         "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
@@ -75955,7 +76012,10 @@
         "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
       ]
     },
     {
@@ -75978,7 +76038,8 @@
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ]
     },
     {
@@ -76163,7 +76224,8 @@
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim"
       ],
       "transitive_reverse_dependents": [
-        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim"
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ]
     },
     {
@@ -76264,7 +76326,8 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
-        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ]
     },
     {
@@ -76289,7 +76352,9 @@
         "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
-        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
@@ -76297,7 +76362,9 @@
         "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
-        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
       ]
     },
     {
@@ -76319,12 +76386,16 @@
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
-        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
-        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
       ]
     },
     {
@@ -76852,13 +76923,20 @@
       "direct_reverse_dependents": [
         "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
-        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
       ]
     },
     {
@@ -76949,7 +77027,8 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
-        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ]
     },
     {
@@ -93322,6 +93401,625 @@
       ]
     },
     {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.DiffWitness",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.bisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX'",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.sepY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.uniqY",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.bisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX'",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.sepY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.uniqY",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.bisim",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX'",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relY",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.sepY",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.uniqY",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiScaleRecursiveFitness.mod2Fn",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.TrackedInvarianceAndMinimalHistory.DiffWitness",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiScaleRecursiveFitness.mod2Fn",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisimN",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.RecursiveConstitutionAndInvariance.stop2Core",
+        "GRF.TrackedInvarianceAndMinimalHistory.DiffWitness",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.TrackedInvarianceAndMinimalHistory.threeHistCore",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.UsesNode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.TrackedInvarianceAndMinimalHistory.threeHistCore",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.UsesNode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.threeHistCore",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.UsesNode"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.threeHistCore",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.UsesNode"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.threeHistCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint"
+      ]
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiScaleRecursiveFitness.cyc8Core",
+        "GRF.MultiScaleRecursiveFitness.mod2Fn",
+        "GRF.MultiScaleRecursiveFitness.mod4Fn",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.TrackedInvarianceAndMinimalHistory.DiffWitness",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.MultiScaleRecursiveFitness.cyc8Core",
+        "GRF.MultiScaleRecursiveFitness.mod2Fn",
+        "GRF.MultiScaleRecursiveFitness.mod4Fn",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.TrackedInvarianceAndMinimalHistory.DiffWitness",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.bisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX'",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.sepY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.uniqY",
+        "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.TrackedInvarianceAndMinimalHistory.DiffWitness",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.bisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX'",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.sepY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.uniqY"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.TrackedInvarianceAndMinimalHistory",
+      "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.TrackedInvarianceAndMinimalHistory.DiffWitness",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.bisim",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relX'",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.relY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.sepY",
+        "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.uniqY"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
+      ]
+    },
+    {
       "name": "GRF.TransformativeRenewal.HasTurnoverStep",
       "decl_kind": "definition",
       "role": "definition",
@@ -94069,11 +94767,15 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
-        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
-        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp"
       ]
     },
     {
@@ -94868,6 +95570,11 @@
         "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
+        "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
         "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
         "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
         "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
@@ -94878,6 +95585,11 @@
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
         "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
         "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
         "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
@@ -94933,6 +95645,7 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
@@ -94977,6 +95690,7 @@
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
@@ -95009,6 +95723,8 @@
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.MultiScaleRecursiveFitness.freeHistCore",
         "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
         "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
@@ -95028,6 +95744,12 @@
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.MultiScaleRecursiveFitness.freeHistCore",
         "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
+        "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
         "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
@@ -95092,6 +95814,8 @@
         "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
         "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
         "GRF.UnifiedParticipatoryCore.UsesNode",
         "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees"
@@ -95381,6 +96105,13 @@
         "GRF.RecursiveConstitutionAndInvariance.stratWitness",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.RecursiveConstitutionAndInvariance.symViableCore",
+        "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
+        "GRF.TrackedInvarianceAndMinimalHistory.threeHistCore",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -95528,6 +96259,15 @@
         "GRF.RecursiveConstitutionAndInvariance.stratWitness",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.RecursiveConstitutionAndInvariance.symViableCore",
+        "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
+        "GRF.TrackedInvarianceAndMinimalHistory.threeHistCore",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -95662,6 +96402,10 @@
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
         "GRF.UnifiedCoreTheory.RuleOf",
         "GRF.UnifiedCoreTheory.coreToGRFSpace",
         "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
@@ -95761,6 +96505,14 @@
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -95894,6 +96646,8 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
@@ -95919,6 +96673,8 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
+        "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -95962,12 +96718,16 @@
         "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
         "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
         "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
         "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
+        "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
         "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees"
       ]
     },
@@ -96204,10 +96964,13 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
         "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
+        "GRF.TrackedInvarianceAndMinimalHistory.quotComp",
         "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization"
       ]
     },
