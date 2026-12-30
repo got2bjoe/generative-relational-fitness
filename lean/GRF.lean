@@ -121,3 +121,4 @@ import GRF.MultiScaleRecursiveFitness
 import GRF.TrackedInvarianceAndMinimalHistory
 import GRF.ThreeRoleQuotientAndExactInvariance
 import GRF.DynamicSplittingAndMultiStepInvariance
+import GRF.ProvisionalMemoryAndTraceInvariance

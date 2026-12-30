@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 119,
+  "files_checked": 120,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -99,6 +99,7 @@
     "GRF/ProbabilisticExpectationVsFitness.lean",
     "GRF/ProcessDiscoveryFoundations.lean",
     "GRF/ProcessFirstVsStrongestRivals.lean",
+    "GRF/ProvisionalMemoryAndTraceInvariance.lean",
     "GRF/QuantitativeConstitution.lean",
     "GRF/ReciprocalInductionAndCadence.lean",
     "GRF/RecursiveConstitutionAndInvariance.lean",
@@ -130,9 +131,9 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 573,
+  "theorem_count": 579,
   "category_counts": {
-    "pure_constructive_0_axioms": 304,
+    "pure_constructive_0_axioms": 310,
     "intuitionistic_quotient_no_choice": 266,
     "classical_choice": 3
   },
@@ -3692,6 +3693,36 @@
         "propext"
       ],
       "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProvisionalMemoryAndTraceInvariance.layered_memory_refines_without_loss_under_expansion",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProvisionalMemoryAndTraceInvariance.interventional_split_certifies_permanent_global_distinction",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProvisionalMemoryAndTraceInvariance.stepBisim_preserves_and_reflects_full_intermediate_traces",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProvisionalMemoryAndTraceInvariance.exactContrastBisim_preserves_all_nonempty_trace_differentiations",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ProvisionalMemoryAndTraceInvariance.val_preserving_bisim_transfers_conservation_and_quantitative_contrast",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
     }
   ]
 }

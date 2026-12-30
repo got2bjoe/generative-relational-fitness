@@ -256,3 +256,26 @@ The mathematics of Pass 3 directly tests and refines our earlier philosophical f
 | 4 | `stepBisim_preserves_and_reflects_n_step_reachability` | `[]` | Universal `{P1 P2 : Type}` proof that `StepBisim` preserves and reflects exact `n`-step reachability across all `n : Nat`. |
 | 5 | `exactContrastBisim_automatically_preserves_all_positive_path_differentiations` | `[]` | Surprising universal upgrade (`0` axioms, zero extra hypotheses): 1-step `ExactContrastBisim` *automatically* preserves every `(n + 1)`-step consequential differentiation simultaneously across all `n : Nat`. |
 | 6 | `exactContrastBisim_allows_depth_zero_compression` | `['propext']` | Concrete non-bijective witness (`compressRel` on `Fin 3` → `cyc2Rel` on `Fin 2`): compresses `0 ≠ 2` onto `0` at depth 0 while preserving every `(n + 1)`-step differentiation for all `n : Nat`. |
+
+---
+
+## 12. Ninth Pass — `ProvisionalMemoryAndTraceInvariance.lean` (`+6` Universal Zero-Axiom Theorems)
+
+**Module:** [`lean/GRF/ProvisionalMemoryAndTraceInvariance.lean`](../lean/GRF/ProvisionalMemoryAndTraceInvariance.lean)  
+**Updated Audit Status:** `python3 lean/scripts/audit_lean.py` **PASSED**  
+- **120** Lean files clean *(up from 119)*
+- **579** audited theorems *(exact `+6` from 573)*:
+  - `pure_constructive_0_axioms`: **310** (`+6` — **all 6 theorems use zero axioms `[]`!**)
+  - `intuitionistic_quotient_no_choice`: **266** *(unchanged)*
+  - `classical_choice`: **3** *(unchanged — all 72 Unified Participatory Core theorems are 100% choice-free)*
+- **Dependency registry:** **3,239** declarations (**1,067** theorems), **127** formal refutations (`CE1–CE127`), **13** non-kernel pending/open items cleanly isolated.
+- **Secular scan:** `0` hits (`SECULAR_SCAN_CLEAN`).
+
+| # | Theorem | Axioms | What It Establishes |
+| :---: | --- | --- | --- |
+| 1 | `safe_permanent_forgetting_iff_global_fullCtxEq` | `[]` | Universal `{P : Type}` iff: permanently merging `x` and `y` is future-proof across *every* possible environment `Env` **iff** `FullCtxEq C x y`. |
+| 2 | `layered_memory_refines_without_loss_under_expansion` | `[]` | Universal `{P Q : Type}` construction: `LayeredMem Q P` (`summary` + `prov`) reconstructs `C` compactly on `Env1` via `.summary` AND exactly on *any* expanded `Env2` via `.prov`, never blocking future distinctions. |
+| 3 | `interventional_split_certifies_permanent_global_distinction` | `[]` | Universal `{P : Type}` result: a single probe `d` splitting `x` and `y` permanently certifies `¬ FullCtxEq C x y` and `¬ EnvCtxEq C Env' x y` for every superset environment `Env'`. |
+| 4 | `stepBisim_preserves_and_reflects_full_intermediate_traces` | `[]` | Universal `{P1 P2 : Type}` theorem: `StepBisim` preserves and reflects full intermediate `PathTrace` lists (not just endpoints), tracked elementwise by `RelList`. |
+| 5 | `exactContrastBisim_preserves_all_nonempty_trace_differentiations` | `[]` | Universal `{P1 P2 : Type}` theorem: 1-step `ExactContrastBisim` preserves *every* nonempty full-trace differentiation `TraceDiff` with aligned intermediate traces. |
+| 6 | `val_preserving_bisim_transfers_conservation_and_quantitative_contrast` | `[]` | Universal `{P1 P2 : Type}` bridge: any right-total `StepBisim` preserving valuation `val` transfers balanced conservation, strict monotonic conservation, global ceilings, and quantitative differences across scales. |
