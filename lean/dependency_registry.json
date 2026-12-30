@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 3080,
-  "total_kernel_theorems": 990,
+  "total_kernel_declarations": 3141,
+  "total_kernel_theorems": 1011,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -34032,6 +34032,7 @@
         "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence",
         "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
         "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
@@ -34104,6 +34105,7 @@
         "GRF.ProcessFirstVsStrongestRivals.closed_table_equivalence_vs_open_composition_divergence",
         "GRF.ProcessFirstVsStrongestRivals.constraint_closure_without_open_becoming_vs_generative_dissolution",
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
         "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
@@ -74018,6 +74020,1867 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.Enables",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.addEnv"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.addEnv"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.Event",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.Event.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.Event.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.Event.out",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.Event.part",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.Event.src",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.eventHom"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.ifaceOf",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.ifaceOf",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.IfaceComp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.LeftIface",
+        "GRF.RecursiveConstitutionAndInvariance.RightIface",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.LeftIface",
+        "GRF.RecursiveConstitutionAndInvariance.RightIface",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.IterCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.LeftIface",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.RightIface",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.StepBisimN",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.stratWitness",
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.stratWitness",
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.inj",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisimN",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.RecursiveConstitutionAndInvariance.stop2Core",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisimN",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.RecursiveConstitutionAndInvariance.stop2Core",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.cantor_diagonal_forbids_flat_self_complete_constraint_closure",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedCoreTheory.RuleOf",
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedCoreTheory.RuleOf",
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisimN",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisimN",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
+        "GRF.RecursiveConstitutionAndInvariance.LeftIface",
+        "GRF.RecursiveConstitutionAndInvariance.RightIface",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceSplitCore",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
+        "GRF.RecursiveConstitutionAndInvariance.LeftIface",
+        "GRF.RecursiveConstitutionAndInvariance.RightIface",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceSplitCore",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.eventCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.eventHom",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.RecursiveConstitutionAndInvariance.IfaceComp",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceOf",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.RecursiveConstitutionAndInvariance.IfaceComp",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceOf",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.hierCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.hierViableCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.idCoreHom",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.ifaceOf",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.ifaceSplitCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.iterObj",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Enables",
+        "GRF.RecursiveConstitutionAndInvariance.hierCore",
+        "GRF.RecursiveConstitutionAndInvariance.recipCore",
+        "GRF.RecursiveConstitutionAndInvariance.relFundCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.addEnv"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Enables",
+        "GRF.RecursiveConstitutionAndInvariance.hierCore",
+        "GRF.RecursiveConstitutionAndInvariance.recipCore",
+        "GRF.RecursiveConstitutionAndInvariance.relFundCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.addEnv"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.twinCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.UnifiedParticipatoryCore.Aff",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.twinCore"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.recipCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.idCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.idCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.relComp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.relFundCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.Enables",
+        "GRF.RecursiveConstitutionAndInvariance.hierViableCore",
+        "GRF.RecursiveConstitutionAndInvariance.swapFin2",
+        "GRF.RecursiveConstitutionAndInvariance.symViableCore",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.addEnv"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.Enables",
+        "GRF.RecursiveConstitutionAndInvariance.hierViableCore",
+        "GRF.RecursiveConstitutionAndInvariance.swapFin2",
+        "GRF.RecursiveConstitutionAndInvariance.symViableCore",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.addEnv"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.stop2Core",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.stratWitness",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.RecursiveConstitutionAndInvariance.stratWitness",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.RecursiveConstitutionAndInvariance.stratWitness",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.swapFin2",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy"
+      ]
+    },
+    {
+      "name": "GRF.RecursiveConstitutionAndInvariance.symViableCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.RecursiveConstitutionAndInvariance",
+      "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy"
+      ]
+    },
+    {
       "name": "GRF.RedundantSupports.EnablingSystem",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -90864,10 +92727,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.cantor_diagonal_forbids_flat_self_complete_constraint_closure",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.cantor_diagonal_forbids_flat_self_complete_constraint_closure",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong"
       ]
@@ -91028,8 +92893,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
+      ]
     },
     {
       "name": "GRF.UnifiedCoreTheory.depthOscCore",
@@ -91577,12 +93446,16 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.cantor_diagonal_forbids_flat_self_complete_constraint_closure",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
         "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
         "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
         "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
         "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.cantor_diagonal_forbids_flat_self_complete_constraint_closure",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
         "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
         "GRF.UnifiedCoreTheory.coreToLocalCover_derives_obstruction_schema",
         "GRF.UnifiedCoreTheory.portProfileCore_derives_c2_fits_and_contraction",
@@ -91608,6 +93481,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.idCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -91621,6 +93500,12 @@
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.idCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -91657,6 +93542,10 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
@@ -91669,6 +93558,11 @@
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -91759,11 +93653,17 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedCoreTheory.invHomComp",
         "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedCoreTheory.invHomComp",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
@@ -91789,12 +93689,15 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
         "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
         "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
         "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
         "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
         "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
         "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
         "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
@@ -91820,6 +93723,9 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
@@ -91835,6 +93741,9 @@
         "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
@@ -91869,11 +93778,15 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
@@ -92130,10 +94043,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
       ]
@@ -92183,6 +94098,58 @@
       "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.Enables",
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.RecursiveConstitutionAndInvariance.IfaceComp",
+        "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.LeftIface",
+        "GRF.RecursiveConstitutionAndInvariance.RightIface",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.cantor_diagonal_forbids_flat_self_complete_constraint_closure",
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+        "GRF.RecursiveConstitutionAndInvariance.hierCore",
+        "GRF.RecursiveConstitutionAndInvariance.hierViableCore",
+        "GRF.RecursiveConstitutionAndInvariance.idCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceOf",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceSplitCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+        "GRF.RecursiveConstitutionAndInvariance.recipCore",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.RecursiveConstitutionAndInvariance.relFundCore",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.RecursiveConstitutionAndInvariance.stop2Core",
+        "GRF.RecursiveConstitutionAndInvariance.stratWitness",
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.RecursiveConstitutionAndInvariance.symViableCore",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -92256,6 +94223,61 @@
         "GRF.UnifiedParticipatoryCore.viableCore"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.Carrier",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.core",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.CoreObj.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.Enables",
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.RecursiveConstitutionAndInvariance.IfaceComp",
+        "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.LeftIface",
+        "GRF.RecursiveConstitutionAndInvariance.RightIface",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cantor_diagonal_forbids_flat_self_complete_constraint_closure",
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+        "GRF.RecursiveConstitutionAndInvariance.hierCore",
+        "GRF.RecursiveConstitutionAndInvariance.hierViableCore",
+        "GRF.RecursiveConstitutionAndInvariance.idCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceOf",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceSplitCore",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+        "GRF.RecursiveConstitutionAndInvariance.recipCore",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.RecursiveConstitutionAndInvariance.relFundCore",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.RecursiveConstitutionAndInvariance.stop2Core",
+        "GRF.RecursiveConstitutionAndInvariance.stratWitness",
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.RecursiveConstitutionAndInvariance.symViableCore",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -92353,6 +94375,30 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.RecursiveConstitutionAndInvariance.IfaceComp",
+        "GRF.RecursiveConstitutionAndInvariance.LeftIface",
+        "GRF.RecursiveConstitutionAndInvariance.RightIface",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+        "GRF.RecursiveConstitutionAndInvariance.idCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceOf",
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.UnifiedCoreTheory.RuleOf",
         "GRF.UnifiedCoreTheory.coreToGRFSpace",
         "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
@@ -92401,6 +94447,41 @@
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.Enables",
+        "GRF.RecursiveConstitutionAndInvariance.Event",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.inj",
+        "GRF.RecursiveConstitutionAndInvariance.Event.mk.injEq",
+        "GRF.RecursiveConstitutionAndInvariance.Event.out",
+        "GRF.RecursiveConstitutionAndInvariance.Event.part",
+        "GRF.RecursiveConstitutionAndInvariance.Event.src",
+        "GRF.RecursiveConstitutionAndInvariance.Event.valid",
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.RecursiveConstitutionAndInvariance.IfaceComp",
+        "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
+        "GRF.RecursiveConstitutionAndInvariance.IterCarrier",
+        "GRF.RecursiveConstitutionAndInvariance.IterCore",
+        "GRF.RecursiveConstitutionAndInvariance.LeftIface",
+        "GRF.RecursiveConstitutionAndInvariance.RightIface",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cantor_diagonal_forbids_flat_self_complete_constraint_closure",
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
+        "GRF.RecursiveConstitutionAndInvariance.eventCore",
+        "GRF.RecursiveConstitutionAndInvariance.eventHom",
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+        "GRF.RecursiveConstitutionAndInvariance.idCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceOf",
+        "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
+        "GRF.RecursiveConstitutionAndInvariance.iterObj",
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -92525,6 +94606,10 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Enables",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
@@ -92541,6 +94626,10 @@
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Enables",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -92600,10 +94689,16 @@
       "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Enables",
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
         "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.Enables",
+        "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
+        "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.UnifiedParticipatoryCore.endogenous_contextual_polarity_and_generative_innocence",
         "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
       ]
@@ -92659,8 +94754,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+      ]
     },
     {
       "name": "GRF.UnifiedParticipatoryCore.compositional_superadditive_and_subadditive_novelty",
@@ -93251,9 +95350,11 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
         "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
       ],
       "transitive_reverse_dependents": [
+        "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
         "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
       ]
     },

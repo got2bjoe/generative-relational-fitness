@@ -101,3 +101,41 @@ This second pass directly answers three foundational questions raised after `Uni
 2. **Representational equivalence vs. derivation:** Theorem 1 explicitly distinguishes the definitional equivalence on `W = P` from genuine embedding of distinct carriers `W ⊕ P`; Theorems 2–3 derive C2 fitting/contraction and `LocalCoverSystem` obstruction directly from `comp`, without yet collapsing every specialized Mathlib/Stage-2 module into `ParticipatoryCore`.
 3. **Depth invariance is conditional, not automatic:** Theorem 8 proves `IsSIW_Strong` is **not** preserved automatically across generation depth; preservation requires explicit non-flooding / morphism conditions (Theorems 6–7).
 4. **`C2_NON_EXTENSIONAL_COMPOSITION` remains OPEN:** Theorems 9–10 sharpen the exact boundary — input slots are always `CtxEq`-congruent, while nondeterministic open-fiber outcomes forbid functional quotient factorization modulo `CtxEq`.
+
+---
+
+## 6. Third Pass — `RecursiveConstitutionAndInvariance.lean` (`+10` Choice-Free Theorems)
+
+**Module:** [`lean/GRF/RecursiveConstitutionAndInvariance.lean`](../lean/GRF/RecursiveConstitutionAndInvariance.lean)  
+**Updated Audit Status:** `python3 lean/scripts/audit_lean.py` **PASSED**  
+- **114** Lean files clean *(up from 113)*
+- **541** audited theorems *(exact `+10` from 531)*:
+  - `pure_constructive_0_axioms`: **286** (`+8`)
+  - `intuitionistic_quotient_no_choice`: **252** (`+2`)
+  - `classical_choice`: **3** *(unchanged — all 34 Unified Participatory Core theorems are 100% choice-free)*
+- **Dependency registry:** **3,141** declarations (**1,011** theorems), **127** formal refutations (`CE1–CE127`), **13** non-kernel pending/open items cleanly isolated.
+- **Secular scan:** `0` hits (`SECULAR_SCAN_CLEAN`).
+
+This third pass investigates three deeper scientific frontiers: (1) endogenous constitution of interfaces and constraints (instead of importing pre-supplied port profiles), (2) recursive higher-order participation and cross-scale structural isomorphism discovery (not just verification of supplied maps), and (3) epistemic neutrality across ontological regimes (testing original assumptions as revisable working hypotheses).
+
+| # | Theorem | Axioms | What It Establishes |
+| :---: | --- | --- | --- |
+| 1 | `endogenous_interface_refinement_and_separation` | `[]` | Universal `{P : Type}` proof that `CtxEq` refines `IfaceEquiv` (both equivalence relations), with `ifaceSplitCore` proving the refinement is strictly proper (identical left/right affordances can yield distinct outcomes). |
+| 2 | `extensional_interface_algebra_iff_unique_outcome_mod_ctxEq` | `[]` | Exact choice-free characterization on arbitrary `{P : Type}`: a deterministic extensional interface algebra (`HasExtensionalInterfaceLaw C`) exists **iff** `comp` yields unique outcomes modulo left-continuation equivalence. |
+| 3 | `cantor_diagonal_forbids_flat_self_complete_constraint_closure` | `[]` | Universal Cantor diagonal boundary: no single-level `ParticipatoryCore P` can internally represent every subset `S : P → Prop` as an affordance profile or diagonal self-action `RuleOf`. |
+| 4 | `recursive_tower_functorial_lifting` | `[]` | Constructs the universe-clean event tower (`IterCarrier`/`IterCore` via `Event C`) where constituted events become participants in higher-order composition, proving `eventHom` and `iterCoreHom n` preserve identity and composition pointwise at every level `n : Nat`. |
+| 5 | `provenance_sensitive_higher_order_participation_breaks_outcome_extensionality` | `[]` | Universal `{P : Type}` theorem + `twinCore` witness: whenever two distinct constituted events share the same outcome `out`, a higher-order core on `Event C` can distinguish them in a way that cannot factor through outcomes alone. |
+| 6 | `stratified_meta_rule_refinement_overcomes_fixed_level0` | `[]` | Universal barrier-escape theorem + concrete `stratWitness`: meta-level composition inside `StratifiedCore` generates rule `m1` whose level-0 core escapes a `IsCompClosed` barrier binding `m0`. |
+| 7 | `cross_scale_bisim_composition_and_discovery_filter` | `[]` | Universal `{P1 P2 P3 : Type}` composition of `CoreBisim` and `StepBisim`, bijection-free preservation of `GenStep n` and `Gen`, antitonicity of finite-depth `StepBisimN`, and proof that failing `StepBisimN n` rigorously rules out any full `StepBisim`. |
+| 8 | `accidental_local_similarity_refuted_and_nonbijective_bisim_discovered` | `['propext']` | Refutes accidental 1-step similarity (`cyc2Core` vs. `stop2Core`: passes depth 1, fails depth 2, zero full bisimulation) while discovering a total non-bijective parity `StepBisim` linking `cyc4Core` (`Fin 4`) and `cyc2Core` (`Fin 2`) despite `Fin 4 ↛ Fin 2`. |
+| 9 | `participatory_core_neutral_across_ontological_regimes` | `[]` | Proves `ParticipatoryCore` is mathematically neutral across three distinct regimes: strict asymmetric hierarchy (`hierCore`), mutual non-hierarchical reciprocity (`recipCore`), and context-reversing relative fundamentality (`relFundCore`). |
+| 10 | `relational_fitness_does_not_force_single_ontological_primacy` | `['propext']` | Proves `IsSIW_Strong` holds BOTH in a strictly asymmetric hierarchical core (`hierViableCore`) AND in a perfectly symmetric non-hierarchical core (`symViableCore`, invariant under an environment-preserving self-inverse swap `CoreHom`). |
+
+### Philosophical Assessment & Revision (Treating Original Claims as Working Hypotheses)
+
+The mathematics of Pass 3 directly tests and refines our earlier philosophical framing rather than defending it unconditionally:
+
+1. **Flat single-level self-closure fails:** Theorem 3 (Cantor diagonalization) rules out any single-level core internally encoding all of its own subsets as affordances or rules. Stratification (`IterCarrier`/`IterCore` and `StratifiedCore`, Theorems 4 & 6) is structurally forced if a framework is to represent and rewrite its own higher-order constraints without contradiction.
+2. **Extensional interfaces are conditional, not universal:** Theorem 2 proves an extensional algebra of derived interfaces exists **if and only if** composition is deterministic up to continuation equivalence. Whenever multiple distinguishable outcomes coexist (open fibers), **constitutive provenance becomes operationally consequential** at the higher-order level of `Event C` (Theorem 5), keeping `C2_NON_EXTENSIONAL_COMPOSITION` genuinely **open**.
+3. **Cross-scale discovery requires multi-step relational invariance:** One-step local similarity is unreliable (Theorem 8, Part A). Reliable cross-scale correspondence uses stratified finite-depth bisimulation filters and total non-bijective bisimulations (Theorems 7–8), separating structural invariance from substrate cardinality or surface isomorphism.
+4. **No universal absolute primacy is forced:** Theorems 9–10 qualify any assumption that *either* strict hierarchy *or* strict non-hierarchy must govern reality as a whole. Both `ParticipatoryCore` and `IsSIW_Strong` realize strict asymmetric hierarchy, symmetric non-hierarchical reciprocity, and context-dependent relative fundamentality equally cleanly. Original philosophical hypotheses about primacy must therefore remain explicitly scoped and revisable in light of which regime a given domain actually instantiates.

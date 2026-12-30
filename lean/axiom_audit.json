@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 113,
+  "files_checked": 114,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -98,6 +98,7 @@
     "GRF/ProcessFirstVsStrongestRivals.lean",
     "GRF/QuantitativeConstitution.lean",
     "GRF/ReciprocalInductionAndCadence.lean",
+    "GRF/RecursiveConstitutionAndInvariance.lean",
     "GRF/RedundantSupports.lean",
     "GRF/RelationalDiscernment.lean",
     "GRF/RelationalNonseparability.lean",
@@ -124,10 +125,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 531,
+  "theorem_count": 541,
   "category_counts": {
-    "pure_constructive_0_axioms": 278,
-    "intuitionistic_quotient_no_choice": 250,
+    "pure_constructive_0_axioms": 286,
+    "intuitionistic_quotient_no_choice": 252,
     "classical_choice": 3
   },
   "theorems": [
@@ -3440,6 +3441,60 @@
       "theorem": "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RecursiveConstitutionAndInvariance.cantor_diagonal_forbids_flat_self_complete_constraint_closure",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RecursiveConstitutionAndInvariance.provenance_sensitive_higher_order_participation_breaks_outcome_extensionality",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
     }
   ]
 }
