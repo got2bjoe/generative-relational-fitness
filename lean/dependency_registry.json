@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 3195,
-  "total_kernel_theorems": 1043,
+  "total_kernel_declarations": 3212,
+  "total_kernel_theorems": 1053,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -19346,6 +19346,7 @@
         "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ],
       "transitive_reverse_dependents": [
@@ -19362,6 +19363,7 @@
         "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ]
     },
@@ -19609,12 +19611,14 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
-        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively"
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast"
       ]
     },
@@ -34535,6 +34539,8 @@
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
@@ -34617,6 +34623,8 @@
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.UnifiedCoreTheory.genStep_siw_strong_not_automatically_invariant",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
@@ -75914,6 +75922,9 @@
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep",
         "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.bisim",
         "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast"
@@ -75938,6 +75949,12 @@
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.func",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.leftTotal",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.sep",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
         "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep",
         "GRF.TrackedInvarianceAndMinimalHistory.TrackedDiffStep.bisim",
@@ -75970,6 +75987,7 @@
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
       ],
       "transitive_reverse_dependents": [
@@ -75979,6 +75997,7 @@
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
@@ -76004,6 +76023,7 @@
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
         "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
       ],
       "transitive_reverse_dependents": [
@@ -76013,6 +76033,7 @@
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
@@ -76924,6 +76945,7 @@
         "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
         "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
@@ -76933,6 +76955,7 @@
         "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.TrackedChain",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
@@ -92249,6 +92272,543 @@
       ]
     },
     {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.func",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.leftTotal",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.sep",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.func",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.leftTotal",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.sep",
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.func",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.leftTotal",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.sep",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+        "GRF.ThreeRoleQuotientAndExactInvariance.minimal_exact_three_role_quotient_is_fullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
+        "GRF.ThreeRoleQuotientAndExactInvariance.minimal_exact_three_role_quotient_is_fullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.func",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.leftTotal",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.sep",
+        "GRF.TrackedInvarianceAndMinimalHistory.DiffWitness"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.func",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.leftTotal",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.sep",
+        "GRF.TrackedInvarianceAndMinimalHistory.DiffWitness"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step",
+        "GRF.UnifiedParticipatoryCore.coreHom_transfers_generation_and_siw_across_non_isomorphic_substrates"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.minimal_exact_three_role_quotient_is_fullCtxEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.roleSplitCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact"
+      ]
+    },
+    {
+      "name": "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+        "GRF.ThreeRoleQuotientAndExactInvariance.roleSplitCore",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.ThreeRoleQuotientAndExactInvariance",
+      "module_sha256": "5cccb247a88d3c98d733f3fde71c9c1c2fca20216d8f42e62af9657f0f61eb4c",
+      "transitive_grf_deps": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+        "GRF.ThreeRoleQuotientAndExactInvariance.roleSplitCore",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
       "name": "GRF.ToposOfTriadsAndTimbreDuality.Aff12",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -93413,11 +93973,13 @@
       "module_sha256": "0e3cd8b2c8b01428a7898cd235e358c2aa600e374c183e03bd369064e56dabc1",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
@@ -94935,6 +95497,7 @@
       "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
@@ -94945,6 +95508,7 @@
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
       ],
       "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -95365,6 +95929,7 @@
         "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -95384,6 +95949,8 @@
         "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -95424,6 +95991,7 @@
         "GRF.RecursiveConstitutionAndInvariance.eventHom",
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.injEq",
@@ -95441,6 +96009,7 @@
         "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -95542,6 +96111,7 @@
         "GRF.RecursiveConstitutionAndInvariance.eventHom",
         "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedCoreTheory.invHomComp",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
@@ -95570,6 +96140,8 @@
         "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact",
         "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
         "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
         "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
@@ -95585,6 +96157,8 @@
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact",
         "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
         "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
         "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
@@ -95622,6 +96196,7 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively",
@@ -95645,6 +96220,7 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
@@ -96105,6 +96681,16 @@
         "GRF.RecursiveConstitutionAndInvariance.stratWitness",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.RecursiveConstitutionAndInvariance.symViableCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
+        "GRF.ThreeRoleQuotientAndExactInvariance.minimal_exact_three_role_quotient_is_fullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.roleSplitCore",
         "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
         "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
         "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
@@ -96259,6 +96845,17 @@
         "GRF.RecursiveConstitutionAndInvariance.stratWitness",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.RecursiveConstitutionAndInvariance.symViableCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
+        "GRF.ThreeRoleQuotientAndExactInvariance.minimal_exact_three_role_quotient_is_fullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.roleSplitCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact",
         "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
@@ -96402,6 +96999,14 @@
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
+        "GRF.ThreeRoleQuotientAndExactInvariance.minimal_exact_three_role_quotient_is_fullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact",
         "GRF.TrackedInvarianceAndMinimalHistory.history_quotient_lifts_participation_without_choice",
         "GRF.TrackedInvarianceAndMinimalHistory.minimal_lossless_history_forgetting_is_ctxEq",
         "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
@@ -96505,6 +97110,16 @@
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
+        "GRF.ThreeRoleQuotientAndExactInvariance.minimal_exact_three_role_quotient_is_fullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact",
         "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.histCoreMid",
@@ -96646,6 +97261,7 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
         "GRF.UnifiedCoreTheory.InvCoreHom",
@@ -96673,6 +97289,7 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
         "GRF.UnifiedCoreTheory.InvCoreHom",
@@ -96907,9 +97524,11 @@
         "GRF.UnifiedParticipatoryCore.Step"
       ],
       "direct_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
       ],
       "transitive_reverse_dependents": [
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
       ]
     },

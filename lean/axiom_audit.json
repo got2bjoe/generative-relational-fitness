@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 117,
+  "files_checked": 118,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -117,6 +117,7 @@
     "GRF/SubstrateIndependentWisdom.lean",
     "GRF/ThreeBodyAndChoreography.lean",
     "GRF/ThreeOntologiesAndAsymmetry.lean",
+    "GRF/ThreeRoleQuotientAndExactInvariance.lean",
     "GRF/ToposOfTriadsAndTimbreDuality.lean",
     "GRF/TrackedInvarianceAndMinimalHistory.lean",
     "GRF/TransformativeRenewal.lean",
@@ -128,10 +129,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 561,
+  "theorem_count": 567,
   "category_counts": {
-    "pure_constructive_0_axioms": 296,
-    "intuitionistic_quotient_no_choice": 262,
+    "pure_constructive_0_axioms": 299,
+    "intuitionistic_quotient_no_choice": 265,
     "classical_choice": 3
   },
   "theorems": [
@@ -3617,6 +3618,45 @@
       "theorem": "GRF.TrackedInvarianceAndMinimalHistory.partial_history_forgetting_strictly_between_free_and_endpoint",
       "axioms": [
         "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ThreeRoleQuotientAndExactInvariance.minimal_exact_three_role_quotient_is_fullCtxEq",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_reconstruction_without_choice",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
       ],
       "category": "intuitionistic_quotient_no_choice"
     }

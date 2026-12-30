@@ -119,3 +119,4 @@ import GRF.RecursiveConstitutionAndInvariance
 import GRF.CrossScaleFitnessAndConservation
 import GRF.MultiScaleRecursiveFitness
 import GRF.TrackedInvarianceAndMinimalHistory
+import GRF.ThreeRoleQuotientAndExactInvariance

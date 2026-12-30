@@ -210,3 +210,26 @@ The mathematics of Pass 3 directly tests and refines our earlier philosophical f
 | 4 | `minimal_lossless_history_forgetting_is_ctxEq` | `[]` | Myhill–Nerode optimality on arbitrary `{P Q : Type}`: every lossless summary quotient of a higher-order history core `H` refines `CtxEq H`. |
 | 5 | `history_quotient_lifts_participation_without_choice` | `['propext', 'Quot.sound']` | Choice-free lift `quotComp H` over `HistQuot H = Quot (CtxEq H)` (nested `Quot.lift`), preserving input congruence modulo `CtxEq H`. |
 | 6 | `partial_history_forgetting_strictly_between_free_and_endpoint` | `['propext']` | Concrete selective-forgetting witness (`histCoreMid`): distinct trees `t1` (`0+1⇝2⇝4`) and `t2` (`1+0⇝2⇝4`) are safely forgettable (`CtxEq`), while `t1` vs. `t3` (`0+1⇝3⇝4`) stay irreducibly distinct (`¬ FactorsThroughEndpoints`). |
+
+---
+
+## 10. Seventh Pass — `ThreeRoleQuotientAndExactInvariance.lean` (`+6` Choice-Free Theorems)
+
+**Module:** [`lean/GRF/ThreeRoleQuotientAndExactInvariance.lean`](../lean/GRF/ThreeRoleQuotientAndExactInvariance.lean)  
+**Updated Audit Status:** `python3 lean/scripts/audit_lean.py` **PASSED**  
+- **118** Lean files clean *(up from 117)*
+- **567** audited theorems *(exact `+6` from 561)*:
+  - `pure_constructive_0_axioms`: **299** (`+3`)
+  - `intuitionistic_quotient_no_choice`: **265** (`+3`)
+  - `classical_choice`: **3** *(unchanged — all 60 Unified Participatory Core theorems are 100% choice-free)*
+- **Dependency registry:** **3,212** declarations (**1,053** theorems), **127** formal refutations (`CE1–CE127`), **13** non-kernel pending/open items cleanly isolated.
+- **Secular scan:** `0` hits (`SECULAR_SCAN_CLEAN`).
+
+| # | Theorem | Axioms | What It Establishes |
+| :---: | --- | --- | --- |
+| 1 | `fullCtxEq_equiv_and_three_role_congruence` | `[]` | Universal `{P : Type}` proof that 3-role `FullCtxEq C` (left input, right input, and outcome) is an equivalence relation, refines 2-role `CtxEq C`, and is a full 3-slot congruence. |
+| 2 | `minimal_exact_three_role_quotient_is_fullCtxEq` | `[]` | Myhill–Nerode optimality on arbitrary `{P Q : Type}`: every exact 3-role summary map `q : P → Q` refines `FullCtxEq C`. |
+| 3 | `fullQuot_exact_reconstruction_without_choice` | `['propext', 'Quot.sound']` | Choice-free 3-nested `Quot.lift` constructing `fullQuotComp C` on `FullQuot C = Quot (FullCtxEq C)` with *exact* reconstruction `fullQuotComp (mk a) (mk b) (mk c) ↔ C.comp a b c` (zero existential slack). |
+| 4 | `two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact` | `['propext', 'Quot.sound']` | On `roleSplitCore` (`0+0⇝1` only), 2-role `CtxEq` merges inert inputs `1` and `2` and hallucinates non-existent outcome `2`, whereas `FullCtxEq` keeps them distinct and `fullQuotComp` rejects `2` exactly. |
+| 5 | `exactContrastBisim_composes_and_preserves_all_differentiations` | `[]` | Universal `{P1 P2 P3 : Type}` composition closure of `ExactContrastBisim`, simultaneous preservation of *every* `DiffWitness`, and `IsSIW_Strong` transfer under active non-collapse. |
+| 6 | `fullQuot_exact_step_reflection_and_siw_preservation` | `['propext', 'Quot.sound']` | Canonical projection `fullQuotHom C` reflects `comp` AND `Step` *exactly* with zero extra hypotheses, and preserves `IsSIW_Strong` whenever active transitions are not `FullCtxEq`-collapsed. |
