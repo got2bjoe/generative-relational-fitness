@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 3239,
-  "total_kernel_theorems": 1067,
+  "total_kernel_declarations": 3254,
+  "total_kernel_theorems": 1076,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -25965,14 +25965,18 @@
         "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
         "GRF.DynamicSplittingAndMultiStepInvariance.premature_env_quotient_forbids_future_distinction",
         "GRF.ProvisionalMemoryAndTraceInvariance.interventional_split_certifies_permanent_global_distinction",
-        "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq"
+        "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law"
       ],
       "transitive_reverse_dependents": [
         "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
         "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
         "GRF.DynamicSplittingAndMultiStepInvariance.premature_env_quotient_forbids_future_distinction",
         "GRF.ProvisionalMemoryAndTraceInvariance.interventional_split_certifies_permanent_global_distinction",
-        "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq"
+        "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law"
       ]
     },
     {
@@ -26123,7 +26127,9 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.ProvisionalMemoryAndTraceInvariance.interventional_split_certifies_permanent_global_distinction",
-        "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq"
+        "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law"
       ]
     },
     {
@@ -34905,6 +34911,7 @@
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
         "GRF.ProvisionalMemoryAndTraceInvariance.exactContrastBisim_preserves_all_nonempty_trace_differentiations",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
         "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
@@ -34990,6 +34997,7 @@
         "GRF.ProcessFirstVsStrongestRivals.kolchinsky_wolpert_viability_preservation_vs_relational_differentiation",
         "GRF.ProvisionalMemoryAndTraceInvariance.exactContrastBisim_preserves_all_nonempty_trace_differentiations",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
         "GRF.ThreeOntologiesAndAsymmetry.z2_ce78_esfeld_structural_atomism_and_floridi_isr_rivals_vs_timeless_block",
         "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
@@ -73111,14 +73119,16 @@
         "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem.mk.injEq",
         "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem.prov",
         "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem.summary",
-        "GRF.ProvisionalMemoryAndTraceInvariance.layered_memory_refines_without_loss_under_expansion"
+        "GRF.ProvisionalMemoryAndTraceInvariance.layered_memory_refines_without_loss_under_expansion",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem"
       ],
       "transitive_reverse_dependents": [
         "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem.mk.inj",
         "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem.mk.injEq",
         "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem.prov",
         "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem.summary",
-        "GRF.ProvisionalMemoryAndTraceInvariance.layered_memory_refines_without_loss_under_expansion"
+        "GRF.ProvisionalMemoryAndTraceInvariance.layered_memory_refines_without_loss_under_expansion",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem"
       ]
     },
     {
@@ -73184,10 +73194,12 @@
         "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem"
       ],
       "direct_reverse_dependents": [
-        "GRF.ProvisionalMemoryAndTraceInvariance.layered_memory_refines_without_loss_under_expansion"
+        "GRF.ProvisionalMemoryAndTraceInvariance.layered_memory_refines_without_loss_under_expansion",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem"
       ],
       "transitive_reverse_dependents": [
-        "GRF.ProvisionalMemoryAndTraceInvariance.layered_memory_refines_without_loss_under_expansion"
+        "GRF.ProvisionalMemoryAndTraceInvariance.layered_memory_refines_without_loss_under_expansion",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem"
       ]
     },
     {
@@ -73405,8 +73417,14 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law"
+      ]
     },
     {
       "name": "GRF.ProvisionalMemoryAndTraceInvariance.stepBisim_preserves_and_reflects_full_intermediate_traces",
@@ -76846,7 +76864,21 @@
         "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.inj",
         "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.injEq",
         "GRF.RecursiveConstitutionAndInvariance.stratWitness",
-        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.lawSplitStrat",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
       ],
       "transitive_reverse_dependents": [
         "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
@@ -76854,7 +76886,22 @@
         "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.inj",
         "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.mk.injEq",
         "GRF.RecursiveConstitutionAndInvariance.stratWitness",
-        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.lawSplitStrat",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
       ]
     },
     {
@@ -76876,10 +76923,36 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
-        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
       ],
       "transitive_reverse_dependents": [
-        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
       ]
     },
     {
@@ -76901,10 +76974,37 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
-        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
       ],
       "transitive_reverse_dependents": [
-        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
+        "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
       ]
     },
     {
@@ -77059,10 +77159,13 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
-        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
       ],
       "transitive_reverse_dependents": [
-        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting"
+        "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
       ]
     },
     {
@@ -86266,6 +86369,599 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
+      ]
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
+      ]
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
+      ]
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq"
+      ]
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp"
+      ]
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law"
+      ]
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem",
+        "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem.prov",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.lawSplitStrat",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem",
+        "GRF.ProvisionalMemoryAndTraceInvariance.LayeredMem.prov",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.lawSplitStrat",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.minimal_exact_three_role_quotient_is_fullCtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.lawSplitStrat",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem"
+      ]
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
+        "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.minimal_exact_three_role_quotient_is_fullCtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.minimal_exact_three_role_quotient_is_fullCtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem"
+      ]
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.UnifiedCoreTheory.img",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
+        "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.StratifiedLawTransformationAndMemory.stratHomComp",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.StratifiedLawTransformationAndMemory",
+      "module_sha256": "2c466fd12dd4e964296ee729762cb40a1ac761754e8cef1b0377cc95cf315943",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.level0",
+        "GRF.RecursiveConstitutionAndInvariance.StratifiedCore.metaCore",
+        "GRF.RecursiveConstitutionAndInvariance.compCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.UnifiedParticipatoryCore.CoreHom",
+        "GRF.UnifiedParticipatoryCore.CoreHom.fn",
+        "GRF.UnifiedParticipatoryCore.CoreHom.pres",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation"
+      ]
+    },
+    {
       "name": "GRF.StructuralSelectivity.CoArticSys",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -93204,6 +93900,11 @@
         "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
         "GRF.ProvisionalMemoryAndTraceInvariance.interventional_split_certifies_permanent_global_distinction",
         "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
         "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
@@ -93216,6 +93917,11 @@
         "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
         "GRF.ProvisionalMemoryAndTraceInvariance.interventional_split_certifies_permanent_global_distinction",
         "GRF.ProvisionalMemoryAndTraceInvariance.safe_permanent_forgetting_iff_global_fullCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
         "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
@@ -93330,8 +94036,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law"
+      ]
     },
     {
       "name": "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
@@ -93541,8 +94251,13 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient"
+      ]
     },
     {
       "name": "GRF.ThreeRoleQuotientAndExactInvariance.roleSplitCore",
@@ -96292,6 +97007,8 @@
       "module_sha256": "7457232db3197faff5b7d59d242e754c93327e6f8d9639085c062c014b30de2b",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -96303,6 +97020,8 @@
         "GRF.UnifiedCoreTheory.invHomComp_preserves_invariance_conditions_recursively"
       ],
       "transitive_reverse_dependents": [
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
@@ -96724,6 +97443,12 @@
         "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
@@ -96744,6 +97469,15 @@
         "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotHom",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.InvCoreHom",
@@ -96786,6 +97520,13 @@
         "GRF.RecursiveConstitutionAndInvariance.eventHom",
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.mk.inj",
@@ -96804,6 +97545,15 @@
         "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.InvCoreHom",
         "GRF.UnifiedCoreTheory.InvCoreHom.hom",
@@ -96906,6 +97656,8 @@
         "GRF.RecursiveConstitutionAndInvariance.eventHom",
         "GRF.RecursiveConstitutionAndInvariance.iterCoreHom",
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedCoreTheory.invHomComp",
@@ -96935,6 +97687,7 @@
         "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
         "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact",
         "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
@@ -96952,6 +97705,7 @@
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
         "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact",
         "GRF.TrackedInvarianceAndMinimalHistory.HistQuot",
@@ -96992,6 +97746,13 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
@@ -97017,6 +97778,13 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
@@ -97387,6 +98155,7 @@
       "direct_reverse_dependents": [
         "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
         "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
@@ -97395,6 +98164,7 @@
       "transitive_reverse_dependents": [
         "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
         "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
@@ -97489,6 +98259,9 @@
         "GRF.RecursiveConstitutionAndInvariance.stratWitness",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.RecursiveConstitutionAndInvariance.symViableCore",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.lawSplitStrat",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
         "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
         "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
@@ -97662,6 +98435,21 @@
         "GRF.RecursiveConstitutionAndInvariance.stratWitness",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.RecursiveConstitutionAndInvariance.symViableCore",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.lawSplitStrat",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp",
         "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
         "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
@@ -97822,6 +98610,15 @@
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp",
         "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
@@ -97941,6 +98738,20 @@
         "GRF.RecursiveConstitutionAndInvariance.recursive_tower_functorial_lifting",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.fnP",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.metaHom",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.inj",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.mk.injEq",
+        "GRF.StratifiedLawTransformationAndMemory.StratCoreHom.presLevel0",
+        "GRF.StratifiedLawTransformationAndMemory.StratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+        "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+        "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
+        "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
+        "GRF.StratifiedLawTransformationAndMemory.stratHomComp",
         "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
         "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
@@ -98092,6 +98903,7 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",
@@ -98120,6 +98932,7 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
+        "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuot_exact_step_reflection_and_siw_preservation",
         "GRF.TrackedInvarianceAndMinimalHistory.existential_siw_preservation_can_erase_specific_contrast",
         "GRF.TrackedInvarianceAndMinimalHistory.three_scale_chain_tracks_same_parity_contrast",

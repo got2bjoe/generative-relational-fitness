@@ -122,3 +122,4 @@ import GRF.TrackedInvarianceAndMinimalHistory
 import GRF.ThreeRoleQuotientAndExactInvariance
 import GRF.DynamicSplittingAndMultiStepInvariance
 import GRF.ProvisionalMemoryAndTraceInvariance
+import GRF.StratifiedLawTransformationAndMemory

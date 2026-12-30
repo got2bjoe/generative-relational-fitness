@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 120,
+  "files_checked": 121,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -112,6 +112,7 @@
     "GRF/SecondOrderConstitution.lean",
     "GRF/SecondOrderSelfAudit.lean",
     "GRF/SimplicialHodgeAndContextualityResource.lean",
+    "GRF/StratifiedLawTransformationAndMemory.lean",
     "GRF/StructuralSelectivity.lean",
     "GRF/StructuralViabilityTheory.lean",
     "GRF/SubstanceConstitution.lean",
@@ -131,9 +132,9 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 579,
+  "theorem_count": 585,
   "category_counts": {
-    "pure_constructive_0_axioms": 310,
+    "pure_constructive_0_axioms": 316,
     "intuitionistic_quotient_no_choice": 266,
     "classical_choice": 3
   },
@@ -3721,6 +3722,36 @@
     },
     {
       "theorem": "GRF.ProvisionalMemoryAndTraceInvariance.val_preserving_bisim_transfers_conservation_and_quantitative_contrast",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.StratifiedLawTransformationAndMemory.stratCtxEq_equiv_antitone_and_refines_every_reachable_law",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.StratifiedLawTransformationAndMemory.law_invariant_forgetting_iff_stratCtxEq",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.StratifiedLawTransformationAndMemory.meta_law_split_forbids_premature_law0_quotient",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.StratifiedLawTransformationAndMemory.global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_composes_and_transfers_two_level_generation",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.StratifiedLawTransformationAndMemory.stratCoreHom_transfers_siw_strong_under_constituted_laws",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
     }

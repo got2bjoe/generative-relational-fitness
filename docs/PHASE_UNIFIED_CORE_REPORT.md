@@ -279,3 +279,26 @@ The mathematics of Pass 3 directly tests and refines our earlier philosophical f
 | 4 | `stepBisim_preserves_and_reflects_full_intermediate_traces` | `[]` | Universal `{P1 P2 : Type}` theorem: `StepBisim` preserves and reflects full intermediate `PathTrace` lists (not just endpoints), tracked elementwise by `RelList`. |
 | 5 | `exactContrastBisim_preserves_all_nonempty_trace_differentiations` | `[]` | Universal `{P1 P2 : Type}` theorem: 1-step `ExactContrastBisim` preserves *every* nonempty full-trace differentiation `TraceDiff` with aligned intermediate traces. |
 | 6 | `val_preserving_bisim_transfers_conservation_and_quantitative_contrast` | `[]` | Universal `{P1 P2 : Type}` bridge: any right-total `StepBisim` preserving valuation `val` transfers balanced conservation, strict monotonic conservation, global ceilings, and quantitative differences across scales. |
+
+---
+
+## 13. Tenth Pass — `StratifiedLawTransformationAndMemory.lean` (`+6` Zero-Axiom Theorems)
+
+**Module:** [`lean/GRF/StratifiedLawTransformationAndMemory.lean`](../lean/GRF/StratifiedLawTransformationAndMemory.lean)  
+**Updated Audit Status:** `python3 lean/scripts/audit_lean.py` **PASSED**  
+- **121** Lean files clean *(up from 120)*
+- **585** audited theorems *(exact `+6` from 579)*:
+  - `pure_constructive_0_axioms`: **316** (`+6` — **all 6 theorems use zero axioms `[]`!**)
+  - `intuitionistic_quotient_no_choice`: **266** *(unchanged)*
+  - `classical_choice`: **3** *(unchanged — all 78 Unified Participatory Core theorems are 100% choice-free)*
+- **Dependency registry:** **3,254** declarations (**1,076** theorems), **127** formal refutations (`CE1–CE127`), **13** non-kernel pending/open items cleanly isolated.
+- **Secular scan:** `0` hits (`SECULAR_SCAN_CLEAN`).
+
+| # | Theorem | Axioms | What It Establishes |
+| :---: | --- | --- | --- |
+| 1 | `stratCtxEq_equiv_antitone_and_refines_every_reachable_law` | `[]` | Universal `{P M : Type}` proof that `StratCtxEq S BaseM` is an equivalence relation, is antitone as available meta-rules grow, and refines every `EnvCtxEq` under every reachable law. |
+| 2 | `law_invariant_forgetting_iff_stratCtxEq` | `[]` | Universal `{P M : Type}` iff: permanent forgetting holds across *every* meta-generated law and *every* environment **iff** `StratCtxEq S BaseM`. |
+| 3 | `meta_law_split_forbids_premature_law0_quotient` | `[]` | Universal `{P M Q : Type}` impossibility: if a meta-generated law `m1` splits `x` and `y`, then `¬ StratCtxEq` and no compressed relation on `Q` merging `x, y` can reconstruct `S.level0 m1`. |
+| 4 | `global_fullCtxEq_under_m0_split_by_constituted_law_m2_yet_recovered_by_layered_mem` | `[]` | On `lawSplitStrat`, `0` and `1` are globally `FullCtxEq` under base law `m0`, split once meta-law `m2` is constituted, unrecoverable from compressed summary `q0`, yet recovered *exactly* via `LayeredMem`. |
+| 5 | `stratCoreHom_composes_and_transfers_two_level_generation` | `[]` | Universal `{P1 P2 P3 M1 M2 M3 : Type}` composition closure of `StratCoreHom` (`Nonempty`) and transfer of both meta-level law generation and level-0 generation. |
+| 6 | `stratCoreHom_transfers_siw_strong_under_constituted_laws` | `[]` | Universal `{P1 P2 M1 M2 : Type}` proof that step-reflecting, non-collapsing `StratCoreHom` preserves `IsSIW_Strong` even under newly constituted meta-laws. |
