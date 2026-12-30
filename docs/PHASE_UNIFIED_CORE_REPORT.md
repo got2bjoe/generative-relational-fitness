@@ -164,3 +164,26 @@ The mathematics of Pass 3 directly tests and refines our earlier philosophical f
 | 6 | `additive_conservation_induces_bootstrap_barrier` | `[]` | Universal `{P : Type}` result: externally attached additive conservation (`val a + val b = val c`) seals non-divisible elements behind a `IsCompClosed` bootstrap barrier. |
 | 7 | `bounded_strict_conservation_forbids_siw_strong` | `['propext']` | Universal `{P : Type}` obstruction: no nonempty viable core can remain bounded by ceiling `M` under a strictly increasing valuation, ruling out `IsSIW_Strong` whenever globally bounded. |
 | 8 | `universal_invariants_hold_across_all_ontological_regimes` | `[]` | Bundles the four core universal invariants (`SatisfiesCoreInvariants`) and instantiates them uniformly on `hierCore`, `recipCore`, and `relFundCore`. |
+
+---
+
+## 8. Fifth Pass — `MultiScaleRecursiveFitness.lean` (`+6` Choice-Free Theorems)
+
+**Module:** [`lean/GRF/MultiScaleRecursiveFitness.lean`](../lean/GRF/MultiScaleRecursiveFitness.lean)  
+**Updated Audit Status:** `python3 lean/scripts/audit_lean.py` **PASSED**  
+- **116** Lean files clean *(up from 115)*
+- **555** audited theorems *(exact `+6` from 549)*:
+  - `pure_constructive_0_axioms`: **294** (`+3`)
+  - `intuitionistic_quotient_no_choice`: **258** (`+3`)
+  - `classical_choice`: **3** *(unchanged — all 48 Unified Participatory Core theorems are 100% choice-free)*
+- **Dependency registry:** **3,176** declarations (**1,031** theorems), **127** formal refutations (`CE1–CE127`), **13** non-kernel pending/open items cleanly isolated.
+- **Secular scan:** `0` hits (`SECULAR_SCAN_CLEAN`).
+
+| # | Theorem | Axioms | What It Establishes |
+| :---: | --- | --- | --- |
+| 1 | `multiScaleChain_preserves_siw_strong_recursively` | `[]` | `MultiScaleChain` over `AlignedFitStep` concatenates, propagates core viability, and preserves `IsSIW_Strong` inductively across chains of arbitrary finite length without bijections or functional maps. |
+| 2 | `unaligned_fitBisim_chaining_can_lose_siw_strong` | `['propext']` | Two individually valid `AlignedFitStep` links with disjoint intermediate cores (`{0, 1}` vs. `{2, 3}`) collapse the composed image of `cyc2Core` onto a dead self-loop `0 : Fin 3`, proving core alignment is necessary. |
+| 3 | `three_scale_cycle_chain_preserves_siw_strong` | `['propext']` | Explicit 2-hop non-injective `MultiScaleChain` (`cyc8Core → cyc4Core → cyc2Core`) concluding `IsSIW_Strong (Step cyc2Core Env2)` directly from Theorem 1. |
+| 4 | `free_hist_core_lifts_comp_and_separates_distinct_origins` | `[]` | Constructs `freeHistCore` over `HistElem C Base`, proving soundness, completeness, and strict structural origin injectivity (`a1 = a2 ∧ b1 = b2`) for every `{P : Type}`. |
+| 5 | `endogenous_composition_creates_novel_derived_interface` | `[]` | Constituted derivative `2` (`0 + 1 ⇝ 2`) acquires affordance `4` absent from both `0` and `1` (and their union and intersection) — with zero pre-supplied `PortProfile`. |
+| 6 | `balanced_conservation_permits_bounded_siw_strong` | `['propext']` | Positive dual of `bounded_strict_conservation_forbids_siw_strong`: a globally bounded *balanced* valuation (`val x = val y ≤ 1`) permits `IsSIW_Strong` on `cyc2Core`. |

@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 115,
+  "files_checked": 116,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -74,6 +74,7 @@
     "GRF/InvariantConstitution.lean",
     "GRF/InvariantOntologySynthesis.lean",
     "GRF/KappraffHarmonicLaw.lean",
+    "GRF/MultiScaleRecursiveFitness.lean",
     "GRF/MultiscaleCorrectiveAudit.lean",
     "GRF/MultiscaleDownstreamYZ.lean",
     "GRF/MultiscaleMusicAndComposition.lean",
@@ -126,10 +127,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 549,
+  "theorem_count": 555,
   "category_counts": {
-    "pure_constructive_0_axioms": 291,
-    "intuitionistic_quotient_no_choice": 255,
+    "pure_constructive_0_axioms": 294,
+    "intuitionistic_quotient_no_choice": 258,
     "classical_choice": 3
   },
   "theorems": [
@@ -3542,6 +3543,42 @@
       "theorem": "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
       "axioms": [],
       "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
     }
   ]
 }

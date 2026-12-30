@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 3155,
-  "total_kernel_theorems": 1019,
+  "total_kernel_declarations": 3176,
+  "total_kernel_theorems": 1031,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -19339,11 +19339,26 @@
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
-        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong"
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
-        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong"
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.bisim",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreImg",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreSurj",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.leftTotal",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.nonCol",
+        "GRF.MultiScaleRecursiveFitness.MultiScaleChain",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong"
       ]
     },
     {
@@ -19367,11 +19382,15 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
-        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations"
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.MultiScaleRecursiveFitness.freeHistCore",
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
-        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations"
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.MultiScaleRecursiveFitness.freeHistCore",
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins"
       ]
     },
     {
@@ -19569,10 +19588,13 @@
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd"
       ],
       "direct_reverse_dependents": [
-        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim"
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively"
       ],
       "transitive_reverse_dependents": [
-        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim"
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
       ]
     },
     {
@@ -19631,8 +19653,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
         "GRF.UnifiedParticipatoryCore.Step"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong"
+      ]
     },
     {
       "name": "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
@@ -19651,10 +19677,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
-        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong"
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong"
       ],
       "transitive_reverse_dependents": [
-        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong"
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong"
       ]
     },
     {
@@ -34449,6 +34477,10 @@
         "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong",
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
@@ -34526,6 +34558,10 @@
         "GRF.HierarchicalBayesAndFullCostMDL.minimal_full_cost_mdl_does_not_entail_siw_strong",
         "GRF.InvariantOntologySynthesis.z10_ce82_invariant_ontology_adversarial_synthesis_and_limits",
         "GRF.InvariantOntologySynthesis.z8_ce81_contextuality_magic_and_modal_info_asymmetry_boundary",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.MultiscaleCorrectiveAudit.quotient_forward_preserves_siw_strong_under_noncollapse",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce94_quotient_forward_preservation_refuted_and_guarded_theorem",
         "GRF.MultiscaleCorrectiveAudit.x_corr_ce96_post_genesis_embodied_core_separation_and_local_selfloop_observable",
@@ -48044,6 +48080,614 @@
       "module": "GRF.KappraffHarmonicLaw",
       "module_sha256": "4ff1a8a7440ac924affc2dc59c3e49642c277f296ed4567a59681db2ba87c9b8",
       "transitive_grf_deps": [],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.bisim",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreImg",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreSurj",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.leftTotal",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.nonCol",
+        "GRF.MultiScaleRecursiveFitness.MultiScaleChain",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.bisim",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreImg",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreSurj",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.leftTotal",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.nonCol",
+        "GRF.MultiScaleRecursiveFitness.MultiScaleChain",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.AlignedFitStep.bisim",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreImg",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreSurj",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.AlignedFitStep.leftTotal",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.AlignedFitStep.nonCol",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.MultiScaleChain",
+      "decl_kind": "structure_or_inductive",
+      "role": "structure_or_inductive",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.cyc8Core",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.MultiScaleRecursiveFitness.ifaceGenCore",
+        "GRF.RecursiveConstitutionAndInvariance.LeftIface",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.MultiScaleRecursiveFitness.ifaceGenCore",
+        "GRF.RecursiveConstitutionAndInvariance.LeftIface",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.freeHistCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.MultiScaleRecursiveFitness.freeHistCore",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.MultiScaleRecursiveFitness.freeHistCore",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.ifaceGenCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.loopAndPairRel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.mod2Fn",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.mod4Fn",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.bisim",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreImg",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreSurj",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.leftTotal",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.nonCol",
+        "GRF.MultiScaleRecursiveFitness.MultiScaleChain",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.bisim",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreImg",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreSurj",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.leftTotal",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.nonCol",
+        "GRF.MultiScaleRecursiveFitness.MultiScaleChain",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.MultiScaleRecursiveFitness.MultiScaleChain",
+        "GRF.MultiScaleRecursiveFitness.cyc8Core",
+        "GRF.MultiScaleRecursiveFitness.mod2Fn",
+        "GRF.MultiScaleRecursiveFitness.mod4Fn",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.bisim",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreImg",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreSurj",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.leftTotal",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.nonCol",
+        "GRF.MultiScaleRecursiveFitness.MultiScaleChain",
+        "GRF.MultiScaleRecursiveFitness.cyc8Core",
+        "GRF.MultiScaleRecursiveFitness.mod2Fn",
+        "GRF.MultiScaleRecursiveFitness.mod4Fn",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.twinPairRel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.MultiScaleRecursiveFitness.loopAndPairRel",
+        "GRF.MultiScaleRecursiveFitness.twinPairRel",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.MultiScaleRecursiveFitness",
+      "module_sha256": "df3279518750bc21c59070a56addebe0c36b4a75ec94177a4f79712e1b8634b6",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.MultiScaleRecursiveFitness.loopAndPairRel",
+        "GRF.MultiScaleRecursiveFitness.twinPairRel",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
       "direct_reverse_dependents": [],
       "transitive_reverse_dependents": []
     },
@@ -75170,10 +75814,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
         "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.RecursiveConstitutionAndInvariance.IfaceEquiv",
         "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation"
       ]
@@ -75221,6 +75867,11 @@
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.bisim",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
@@ -75230,6 +75881,18 @@
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.bisim",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreImg",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.coreSurj",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.leftTotal",
+        "GRF.MultiScaleRecursiveFitness.AlignedFitStep.nonCol",
+        "GRF.MultiScaleRecursiveFitness.MultiScaleChain",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
@@ -75259,6 +75922,8 @@
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ]
@@ -75281,11 +75946,14 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ]
@@ -75618,11 +76286,17 @@
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ]
     },
@@ -75644,10 +76318,12 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ]
     },
@@ -76174,11 +76850,13 @@
       "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ],
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ]
@@ -94228,6 +94906,7 @@
         "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
         "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
@@ -94250,6 +94929,7 @@
         "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
@@ -94327,6 +95007,8 @@
         "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
         "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.MultiScaleRecursiveFitness.freeHistCore",
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
         "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
@@ -94344,6 +95026,8 @@
         "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
         "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.MultiScaleRecursiveFitness.freeHistCore",
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
         "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
@@ -94604,12 +95288,14 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
         "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
       ],
       "transitive_reverse_dependents": [
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
         "GRF.UnifiedParticipatoryCore.derivative_substance_indispensable_without_primordial_need",
@@ -94638,6 +95324,11 @@
         "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
         "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.MultiScaleRecursiveFitness.cyc8Core",
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
+        "GRF.MultiScaleRecursiveFitness.freeHistCore",
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
+        "GRF.MultiScaleRecursiveFitness.ifaceGenCore",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
@@ -94774,6 +95465,14 @@
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.cyc8Core",
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
+        "GRF.MultiScaleRecursiveFitness.freeHistCore",
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
+        "GRF.MultiScaleRecursiveFitness.ifaceGenCore",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
@@ -94935,6 +95634,10 @@
         "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
+        "GRF.MultiScaleRecursiveFitness.freeHistCore",
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
@@ -95017,6 +95720,12 @@
         "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
+        "GRF.MultiScaleRecursiveFitness.freeHistCore",
+        "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
@@ -95178,6 +95887,9 @@
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.Enables",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
@@ -95200,6 +95912,9 @@
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
+        "GRF.MultiScaleRecursiveFitness.unaligned_fitBisim_chaining_can_lose_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.Enables",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",

@@ -117,3 +117,4 @@ import GRF.UnifiedParticipatoryCore
 import GRF.UnifiedCoreTheory
 import GRF.RecursiveConstitutionAndInvariance
 import GRF.CrossScaleFitnessAndConservation
+import GRF.MultiScaleRecursiveFitness
