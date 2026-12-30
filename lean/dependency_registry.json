@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 3141,
-  "total_kernel_theorems": 1011,
+  "total_kernel_declarations": 3155,
+  "total_kernel_theorems": 1019,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -19272,6 +19272,446 @@
       "transitive_reverse_dependents": []
     },
     {
+      "name": "GRF.CrossScaleFitnessAndConservation.AddConserved",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier"
+      ]
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations"
+      ]
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.HistElem",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations"
+      ]
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.UsesNode"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceOf",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.UsesNode"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes"
+      ]
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.AddConserved",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.AddConserved",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.bounded_strict_conservation_forbids_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.FormalHardening.IsSIW_Strong"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisimN",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.RecursiveConstitutionAndInvariance.stop2Core",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisimN",
+        "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
+        "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.RecursiveConstitutionAndInvariance.cyc4Core",
+        "GRF.RecursiveConstitutionAndInvariance.relComp",
+        "GRF.RecursiveConstitutionAndInvariance.stop2Core",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenStep",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.UsesNode",
+        "GRF.UnifiedParticipatoryCore.coreFragile",
+        "GRF.UnifiedParticipatoryCore.coreRedundant"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.UsesNode",
+        "GRF.UnifiedParticipatoryCore.coreFragile",
+        "GRF.UnifiedParticipatoryCore.coreRedundant"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.HasFiberContrast",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim"
+      ]
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
+        "GRF.FormalHardening.IsSIW_Strong",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.cyc2Core",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.Step"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong"
+      ]
+    },
+    {
+      "name": "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+        "GRF.RecursiveConstitutionAndInvariance.hierCore",
+        "GRF.RecursiveConstitutionAndInvariance.recipCore",
+        "GRF.RecursiveConstitutionAndInvariance.relFundCore",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.UsesNode",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse",
+        "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.CrossScaleFitnessAndConservation",
+      "module_sha256": "5868a75e2f32ee0aa6756861fcd808f5baeb06a1c21edd5b2bd3214cf7154f63",
+      "transitive_grf_deps": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
+        "GRF.RecursiveConstitutionAndInvariance.IfaceComp",
+        "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
+        "GRF.RecursiveConstitutionAndInvariance.hierCore",
+        "GRF.RecursiveConstitutionAndInvariance.ifaceOf",
+        "GRF.RecursiveConstitutionAndInvariance.recipCore",
+        "GRF.RecursiveConstitutionAndInvariance.relFundCore",
+        "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
+        "GRF.UnifiedParticipatoryCore.CtxEq",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.GenTree",
+        "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
+        "GRF.UnifiedParticipatoryCore.IsCompClosed",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.UsesNode",
+        "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff",
+        "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse",
+        "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
       "name": "GRF.D2AppliedWisdomAndMoralParticipation.ActionContext",
       "decl_kind": "structure_or_inductive",
       "role": "structure_or_inductive",
@@ -33990,6 +34430,10 @@
         "GRF.CollectiveWisdomAndIntegration.y8_ce67_periodicity_binding_and_sync_do_not_entail_full_wisdom",
         "GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer",
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
+        "GRF.CrossScaleFitnessAndConservation.bounded_strict_conservation_forbids_siw_strong",
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
         "GRF.EndogenousConstraintRewriting.complementary_relation_process_co_constitution",
         "GRF.EndogenousConstraintRewriting.endogenous_rewrite_can_self_lock_and_fail_siw_strong",
@@ -34063,6 +34507,10 @@
         "GRF.CollectiveWisdomAndIntegration.y8_ce67_periodicity_binding_and_sync_do_not_entail_full_wisdom",
         "GRF.CollectiveWisdomAndIntegration.y8_ce68_collective_organization_without_central_organizer",
         "GRF.CollectiveWisdomAndIntegration.y9_choreography_cadence_and_living_calculus_bridge",
+        "GRF.CrossScaleFitnessAndConservation.bounded_strict_conservation_forbids_siw_strong",
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.DerivativeSubstanceAndPolarities.z7_ce80_derivative_form_recursive_indispensability_without_origin_reversal",
         "GRF.EndogenousConstraintRewriting.complementary_relation_process_co_constitution",
         "GRF.EndogenousConstraintRewriting.endogenous_rewrite_can_self_lock_and_fail_siw_strong",
@@ -74044,6 +74492,7 @@
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
@@ -74074,6 +74523,7 @@
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ]
@@ -74102,6 +74552,7 @@
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ]
@@ -74558,9 +75009,13 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
       ]
     },
@@ -74586,6 +75041,7 @@
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
       ]
     },
@@ -74762,12 +75218,18 @@
       "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
@@ -74791,9 +75253,12 @@
         "GRF.RecursiveConstitutionAndInvariance.StepBisim"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ]
@@ -74815,9 +75280,12 @@
         "GRF.RecursiveConstitutionAndInvariance.StepBisim"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ]
@@ -74835,10 +75303,12 @@
       "module_sha256": "bfe7202f85ea243c82d5fd7dea8203cbb4dc42e37743595825fb682b5d6122d5",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ]
@@ -75021,8 +75491,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
         "GRF.UnifiedParticipatoryCore.Step"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim"
+      ]
     },
     {
       "name": "GRF.RecursiveConstitutionAndInvariance.cantor_diagonal_forbids_flat_self_complete_constraint_closure",
@@ -75121,6 +75595,7 @@
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ]
     },
@@ -75141,9 +75616,13 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ]
     },
@@ -75164,9 +75643,11 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ]
     },
@@ -75312,8 +75793,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes"
+      ]
     },
     {
       "name": "GRF.RecursiveConstitutionAndInvariance.hierCore",
@@ -75332,9 +75817,11 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
       ]
     },
@@ -75411,6 +75898,8 @@
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.HasExtensionalInterfaceLaw",
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
       ]
@@ -75608,9 +76097,11 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
       ]
     },
@@ -75687,6 +76178,7 @@
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter"
       ]
@@ -75708,9 +76200,11 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes"
       ]
     },
@@ -75772,9 +76266,11 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered"
       ]
     },
@@ -92894,9 +93390,11 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq"
       ]
     },
@@ -93689,6 +94187,8 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
         "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
         "GRF.UnifiedCoreTheory.ctxEq_input_congruence_universal",
@@ -93696,6 +94196,8 @@
         "GRF.UnifiedParticipatoryCore.ctxEq_equiv_and_unselective_collapse"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.endogenous_interface_refinement_and_separation",
         "GRF.RecursiveConstitutionAndInvariance.extensional_interface_algebra_iff_unique_outcome_mod_ctxEq",
         "GRF.UnifiedCoreTheory.coreToGRFSpace_equiv_and_twoSorted_embedding",
@@ -93723,6 +94225,9 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
@@ -93741,6 +94246,10 @@
         "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
@@ -93785,6 +94294,7 @@
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
@@ -93811,6 +94321,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
         "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
@@ -93822,6 +94338,12 @@
         "GRF.UnifiedParticipatoryCore.proof_relevant_genTree_vs_extensional_collapse"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.go",
         "GRF.UnifiedParticipatoryCore.GenTree.ctorElim",
@@ -93883,6 +94405,9 @@
         "GRF.UnifiedParticipatoryCore.UsesNode"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.UnifiedParticipatoryCore.GenTree.brecOn.eq",
         "GRF.UnifiedParticipatoryCore.UsesNode",
         "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees"
@@ -94043,11 +94568,17 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0",
         "GRF.UnifiedCoreTheory.genStep_recursive_monotonicity_barrier_and_equivariance",
         "GRF.UnifiedParticipatoryCore.comp_bootstrap_barrier_iff"
@@ -94098,6 +94629,15 @@
       "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.AddConserved",
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
@@ -94223,6 +94763,17 @@
         "GRF.UnifiedParticipatoryCore.viableCore"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.AddConserved",
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
@@ -94375,6 +94926,15 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.AddConserved",
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
@@ -94447,6 +95007,16 @@
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.AddConserved",
+        "GRF.CrossScaleFitnessAndConservation.FactorsThroughEndpoints",
+        "GRF.CrossScaleFitnessAndConservation.HistElem",
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
+        "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.bwd",
         "GRF.RecursiveConstitutionAndInvariance.CoreBisim.fwd",
@@ -94606,6 +95176,8 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.Enables",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
@@ -94626,6 +95198,8 @@
         "GRF.UnifiedParticipatoryCore.unbounded_endogenous_novelty_escapes_finite_rule_envelope"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+        "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.Enables",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
@@ -94670,9 +95244,15 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.UnifiedParticipatoryCore.hitting_cut_eliminates_all_derivation_trees"
       ]
     },
@@ -94755,9 +95335,13 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.stratified_meta_rule_refinement_overcomes_fixed_level0"
       ]
     },
@@ -94804,10 +95388,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
         "GRF.UnifiedParticipatoryCore.coreRedundant",
         "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
         "GRF.UnifiedParticipatoryCore.coreRedundant",
         "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
       ]
@@ -94873,9 +95459,11 @@
         "GRF.UnifiedParticipatoryCore.coreFragile"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
         "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
         "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation"
       ]
     },
@@ -94900,9 +95488,11 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization"
       ],
       "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
         "GRF.UnifiedCoreTheory.nondeterministic_core_forbids_functional_quotient_factorization"
       ]
     },
@@ -95094,8 +95684,12 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
         "GRF.UnifiedParticipatoryCore.UsesNode"
       ],
-      "direct_reverse_dependents": [],
-      "transitive_reverse_dependents": []
+      "direct_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes"
+      ]
     },
     {
       "name": "GRF.UnifiedParticipatoryCore.identical_external_behavior_divergent_interior_perturbation",

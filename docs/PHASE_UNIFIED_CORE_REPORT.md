@@ -135,7 +135,32 @@ This third pass investigates three deeper scientific frontiers: (1) endogenous c
 
 The mathematics of Pass 3 directly tests and refines our earlier philosophical framing rather than defending it unconditionally:
 
-1. **Flat single-level self-closure fails:** Theorem 3 (Cantor diagonalization) rules out any single-level core internally encoding all of its own subsets as affordances or rules. Stratification (`IterCarrier`/`IterCore` and `StratifiedCore`, Theorems 4 & 6) is structurally forced if a framework is to represent and rewrite its own higher-order constraints without contradiction.
+1. **Flat single-level self-encoding is limited (representational, not ontological):** Theorem 3 (Cantor diagonalization) rules out any single-level core internally encoding *all* of its own subsets as affordances or rules. Importantly, this establishes a **representational limitation on flat self-encoding**, *not* that reality itself must possess a universal ontological hierarchy or stratification. Stratification (`IterCarrier`/`IterCore` and `StratifiedCore`, Theorems 4 & 6) is a rigorous mathematical instrument for tracking higher-order constraints without contradiction.
 2. **Extensional interfaces are conditional, not universal:** Theorem 2 proves an extensional algebra of derived interfaces exists **if and only if** composition is deterministic up to continuation equivalence. Whenever multiple distinguishable outcomes coexist (open fibers), **constitutive provenance becomes operationally consequential** at the higher-order level of `Event C` (Theorem 5), keeping `C2_NON_EXTENSIONAL_COMPOSITION` genuinely **open**.
 3. **Cross-scale discovery requires multi-step relational invariance:** One-step local similarity is unreliable (Theorem 8, Part A). Reliable cross-scale correspondence uses stratified finite-depth bisimulation filters and total non-bijective bisimulations (Theorems 7–8), separating structural invariance from substrate cardinality or surface isomorphism.
 4. **No universal absolute primacy is forced:** Theorems 9–10 qualify any assumption that *either* strict hierarchy *or* strict non-hierarchy must govern reality as a whole. Both `ParticipatoryCore` and `IsSIW_Strong` realize strict asymmetric hierarchy, symmetric non-hierarchical reciprocity, and context-dependent relative fundamentality equally cleanly. Original philosophical hypotheses about primacy must therefore remain explicitly scoped and revisable in light of which regime a given domain actually instantiates.
+
+---
+
+## 7. Fourth Pass — `CrossScaleFitnessAndConservation.lean` (`+8` Choice-Free Theorems)
+
+**Module:** [`lean/GRF/CrossScaleFitnessAndConservation.lean`](../lean/GRF/CrossScaleFitnessAndConservation.lean)  
+**Updated Audit Status:** `python3 lean/scripts/audit_lean.py` **PASSED**  
+- **115** Lean files clean *(up from 114)*
+- **549** audited theorems *(exact `+8` from 541)*:
+  - `pure_constructive_0_axioms`: **291** (`+5`)
+  - `intuitionistic_quotient_no_choice`: **255** (`+3`)
+  - `classical_choice`: **3** *(unchanged — all 42 Unified Participatory Core theorems are 100% choice-free)*
+- **Dependency registry:** **3,155** declarations (**1,019** theorems), **127** formal refutations (`CE1–CE127`), **13** non-kernel pending/open items cleanly isolated.
+- **Secular scan:** `0` hits (`SECULAR_SCAN_CLEAN`).
+
+| # | Theorem | Axioms | What It Establishes |
+| :---: | --- | --- | --- |
+| 1 | `stepBisim_alone_can_collapse_siw_strong` | `['propext']` | Bare Park–Milner `StepBisim` links viable `cyc2Core` to the collapsed 1-state loop `unitLoopCore`, proving `StepBisim` alone can erase `IsSIW_Strong`. |
+| 2 | `fitBisim_universally_preserves_siw_strong` | `[]` | Universal `{P1 P2 : Type}` bridge: left-total `StepBisim` with `HasFiberContrast` and an active non-collapsed transition transfers `IsSIW_Strong` without bijection. |
+| 3 | `cyc4_to_cyc2_realizes_nonbijective_fitBisim` | `['propext']` | Instantiates Theorem 2 on the parity bisimulation `cyc4Core ↔ cyc2Core` (`Fin 4 ↛ Fin 2`), transferring `IsSIW_Strong` across non-injective scales. |
+| 4 | `history_irreducibility_iff_ctxEq_on_derivations` | `[]` | Choice-free iff on arbitrary `{P : Type}`: a core over derivation histories (`HistElem C Base`) factors through endpoints iff it treats all same-endpoint derivations identically. |
+| 5 | `disjoint_derivation_histories_diverge_under_interior_cut` | `[]` | Universal theorem + `coreRedundant` witness: two distinct `GenTree` histories of endpoint `4` (`0+1⇝2⇝4` vs. `0+1⇝3⇝4`) diverge under cutting interior node `2`. |
+| 6 | `additive_conservation_induces_bootstrap_barrier` | `[]` | Universal `{P : Type}` result: externally attached additive conservation (`val a + val b = val c`) seals non-divisible elements behind a `IsCompClosed` bootstrap barrier. |
+| 7 | `bounded_strict_conservation_forbids_siw_strong` | `['propext']` | Universal `{P : Type}` obstruction: no nonempty viable core can remain bounded by ceiling `M` under a strictly increasing valuation, ruling out `IsSIW_Strong` whenever globally bounded. |
+| 8 | `universal_invariants_hold_across_all_ontological_regimes` | `[]` | Bundles the four core universal invariants (`SatisfiesCoreInvariants`) and instantiates them uniformly on `hierCore`, `recipCore`, and `relFundCore`. |

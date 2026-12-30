@@ -8,7 +8,7 @@
     "constant"
   ],
   "forbidden_token_violations": 0,
-  "files_checked": 114,
+  "files_checked": 115,
   "files": [
     "GRF/A2CorrectiveAudit.lean",
     "GRF/A2CrossScaleAndRivals.lean",
@@ -39,6 +39,7 @@
     "GRF/CounterexampleAudit.lean",
     "GRF/CrossCulturalEpistemologies.lean",
     "GRF/CrossDomainInvariance.lean",
+    "GRF/CrossScaleFitnessAndConservation.lean",
     "GRF/D2AppliedWisdomAndMoralParticipation.lean",
     "GRF/DependencyExport.lean",
     "GRF/DerivativeSubstanceAndPolarities.lean",
@@ -125,10 +126,10 @@
     "GRF/WisdomLogosPolarity.lean",
     "GRF.lean"
   ],
-  "theorem_count": 541,
+  "theorem_count": 549,
   "category_counts": {
-    "pure_constructive_0_axioms": 286,
-    "intuitionistic_quotient_no_choice": 252,
+    "pure_constructive_0_axioms": 291,
+    "intuitionistic_quotient_no_choice": 255,
     "classical_choice": 3
   },
   "theorems": [
@@ -3495,6 +3496,52 @@
         "propext"
       ],
       "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CrossScaleFitnessAndConservation.disjoint_derivation_histories_diverge_under_interior_cut",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
+    },
+    {
+      "theorem": "GRF.CrossScaleFitnessAndConservation.bounded_strict_conservation_forbids_siw_strong",
+      "axioms": [
+        "propext"
+      ],
+      "category": "intuitionistic_quotient_no_choice"
+    },
+    {
+      "theorem": "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+      "axioms": [],
+      "category": "pure_constructive_0_axioms"
     }
   ]
 }
