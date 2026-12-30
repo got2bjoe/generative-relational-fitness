@@ -233,3 +233,26 @@ The mathematics of Pass 3 directly tests and refines our earlier philosophical f
 | 4 | `two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact` | `['propext', 'Quot.sound']` | On `roleSplitCore` (`0+0⇝1` only), 2-role `CtxEq` merges inert inputs `1` and `2` and hallucinates non-existent outcome `2`, whereas `FullCtxEq` keeps them distinct and `fullQuotComp` rejects `2` exactly. |
 | 5 | `exactContrastBisim_composes_and_preserves_all_differentiations` | `[]` | Universal `{P1 P2 P3 : Type}` composition closure of `ExactContrastBisim`, simultaneous preservation of *every* `DiffWitness`, and `IsSIW_Strong` transfer under active non-collapse. |
 | 6 | `fullQuot_exact_step_reflection_and_siw_preservation` | `['propext', 'Quot.sound']` | Canonical projection `fullQuotHom C` reflects `comp` AND `Step` *exactly* with zero extra hypotheses, and preserves `IsSIW_Strong` whenever active transitions are not `FullCtxEq`-collapsed. |
+
+---
+
+## 11. Eighth Pass — `DynamicSplittingAndMultiStepInvariance.lean` (`+6` Choice-Free Theorems)
+
+**Module:** [`lean/GRF/DynamicSplittingAndMultiStepInvariance.lean`](../lean/GRF/DynamicSplittingAndMultiStepInvariance.lean)  
+**Updated Audit Status:** `python3 lean/scripts/audit_lean.py` **PASSED**  
+- **119** Lean files clean *(up from 118)*
+- **573** audited theorems *(exact `+6` from 567)*:
+  - `pure_constructive_0_axioms`: **304** (`+5`)
+  - `intuitionistic_quotient_no_choice`: **266** (`+1`)
+  - `classical_choice`: **3** *(unchanged — all 66 Unified Participatory Core theorems are 100% choice-free)*
+- **Dependency registry:** **3,225** declarations (**1,059** theorems), **127** formal refutations (`CE1–CE127`), **13** non-kernel pending/open items cleanly isolated.
+- **Secular scan:** `0` hits (`SECULAR_SCAN_CLEAN`).
+
+| # | Theorem | Axioms | What It Establishes |
+| :---: | --- | --- | --- |
+| 1 | `envCtxEq_antitone_and_full_limit` | `[]` | Universal `{P : Type}` proof that environment-relative 3-role equivalence `EnvCtxEq C Env` is an equivalence relation, is antitone in `Env` (new conditions can only split classes), and equals `FullCtxEq` at `Env = True`. |
+| 2 | `endogenous_constitution_splits_and_cut_collapses_equivalence` | `[]` | On `splitProbeCore`, `3` and `4` are indistinguishable under `Base = {0, 1}`; constituting derivative probe `2` (`0+1⇝2`) splits them (`¬ EnvCtxEq`); cutting `2` collapses them back. |
+| 3 | `premature_env_quotient_forbids_future_distinction` | `[]` | Universal `{P Q : Type}` impossibility: permanently merging `x` and `y` under an early environment forbids reconstructing any distinction between them that later emerges under `Env2`. |
+| 4 | `stepBisim_preserves_and_reflects_n_step_reachability` | `[]` | Universal `{P1 P2 : Type}` proof that `StepBisim` preserves and reflects exact `n`-step reachability across all `n : Nat`. |
+| 5 | `exactContrastBisim_automatically_preserves_all_positive_path_differentiations` | `[]` | Surprising universal upgrade (`0` axioms, zero extra hypotheses): 1-step `ExactContrastBisim` *automatically* preserves every `(n + 1)`-step consequential differentiation simultaneously across all `n : Nat`. |
+| 6 | `exactContrastBisim_allows_depth_zero_compression` | `['propext']` | Concrete non-bijective witness (`compressRel` on `Fin 3` → `cyc2Rel` on `Fin 2`): compresses `0 ≠ 2` onto `0` at depth 0 while preserving every `(n + 1)`-step differentiation for all `n : Nat`. |

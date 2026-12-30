@@ -1,7 +1,7 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.36.0",
-  "total_kernel_declarations": 3212,
-  "total_kernel_theorems": 1053,
+  "total_kernel_declarations": 3225,
+  "total_kernel_theorems": 1059,
   "refuted_originals": [
     {
       "id": "CE1",
@@ -25913,6 +25913,358 @@
       ],
       "transitive_reverse_dependents": [
         "GRF.DynamicInterfaceAndNonExtensionalAudit.dynamic_interface_escapes_fixed_arity_ceiling"
+      ]
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.DiffWitnessN",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReachStep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReachStep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations"
+      ]
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
+        "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
+        "GRF.DynamicSplittingAndMultiStepInvariance.premature_env_quotient_forbids_future_distinction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
+        "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
+        "GRF.DynamicSplittingAndMultiStepInvariance.premature_env_quotient_forbids_future_distinction"
+      ]
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.ReachStep",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.DiffWitnessN",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
+        "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.DiffWitnessN",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
+        "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability"
+      ]
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.ReconstructsOnPair",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.premature_env_quotient_forbids_future_distinction"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.premature_env_quotient_forbids_future_distinction"
+      ]
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.compressRel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression"
+      ]
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.cyc2Rel",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [],
+      "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression"
+      ]
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.DynamicSplittingAndMultiStepInvariance.splitProbeCore",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.addEnv"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.DynamicSplittingAndMultiStepInvariance.splitProbeCore",
+        "GRF.UnifiedParticipatoryCore.Gen",
+        "GRF.UnifiedParticipatoryCore.IsDerivative",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp",
+        "GRF.UnifiedParticipatoryCore.addEnv"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.ThreeRoleQuotientAndExactInvariance.FullCtxEq",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.DiffWitnessN",
+        "GRF.DynamicSplittingAndMultiStepInvariance.compressRel",
+        "GRF.DynamicSplittingAndMultiStepInvariance.cyc2Rel",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "axiom_category": "intuitionistic_quotient_no_choice",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.DiffWitnessN",
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReachStep",
+        "GRF.DynamicSplittingAndMultiStepInvariance.compressRel",
+        "GRF.DynamicSplittingAndMultiStepInvariance.cyc2Rel",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
+        "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.leftTotal",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.sep"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.DiffWitnessN",
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReachStep",
+        "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.leftTotal",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.sep"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.DiffWitnessN",
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReachStep",
+        "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.leftTotal",
+        "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.sep"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression"
+      ]
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.premature_env_quotient_forbids_future_distinction",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReconstructsOnPair",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReconstructsOnPair",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore",
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
+      ],
+      "direct_reverse_dependents": [],
+      "transitive_reverse_dependents": []
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.splitProbeCore",
+      "decl_kind": "definition",
+      "role": "definition",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [
+        "GRF.UnifiedParticipatoryCore.ParticipatoryCore"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence"
+      ]
+    },
+    {
+      "name": "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability",
+      "decl_kind": "theorem",
+      "role": "theorem",
+      "status": "kernel_verified",
+      "kernel_verified": true,
+      "direct_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReachStep",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd"
+      ],
+      "axioms": [],
+      "axiom_category": "pure_constructive_0_axioms",
+      "module": "GRF.DynamicSplittingAndMultiStepInvariance",
+      "module_sha256": "dccf94b4132fea80cf670f3723a1ffd4cc2f02af3ba3d9572632f5df056ddbad",
+      "transitive_grf_deps": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReachStep",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.bwd",
+        "GRF.RecursiveConstitutionAndInvariance.StepBisim.fwd"
+      ],
+      "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations"
+      ],
+      "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations"
       ]
     },
     {
@@ -75913,6 +76265,8 @@
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability",
         "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
         "GRF.MultiScaleRecursiveFitness.AlignedFitStep.bisim",
         "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
@@ -75933,6 +76287,9 @@
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
+        "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability",
         "GRF.MultiScaleRecursiveFitness.AlignedFitStep",
         "GRF.MultiScaleRecursiveFitness.AlignedFitStep.bisim",
         "GRF.MultiScaleRecursiveFitness.AlignedFitStep.contrast",
@@ -75986,6 +76343,8 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
+        "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
         "GRF.TrackedInvarianceAndMinimalHistory.trackedChain_preserves_same_consequential_differentiation"
@@ -75993,6 +76352,9 @@
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
+        "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability",
         "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
@@ -76021,6 +76383,7 @@
       ],
       "direct_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability",
         "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
         "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations",
@@ -76029,6 +76392,9 @@
       "transitive_reverse_dependents": [
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.fitBisim_universally_preserves_siw_strong",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
+        "GRF.DynamicSplittingAndMultiStepInvariance.stepBisim_preserves_and_reflects_n_step_reachability",
         "GRF.MultiScaleRecursiveFitness.multiScaleChain_preserves_siw_strong_recursively",
         "GRF.MultiScaleRecursiveFitness.three_scale_cycle_chain_preserves_siw_strong",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
@@ -92288,6 +92654,8 @@
         "GRF.RecursiveConstitutionAndInvariance.StepBisim"
       ],
       "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
         "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
         "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.func",
         "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.leftTotal",
@@ -92295,6 +92663,8 @@
         "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
       ],
       "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
         "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.bisim",
         "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.func",
         "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim.leftTotal",
@@ -92321,9 +92691,12 @@
         "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
       ],
       "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
         "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
       ],
       "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
         "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
       ]
     },
@@ -92369,9 +92742,12 @@
         "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
       ],
       "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
         "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
       ],
       "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
         "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
       ]
     },
@@ -92393,9 +92769,12 @@
         "GRF.ThreeRoleQuotientAndExactInvariance.ExactContrastBisim"
       ],
       "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
         "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
       ],
       "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_allows_depth_zero_compression",
+        "GRF.DynamicSplittingAndMultiStepInvariance.exactContrastBisim_automatically_preserves_all_positive_path_differentiations",
         "GRF.ThreeRoleQuotientAndExactInvariance.exactContrastBisim_composes_and_preserves_all_differentiations"
       ]
     },
@@ -92418,6 +92797,7 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
         "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
@@ -92427,6 +92807,7 @@
         "GRF.ThreeRoleQuotientAndExactInvariance.two_role_ctxEq_hallucinates_outcome_where_three_role_fullCtxEq_is_exact"
       ],
       "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
         "GRF.ThreeRoleQuotientAndExactInvariance.FullQuot",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullCtxEq_equiv_and_three_role_congruence",
         "GRF.ThreeRoleQuotientAndExactInvariance.fullQuotComp",
@@ -96192,6 +96573,7 @@
         "GRF.CrossScaleFitnessAndConservation.SatisfiesCoreInvariants",
         "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
         "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
@@ -96216,6 +96598,7 @@
         "GRF.CrossScaleFitnessAndConservation.additive_conservation_induces_bootstrap_barrier",
         "GRF.CrossScaleFitnessAndConservation.cyc4_to_cyc2_realizes_nonbijective_fitBisim",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
         "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.RecursiveConstitutionAndInvariance.accidental_local_similarity_refuted_and_nonbijective_bisim_discovered",
         "GRF.RecursiveConstitutionAndInvariance.cross_scale_bisim_composition_and_discovery_filter",
@@ -96588,6 +96971,7 @@
         "GRF.UnifiedParticipatoryCore.ParticipatoryCore.comp"
       ],
       "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
         "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
@@ -96595,6 +96979,7 @@
         "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
       ],
       "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
         "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.UnifiedCoreTheory.endogenous_rule_constitution_escapes_base_rule_algebra",
         "GRF.UnifiedCoreTheory.second_order_endogenous_rule_transformation_creates_siw_strong",
@@ -96624,6 +97009,12 @@
         "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
         "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReconstructsOnPair",
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
+        "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
+        "GRF.DynamicSplittingAndMultiStepInvariance.premature_env_quotient_forbids_future_distinction",
+        "GRF.DynamicSplittingAndMultiStepInvariance.splitProbeCore",
         "GRF.MultiScaleRecursiveFitness.cyc8Core",
         "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.MultiScaleRecursiveFitness.freeHistCore",
@@ -96782,6 +97173,12 @@
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.CrossScaleFitnessAndConservation.unitLoopCore",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReconstructsOnPair",
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
+        "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
+        "GRF.DynamicSplittingAndMultiStepInvariance.premature_env_quotient_forbids_future_distinction",
+        "GRF.DynamicSplittingAndMultiStepInvariance.splitProbeCore",
         "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
         "GRF.MultiScaleRecursiveFitness.cyc8Core",
         "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
@@ -96971,6 +97368,11 @@
         "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReconstructsOnPair",
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
+        "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
+        "GRF.DynamicSplittingAndMultiStepInvariance.premature_env_quotient_forbids_future_distinction",
         "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.MultiScaleRecursiveFitness.freeHistCore",
         "GRF.MultiScaleRecursiveFitness.free_hist_core_lifts_comp_and_separates_distinct_origins",
@@ -97069,6 +97471,11 @@
         "GRF.CrossScaleFitnessAndConservation.history_irreducibility_iff_ctxEq_on_derivations",
         "GRF.CrossScaleFitnessAndConservation.stepBisim_alone_can_collapse_siw_strong",
         "GRF.CrossScaleFitnessAndConservation.universal_invariants_hold_across_all_ontological_regimes",
+        "GRF.DynamicSplittingAndMultiStepInvariance.EnvCtxEq",
+        "GRF.DynamicSplittingAndMultiStepInvariance.ReconstructsOnPair",
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
+        "GRF.DynamicSplittingAndMultiStepInvariance.envCtxEq_antitone_and_full_limit",
+        "GRF.DynamicSplittingAndMultiStepInvariance.premature_env_quotient_forbids_future_distinction",
         "GRF.MultiScaleRecursiveFitness.balanced_conservation_permits_bounded_siw_strong",
         "GRF.MultiScaleRecursiveFitness.endogenous_composition_creates_novel_derived_interface",
         "GRF.MultiScaleRecursiveFitness.freeHistCore",
@@ -97361,6 +97768,7 @@
       "module_sha256": "9dd87d2a75904db69ce223eac26bed3fc5f1c8b069f727257c03722ce040ff12",
       "transitive_grf_deps": [],
       "direct_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
         "GRF.RecursiveConstitutionAndInvariance.Enables",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
@@ -97368,6 +97776,7 @@
         "GRF.UnifiedParticipatoryCore.endogenous_riverbed_rewrites_operative_law_without_clock"
       ],
       "transitive_reverse_dependents": [
+        "GRF.DynamicSplittingAndMultiStepInvariance.endogenous_constitution_splits_and_cut_collapses_equivalence",
         "GRF.RecursiveConstitutionAndInvariance.Enables",
         "GRF.RecursiveConstitutionAndInvariance.participatory_core_neutral_across_ontological_regimes",
         "GRF.RecursiveConstitutionAndInvariance.relational_fitness_does_not_force_single_ontological_primacy",
